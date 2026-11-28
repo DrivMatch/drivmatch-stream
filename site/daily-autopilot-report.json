@@ -62,11 +62,11 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 15,
+  "published_added": 4,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5120,
-  "published_removed": 11,
-  "published_unchanged": 5105,
+  "published_healthy": 5119,
+  "published_removed": 5,
+  "published_unchanged": 5115,
   "schema": 1,
   "source_counts": {
     "biskyt-open": 2,
@@ -105,6 +105,6 @@
   "sources_total": 30,
   "state": "COMPLETED",
   "tested": 1200,
-  "tested_failed": 361,
-  "tested_ok": 839
+  "tested_failed": 364,
+  "tested_ok": 836
 }
