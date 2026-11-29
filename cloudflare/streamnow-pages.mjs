@@ -42,6 +42,18 @@ export default {
         return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
       return new Response(null,{status:302,headers:{...privateNoStore,Location:"/stream/tv/?guide=youtube"}});
     }
+    if (url.pathname === "/stream/youtube-hourly.json") {
+      if (request.method!=="GET"&&request.method!=="HEAD")
+        return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
+      try {
+        const upstream=await fetch("https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/youtube-hourly-report.json",
+          {signal:AbortSignal.timeout(5000),cf:{cacheEverything:true,cacheTtlByStatus:{"200":60,"404":30,"500-599":0}}});
+        if(!upstream.ok)return new Response(null,{status:upstream.status===404?404:502,headers:privateNoStore});
+        return new Response(request.method==="HEAD"?null:upstream.body,{headers:{
+          "Content-Type":"application/json","X-Content-Type-Options":"nosniff","Cache-Control":"public, max-age=60"
+        }});
+      }catch{return new Response(null,{status:502,headers:privateNoStore});}
+    }
     if (url.pathname === "/stream/youtube-report.json") {
       if (request.method!=="GET"&&request.method!=="HEAD")
         return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});

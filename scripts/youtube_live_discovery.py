@@ -243,10 +243,19 @@ def run(now=None,fetch=None,*,hourly=False):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
         queries = hourly_queries(now) if hourly else [(*q, None) for q in selected_queries(now)]
-        for genre,code,term,language in queries:
+        searches = [(*query, None) for query in queries]
+        if hourly and ids:
+            # Keep the two discovery searches and explicitly check one
+            # approved publisher per hour, so it is not buried by search rank.
+            publishers = sorted(ids)
+            channel = publishers[int(now.timestamp() // 3600) % len(publishers)]
+            searches.append((ids[channel]["genre"],ids[channel]["code"],None,None,channel))
+        for genre,code,term,language,target in searches:
             scanned.append({"genre":genre,"country":code,"term":term,**({"language":language} if language else {})})
             try:
-                params={"part":"snippet","q":term,"eventType":"live","type":"video","maxResults":10}
+                params={"part":"snippet","eventType":"live","type":"video","maxResults":10}
+                if target: params["channelId"]=target
+                else: params["q"]=term
                 if re.fullmatch(r"[A-Z]{2}",code):
                     params["regionCode"]=code
                 if language: params["relevanceLanguage"]=language
@@ -257,6 +266,7 @@ def run(now=None,fetch=None,*,hourly=False):
                     sn=item.get("snippet") or {}
                     channel=sn.get("channelId")
                     if not re.fullmatch(r"[A-Za-z0-9_-]{11}",vid or "") or not re.fullmatch(r"UC[A-Za-z0-9_-]{22}",channel or ""):continue
+                    if target and channel!=target:continue
                     key=channel+":"+vid
                     is_curated=channel in ids
                     # All non-curated identities are leads, never published.
@@ -269,6 +279,23 @@ def run(now=None,fetch=None,*,hourly=False):
                     if is_curated or hourly:verified.append((key,vid,channel))
             except Exception as exc:
                 errors.append("search-error:"+type(exc).__name__)
+        if hourly:
+            # Recheck known live videos even when this hour's regional searches
+            # do not return them. Seed from the daily scan as well.
+            recent = dict(existing)
+            try:
+                daily = json.loads(STATE.read_text(encoding="utf-8")).get("candidates", {})
+                recent = {**daily, **recent}
+            except (OSError, ValueError, TypeError):
+                pass
+            for key, record in recent.items():
+                channel, vid = record.get("channelId"), record.get("videoId")
+                if (key != f"{channel}:{vid}" or channel not in ids or
+                    record.get("access_state") != "LIVE_EMBED_API_ELIGIBLE" or
+                    record.get("last_seen_utc","") < (now - LIVE_TTL).isoformat()):
+                    continue
+                records.setdefault(key, dict(record))
+                verified.append((key, vid, channel))
         # Hourly research also confirms that new leads are actually live.
         # Only vetted publisher identities can be considered for embed.
         unique=list({vid:(key,channel) for key,vid,channel in verified}.items())
@@ -283,6 +310,8 @@ def run(now=None,fetch=None,*,hourly=False):
                     sn=item.get("snippet") or {}
                     live=sn.get("liveBroadcastContent")=="live" and sn.get("channelId")==channel
                     embeddable=(item.get("status") or {}).get("embeddable") is True
+                    records[key]["last_seen_utc"]=now.isoformat()
+                    records[key]["started_utc"]=(item.get("liveStreamingDetails") or {}).get("actualStartTime")
                     if channel not in ids:
                         records[key]["access_state"]="LIVE_CONFIRMED_REVIEW_PENDING" if live else "LIVE_NOT_CONFIRMED"
                     else:
@@ -303,6 +332,7 @@ def run(now=None,fetch=None,*,hourly=False):
                           "title":item["title"],"channel_key":curated["id"],
                           "provider":"youtube","identity":"CURATED_OFFICIAL",
                           "live_api_checked_at":now.isoformat(),
+                          "started_utc":item.get("started_utc"),
                           "expires_at":(now+LIVE_TTL).isoformat(),
                           "embed_status":"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
                           "rights_status":"UNVERIFIED_TERRITORY_AND_EVENT"})

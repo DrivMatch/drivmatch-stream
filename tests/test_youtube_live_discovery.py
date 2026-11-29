@@ -89,7 +89,8 @@ class YouTubeLiveResearchTests(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as directory:
             paths = {name: Path(directory) / name for name in ("STATE","REPORT","HOURLY_STATE","HOURLY_REPORT")}
-            with patch.multiple(yt, **paths), patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
+            with patch.multiple(yt, **paths), patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt, "official_ids", return_value={}):
                 report = yt.run(NOW, fetch, hourly=True)
             self.assertFalse(paths["REPORT"].exists())
             self.assertFalse(paths["STATE"].exists())

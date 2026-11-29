@@ -34,7 +34,7 @@ async function main(){
     if(req.url==="/stream/youtube-report.json"){
       const now=Date.now();
       res.writeHead(200,{"Content-Type":"application/json"});
-      res.end(JSON.stringify({schema:1,api_eligible_curated_lives:[{
+      res.end(JSON.stringify({schema:1,run_utc:new Date(now).toISOString(),api_eligible_curated_lives:[{
         channelId:"UCZiYbVptd3PVPf4f6eR6UaQ",videoId:"abcdefghi01",
         identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
         live_api_checked_at:new Date(now-60000).toISOString(),expires_at:new Date(now+600000).toISOString()
@@ -294,6 +294,42 @@ async function main(){
     }
 
     // The YouTube guide filters and plays within the shared Stream Now layout.
+    {
+      const context=await setup(true);
+      const page=await context.newPage();
+      let hourlyReport=null;
+      await page.route("**/stream/youtube-hourly.json",route=>hourlyReport?
+        route.fulfill({json:hourlyReport}):route.fulfill({status:404}));
+      await page.clock.install();
+      await page.route("https://www.youtube.com/embed/**",route=>route.fulfill({
+        contentType:"text/html",body:"<title>Mock YouTube player</title>"
+      }));
+      await page.addInitScript(() => {
+        HTMLIFrameElement.prototype.requestFullscreen=function(){
+          window.__fullscreenFrame=this.id;
+          return Promise.resolve();
+        };
+      });
+      await page.goto(origin+'/stream/tv/');
+      await page.locator('#guide-youtube').click();
+      await page.locator('#channel-items .channel-btn').first().waitFor();
+      const now=Date.now();
+      hourlyReport={schema:1,run_utc:new Date(now+1000).toISOString(),api_eligible_curated_lives:[{
+        channelId:"UCknLrEdhRCp1aegoMqRaCZg",videoId:"abcdefghi02",
+        identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+        live_api_checked_at:new Date(now+1000).toISOString(),
+        started_utc:new Date(now-30000).toISOString(),expires_at:new Date(now+120000).toISOString()
+      }]};
+      await page.clock.fastForward(61000);
+      await page.waitForFunction(()=>/DW News/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
+      assert.equal(await page.locator('#official-embed').isVisible(),false);
+      const reportApplied=page.waitForResponse(r=>r.url().endsWith('/stream/youtube-hourly.json'));
+      await page.clock.fastForward(121000);
+      await reportApplied;
+      await page.waitForFunction(()=>!/DW News/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
+      // The daily fixture is tested separately in a fresh browsing context.
+      await context.close();
+    }
     {
       const context=await setup(true);
       const page=await context.newPage();
