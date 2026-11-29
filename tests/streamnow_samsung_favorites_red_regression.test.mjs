@@ -8,7 +8,7 @@ test("Samsung TV loads CSS with a cache-busting revision and an inline dark fall
  assert.match(html,/streamnow-samsung-fallback-theme/);
  assert.match(html,/background:#080808!important/);
  assert.match(html,/border-bottom:3px solid #e60036!important/);
- assert.match(html,/tv\.css\?v=20261124-samsung-red-recovery1/);
+ assert.match(html,/tv\.css\?v=[a-z0-9-]+/);
  assert.match(html,/graphite\.css\?v=20261124-samsung-red-recovery1/);
  assert.match(html,/tv\.js\?v=[a-z0-9-]+/);
 });

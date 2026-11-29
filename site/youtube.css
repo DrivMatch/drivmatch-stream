@@ -1,9 +1,0 @@
-html{background:#080808;color:#f7f7f7;font:100%/1.5 system-ui,sans-serif}
-main{max-width:56rem;margin:2rem auto;padding:0 1rem}
-a{color:#fff}
-nav a{display:inline-block;margin-right:1rem;padding:.5rem;text-decoration:none;border-bottom:2px solid transparent}
-nav a[aria-current]{border-color:#ff003c}
-label,input{display:block}
-input{box-sizing:border-box;width:100%;max-width:30rem;padding:.6rem;background:#242424;color:#fff;border:1px solid #aaa;font:inherit}
-li{margin:.65rem 0}
-:focus-visible{outline:3px solid #ff5574;outline-offset:3px}

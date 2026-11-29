@@ -6,7 +6,7 @@ test("TV landing screen exposes publisher-backed playable channel choices, not b
  const js=read("site/tv.js");
  assert.match(js,/function drawOfficialHome\(\)/);
  assert.match(js,/Canais oficiais para assistir/);
- assert.match(js,/if\(country==="ALL"&&!globalSearchMode\)drawOfficialHome\(\)/);
+ assert.match(js,/if\(country==="ALL"&&!globalSearchMode&&!youtubeMode\)drawOfficialHome\(\)/);
  assert.match(js,/on\(btn,"click",function\(\)\{play\(c\);\}\)/);
  assert.match(js,/youtube\.com\/embed\/live_stream\?channel=/);
  assert.match(js,/toggleFavorite\(c\)/);

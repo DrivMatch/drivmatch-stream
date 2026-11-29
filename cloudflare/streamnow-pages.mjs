@@ -5,13 +5,6 @@ const officialHost = "streamnow-2o1.pages.dev";
 const previewHost = "contas-compartilhadas.streamnow-2o1.pages.dev";
 const pagesAssets = new Set(["/stream/brand.webp", "/stream/icon.webp", "/daily-autopilot.m3u8"]);
 const privateNoStore = {"Cache-Control":"private, no-store"};
-const youtubeAssets = {
-  "/stream/youtube/": ["youtube.html", "text/html; charset=utf-8"],
-  "/stream/youtube.js": ["youtube.js", "text/javascript; charset=utf-8"],
-  "/stream/youtube.css": ["youtube.css", "text/css; charset=utf-8"],
-  "/stream/youtube-report.json": ["youtube-live-report.json", "application/json"],
-  "/stream/youtube-channels.json": ["youtube-official-channel-registry.json", "application/json"]
-};
 const tvAssets = {
   "/stream/tv/": ["tv.html","text/html; charset=utf-8"],
   "/stream/tv/index.html": ["tv.html","text/html; charset=utf-8"],
@@ -32,7 +25,7 @@ async function currentTvAsset(request,env,url,file) {
   if(!env.ASSETS?.fetch)return new Response("Arquivos indisponíveis.",{status:503,headers:privateNoStore});
   const asset=await env.ASSETS.fetch(new Request(new URL("/"+file[0],url.origin),{method:request.method}));
   if(!asset.ok)return new Response("Arquivo indisponível.",{status:502,headers:privateNoStore});
-  return new Response(request.method==="HEAD"?null:asset.body,{status:200,headers:{...privateNoStore,"Content-Type":file[1],"Content-Security-Policy":tvCsp,"X-Content-Type-Options":"nosniff","Referrer-Policy":"same-origin","X-Frame-Options":"DENY","X-StreamNow-UI":"pages-p0-direct-favorites-v3"}});
+  return new Response(request.method==="HEAD"?null:asset.body,{status:200,headers:{...privateNoStore,"Content-Type":file[1],"Content-Security-Policy":tvCsp,"X-Content-Type-Options":"nosniff","Referrer-Policy":"strict-origin-when-cross-origin","X-Frame-Options":"DENY","X-StreamNow-UI":"pages-p0-direct-favorites-v3"}});
 }
 
 
@@ -44,15 +37,18 @@ export default {
     if (url.pathname === "/" && ["GET","HEAD"].includes(request.method)) {
       return new Response(null,{status:303,headers:{...privateNoStore,Location:"/stream/"}});
     }
-    if (Object.hasOwn(youtubeAssets,url.pathname)) {
+    if (url.pathname === "/stream/youtube" || url.pathname === "/stream/youtube/") {
+      if (request.method!=="GET"&&request.method!=="HEAD")
+        return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
+      return new Response(null,{status:302,headers:{...privateNoStore,Location:"/stream/tv/?guide=youtube"}});
+    }
+    if (url.pathname === "/stream/youtube-report.json") {
       if (request.method!=="GET"&&request.method!=="HEAD")
         return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
       if (!env.ASSETS?.fetch) return new Response(null,{status:503});
-      const [file,type]=youtubeAssets[url.pathname];
-      const asset=await env.ASSETS.fetch(new Request(new URL("/"+file,url.origin),{method:request.method}));
+      const asset=await env.ASSETS.fetch(new Request(new URL("/youtube-live-report.json",url.origin),{method:request.method}));
       return new Response(request.method==="HEAD"?null:asset.body,{status:asset.status,headers:{
-        "Content-Type":type,"Content-Security-Policy":tvCsp,
-        "X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"
+        "Content-Type":"application/json","X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"
       }});
     }
     if (pagesAssets.has(url.pathname)) {

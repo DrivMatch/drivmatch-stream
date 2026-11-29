@@ -72,21 +72,17 @@ test("anonymous TV requests never receive protected Pages assets",async()=>{
  assert.equal(await res.text(),"login");assert.equal(accessed,false);
 });
 
-test("YouTube discovery is public while the country index requires the account session",async()=>{
-  const paths=[];
+test("old YouTube address opens the integrated guide and report remains available",async()=>{
   const env={
-    ASSETS:{async fetch(req){paths.push(new URL(req.url).pathname);return new Response("release asset");}},
+    ASSETS:{async fetch(req){
+      assert.equal(new URL(req.url).pathname,"/youtube-live-report.json");
+      return new Response("{}");
+    }},
     STREAM_ACCOUNTS:{async fetch(){return new Response("login",{status:401});}}
   };
-  for(const [route,file] of [
-    ["/stream/youtube/","/youtube.html"],
-    ["/stream/youtube-report.json","/youtube-live-report.json"],
-    ["/stream/youtube-channels.json","/youtube-official-channel-registry.json"]
-  ]){
-    const res=await pages.fetch(request(official,route),env);
-    assert.equal(res.status,200);
-    assert.equal(paths.at(-1),file);
-  }
-  const res=await pages.fetch(request(official,"/stream/countries?list=lista-2"),env);
-  assert.equal(res.status,401);
+  const redirect=await pages.fetch(request(official,"/stream/youtube/"),env);
+  assert.equal(redirect.status,302);
+  assert.equal(redirect.headers.get("Location"),"/stream/tv/?guide=youtube");
+  assert.equal((await pages.fetch(request(official,"/stream/youtube-report.json"),env)).status,200);
+  assert.equal((await pages.fetch(request(official,"/stream/countries?list=lista-2"),env)).status,401);
 });

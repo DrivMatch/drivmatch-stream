@@ -31,6 +31,15 @@ async function main(){
   };
   const server=http.createServer((req,res)=>{
     const current=cookieAccount(req);
+    if(req.url==="/stream/youtube-report.json"){
+      const now=Date.now();
+      res.writeHead(200,{"Content-Type":"application/json"});
+      res.end(JSON.stringify({schema:1,api_eligible_curated_lives:[{
+        channelId:"UCZiYbVptd3PVPf4f6eR6UaQ",videoId:"abcdefghi01",
+        identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+        live_api_checked_at:new Date(now-60000).toISOString(),expires_at:new Date(now+600000).toISOString()
+      }]}));return;
+    }
     if(req.url==="/stream/favorites"){
       if(!authorized||!current||!accounts.has(current)){
         res.writeHead(401);res.end("Unauthorized");return;
@@ -281,6 +290,37 @@ async function main(){
       await brazil.click();
       await page.locator('#channel-items .channel-btn').first().waitFor();
       assert.equal(await brazil.getAttribute('aria-expanded'),'true');
+      await context.close();
+    }
+
+    // The YouTube guide filters and plays within the shared Stream Now layout.
+    {
+      const context=await setup(true);
+      const page=await context.newPage();
+      await page.route("https://www.youtube.com/embed/**",route=>route.fulfill({
+        contentType:"text/html",body:"<title>Mock YouTube player</title>"
+      }));
+      await page.addInitScript(() => {
+        HTMLIFrameElement.prototype.requestFullscreen=function(){
+          window.__fullscreenFrame=this.id;
+          return Promise.resolve();
+        };
+      });
+      await page.goto(origin+'/stream/tv/');
+      await page.locator('#guide-youtube').click();
+      await page.locator('#search').fill('Cazé');
+      const channel=page.locator('#channel-items .channel-btn').filter({hasText:'Ao vivo verificado'});
+      await channel.waitFor();
+      await channel.click();
+      assert.equal(new URL(page.url()).pathname,'/stream/tv/');
+      assert.equal(await page.locator('#guide-youtube').getAttribute('aria-pressed'),'true');
+      assert.match(await page.locator('#official-embed').getAttribute('src'),/youtube\.com\/embed\/abcdefghi01/);
+      assert.equal(await page.locator('#channel-items').isVisible(),true);
+      await page.locator('#player-fullscreen').click();
+      assert.equal(await page.evaluate(()=>window.__fullscreenFrame),'official-embed');
+      await page.locator('#guide-tv').click();
+      assert.equal(await page.locator('#guide-tv').getAttribute('aria-pressed'),'true');
+      assert.equal(await page.locator('#official-embed').isVisible(),true);
       await context.close();
     }
 
@@ -646,7 +686,7 @@ async function main(){
       const frame=page.locator('#official-embed');
       await frame.waitFor({state:'visible'});
       assert.equal(await frame.getAttribute('src'),
-        'https://www.youtube.com/embed/live_stream?channel=UC_oToDrJ6uca7d1dFVBmLtg');
+        'https://www.youtube.com/embed/live_stream?channel=UC_oToDrJ6uca7d1dFVBmLtg&autoplay=1&playsinline=1');
       assert.match(await page.locator('#play-status').textContent(),/live não verificada/);
       assert.equal(await page.locator('#video').isVisible(),false);
       assert.equal(await page.locator('#official-open').isVisible(),true);
