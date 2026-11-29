@@ -46,6 +46,7 @@ jobs:
             exit 0
           fi
           case "$EVENT_SCHEDULE" in
+            '') mode=global ;;
             '7,27,47 * * * *') mode=channel ;;
             '17 * * * *') mode=global ;;
             *) mode=recheck ;;
