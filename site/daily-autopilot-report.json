@@ -42,11 +42,6 @@
         "url": "https://github.com/Agoengwew/wew"
       },
       {
-        "discovered_from": "youtube-free-movies",
-        "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
-        "url": "https://youtube.com/@FreeMoviesByCONtv"
-      },
-      {
         "discovered_from": "twitch-broadcaster-live",
         "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
         "url": "https://twitch.tv/oss"
@@ -54,24 +49,24 @@
     ],
     "note": "Public search results only; approval/provenance pending; not included in playable catalog",
     "pages_attempted": 7,
-    "pages_responded": 4,
+    "pages_responded": 3,
     "pages_unavailable": [
       "reddit-legal-iptv",
       "reddit-public-tv",
-      "youtube-official-live"
+      "youtube-official-live",
+      "youtube-free-movies"
     ],
     "surfaces_reached": [
       "github-new-free-tv",
       "github-official-hls",
-      "youtube-free-movies",
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 23,
+  "published_added": 12,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5122,
-  "published_removed": 20,
-  "published_unchanged": 5099,
+  "published_healthy": 5125,
+  "published_removed": 9,
+  "published_unchanged": 5113,
   "schema": 1,
   "source_counts": {
     "biskyt-open": 2,
@@ -110,6 +105,6 @@
   "sources_total": 30,
   "state": "COMPLETED",
   "tested": 1200,
-  "tested_failed": 359,
-  "tested_ok": 841
+  "tested_failed": 355,
+  "tested_ok": 845
 }

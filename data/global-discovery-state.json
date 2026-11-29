@@ -93179,6 +93179,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/fatihkoc7/iptv-player": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-11-29",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/he7lam/hotel-scan": {
       "discovered_from": "gitlab",
       "first_seen": "2026-11-28",

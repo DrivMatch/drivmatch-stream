@@ -50,7 +50,12 @@
     "github:business": "HTTPError",
     "github:events": "HTTPError",
     "github:faith": "HTTPError",
-    "youtube": "ValueError"
+    "github:general": "HTTPError",
+    "github:pl": "HTTPError",
+    "github:ru": "HTTPError",
+    "github:science": "HTTPError",
+    "github:travel": "HTTPError",
+    "youtube": "HTTPError"
   },
   "multilingual_searches": [
     {
@@ -69,29 +74,24 @@
       "status": "OK"
     },
     {
-      "found": 0,
       "provider": "github:ru",
-      "status": "OK"
+      "status": "UNAVAILABLE"
     },
     {
-      "found": 0,
       "provider": "github:pl",
-      "status": "OK"
+      "status": "UNAVAILABLE"
     },
     {
-      "found": 0,
       "provider": "github:science",
-      "status": "OK"
+      "status": "UNAVAILABLE"
     },
     {
-      "found": 0,
       "provider": "github:travel",
-      "status": "OK"
+      "status": "UNAVAILABLE"
     },
     {
-      "found": 0,
       "provider": "github:general",
-      "status": "OK"
+      "status": "UNAVAILABLE"
     },
     {
       "provider": "github:faith",
@@ -129,8 +129,8 @@
       "status": "OK"
     }
   ],
-  "new_research_channel_records": 516,
-  "new_research_sources": 3,
+  "new_research_channel_records": 0,
+  "new_research_sources": 1,
   "new_stream_alternatives_in_research": 0,
   "note": "Research-only registry. No newly discovered URLs or repository links are automatically promoted into the playable catalog.",
   "region_count": 7,
@@ -146,8 +146,8 @@
   },
   "scheduled_local": "02:00 America/Sao_Paulo",
   "schema": 1,
-  "started_at_utc": "2026-11-29T11:01:07.539479+00:00",
+  "started_at_utc": "2026-11-29T14:05:30.965970+00:00",
   "state": "PARTIAL",
   "total_research_channels": 3721,
-  "total_sources_recorded": 86
+  "total_sources_recorded": 87
 }
