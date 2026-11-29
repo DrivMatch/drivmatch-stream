@@ -1,0 +1,32 @@
+const source = "https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/";
+const files = {
+  "/stream/youtube-hourly.json": "youtube-hourly-report.json",
+  "/stream/youtube-report.json": "youtube-live-report.json"
+};
+
+export async function serveYouTubeReport(request, {assets} = {}) {
+  const url = new URL(request.url);
+  if (!Object.hasOwn(files, url.pathname)) return null;
+  if (request.method !== "GET" && request.method !== "HEAD")
+    return new Response(null, {status:405, headers:{Allow:"GET, HEAD"}});
+
+  const local = assets && url.pathname === "/stream/youtube-report.json";
+  try {
+    const upstream = local
+      ? await assets.fetch(new Request(new URL("/" + files[url.pathname], url.origin), {method:request.method}))
+      : await fetch(source + files[url.pathname], {
+          method:request.method,
+          signal:AbortSignal.timeout(5000),
+          cf:{cacheEverything:true,cacheTtlByStatus:{"200":60,"404":30,"500-599":0}}
+        });
+    if (!upstream.ok)
+      return new Response(null, {status:upstream.status === 404 ? 404 : 502, headers:{"Cache-Control":"no-store"}});
+    return new Response(request.method === "HEAD" ? null : upstream.body, {headers:{
+      "Content-Type":"application/json",
+      "X-Content-Type-Options":"nosniff",
+      "Cache-Control":local ? "no-cache" : "public, max-age=60"
+    }});
+  } catch {
+    return new Response(null, {status:502, headers:{"Cache-Control":"no-store"}});
+  }
+}

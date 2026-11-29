@@ -1,3 +1,4 @@
+import {serveYouTubeReport} from "./youtube-reports.mjs";
 import legacy, {serveCatalog} from "./stream-proxy.mjs";
 import {filterVerifiedFailedStreams} from "./catalog-health.mjs";
 
@@ -43,27 +44,8 @@ export default {
         return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
       return new Response(null,{status:302,headers:{...privateNoStore,Location:"/stream/tv/?guide=youtube"}});
     }
-    if (url.pathname === "/stream/youtube-hourly.json") {
-      if (request.method!=="GET"&&request.method!=="HEAD")
-        return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
-      try {
-        const upstream=await fetch("https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/youtube-hourly-report.json",
-          {signal:AbortSignal.timeout(5000),cf:{cacheEverything:true,cacheTtlByStatus:{"200":60,"404":30,"500-599":0}}});
-        if(!upstream.ok)return new Response(null,{status:upstream.status===404?404:502,headers:privateNoStore});
-        return new Response(request.method==="HEAD"?null:upstream.body,{headers:{
-          "Content-Type":"application/json","X-Content-Type-Options":"nosniff","Cache-Control":"public, max-age=60"
-        }});
-      }catch{return new Response(null,{status:502,headers:privateNoStore});}
-    }
-    if (url.pathname === "/stream/youtube-report.json") {
-      if (request.method!=="GET"&&request.method!=="HEAD")
-        return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
-      if (!env.ASSETS?.fetch) return new Response(null,{status:503});
-      const asset=await env.ASSETS.fetch(new Request(new URL("/youtube-live-report.json",url.origin),{method:request.method}));
-      return new Response(request.method==="HEAD"?null:asset.body,{status:asset.status,headers:{
-        "Content-Type":"application/json","X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"
-      }});
-    }
+    const youtubeReport=await serveYouTubeReport(request,{assets:env.ASSETS});
+    if(youtubeReport)return youtubeReport;
     if (pagesAssets.has(url.pathname)) {
       // The current Pages assets are bound to this deployment, including the
       // published brand derivatives and its verified catalog export.

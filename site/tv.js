@@ -906,7 +906,7 @@ function youtubeEvent(channelId){
  var event=youtubeEvents[channelId];
  return event&&Date.now()<event.expires?event:null;
 }
-var youtubeReportVersion=0,youtubeHourlyVersion=0,youtubeRankSignature="";
+var youtubeReportVersion=0,youtubeHourlyVersion=0,youtubeRankSignature="",youtubeKeyMissing=false;
 function updateYouTubeRanking(){
  var active=[];
  for(var id in youtubeEvents)if(youtubeEvent(id))active.push(id+":"+youtubeEvents[id].id+":"+youtubeEvents[id].rank+":"+youtubeEvents[id].external);
@@ -926,6 +926,13 @@ function loadYouTubeEvents(){
    var report=JSON.parse(body),rows=report.api_eligible_curated_lives,now=Date.now();
    var version=Date.parse(report.run_utc);
    if(report.schema!==1||!Array.isArray(rows)||!(version<=now))return;
+   var missing=Array.isArray(report.errors)&&has(report.errors,"YOUTUBE_API_KEY_NOT_CONFIGURED");
+   if(hourly||!youtubeHourlyVersion){
+    if(youtubeKeyMissing!==missing){
+     youtubeKeyMissing=missing;
+     if(youtubeMode)noteYouTubeStatus();
+    }
+   }
    if(hourly){
     if(version<youtubeHourlyVersion||now-version>=1200000)return;
     youtubeHourlyVersion=version;
@@ -1582,6 +1589,11 @@ function updateFavButton(){
   var b=D("player-favorite");b.disabled=!selected||!!selected.discovered;
   T(b,selected&&isFavorited(selected)?"★ Favoritado":"☆ Favoritar");
 }
+function noteYouTubeStatus(){
+ T(D("catalog-status"),youtubeKeyMissing?
+   "Monitoramento automático indisponível. Selecione um canal cadastrado para tentar assistir no player.":
+   "Selecione um canal para assistir no player.");
+}
 function renderChannels(){
   if(!youtubeMode&&!globalSearchMode&&source==="lista-2"&&country==="ALL"){showCountryPrompt();return;}
   var all=[],i,area=D("channel-items");clear(area);
@@ -1589,7 +1601,7 @@ function renderChannels(){
     all=youtubeChannels();
     T(D("catalog-title"),"YouTube");
     T(D("catalog-subtitle"),"Ao vivo e canais cadastrados");
-    T(D("catalog-status"),"Selecione um canal para assistir no player.");
+    noteYouTubeStatus();
   }else if(globalSearchMode){
     for(i=0;i<globalResults.length;i++)if(!isHidden(globalResults[i]))all.push(globalResults[i]);
     var rank={BR:0,PT:1,US:2};

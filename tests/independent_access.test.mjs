@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
 import worker from "../cloudflare/independent-access.mjs";
 
 const base = "https://example.workers.dev";
@@ -365,6 +366,47 @@ test("private site uses bundled matching assets only after authentication",async
       {...env,ASSETS:null});
     assert.equal(missing.status,503);
   });
+});
+
+test("the account Worker serves the YouTube guide on the existing authenticated origin",async()=>{
+  await withFakeSupabase(async()=>{
+    const {env}=testEnvironment();
+    env.ASSETS={async fetch(req){
+      const path=new URL(req.url).pathname;
+      return new Response(await readFile(new URL("../site"+path,import.meta.url)));
+    }};
+    const authCookie=cookie(await login(users[0].email,users[0].password,env));
+    const options={headers:{Cookie:authCookie}};
+    const guide=await worker.fetch(req("/stream/tv/?guide=youtube",options),env);
+    assert.equal(guide.status,200);
+    assert.match(await guide.text(), /id="guide-youtube"/);
+    assert.match(guide.headers.get("Content-Security-Policy"),/frame-src https:\/\/www.youtube.com/);
+    assert.equal(guide.headers.get("Referrer-Policy"),"strict-origin-when-cross-origin");
+    assert.match(await (await worker.fetch(req("/stream/official-access.json",options),env)).text(),/br-cazetv/);
+    for(const path of ["/stream/favorites-safety.js","/stream/streamnow-i18n.js"])
+      assert.equal((await worker.fetch(req(path,options),env)).status,200);
+    assert.equal((await worker.fetch(req("/stream/favorites"),env)).status,401);
+  });
+});
+
+test("the account Worker serves only the fixed public YouTube reports",async()=>{
+  const fetchOriginal=globalThis.fetch;
+  const fetched=[];
+  globalThis.fetch=async(url)=>{
+    fetched.push(url);
+    return Response.json({schema:1,api_eligible_curated_lives:[]});
+  };
+  try {
+    for(const suffix of ["hourly","report"]){
+      const route="/stream/youtube-"+suffix+".json";
+      const report=await worker.fetch(req(route+"?url=https://example.invalid"),{});
+      assert.equal(report.status,200);
+      assert.equal((await report.json()).schema,1);
+      assert.equal((await worker.fetch(req(route,{method:"POST"}),{})).status,405);
+    }
+    assert.deepEqual(fetched,["youtube-hourly-report.json","youtube-live-report.json"].map(
+      name=>"https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/"+name));
+  } finally {globalThis.fetch=fetchOriginal;}
 });
 
 test("Android browser form POST with Sec-Fetch-Site same-origin works when Origin absent",async()=>{

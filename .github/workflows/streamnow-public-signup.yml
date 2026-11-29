@@ -4,6 +4,11 @@ on:
     branches: [main]
     paths:
       - 'cloudflare/independent-access.mjs'
+      - 'cloudflare/youtube-reports.mjs'
+      - 'site/tv.html'
+      - 'site/tv.js'
+      - 'site/tv.css'
+      - 'site/official-access.json'
       - 'site/account-favorites.js'
       - 'tests/streamnow_multidevice_favorites.test.mjs'
       - 'cloudflare/admin-console.mjs'
@@ -16,6 +21,11 @@ on:
     branches: [main]
     paths:
       - 'cloudflare/independent-access.mjs'
+      - 'cloudflare/youtube-reports.mjs'
+      - 'site/tv.html'
+      - 'site/tv.js'
+      - 'site/tv.css'
+      - 'site/official-access.json'
       - 'cloudflare/admin-console.mjs'
       - 'migrations/**'
       - 'tests/independent_access.test.mjs'
@@ -146,3 +156,9 @@ jobs:
           status="$(curl -sS --max-time 15 --output /dev/null --write-out '%{http_code}' https://streamnow-2o1.pages.dev/stream/favorites)"
           test "$status" = "401" || { echo "::error::Private favorites must remain protected"; exit 1; }
           echo "Private account favorites remain protected." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Verify the YouTube report on the account Worker
+        run: |
+          curl -fsS --retry 5 --max-time 15 \
+            https://drivmatch-stream-v2-test.drivmatch.workers.dev/stream/youtube-report.json \
+            | jq -e '.schema == 1 and (.api_eligible_curated_lives | type == "array")'

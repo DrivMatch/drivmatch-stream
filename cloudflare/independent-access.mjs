@@ -5,6 +5,7 @@
  * Production is NOT changed by adding this module.
  */
 import legacy from "./stream-proxy.mjs";
+import {serveYouTubeReport} from "./youtube-reports.mjs";
 import {renderAccessConsole} from "./admin-console.mjs";
 import {startTasting,tastingConfig,tastingRecord,tastingStatus} from "./stripe-tasting.mjs";
 
@@ -24,7 +25,9 @@ const STATIC_FILES = {
   "/stream/listas/listas.js":"listas.js", "/stream/listas/listas.css":"listas.css",
   "/stream/listas/sources.json":"playlist-sources.json",
   "/stream/listas/brasil-servicos.json":"brasil-servicos.json",
-  "/stream/official-access.json":"official-access.json"
+  "/stream/official-access.json":"official-access.json",
+  "/stream/favorites-safety.js":"favorites-safety.js",
+  "/stream/streamnow-i18n.js":"streamnow-i18n.js"
 };
 const PUBLIC_ASSETS = {
   "/stream/brand.webp": ["streamnow-brand.webp", "image/webp"],
@@ -553,8 +556,10 @@ async function bundledAsset(request, env, url, path) {
   const assetUrl = new URL("/" + name, url.origin);
   const response = await env.ASSETS.fetch(new Request(assetUrl, {method:request.method}));
   if (!response.ok) return plain(502, "Arquivo protegido indisponível.");
-  const headers = {...HEADERS, "Content-Security-Policy":APP_CSP,
-    "Referrer-Policy":name.endsWith(".html")?"same-origin":"no-referrer",
+  const guide = name === "tv.html";
+  const headers = {...HEADERS,
+    "Content-Security-Policy":guide ? APP_CSP.replace("style-src 'self'", "style-src 'self' 'unsafe-inline'") : APP_CSP,
+    "Referrer-Policy":guide ? "strict-origin-when-cross-origin" : name.endsWith(".html")?"same-origin":"no-referrer",
     "Content-Type":response.headers.get("Content-Type") ||
       (name.endsWith(".html") ? "text/html; charset=utf-8" :
       name.endsWith(".js") ? "text/javascript; charset=utf-8" :
@@ -587,6 +592,8 @@ async function proxyLegacy(request, env, url) {
 }
 async function handle(request, env) {
   const url = new URL(request.url), path = url.pathname, method = request.method;
+  const youtubeReport = await serveYouTubeReport(request);
+  if (youtubeReport) return youtubeReport;
   if (Object.hasOwn(PUBLIC_ASSETS,path)) {
     if (method !== "GET" && method !== "HEAD") return plain(405,"Method Not Allowed");
     if (!env.ASSETS?.fetch) return plain(503,"Arquivo indisponível.");
