@@ -927,9 +927,9 @@ function loadYouTubeEvents(){
    var version=Date.parse(report.run_utc);
    if(report.schema!==1||!Array.isArray(rows)||!(version<=now))return;
    if(hourly){
-    if(version<youtubeHourlyVersion||now-version>=7200000)return;
+    if(version<youtubeHourlyVersion||now-version>=1200000)return;
     youtubeHourlyVersion=version;
-   }else if(version<youtubeReportVersion||now-youtubeHourlyVersion<7200000)return;
+   }else if(version<youtubeReportVersion||now-youtubeHourlyVersion<1200000)return;
    if(Array.isArray(report.confirmed_external_lives))rows=rows.concat(report.confirmed_external_lives);
    if(Array.isArray(report.discovered_live_links))rows=rows.concat(report.discovered_live_links);
    var events={};
@@ -1930,7 +1930,7 @@ function init(){
       setInterval(function(){
         updateYouTubeRanking();
         if(!document.hidden)loadYouTubeEvents();
-      },60000);
+      },120000);
       on(document,"visibilitychange",function(){
         if(!document.hidden){updateYouTubeRanking();loadYouTubeEvents();}
       });

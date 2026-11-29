@@ -1,8 +1,10 @@
-name: Stream Now hourly YouTube discovery
+name: Stream Now YouTube live monitoring
 
 on:
   schedule:
-    - cron: '23 * * * *'
+    - cron: '7,27,47 * * * *'
+    - cron: '17 * * * *'
+    - cron: '37,57 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -33,6 +35,7 @@ jobs:
       - name: Discover and save leads for review
         if: github.event_name != 'push'
         env:
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
           STREAMNOW_YOUTUBE_DATA_API_KEY: ${{ secrets.STREAMNOW_YOUTUBE_DATA_API_KEY }}
         run: |
           set -euo pipefail
@@ -41,21 +44,26 @@ jobs:
             echo 'YouTube discovery blocked. Configure STREAMNOW_YOUTUBE_DATA_API_KEY.' >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          python3 scripts/youtube_live_discovery.py --hourly
+          case "$EVENT_SCHEDULE" in
+            '7,27,47 * * * *') mode=channel ;;
+            '17 * * * *') mode=global ;;
+            *) mode=recheck ;;
+          esac
+          python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode"
           {
-            echo '### Hourly YouTube research'
+            echo '### YouTube live monitoring'
             echo 'Confirmed lives are shared as YouTube links. Publisher and embed review remain required for permanent entries.'
             echo '~~~json'
             cat data/youtube-hourly-report.json
             echo '~~~'
           } >> "$GITHUB_STEP_SUMMARY"
-          python3 -c 'import json; from pathlib import Path; report=json.loads(Path("data/youtube-hourly-report.json").read_text()); assert report["auto_published"] == 0 and report["searches_attempted"] > 0, "No successful searches or invalid research output"'
+          python3 -c 'import json; from pathlib import Path; report=json.loads(Path("data/youtube-hourly-report.json").read_text()); assert report["auto_published"] == 0 and any(report[k] > 0 for k in ("searches_attempted","watchlist_responded","detail_batches")), "No successful live checks or invalid research output"'
           git add -- data/youtube-hourly-report.json data/youtube-hourly-research.json
           git diff --cached --check
           git diff --cached --name-only | python3 scripts/streamnow_favorites_release_gate.py --mode changed-paths
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'drivmatch-channel-autopilot[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore(channels): record hourly YouTube discovery'
+          git commit -m 'chore(channels): record YouTube live monitoring'
           git pull --rebase origin main
           git push origin HEAD:main

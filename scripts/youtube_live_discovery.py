@@ -19,7 +19,7 @@ ROOT=Path(__file__).resolve().parents[1]
 STATE=ROOT/"data/youtube-live-research.json"
 REPORT=ROOT/"data/youtube-live-report.json"
 API="https://www.googleapis.com/youtube/v3/"
-MAX_SEARCHES=18
+MAX_SEARCHES=2
 GE_TV_CHANNEL_ID = "UCgCKagVhzGnZcuP9bSMgMCg"
 LIVE_TTL = dt.timedelta(hours=2)
 # Terms are opportunities for discovery, NOT claims these brands are broadcasting.
@@ -150,51 +150,12 @@ def api_json(endpoint,params,fetch=None):
         return json.loads(response.read(1024*1024))
 
 def selected_queries(now):
-    # Critical broadcasters are always scanned. A different thematic segment is
-    # sampled daily, avoiding a persistent news/sports-only bias.
-    fixed=QUERIES[:12]
-    rotate=QUERIES[12:]
-    offset=now.date().toordinal() % len(rotate)
-    day = now.date().toordinal()
-    local = [REGIONAL_QUERIES[(day + i) % len(REGIONAL_QUERIES)] for i in (0, 5)]
-    return fixed + local + [rotate[(offset+i)%len(rotate)] for i in range(MAX_SEARCHES-len(fixed)-len(local))]
+    # Continuous monitoring handles general discovery. Rotate the daily
+    # themed searches so the combined schedule stays under the API quota.
+    offset = (now.date().toordinal() * MAX_SEARCHES) % len(QUERIES)
+    return [QUERIES[(offset+i)%len(QUERIES)] for i in range(MAX_SEARCHES)]
 
-# One local-language search per topic per hour. The UTC slot advances
-# across midnight so results cover different local times on subsequent days.
-HOURLY_MARKETS = (
-    ("BR", "pt", "notícias ao vivo canal oficial", "esportes ao vivo canal oficial"),
-    ("MX", "es", "noticias en vivo canal oficial", "deportes en vivo federación oficial"),
-    ("AR", "es", "noticias en directo televisión", "deportes en vivo club oficial"),
-    ("US", "en", "local news live official broadcaster", "live sports official federation"),
-    ("CA", "fr", "actualités en direct chaîne officielle", "sport en direct fédération officielle"),
-    ("GB", "en", "regional news live broadcaster", "club sport live official"),
-    ("FR", "fr", "journal en direct chaîne officielle", "sport en direct fédération officielle"),
-    ("DE", "de", "Nachrichten live offizieller Sender", "Sport live offizieller Verband"),
-    ("UA", "uk", "новини наживо офіційний канал", "спорт наживо офіційний канал"),
-    ("TR", "tr", "haber canlı yayın resmi kanal", "spor canlı yayın resmi kanal"),
-    ("EG", "ar", "أخبار بث مباشر قناة رسمية", "رياضة بث مباشر قناة رسمية"),
-    ("QA", "ar", "أخبار بث مباشر قناة رسمية", "رياضة بث مباشر اتحاد رسمي"),
-    ("KE", "sw", "habari mubashara kituo rasmi", "michezo mubashara shirikisho rasmi"),
-    ("NG", "en", "Nigeria news live official broadcaster", "Nigeria sports live official"),
-    ("ZA", "en", "South Africa news live broadcaster", "South Africa sports live federation"),
-    ("IN", "hi", "समाचार लाइव आधिकारिक चैनल", "खेल लाइव आधिकारिक चैनल"),
-    ("BD", "bn", "সংবাদ সরাসরি সরকারি চ্যানেল", "খেলা সরাসরি অফিসিয়াল চ্যানেল"),
-    ("TW", "zh", "新聞 直播 官方 頻道", "體育 直播 官方 頻道"),
-    ("JP", "ja", "ニュース ライブ 公式 チャンネル", "スポーツ ライブ 公式 チャンネル"),
-    ("KR", "ko", "뉴스 생방송 공식 채널", "스포츠 생방송 공식 채널"),
-    ("ID", "id", "berita siaran langsung kanal resmi", "olahraga siaran langsung kanal resmi"),
-    ("VN", "vi", "tin tức trực tiếp kênh chính thức", "thể thao trực tiếp kênh chính thức"),
-    ("AU", "en", "Australia news live public broadcaster", "Australia live sport official"),
-    ("NZ", "en", "New Zealand live news public broadcaster", "New Zealand live sport official"),
-    ("JM", "en", "Caribbean live news official broadcaster", "Caribbean live sports official"),
-    ("IT", "it", "notizie in diretta canale ufficiale", "sport in diretta federazione ufficiale"),
-    ("RU", "ru", "новости прямой эфир официальный канал", "спорт прямой эфир официальный канал"),
-    ("TH", "th", "ข่าว ถ่ายทอดสด ช่องทางการ", "กีฬา ถ่ายทอดสด ช่องทางการ"),
-    ("PL", "pl", "wiadomości na żywo oficjalny kanał", "sport na żywo oficjalny kanał"),
-    ("NL", "nl", "nieuws live officiële omroep", "sport live officiële bond"),
-    ("IR", "fa", "اخبار پخش زنده کانال رسمی", "ورزش پخش زنده کانال رسمی"),
-    ("IL", "he", "חדשות בשידור חי ערוץ רשמי", "ספורט בשידור חי ערוץ רשמי"),
-)
+
 HOURLY_STATE = ROOT / "data/youtube-hourly-research.json"
 HOURLY_REPORT = ROOT / "data/youtube-hourly-report.json"
 
@@ -207,27 +168,31 @@ def hourly_market_codes():
     return ["GB" if code == "uk" else code.upper() for code in match[1].split()]
 
 
-def hourly_queries(now):
-    utc = now.astimezone(dt.timezone.utc)
-    slot = utc.date().toordinal() * 24 + utc.hour
-    localized = {code: (language, news, sports) for code, language, news, sports in HOURLY_MARKETS}
-    for market, model in {
-        "PT":"BR", "AO":"BR", "MZ":"BR", "ES":"MX", "CL":"AR", "CO":"MX", "PE":"MX",
-        "UY":"AR", "CR":"MX", "CN":"TW", "HK":"TW", "MO":"TW", "AT":"DE",
-        "BE":"FR", "SN":"FR", "MA":"EG", "DZ":"EG", "TN":"EG", "SA":"QA",
-        "AE":"QA", "TZ":"KE", "UG":"KE",
-    }.items():
-        localized[market] = localized[model]
-    pool = hourly_market_codes()
-    result = []
-    for genre, offset, index in [("news", 0, 1), ("sports", len(pool)//2, 2)]:
-        code = pool[(slot + offset) % len(pool)]
-        language, news, sports = localized.get(code, (None, "live news", "live sports"))
-        result.append((genre, code, (language, news, sports)[index], language))
-    return result
+def recent_uploads(ids, fetch):
+    if not ids:
+        return [], 0, []
+    result = api_json("channels", {"part":"contentDetails", "id":",".join(ids)}, fetch)
+    candidates, responded, errors = [], 0, []
+    for item in result.get("items", []):
+        channel = item.get("id")
+        playlist = item.get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+        if channel not in ids or not playlist:
+            continue
+        try:
+            uploads = api_json("playlistItems", {"part":"snippet,contentDetails",
+                               "playlistId":playlist,"maxResults":8}, fetch)
+            responded += 1
+            for upload in uploads.get("items", []):
+                video = upload.get("contentDetails", {}).get("videoId", "")
+                if re.fullmatch(r"[A-Za-z0-9_-]{11}",video):
+                    snippet = upload.get("snippet", {})
+                    candidates.append((channel, video, snippet.get("title",""), ids[channel]["name"]))
+        except Exception as exc:
+            errors.append("uploads-error:"+type(exc).__name__)
+    return candidates, responded, errors
 
 
-def run(now=None,fetch=None,*,hourly=False):
+def run(now=None,fetch=None,*,hourly=False,search_mode=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     if now.tzinfo is None: raise ValueError("timezone-aware datetime required")
     state, output = (HOURLY_STATE, HOURLY_REPORT) if hourly else (STATE, REPORT)
@@ -239,24 +204,44 @@ def run(now=None,fetch=None,*,hourly=False):
             if isinstance(data.get("candidates"),dict):existing=data["candidates"]
         except (ValueError,OSError):pass
     records=dict(existing)
+    watchlist_responded=0
+    detail_batches=0
+    ttl=dt.timedelta(minutes=20) if hourly else LIVE_TTL
     checks=0;errors=[];verified=[];scanned=[]
     if not os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
-        queries = hourly_queries(now) if hourly else [(*q, None) for q in selected_queries(now)]
         if hourly:
-            slot = int(now.timestamp() // 3600)
-            markets = hourly_market_codes()
-            # Browse public live results without a keyword, language or
-            # category filter. One worldwide search and one rotating region.
-            searches = [("all","OTHER",None,None,None),
-                        ("all",markets[slot % len(markets)],None,None,None)]
-            if ids:
+            utc = now.astimezone(dt.timezone.utc)
+            hour = int(now.timestamp() // 3600)
+            mode = search_mode
+            if mode is None:
+                mode = "channel" if utc.minute%20<10 else "global" if utc.minute<20 else "recheck"
+            searches = []
+            if mode == "global" and hour%2==0:
+                searches = [("all","OTHER",None,None,None)]
+            elif mode in ("global","region") or (mode == "channel" and not ids):
+                markets = hourly_market_codes()
+                searches = [("all",markets[(hour//2) % len(markets)],None,None,None)]
+            elif mode == "channel":
                 channels = sorted(ids)
-                channel = channels[slot % len(channels)]
-                searches.append((ids[channel]["genre"],ids[channel]["code"],None,None,channel))
+                channel = channels[(hour*3+utc.minute//20) % len(channels)]
+                searches = [(ids[channel]["genre"],ids[channel]["code"],None,None,channel)]
+            try:
+                uploads,watchlist_responded,upload_errors=recent_uploads(ids,fetch)
+                errors.extend(upload_errors)
+                for channel,vid,title,name in uploads:
+                    key=channel+":"+vid
+                    records.setdefault(key,{"videoId":vid,"channelId":channel,"title":str(title)[:180],
+                        "channelTitle":str(name)[:140],"topic":ids[channel]["genre"],
+                        "countryHint":ids[channel]["code"],"source":"youtube-uploads",
+                        "identity":"CURATED_OFFICIAL","access_state":"LIVE_SEARCH_CANDIDATE",
+                        "last_seen_utc":now.isoformat()})
+                    verified.append((key,vid,channel))
+            except Exception as exc:
+                errors.append("watchlist-error:"+type(exc).__name__)
         else:
-            searches = [(*query, None) for query in queries]
+            searches = [(*query, None, None) for query in selected_queries(now)]
         for genre,code,term,language,target in searches:
             scanned.append({"genre":genre,"country":code,"term":term,**({"language":language} if language else {}),
                             **({"channelId":target} if target else {})})
@@ -312,6 +297,7 @@ def run(now=None,fetch=None,*,hourly=False):
             try:
                 detail=api_json("videos",{"part":"snippet,status,liveStreamingDetails",
                                          "id":",".join(vid for vid,_ in batch)},fetch)
+                detail_batches+=1
                 by_id={v.get("id"):v for v in detail.get("items",[])}
                 for vid,(key,channel) in batch:
                     item=by_id.get(vid) or {}
@@ -352,7 +338,7 @@ def run(now=None,fetch=None,*,hourly=False):
                           "provider":"youtube","identity":"CURATED_OFFICIAL",
                           "live_api_checked_at":now.isoformat(),
                           "started_utc":item.get("started_utc"),
-                          "expires_at":(now+LIVE_TTL).isoformat(),
+                          "expires_at":(now+ttl).isoformat(),
                           "embed_status":("EXTERNAL_ONLY" if item["access_state"]=="LIVE_CONFIRMED_EXTERNAL_ONLY"
                                           else "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"),
                           "rights_status":"UNVERIFIED_TERRITORY_AND_EVENT"})
@@ -368,13 +354,15 @@ def run(now=None,fetch=None,*,hourly=False):
             "auto_published":0,
             "errors":errors,"mode":"RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION"}
     if hourly:
+        report["watchlist_responded"]=watchlist_responded
+        report["detail_batches"]=detail_batches
         report["discovered_live_links"] = [
             {"id":"ytlive:"+item["videoId"],"name":item["channelTitle"] or item["title"] or item["channelId"],
              "title":item["title"],"code":"OTHER","genre":item["topic"],
              "videoId":item["videoId"],"channelId":item["channelId"],
              "identity":"YOUTUBE_CHANNEL_UNREVIEWED","embed_status":"EXTERNAL_ONLY",
              "live_api_checked_at":now.isoformat(),"started_utc":item.get("started_utc"),
-             "expires_at":(now+LIVE_TTL).isoformat()}
+             "expires_at":(now+ttl).isoformat()}
             for item in records.values()
             if item.get("last_seen_utc")==now.isoformat()
             and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
@@ -390,6 +378,7 @@ def run(now=None,fetch=None,*,hourly=False):
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--hourly",action="store_true")
+    parser.add_argument("--search-mode",choices=("global","region","channel","recheck"))
     args=parser.parse_args()
-    result=run(hourly=args.hourly)
+    result=run(hourly=args.hourly,search_mode=args.search_mode)
     print(json.dumps({k:v for k,v in result.items() if k!="api_eligible_curated_lives"},ensure_ascii=False))

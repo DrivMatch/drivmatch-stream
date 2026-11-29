@@ -318,15 +318,15 @@ async function main(){
         channelId:"UC7QZIf0dta-XPXsp9Hv4dTw",videoId:"abcdefghi02",
         identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
         live_api_checked_at:new Date(now+1000).toISOString(),
-        started_utc:new Date(now-30000).toISOString(),expires_at:new Date(now+120000).toISOString()
+        started_utc:new Date(now-30000).toISOString(),expires_at:new Date(now+180000).toISOString()
       }]};
       hourlyReport.discovered_live_links=[{
         channelId:"UCaaaaaaaaaaaaaaaaaaaaaa",videoId:"abcdefghi03",name:"Canal de variedades",
         title:"Variedades ao vivo",genre:"varieties",identity:"YOUTUBE_CHANNEL_UNREVIEWED",embed_status:"EXTERNAL_ONLY",
         live_api_checked_at:new Date(now+1000).toISOString(),
-        started_utc:new Date(now-60000).toISOString(),expires_at:new Date(now+120000).toISOString()
+        started_utc:new Date(now-60000).toISOString(),expires_at:new Date(now+180000).toISOString()
       }];
-      await page.clock.fastForward(61000);
+      await page.clock.fastForward(121000);
       await page.waitForFunction(()=>/RTVE Noticias/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
       assert.equal(await page.locator('#official-embed').isVisible(),false);
       const discovered=page.locator('#channel-items .channel-btn').filter({hasText:'Canal de variedades'});

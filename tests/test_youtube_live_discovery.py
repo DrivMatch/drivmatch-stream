@@ -65,16 +65,11 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             self.assertEqual(len(result["api_eligible_curated_lives"]),1)
             self.assertEqual(result["api_eligible_curated_lives"][0]["rights_status"],"UNVERIFIED_TERRITORY_AND_EVENT")
 
-    def test_hourly_rotation_covers_both_topics_and_each_market(self):
-        by_topic = {"news": set(), "sports": set()}
-        for hour in range(len(yt.hourly_market_codes())):
-            queries = yt.hourly_queries(NOW + dt.timedelta(hours=hour))
-            self.assertEqual(len(queries), 2)
-            for genre, country, _, language in queries:
-                by_topic[genre].add(country)
-        expected = set(yt.hourly_market_codes())
-        self.assertEqual(len(expected), 249)
-        self.assertEqual(by_topic, {"news": expected, "sports": expected})
+    def test_combined_schedule_stays_within_default_search_quota(self):
+        self.assertLessEqual(24 * (3 + 1) + yt.MAX_SEARCHES, 100)
+
+    def test_regional_rotation_uses_complete_guide(self):
+        self.assertEqual(len(set(yt.hourly_market_codes())), 249)
 
     def test_hourly_confirms_a_new_channel_without_promoting_it_or_touching_daily_reports(self):
         unknown = "UCaaaaaaaaaaaaaaaaaaaaaa"
@@ -91,13 +86,12 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             paths = {name: Path(directory) / name for name in ("STATE","REPORT","HOURLY_STATE","HOURLY_REPORT")}
             with patch.multiple(yt, **paths), patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
                  patch.object(yt, "official_ids", return_value={}):
-                report = yt.run(NOW, fetch, hourly=True)
+                report = yt.run(NOW.replace(hour=6), fetch, hourly=True, search_mode="global")
             self.assertFalse(paths["REPORT"].exists())
             self.assertFalse(paths["STATE"].exists())
-            self.assertEqual(len(searches), 2)
+            self.assertEqual(len(searches), 1)
             self.assertTrue(all(q["eventType"] == "live" and "q" not in q and "videoCategoryId" not in q for q in searches))
             self.assertNotIn("regionCode", searches[0])
-            self.assertIn("regionCode", searches[1])
             self.assertEqual(report["discovered_live_links"][0]["channelId"], unknown)
             self.assertEqual(report["discovered_live_links"][0]["embed_status"], "EXTERNAL_ONLY")
             self.assertEqual(report["confirmed_channels_for_review"], 1)
@@ -111,14 +105,13 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         ge = yt.GE_TV_CHANNEL_ID
         publisher = yt.official_ids()[ge]
         def fetch(endpoint, params):
-            if endpoint == "search":
-                if params.get("channelId") != ge:
-                    return {"items":[]}
-                calls.append(params)
-                if len(calls) == 1:
-                    return {"items":[{"id":{"videoId":VID},"snippet":{"channelId":ge}}]}
-                return {"items":[]}
-            live = len(calls) == 1
+            calls.append(endpoint)
+            if endpoint == "channels":
+                return {"items":[{"id":ge,"contentDetails":{"relatedPlaylists":{"uploads":"uploads-ge"}}}]}
+            if endpoint == "playlistItems":
+                return {"items":[{"contentDetails":{"videoId":VID}}]}
+            self.assertEqual(endpoint, "videos")
+            live = calls.count("videos") == 1
             return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live" if live else "none",
                         "channelId":ge},"status":{"embeddable":False}}]}
         with tempfile.TemporaryDirectory() as directory:
@@ -126,9 +119,9 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                                 HOURLY_REPORT=Path(directory)/"report.json"), \
                  patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
                  patch.object(yt, "official_ids", return_value={ge: publisher}):
-                first = yt.run(NOW, fetch, hourly=True)
-                second = yt.run(NOW + dt.timedelta(hours=1), fetch, hourly=True)
-        self.assertEqual(len(calls), 2)
+                first = yt.run(NOW, fetch, hourly=True, search_mode="recheck")
+                second = yt.run(NOW + dt.timedelta(minutes=10), fetch, hourly=True, search_mode="recheck")
+        self.assertEqual(calls, ["channels","playlistItems","videos"] * 2)
         self.assertEqual(first["confirmed_external_lives"][0]["channelId"], ge)
         self.assertEqual(first["api_eligible_curated_lives"], [])
         self.assertEqual(second["confirmed_external_lives"], [])
@@ -145,13 +138,12 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                 for hour in range(len(expected)):
                     calls = []
                     def fetch(endpoint, params):
-                        self.assertEqual(endpoint, "search")
-                        calls.append(params.get("channelId"))
+                        if endpoint == "search":
+                            calls.append(params.get("channelId"))
                         return {"items":[]}
-                    yt.run(NOW + dt.timedelta(hours=hour), fetch, hourly=True)
-                    self.assertEqual(len(calls), 3)
-                    self.assertEqual(calls[:2], [None, None])
-                    targeted.add(calls[2])
+                    yt.run(NOW + dt.timedelta(minutes=20*hour), fetch, hourly=True, search_mode="channel")
+                    self.assertEqual(len(calls), 1)
+                    targeted.add(calls[0])
         self.assertEqual(targeted, expected)
 
 if __name__=="__main__":unittest.main()
