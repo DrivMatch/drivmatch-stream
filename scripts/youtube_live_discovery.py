@@ -244,26 +244,26 @@ def run(now=None,fetch=None,*,hourly=False):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
         queries = hourly_queries(now) if hourly else [(*q, None) for q in selected_queries(now)]
-        if hourly and ids:
-            # Three searches per hour: GE, one rotating approved channel and
-            # one regional discovery query (news and sports alternate).
+        if hourly:
             slot = int(now.timestamp() // 3600)
-            rotating = sorted(key for key in ids if key != GE_TV_CHANNEL_ID)
-            targets = [GE_TV_CHANNEL_ID] if GE_TV_CHANNEL_ID in ids else []
-            if rotating:
-                targets.append(rotating[slot % len(rotating)])
-            searches = [(*queries[slot % 2], None)]
-            searches.extend((ids[channel]["genre"],ids[channel]["code"],None,None,channel)
-                            for channel in targets)
+            markets = hourly_market_codes()
+            # Browse public live results without a keyword, language or
+            # category filter. One worldwide search and one rotating region.
+            searches = [("all","OTHER",None,None,None),
+                        ("all",markets[slot % len(markets)],None,None,None)]
+            if ids:
+                channels = sorted(ids)
+                channel = channels[slot % len(channels)]
+                searches.append((ids[channel]["genre"],ids[channel]["code"],None,None,channel))
         else:
             searches = [(*query, None) for query in queries]
         for genre,code,term,language,target in searches:
             scanned.append({"genre":genre,"country":code,"term":term,**({"language":language} if language else {}),
                             **({"channelId":target} if target else {})})
             try:
-                params={"part":"snippet","eventType":"live","type":"video","maxResults":10}
+                params={"part":"snippet","eventType":"live","type":"video","maxResults":50 if hourly else 10}
                 if target: params["channelId"]=target
-                else: params["q"]=term
+                elif term: params["q"]=term
                 if re.fullmatch(r"[A-Z]{2}",code):
                     params["regionCode"]=code
                 if language: params["relevanceLanguage"]=language
@@ -298,8 +298,8 @@ def run(now=None,fetch=None,*,hourly=False):
                 pass
             for key, record in recent.items():
                 channel, vid = record.get("channelId"), record.get("videoId")
-                if (key != f"{channel}:{vid}" or channel not in ids or
-                    record.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY") or
+                if (key != f"{channel}:{vid}" or
+                    record.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY","LIVE_CONFIRMED_REVIEW_PENDING") or
                     record.get("last_seen_utc","") < (now - LIVE_TTL).isoformat()):
                     continue
                 records.setdefault(key, dict(record))
@@ -319,6 +319,11 @@ def run(now=None,fetch=None,*,hourly=False):
                     live=sn.get("liveBroadcastContent")=="live" and sn.get("channelId")==channel
                     embeddable=(item.get("status") or {}).get("embeddable") is True
                     records[key]["last_seen_utc"]=now.isoformat()
+                    categories={"1":"movies","10":"music","15":"animals","17":"sports",
+                                "19":"travel","20":"games","22":"varieties","23":"comedy",
+                                "24":"entertainment","25":"news","26":"lifestyle","27":"education",
+                                "28":"technology","29":"community"}
+                    records[key]["topic"]=categories.get(sn.get("categoryId"), records[key]["topic"])
                     records[key]["started_utc"]=(item.get("liveStreamingDetails") or {}).get("actualStartTime")
                     if channel not in ids:
                         records[key]["access_state"]="LIVE_CONFIRMED_REVIEW_PENDING" if live else "LIVE_NOT_CONFIRMED"
@@ -329,7 +334,11 @@ def run(now=None,fetch=None,*,hourly=False):
             except Exception as exc: errors.append("videos-error:"+type(exc).__name__)
     # Research state is metadata only; never store secret API keys or HLS URLs.
     if len(records)>6000:
-        records=dict(sorted(records.items(),key=lambda x:x[1].get("last_seen_utc",""),reverse=True)[:6000])
+        # Keep every confirmed event from this round in the ranking.
+        current = {key:item for key,item in records.items() if item.get("last_seen_utc")==now.isoformat()}
+        older = sorted(((key,item) for key,item in records.items() if key not in current),
+                       key=lambda pair:pair[1].get("last_seen_utc",""),reverse=True)
+        records = {**dict(older[:max(0,6000-len(current))]), **current}
     reviewed=[]
     for key,item in records.items():
         if item.get("last_seen_utc")!=now.isoformat() or item.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY"):continue
@@ -359,6 +368,17 @@ def run(now=None,fetch=None,*,hourly=False):
             "auto_published":0,
             "errors":errors,"mode":"RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION"}
     if hourly:
+        report["discovered_live_links"] = [
+            {"id":"ytlive:"+item["videoId"],"name":item["channelTitle"] or item["title"] or item["channelId"],
+             "title":item["title"],"code":"OTHER","genre":item["topic"],
+             "videoId":item["videoId"],"channelId":item["channelId"],
+             "identity":"YOUTUBE_CHANNEL_UNREVIEWED","embed_status":"EXTERNAL_ONLY",
+             "live_api_checked_at":now.isoformat(),"started_utc":item.get("started_utc"),
+             "expires_at":(now+LIVE_TTL).isoformat()}
+            for item in records.values()
+            if item.get("last_seen_utc")==now.isoformat()
+            and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
+        ]
         report["confirmed_channels_for_review"] = len({
             item["channelId"] for item in records.values()
             if item.get("last_seen_utc")==now.isoformat()

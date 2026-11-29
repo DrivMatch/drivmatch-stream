@@ -44,7 +44,7 @@ jobs:
           python3 scripts/youtube_live_discovery.py --hourly
           {
             echo '### Hourly YouTube research'
-            echo 'Confirmed channels remain pending publisher and embed review.'
+            echo 'Confirmed lives are shared as YouTube links. Publisher and embed review remain required for permanent entries.'
             echo '~~~json'
             cat data/youtube-hourly-report.json
             echo '~~~'

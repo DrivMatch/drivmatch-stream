@@ -95,16 +95,21 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             self.assertFalse(paths["REPORT"].exists())
             self.assertFalse(paths["STATE"].exists())
             self.assertEqual(len(searches), 2)
-            self.assertTrue(all(q["eventType"] == "live" and q["regionCode"] for q in searches))
+            self.assertTrue(all(q["eventType"] == "live" and "q" not in q and "videoCategoryId" not in q for q in searches))
+            self.assertNotIn("regionCode", searches[0])
+            self.assertIn("regionCode", searches[1])
+            self.assertEqual(report["discovered_live_links"][0]["channelId"], unknown)
+            self.assertEqual(report["discovered_live_links"][0]["embed_status"], "EXTERNAL_ONLY")
             self.assertEqual(report["confirmed_channels_for_review"], 1)
             self.assertEqual(report["auto_published"], 0)
             self.assertEqual(report["api_eligible_curated_lives"], [])
             candidate, = json.loads(paths["HOURLY_STATE"].read_text())["candidates"].values()
             self.assertEqual(candidate["access_state"], "LIVE_CONFIRMED_REVIEW_PENDING")
 
-    def test_ge_is_checked_every_hour_and_drops_off_when_the_event_ends(self):
+    def test_confirmed_official_event_drops_off_when_it_ends(self):
         calls = []
         ge = yt.GE_TV_CHANNEL_ID
+        publisher = yt.official_ids()[ge]
         def fetch(endpoint, params):
             if endpoint == "search":
                 if params.get("channelId") != ge:
@@ -119,7 +124,8 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             with patch.multiple(yt, HOURLY_STATE=Path(directory)/"state.json",
                                 HOURLY_REPORT=Path(directory)/"report.json"), \
-                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt, "official_ids", return_value={ge: publisher}):
                 first = yt.run(NOW, fetch, hourly=True)
                 second = yt.run(NOW + dt.timedelta(hours=1), fetch, hourly=True)
         self.assertEqual(len(calls), 2)
@@ -136,7 +142,7 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             with patch.multiple(yt, HOURLY_STATE=Path(directory)/"state.json",
                                 HOURLY_REPORT=Path(directory)/"report.json"), \
                  patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
-                for hour in range(len(expected) - 1):
+                for hour in range(len(expected)):
                     calls = []
                     def fetch(endpoint, params):
                         self.assertEqual(endpoint, "search")
@@ -144,8 +150,8 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                         return {"items":[]}
                     yt.run(NOW + dt.timedelta(hours=hour), fetch, hourly=True)
                     self.assertEqual(len(calls), 3)
-                    self.assertEqual(calls[1], yt.GE_TV_CHANNEL_ID)
+                    self.assertEqual(calls[:2], [None, None])
                     targeted.add(calls[2])
-        self.assertEqual(targeted | {yt.GE_TV_CHANNEL_ID}, expected)
+        self.assertEqual(targeted, expected)
 
 if __name__=="__main__":unittest.main()

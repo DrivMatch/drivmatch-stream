@@ -320,9 +320,21 @@ async function main(){
         live_api_checked_at:new Date(now+1000).toISOString(),
         started_utc:new Date(now-30000).toISOString(),expires_at:new Date(now+120000).toISOString()
       }]};
+      hourlyReport.discovered_live_links=[{
+        channelId:"UCaaaaaaaaaaaaaaaaaaaaaa",videoId:"abcdefghi03",name:"Canal de variedades",
+        title:"Variedades ao vivo",genre:"varieties",identity:"YOUTUBE_CHANNEL_UNREVIEWED",embed_status:"EXTERNAL_ONLY",
+        live_api_checked_at:new Date(now+1000).toISOString(),
+        started_utc:new Date(now-60000).toISOString(),expires_at:new Date(now+120000).toISOString()
+      }];
       await page.clock.fastForward(61000);
       await page.waitForFunction(()=>/RTVE Noticias/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
       assert.equal(await page.locator('#official-embed').isVisible(),false);
+      const discovered=page.locator('#channel-items .channel-btn').filter({hasText:'Canal de variedades'});
+      await discovered.waitFor();
+      assert.match(await discovered.textContent(),/Variedades/);
+      await discovered.click();
+      assert.equal(await page.locator('#official-embed').isVisible(),false);
+      assert.match(await page.locator('#play-status').textContent(),/YouTube · Ao vivo/);
       const reportApplied=page.waitForResponse(r=>r.url().endsWith('/stream/youtube-hourly.json'));
       await page.clock.fastForward(121000);
       await reportApplied;
