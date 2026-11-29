@@ -1,9 +1,9 @@
 {
-  "community_candidates_research_only": 4502,
-  "curated_candidates": 6866,
-  "date_utc": "2026-11-28",
+  "community_candidates_research_only": 4511,
+  "curated_candidates": 6867,
+  "date_utc": "2026-11-29",
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 5666,
+  "not_tested_this_run": 5667,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -42,6 +42,11 @@
         "url": "https://github.com/Agoengwew/wew"
       },
       {
+        "discovered_from": "youtube-free-movies",
+        "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+        "url": "https://youtube.com/@FreeMoviesByCONtv"
+      },
+      {
         "discovered_from": "twitch-broadcaster-live",
         "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
         "url": "https://twitch.tv/oss"
@@ -49,29 +54,29 @@
     ],
     "note": "Public search results only; approval/provenance pending; not included in playable catalog",
     "pages_attempted": 7,
-    "pages_responded": 3,
+    "pages_responded": 4,
     "pages_unavailable": [
       "reddit-legal-iptv",
       "reddit-public-tv",
-      "youtube-official-live",
-      "youtube-free-movies"
+      "youtube-official-live"
     ],
     "surfaces_reached": [
       "github-new-free-tv",
       "github-official-hls",
+      "youtube-free-movies",
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 4,
+  "published_added": 23,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5119,
-  "published_removed": 5,
-  "published_unchanged": 5115,
+  "published_healthy": 5122,
+  "published_removed": 20,
+  "published_unchanged": 5099,
   "schema": 1,
   "source_counts": {
     "biskyt-open": 2,
     "biskyt-open-all": 2,
-    "broadcastatlas-official": 793,
+    "broadcastatlas-official": 795,
     "coldopen-publisher": 94,
     "freecasthub": 98,
     "freetv-br": 6,
@@ -81,19 +86,19 @@
     "freetv-pt": 14,
     "freetv-us": 25,
     "iptv-org-ar": 91,
-    "iptv-org-br": 276,
-    "iptv-org-ca": 229,
+    "iptv-org-br": 277,
+    "iptv-org-ca": 230,
     "iptv-org-cl": 143,
     "iptv-org-co": 65,
     "iptv-org-de": 253,
-    "iptv-org-es": 245,
+    "iptv-org-es": 247,
     "iptv-org-fr": 195,
-    "iptv-org-in": 765,
+    "iptv-org-in": 766,
     "iptv-org-it": 275,
     "iptv-org-mx": 113,
-    "iptv-org-pt": 46,
+    "iptv-org-pt": 47,
     "iptv-org-uk": 201,
-    "iptv-org-us": 1338,
+    "iptv-org-us": 1341,
     "iptv-org-uy": 9,
     "nexonic-all": 4160,
     "nexonic-open": 4107,
@@ -105,6 +110,6 @@
   "sources_total": 30,
   "state": "COMPLETED",
   "tested": 1200,
-  "tested_failed": 364,
-  "tested_ok": 836
+  "tested_failed": 359,
+  "tested_ok": 841
 }
