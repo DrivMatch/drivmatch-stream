@@ -35,6 +35,7 @@ jobs:
       - name: Discover and save leads for review
         if: github.event_name != 'push'
         env:
+          STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA: ${{ vars.STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
           STREAMNOW_YOUTUBE_DATA_API_KEY: ${{ secrets.STREAMNOW_YOUTUBE_DATA_API_KEY }}
         run: |

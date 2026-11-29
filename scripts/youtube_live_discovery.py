@@ -11,7 +11,10 @@ import datetime as dt
 import json
 import os
 import re
+import time
+from zoneinfo import ZoneInfo
 from pathlib import Path
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -192,18 +195,46 @@ def recent_uploads(ids, fetch):
     return candidates, responded, errors
 
 
+def search_pages(params, fetch, budget, saved, *, continue_search):
+    """Yield each page and leave the next page in the same query's cursor."""
+    seen = set()
+    deadline = time.monotonic() + 45
+    token = saved if continue_search and saved else None
+    while budget["remaining"] and time.monotonic() < deadline:
+        budget["remaining"] -= 1
+        budget["used"] += 1
+        page = api_json("search", {**params, **({"pageToken":token} if token else {})}, fetch)
+        next_token = page.get("nextPageToken")
+        if isinstance(next_token, str) and next_token and next_token != token and next_token not in seen:
+            seen.add(next_token)
+            yield page, next_token
+            token = next_token
+        else:
+            yield page, None
+            break
+
+
 def run(now=None,fetch=None,*,hourly=False,search_mode=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     if now.tzinfo is None: raise ValueError("timezone-aware datetime required")
     state, output = (HOURLY_STATE, HOURLY_REPORT) if hourly else (STATE, REPORT)
     ids=official_ids()
     existing={}
+    data={}
     if state.exists():
         try:
             data=json.loads(state.read_text(encoding="utf-8"))
             if isinstance(data.get("candidates"),dict):existing=data["candidates"]
         except (ValueError,OSError):pass
     records=dict(existing)
+    cursors=data.get("search_cursors",{}) if hourly else {}
+    pacific_day=now.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    meter=data.get("search_meter",{})
+    used=int(meter.get("used",0)) if meter.get("day")==pacific_day else 0
+    quota=int(os.environ.get("STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA") or "100")
+    # Leave two scheduled and two recovery calls for the separate daily workflow.
+    continuous_quota=max(0,quota-4)
+    budget={"used":used,"remaining":max(0,continuous_quota-used)}
     watchlist_responded=0
     detail_batches=0
     ttl=dt.timedelta(minutes=20) if hourly else LIVE_TTL
@@ -252,25 +283,50 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                 if re.fullmatch(r"[A-Z]{2}",code):
                     params["regionCode"]=code
                 if language: params["relevanceLanguage"]=language
-                result=api_json("search",params,fetch)
-                checks+=1
-                for item in result.get("items",[]):
-                    vid=(item.get("id") or {}).get("videoId")
-                    sn=item.get("snippet") or {}
-                    channel=sn.get("channelId")
-                    if not re.fullmatch(r"[A-Za-z0-9_-]{11}",vid or "") or not re.fullmatch(r"UC[A-Za-z0-9_-]{22}",channel or ""):continue
-                    if target and channel!=target:continue
-                    key=channel+":"+vid
-                    is_curated=channel in ids
-                    # All non-curated identities are leads, never published.
-                    records[key]={"videoId":vid,"channelId":channel,"title":str(sn.get("title",""))[:180],
-                                  "channelTitle":str(sn.get("channelTitle",""))[:140],
-                                  "topic":genre,"countryHint":code,"source":"youtube-data-api",
-                                  "identity":"CURATED_OFFICIAL" if is_curated else "REVIEW_PENDING",
-                                  "access_state":"LIVE_SEARCH_CANDIDATE",
-                                  "last_seen_utc":now.isoformat()}
-                    if is_curated or hourly:verified.append((key,vid,channel))
+                cursor_key=target or ("world" if code=="OTHER" else code)
+                if hourly:
+                    broad=not target
+                    # Keep the inexpensive watchlist polling independent. The
+                    # broad scan shares the approved surplus across 24 slots.
+                    extra, remainder = divmod(max(0,continuous_quota-96),24)
+                    per_round=1+extra+int(hour%24<remainder) if broad else 1
+                    allowance={"used":budget["used"],"remaining":min(per_round,budget["remaining"])}
+                    start_used=allowance["used"]
+                    # Revisit worldwide page one regularly to detect new lives.
+                    # Regional cursors are resumed when their market rotates back.
+                    resume=not target and (code!="OTHER" or (hour//2)%2==1)
+                    pages=search_pages(params,fetch,allowance,cursors.get(cursor_key),continue_search=resume)
+                else:
+                    pages=[(api_json("search",params,fetch),None)]
+                try:
+                    for result,next_token in pages:
+                        checks+=1
+                        if hourly and (resume or not cursors.get(cursor_key) or per_round>1):
+                            if next_token:cursors[cursor_key]=next_token
+                            else:cursors.pop(cursor_key,None)
+                        for item in result.get("items",[]):
+                            vid=(item.get("id") or {}).get("videoId")
+                            sn=item.get("snippet") or {}
+                            channel=sn.get("channelId")
+                            if not re.fullmatch(r"[A-Za-z0-9_-]{11}",vid or "") or not re.fullmatch(r"UC[A-Za-z0-9_-]{22}",channel or ""):continue
+                            if target and channel!=target:continue
+                            key=channel+":"+vid
+                            is_curated=channel in ids
+                            # All non-curated identities are leads, never published.
+                            records[key]={"videoId":vid,"channelId":channel,"title":str(sn.get("title",""))[:180],
+                                          "channelTitle":str(sn.get("channelTitle",""))[:140],
+                                          "topic":genre,"countryHint":code,"source":"youtube-data-api",
+                                          "identity":"CURATED_OFFICIAL" if is_curated else "REVIEW_PENDING",
+                                          "access_state":"LIVE_SEARCH_CANDIDATE",
+                                          "last_seen_utc":now.isoformat()}
+                            if is_curated or hourly:verified.append((key,vid,channel))
+                finally:
+                    if hourly:
+                        budget["remaining"]-=allowance["used"]-start_used
+                        budget["used"]=allowance["used"]
             except Exception as exc:
+                if hourly and isinstance(exc,urllib.error.HTTPError) and exc.code==400:
+                    cursors.pop(cursor_key,None)
                 errors.append("search-error:"+type(exc).__name__)
         if hourly:
             # Recheck known live videos even when this hour's regional searches
@@ -345,7 +401,10 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
     # Do not replace an existing published catalog if API absent/error. Output
     # remains research-only; publishing requires legal, product and QA review.
     state.parent.mkdir(parents=True,exist_ok=True)
-    state.write_text(json.dumps({"schema":1,"updated_at":now.isoformat(),"candidates":records},
+    snapshot={"schema":1,"updated_at":now.isoformat(),"candidates":records}
+    if hourly:
+        snapshot.update(search_cursors=cursors,search_meter={"day":pacific_day,"used":budget["used"]})
+    state.write_text(json.dumps(snapshot,
                                 indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     report={"schema":1,"run_utc":now.isoformat(),"searches_attempted":checks,
             "queries":scanned,"candidates_total":len(records),
@@ -354,6 +413,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
             "auto_published":0,
             "errors":errors,"mode":"RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION"}
     if hourly:
+        report["search_quota"]={"day":pacific_day,"used":budget["used"],"available":continuous_quota}
         report["watchlist_responded"]=watchlist_responded
         report["detail_batches"]=detail_batches
         report["discovered_live_links"] = [

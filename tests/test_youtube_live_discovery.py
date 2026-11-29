@@ -68,6 +68,48 @@ class YouTubeLiveResearchTests(unittest.TestCase):
     def test_combined_schedule_stays_within_default_search_quota(self):
         self.assertLessEqual(24 * (3 + 1) + yt.MAX_SEARCHES, 100)
 
+    def test_search_resumes_cursor_and_stops_at_last_page(self):
+        calls = []
+        def fetch(endpoint, params):
+            self.assertEqual("search", endpoint)
+            page = int(params.get("pageToken", "1"))
+            calls.append(page)
+            return {"items":[], **({"nextPageToken":str(page+1)} if page<4 else {})}
+        with tempfile.TemporaryDirectory() as directory:
+            state = Path(directory)/"state.json"
+            with patch.multiple(yt, HOURLY_STATE=state, HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy",
+                                           "STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA":"124"}), \
+                 patch.object(yt,"official_ids",return_value={}):
+                start = NOW.replace(hour=8)
+                first = yt.run(start, fetch, hourly=True, search_mode="global")
+                self.assertEqual(json.loads(state.read_text())["search_cursors"]["world"], "3")
+                second = yt.run(start+dt.timedelta(hours=2), fetch, hourly=True, search_mode="global")
+                snapshot = json.loads(state.read_text())
+        self.assertEqual(calls,[1,2,3,4])
+        self.assertEqual(first["search_quota"]["used"],2)
+        self.assertEqual(second["search_quota"]["used"],4)
+        self.assertNotIn("world",snapshot["search_cursors"])
+
+    def test_hourly_meter_resets_at_pacific_day_boundary(self):
+        calls = []
+        def fetch(endpoint, params):
+            calls.append(endpoint)
+            return {"items":[]}
+        with tempfile.TemporaryDirectory() as directory:
+            state = Path(directory)/"state.json"
+            state.write_text(json.dumps({"candidates":{},"search_meter":{"day":"2026-11-24","used":96}}))
+            with patch.multiple(yt, HOURLY_STATE=state, HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy",
+                                           "STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA":"100"}), \
+                 patch.object(yt,"official_ids",return_value={}):
+                blocked=yt.run(NOW,fetch,hourly=True,search_mode="global")
+                self.assertEqual(calls,[])
+                reset=yt.run(NOW.replace(hour=8),fetch,hourly=True,search_mode="global")
+        self.assertEqual(blocked["searches_attempted"],0)
+        self.assertEqual(reset["searches_attempted"],1)
+        self.assertEqual(reset["search_quota"]["used"],1)
+
     def test_regional_rotation_uses_complete_guide(self):
         self.assertEqual(len(set(yt.hourly_market_codes())), 249)
 
