@@ -102,4 +102,29 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             candidate, = json.loads(paths["HOURLY_STATE"].read_text())["candidates"].values()
             self.assertEqual(candidate["access_state"], "LIVE_CONFIRMED_REVIEW_PENDING")
 
+    def test_ge_is_checked_every_hour_and_drops_off_when_the_event_ends(self):
+        calls = []
+        ge = yt.GE_TV_CHANNEL_ID
+        def fetch(endpoint, params):
+            if endpoint == "search":
+                if params.get("channelId") != ge:
+                    return {"items":[]}
+                calls.append(params)
+                if len(calls) == 1:
+                    return {"items":[{"id":{"videoId":VID},"snippet":{"channelId":ge}}]}
+                return {"items":[]}
+            live = len(calls) == 1
+            return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live" if live else "none",
+                        "channelId":ge},"status":{"embeddable":False}}]}
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.multiple(yt, HOURLY_STATE=Path(directory)/"state.json",
+                                HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
+                first = yt.run(NOW, fetch, hourly=True)
+                second = yt.run(NOW + dt.timedelta(hours=1), fetch, hourly=True)
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(first["confirmed_external_lives"][0]["channelId"], ge)
+        self.assertEqual(first["api_eligible_curated_lives"], [])
+        self.assertEqual(second["confirmed_external_lives"], [])
+
 if __name__=="__main__":unittest.main()

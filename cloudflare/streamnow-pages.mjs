@@ -6,6 +6,7 @@ const previewHost = "contas-compartilhadas.streamnow-2o1.pages.dev";
 const pagesAssets = new Set(["/stream/brand.webp", "/stream/icon.webp", "/daily-autopilot.m3u8"]);
 const privateNoStore = {"Cache-Control":"private, no-store"};
 const tvAssets = {
+  "/stream/official-access.json": ["official-access.json","application/json; charset=utf-8"],
   "/stream/tv/": ["tv.html","text/html; charset=utf-8"],
   "/stream/tv/index.html": ["tv.html","text/html; charset=utf-8"],
   "/stream/tv/tv.js": ["tv.js","text/javascript; charset=utf-8"],

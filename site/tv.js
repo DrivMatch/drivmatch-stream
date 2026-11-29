@@ -837,7 +837,7 @@ function focusQuickItem(key,kind){
  }
 }
 function playFromQuick(c,record,kind){
- if(youtubeMode&&(!c.embed||c.embed.provider!=="youtube_live_channel"))setGuideMode(false);
+ if(youtubeMode&&!youtubeProvider(c.embed))setGuideMode(false);
  cancelGlobalSearch();
  // Premium service entries are never turned into free HLS links.
  if(c.source!=="paid"&&c.id&&String(c.id).indexOf("paid:")!==0){
@@ -909,7 +909,7 @@ function youtubeEvent(channelId){
 var youtubeReportVersion=0,youtubeRankSignature="";
 function updateYouTubeRanking(){
  var active=[];
- for(var id in youtubeEvents)if(youtubeEvent(id))active.push(id+":"+youtubeEvents[id].id+":"+youtubeEvents[id].rank);
+ for(var id in youtubeEvents)if(youtubeEvent(id))active.push(id+":"+youtubeEvents[id].id+":"+youtubeEvents[id].rank+":"+youtubeEvents[id].external);
  var signature=active.sort().join("|");
  if(signature===youtubeRankSignature)return;
  youtubeRankSignature=signature;
@@ -926,16 +926,18 @@ function loadYouTubeEvents(){
    var report=JSON.parse(body),rows=report.api_eligible_curated_lives,now=Date.now();
    var version=Date.parse(report.run_utc);
    if(report.schema!==1||!Array.isArray(rows)||!(version>=youtubeReportVersion&&version<=now))return;
+   if(Array.isArray(report.confirmed_external_lives))rows=rows.concat(report.confirmed_external_lives);
    var events={};
    for(var i=0;i<rows.length;i++){
     var row=rows[i],checked=Date.parse(row.live_api_checked_at),expires=Date.parse(row.expires_at);
     var started=Date.parse(row.started_utc);
     if(/^UC[A-Za-z0-9_-]{22}$/.test(row.channelId)&&/^[A-Za-z0-9_-]{11}$/.test(row.videoId)&&
-       row.identity==="CURATED_OFFICIAL"&&row.embed_status==="API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"&&
+       row.identity==="CURATED_OFFICIAL"&&
+       (row.embed_status==="API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"||row.embed_status==="EXTERNAL_ONLY")&&
        checked<=now&&now<expires&&expires-checked<=7200000){
       var rank=started<=checked?started:checked;
       var current=events[row.channelId];
-      if(!current||current.rank<rank)events[row.channelId]={id:row.videoId,expires:expires,rank:rank};
+      if(!current||current.rank<rank)events[row.channelId]={id:row.videoId,expires:expires,rank:rank,external:row.embed_status==="EXTERNAL_ONLY"};
     }
    }
    youtubeReportVersion=version;
@@ -962,11 +964,14 @@ function openYouTube(){
  cancelGlobalSearch();serial++;search="";limit=60;D("search").value="";
  setGuideMode(true);switchMobilePane("guide");renderChannels();loadYouTubeEvents();
 }
+function youtubeProvider(embed){
+ return embed&&(embed.provider==="youtube_live_channel"||embed.provider==="youtube_verified_video");
+}
 function youtubeChannels(){
  var results=[],seen={};
  for(var i=0;i<officialFree.length;i++){
   var e=officialFree[i];
-  if(!e.embed||e.embed.provider!=="youtube_live_channel"||
+  if(!youtubeProvider(e.embed)||
      !/^UC[A-Za-z0-9_-]{22}$/.test(e.embed.channelId)||seen[e.embed.channelId])continue;
   seen[e.embed.channelId]=true;
   if(search&&lower(e.name+" "+countryName(e.code)+" "+genreName(e.genre)).indexOf(search)<0)continue;
@@ -982,10 +987,11 @@ function youtubeChannels(){
 function officialEmbedUrl(c){
  if(!c||c.premium||c.urls&&c.urls.length||!c.embed)return "";
  var e=c.embed;
- if(e.provider==="youtube_live_channel"&&/^UC[A-Za-z0-9_-]{22}$/.test(e.channelId||"")){
+ if(youtubeProvider(e)&&/^UC[A-Za-z0-9_-]{22}$/.test(e.channelId||"")){
    var event=youtubeEvent(e.channelId);
-   return event?"https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1":
-     "https://www.youtube.com/embed/live_stream?channel="+e.channelId+"&autoplay=1&playsinline=1";
+   if(event)return event.external?"":"https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1";
+   return e.provider==="youtube_live_channel"?
+     "https://www.youtube.com/embed/live_stream?channel="+e.channelId+"&autoplay=1&playsinline=1":"";
  }
  if(e.provider==="twitch_channel"&&/^[A-Za-z0-9_]{3,25}$/.test(e.channel||"")){
    var host=window.location.hostname||"";
@@ -1628,11 +1634,11 @@ function play(c,fromTree){
     T(D("now-meta"),countryName(c.code)+" · "+(c.officialAccess||"Site oficial"));
     var url=officialEmbedUrl(c),framed=!!url&&!!officialFrame;
     if(framed){
-      if(c.embed.provider==="youtube_live_channel")D("player-frame").className="player-frame youtube-frame";
+      if(youtubeProvider(c.embed))D("player-frame").className="player-frame youtube-frame";
       officialFrame.src=url;
       officialFrame.title="Player oficial · "+c.name;
       visibleEl(officialFrame,true);
-      var event=c.embed&&c.embed.provider==="youtube_live_channel"&&youtubeEvent(c.embed.channelId);
+      var event=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId);
       T(D("play-status"),event?"YouTube · Ao vivo verificado":"Player oficial · live não verificada");
       if(event)youtubeExpiryTimer=setTimeout(function expireSelected(){
         var refreshed=youtubeEvent(c.embed.channelId);
@@ -1652,7 +1658,8 @@ function play(c,fromTree){
         "se há transmissão agora. Se não houver imagem, pode estar encerrada, "+
         "restrita ou com incorporação bloqueada. Tente Abrir no site/app oficial.");
     }else{
-      T(D("play-status"),"Acesso oficial externo");
+      var liveLink=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId);
+      T(D("play-status"),liveLink?"YouTube · Ao vivo no canal oficial":"Acesso oficial externo");
       T(D("player-error"),"Este serviço abre no site ou aplicativo oficial; "+
         "não há player incorporável verificado para esta fonte.");
     }
@@ -1820,7 +1827,10 @@ function init(){
   on(D("player-retry"),"click",function(){if(selected)play(selected);});
   on(D("official-open"),"click",function(){
     if(selected&&validOfficialUrl(selected.officialUrl))
-      window.location.href=selected.officialUrl;
+      {
+        var event=youtubeProvider(selected.embed)&&youtubeEvent(selected.embed.channelId);
+        window.location.href=event?"https://www.youtube.com/watch?v="+event.id:selected.officialUrl;
+      }
   });
   on(D("technical-toggle"),"click",function(){
     var open=D("technical-items").hidden;D("technical-items").hidden=!open;

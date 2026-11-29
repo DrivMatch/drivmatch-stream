@@ -20,6 +20,7 @@ STATE=ROOT/"data/youtube-live-research.json"
 REPORT=ROOT/"data/youtube-live-report.json"
 API="https://www.googleapis.com/youtube/v3/"
 MAX_SEARCHES=18
+GE_TV_CHANNEL_ID = "UCgCKagVhzGnZcuP9bSMgMCg"
 LIVE_TTL = dt.timedelta(hours=2)
 # Terms are opportunities for discovery, NOT claims these brands are broadcasting.
 # Include sports whose rights vary by country, event and period.
@@ -123,7 +124,7 @@ def official_ids():
     for entry in directory.get("free",[]):
         embed=entry.get("embed") or {}
         ident=embed.get("channelId")
-        if embed.get("provider")=="youtube_live_channel" and isinstance(ident,str) and len(ident)==24 and ident.startswith("UC"):
+        if embed.get("provider") in ("youtube_live_channel", "youtube_verified_video") and isinstance(ident,str) and len(ident)==24 and ident.startswith("UC"):
             result[ident]={"name":entry["name"],"code":entry.get("code","OTHER"),
                            "genre":entry.get("genre","other"),"url":entry["url"],"id":entry["id"]}
     # Independently reviewed identities do not automatically enter the user's
@@ -248,10 +249,12 @@ def run(now=None,fetch=None,*,hourly=False):
             # Keep the two discovery searches and explicitly check one
             # approved publisher per hour, so it is not buried by search rank.
             publishers = sorted(ids)
-            channel = publishers[int(now.timestamp() // 3600) % len(publishers)]
+            channel = (GE_TV_CHANNEL_ID if GE_TV_CHANNEL_ID in ids else
+                       publishers[int(now.timestamp() // 3600) % len(publishers)])
             searches.append((ids[channel]["genre"],ids[channel]["code"],None,None,channel))
         for genre,code,term,language,target in searches:
-            scanned.append({"genre":genre,"country":code,"term":term,**({"language":language} if language else {})})
+            scanned.append({"genre":genre,"country":code,"term":term,**({"language":language} if language else {}),
+                            **({"channelId":target} if target else {})})
             try:
                 params={"part":"snippet","eventType":"live","type":"video","maxResults":10}
                 if target: params["channelId"]=target
@@ -291,7 +294,7 @@ def run(now=None,fetch=None,*,hourly=False):
             for key, record in recent.items():
                 channel, vid = record.get("channelId"), record.get("videoId")
                 if (key != f"{channel}:{vid}" or channel not in ids or
-                    record.get("access_state") != "LIVE_EMBED_API_ELIGIBLE" or
+                    record.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY") or
                     record.get("last_seen_utc","") < (now - LIVE_TTL).isoformat()):
                     continue
                 records.setdefault(key, dict(record))
@@ -314,6 +317,8 @@ def run(now=None,fetch=None,*,hourly=False):
                     records[key]["started_utc"]=(item.get("liveStreamingDetails") or {}).get("actualStartTime")
                     if channel not in ids:
                         records[key]["access_state"]="LIVE_CONFIRMED_REVIEW_PENDING" if live else "LIVE_NOT_CONFIRMED"
+                    elif channel == GE_TV_CHANNEL_ID and live and not embeddable:
+                        records[key]["access_state"]="LIVE_CONFIRMED_EXTERNAL_ONLY"
                     else:
                         records[key]["access_state"]="LIVE_EMBED_API_ELIGIBLE" if (live and embeddable) else "NOT_LIVE_OR_EMBED_RESTRICTED"
             except Exception as exc: errors.append("videos-error:"+type(exc).__name__)
@@ -322,7 +327,7 @@ def run(now=None,fetch=None,*,hourly=False):
         records=dict(sorted(records.items(),key=lambda x:x[1].get("last_seen_utc",""),reverse=True)[:6000])
     reviewed=[]
     for key,item in records.items():
-        if item.get("last_seen_utc")!=now.isoformat() or item.get("access_state")!="LIVE_EMBED_API_ELIGIBLE":continue
+        if item.get("last_seen_utc")!=now.isoformat() or item.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY"):continue
         curated=ids.get(item.get("channelId"))
         if not curated:continue
         reviewed.append({"id":"ytlive:"+item["videoId"],"name":curated["name"],
@@ -334,7 +339,8 @@ def run(now=None,fetch=None,*,hourly=False):
                           "live_api_checked_at":now.isoformat(),
                           "started_utc":item.get("started_utc"),
                           "expires_at":(now+LIVE_TTL).isoformat(),
-                          "embed_status":"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+                          "embed_status":("EXTERNAL_ONLY" if item["access_state"]=="LIVE_CONFIRMED_EXTERNAL_ONLY"
+                                          else "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"),
                           "rights_status":"UNVERIFIED_TERRITORY_AND_EVENT"})
     # Do not replace an existing published catalog if API absent/error. Output
     # remains research-only; publishing requires legal, product and QA review.
@@ -343,7 +349,9 @@ def run(now=None,fetch=None,*,hourly=False):
                                 indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     report={"schema":1,"run_utc":now.isoformat(),"searches_attempted":checks,
             "queries":scanned,"candidates_total":len(records),
-            "api_eligible_curated_lives":reviewed,"auto_published":0,
+            "api_eligible_curated_lives":[item for item in reviewed if item["embed_status"]!="EXTERNAL_ONLY"],
+            "confirmed_external_lives":[item for item in reviewed if item["embed_status"]=="EXTERNAL_ONLY"],
+            "auto_published":0,
             "errors":errors,"mode":"RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION"}
     if hourly:
         report["confirmed_channels_for_review"] = len({

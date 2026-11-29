@@ -24,7 +24,11 @@
       "code": "BR",
       "genre": "sports",
       "lang": "pt",
-      "url": "https://www.youtube.com/@getvbrasil",
+      "url": "https://www.youtube.com/@getv/live",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCgCKagVhzGnZcuP9bSMgMCg"
+      },
       "access": "Transmissões abertas selecionadas",
       "notes": "Disponibilidade geográfica e navegador não confirmados"
     },
