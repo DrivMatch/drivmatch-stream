@@ -134,7 +134,7 @@ class AutopilotTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             p = pathlib.Path(td)
             with mock.patch.multiple(autopilot, STATE=p / "state.json", OUTPUT=p / "auto.m3u8",
-                                     REPORT=p / "report.json", SOURCES=(feed, research)), \
+                                     REPORT=p / "report.json", SOURCES=(feed, research), EXTERNAL_FEEDS={}), \
                  mock.patch.object(autopilot.socket, "getaddrinfo",
                      return_value=[(socket.AF_INET, socket.SOCK_STREAM, 0, "", ("8.8.8.8",443))]), \
                  mock.patch.object(autopilot, "research_pages",

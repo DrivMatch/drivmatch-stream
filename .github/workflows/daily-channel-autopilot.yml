@@ -29,7 +29,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Non-destructive favorites preservation gate (ALL platforms)
-        run: node --test tests/streamnow_favorites_data_safety.test.mjs tests/streamnow_universal_favorites_scope.test.mjs tests/streamnow_favorites_key_resolution.test.mjs
+        run: node --test tests/streamnow_favorites_data_safety.test.mjs tests/streamnow_universal_favorites_scope.test.mjs tests/streamnow_favorites_key_resolution.test.mjs tests/streamnow_multidevice_favorites.test.mjs
       - name: Code and policy tests
         run: |
           python3 -m py_compile scripts/daily_channel_autopilot.py scripts/global_channel_discovery.py scripts/youtube_live_discovery.py

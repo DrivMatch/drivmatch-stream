@@ -45,7 +45,7 @@ def sources_for_app():
         raise RuntimeError("Cannot establish canonical sources; abort rather than claim full coverage")
     urls = json.loads(match.group(1))
     known = json.loads(countries.group(1))
-    values = list(a.SOURCES)
+    values = list(a.configured_sources())
     values.extend((name, url, "", "", False) for name,url in urls.items()
                   if name != "lista-12")
     values.extend(("lista-2-"+country, 

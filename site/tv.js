@@ -441,14 +441,15 @@ function loadAccountFavorites(userId){
  }catch(e){noteAccountFav("Metadados locais da conta indisponíveis; favoritos do servidor continuam protegidos.");}
  T(D("favorite-count"),"...");
  accountRequest("GET",null,function(code,data){
+  if(accountFavoritesUser!==userId)return;
   if(code!==200||!data){
    noteAccountFav("Não foi possível consultar os favoritos da conta. Dados locais preservados; alterações bloqueadas.");
-   drawQuickLists();return;
+   T(D("favorite-count"),"—");return;
   }
   var fromServer=accountFavKeys(data.favorites);
   if(!fromServer){
    noteAccountFav("Resposta inválida do servidor. Dados locais preservados e alterações bloqueadas.");
-   drawQuickLists();return;
+   T(D("favorite-count"),"—");return;
   }
   accountFavoritesReady=true;
   favorites=fromServer.slice(0);
@@ -456,25 +457,17 @@ function loadAccountFavorites(userId){
   var owner=null;
   try{owner=localStorage.getItem(accountOwnerKey);}catch(e){}
   // Unbound local data may belong to another login; user must opt in.
-  // Once the account has explicitly claimed its local data, show their
-  // previously saved entries while still pending upload.
+  // Local keys remain available for an explicit additive import.
   if(owner===null||owner===userId){
    for(var i=0;i<accountFavoritesLocal.length;i++)
     if(!has(favorites,accountFavoritesLocal[i]))
      accountFavoritesMissing.push(accountFavoritesLocal[i]);
-   // Device-local view only: do not upload unclaimed keys to any account.
-   // A different known owner remains strictly isolated.
-   for(i=0;i<accountFavoritesMissing.length;i++){
-    var localKey=accountFavoritesMissing[i];
-    favorites.push(localKey);
-    if(owner===userId&&accountLegacyMeta[localKey]&&!favoriteMeta[localKey])
-     favoriteMeta[localKey]=accountLegacyMeta[localKey];
-   }
+
   }
   if(owner!==null&&owner!==userId){
    noteAccountFav("Há favoritos locais associados a outra conta neste navegador. Eles não serão copiados nem apagados.");
   }else if(accountFavoritesMissing.length){
-   noteAccountFav(accountFavoritesMissing.length+" favoritos deste aparelho já aparecem na lista. A vinculação à conta é opcional e preserva os originais.");
+   noteAccountFav(accountFavoritesMissing.length+" favoritos locais disponíveis para vinculação. O contador mostra os favoritos confirmados na conta.");
   }else if(!favorites.length){
    noteAccountFav("Esta conta não retornou favoritos e não há lista local vinculada confirmada. Isso NÃO prova exclusão: verifique backups e outros aparelhos. Nenhuma lista foi reinicializada.");
   }else{
@@ -822,17 +815,16 @@ function drawQuickGroup(id,items,kind){
 function drawQuickLists(){
  T(D("recent-count"),recent.length+"/25");
  drawQuickGroup("recent-items",recent,"recent");
+ if(accountFavoritesUser&&!accountFavoritesReady){
+  T(D("favorite-count"),"—");
+  clear(D("favorite-items"));
+  return;
+ }
  var list=[];
  for(var i=0;i<favorites.length;i++){
   var key=favorites[i],legacy=oldFavoriteSnapshot(key),meta=favoriteMeta[key]||{};
-  var resolved=findKnown(key,legacy.code,legacy.name);
-  var item=resolved?safeSnapshot(resolved):{name:meta.name||legacy.name,code:legacy.code!=="OTHER"?legacy.code:(meta.code||"OTHER"),genre:meta.genre||legacy.genre};
-  item.key=key;
-  // Duplicate historical source keys remain saved, but one channel is shown once.
-  var identity=resolved?String(resolved.code)+":"+lower(resolved.originalName||resolved.name):favoriteIdentity(key);
-  var duplicate=false;
-  for(var d=0;d<list.length;d++)if(list[d].identity===identity){duplicate=true;break;}
-  if(!duplicate){item.identity=identity;list.push(item);}
+  list.push({key:key,name:meta.name||legacy.name,
+   code:legacy.code!=="OTHER"?legacy.code:(meta.code||"OTHER"),genre:meta.genre||legacy.genre});
  }
  T(D("favorite-count"),String(list.length));
  drawQuickGroup("favorite-items",list,"favorite");
@@ -1676,6 +1668,7 @@ function toggleQuickGroup(kind){
 }
 function init(){
   COUNTRY.sort(compareCountries);
+  T(D("country-caption"),String(COUNTRY.length-2)+" países");
   loadHidden();loadFav();loadQuickHistory();drawQuickLists();initRemote();
   if(mobileMode){
    switchMobilePane("countries");

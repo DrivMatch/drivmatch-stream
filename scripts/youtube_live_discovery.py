@@ -9,6 +9,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 from pathlib import Path
 import urllib.parse
 import urllib.request
@@ -16,9 +17,9 @@ import urllib.request
 ROOT=Path(__file__).resolve().parents[1]
 STATE=ROOT/"data/youtube-live-research.json"
 REPORT=ROOT/"data/youtube-live-report.json"
-LIVE=ROOT/"site/youtube-live-official.json"
 API="https://www.googleapis.com/youtube/v3/"
 MAX_SEARCHES=18
+LIVE_TTL = dt.timedelta(hours=2)
 # Terms are opportunities for discovery, NOT claims these brands are broadcasting.
 # Include sports whose rights vary by country, event and period.
 QUERIES=[
@@ -95,6 +96,21 @@ QUERIES=[
  ("business","OTHER","Bloomberg official regional channels live television"),
  ("news","OTHER","official news live intermittent broadcasts"),
 ]
+REGIONAL_QUERIES = (
+    ("news","MX","noticias canal oficial en vivo"),
+    ("sports","AR","deportes en vivo federación oficial"),
+    ("education","CA","public broadcaster education live"),
+    ("news","FR","journal en direct chaîne officielle"),
+    ("music","DE","musik live öffentlich rechtlich"),
+    ("news","UA","новини наживо офіційний канал"),
+    ("culture","EG","ثقافة بث مباشر قناة رسمية"),
+    ("news","KE","habari mubashara kituo rasmi"),
+    ("news","IN","समाचार लाइव आधिकारिक चैनल"),
+    ("culture","JP","文化 ライブ 公式 チャンネル"),
+    ("sports","ID","siaran langsung olahraga resmi"),
+    ("education","AU","official live education science"),
+    ("news","NZ","public broadcaster live news"),
+)
 # Never replace real canonical identity with unreviewed names merely because
 # search terms, logos or titles contain a famous brand.
 def official_ids():
@@ -137,7 +153,9 @@ def selected_queries(now):
     fixed=QUERIES[:12]
     rotate=QUERIES[12:]
     offset=now.date().toordinal() % len(rotate)
-    return fixed+[rotate[(offset+i)%len(rotate)] for i in range(MAX_SEARCHES-len(fixed))]
+    day = now.date().toordinal()
+    local = [REGIONAL_QUERIES[(day + i) % len(REGIONAL_QUERIES)] for i in (0, 5)]
+    return fixed + local + [rotate[(offset+i)%len(rotate)] for i in range(MAX_SEARCHES-len(fixed)-len(local))]
 
 def run(now=None,fetch=None):
     now=now or dt.datetime.now(dt.timezone.utc)
@@ -157,14 +175,16 @@ def run(now=None,fetch=None):
         for genre,code,term in selected_queries(now):
             scanned.append({"genre":genre,"country":code,"term":term})
             try:
-                result=api_json("search",{"part":"snippet","q":term,"eventType":"live",
-                                         "type":"video","maxResults":10},fetch)
+                params={"part":"snippet","q":term,"eventType":"live","type":"video","maxResults":10}
+                if re.fullmatch(r"[A-Z]{2}",code):
+                    params["regionCode"]=code
+                result=api_json("search",params,fetch)
                 checks+=1
                 for item in result.get("items",[]):
                     vid=(item.get("id") or {}).get("videoId")
                     sn=item.get("snippet") or {}
                     channel=sn.get("channelId")
-                    if not vid or len(vid)!=11 or not channel or not channel.startswith("UC"):continue
+                    if not re.fullmatch(r"[A-Za-z0-9_-]{11}",vid or "") or not re.fullmatch(r"UC[A-Za-z0-9_-]{22}",channel or ""):continue
                     key=channel+":"+vid
                     is_curated=channel in ids
                     # All non-curated identities are leads, never published.
@@ -188,7 +208,7 @@ def run(now=None,fetch=None):
                 for vid,(key,channel) in batch:
                     item=by_id.get(vid) or {}
                     sn=item.get("snippet") or {}
-                    live=sn.get("liveBroadcastContent")=="live"
+                    live=sn.get("liveBroadcastContent")=="live" and sn.get("channelId")==channel
                     embeddable=(item.get("status") or {}).get("embeddable") is True
                     records[key]["access_state"]="LIVE_EMBED_API_ELIGIBLE" if (live and embeddable) else "NOT_LIVE_OR_EMBED_RESTRICTED"
             except Exception as exc: errors.append("videos-error:"+type(exc).__name__)
@@ -204,8 +224,10 @@ def run(now=None,fetch=None):
                           "code":curated["code"],"genre":curated["genre"],
                           "url":"https://www.youtube.com/watch?v="+item["videoId"],
                           "videoId":item["videoId"],"channelId":item["channelId"],
+                          "title":item["title"],"channel_key":curated["id"],
                           "provider":"youtube","identity":"CURATED_OFFICIAL",
                           "live_api_checked_at":now.isoformat(),
+                          "expires_at":(now+LIVE_TTL).isoformat(),
                           "embed_status":"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
                           "rights_status":"UNVERIFIED_TERRITORY_AND_EVENT"})
     # Do not replace an existing published catalog if API absent/error. Output

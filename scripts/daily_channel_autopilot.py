@@ -89,9 +89,7 @@ SOURCES = (
     ("iptv-org-it", "https://iptv-org.github.io/iptv/countries/it.m3u", "IT", "", False),
     # New sources not previously integrated into the Stream; official/public
     # provenance is claimed by their maintainers, not independently certified.
-    ("broadcastatlas-official", "https://broadcastatlas.com/official.m3u", "", "", True),
     ("teleonline-official", "https://teleonline.github.io/listas/tv.m3u8", "", "", True),
-    ("coldopen-publisher", "https://iptv.coldopen.dev/channels.m3u", "", "", True),
     ("nexonic-all", "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u", "", "", True),
     ("biskyt-open-all", "https://biskyt.github.io/legalFreeIPTVplaylist/playlist.m3u", "", "", True),
     # Repackaged FAST and unreviewed community feeds are research candidates,
@@ -102,8 +100,29 @@ SOURCES = (
     ("iptv-org-co", "https://iptv-org.github.io/iptv/countries/co.m3u", "CO", "", False),
     ("iptv-org-cl", "https://iptv-org.github.io/iptv/countries/cl.m3u", "CL", "", False),
     ("iptv-org-uy", "https://iptv-org.github.io/iptv/countries/uy.m3u", "UY", "", False),
+    ("iptv-org-world", "https://iptv-org.github.io/iptv/index.m3u", "", "", False),
     ("iptv-org-in", "https://iptv-org.github.io/iptv/countries/in.m3u", "IN", "", False),
 )
+
+# These source IDs are part of the published technical guide and are already
+# allowed by the daily scanner. Read their URLs from the shared source registry.
+EXTERNAL_FEEDS = {
+    "lista-13": ("coldopen-publisher", "https://iptv.coldopen.dev/channels.m3u"),
+    "lista-14": ("broadcastatlas-official", "https://broadcastatlas.com/official.m3u"),
+}
+
+
+def configured_sources() -> tuple:
+    directory = json.loads((ROOT / "site" / "playlist-sources.json").read_text(encoding="utf-8"))
+    entries = {item["id"]: item for item in directory["sources"]}
+    external = []
+    for list_id, (source_id, approved_url) in EXTERNAL_FEEDS.items():
+        urls = entries[list_id]["urls"]
+        if urls != [approved_url]:
+            raise ValueError(f"Source URL changed for {list_id}; publication authorization requires review")
+        external.append((source_id, approved_url, "", "", True))
+    return SOURCES + tuple(external)
+
 
 def normalized(value: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", value.lower())
@@ -441,7 +460,8 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
     previous = prev.get("channels", {}) if isinstance(prev.get("channels"), dict) else {}
     discovered: dict[str, dict] = {}
     scans, errors, researched = {}, {}, 0
-    for source in SOURCES:
+    sources = configured_sources()
+    for source in sources:
         sid, url, _, _, allowed = source
         try:
             raw = fetch(url, CATALOG_LIMIT).decode("utf-8", "replace")
@@ -509,7 +529,7 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
               "published_added": published_added, "published_removed": published_removed,
               "published_unchanged": len(before_published & after_published),
               "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-              "sources_responded": len(scans), "sources_total": len(SOURCES),
+              "sources_responded": len(scans), "sources_total": len(sources),
               "source_counts": scans, "source_errors": errors,
               "community_candidates_research_only": researched,
               "open_web_research": research,
@@ -531,7 +551,7 @@ if __name__ == "__main__":
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     if args.dry_run:
-        print(json.dumps({"sources": len(SOURCES), "limit": MAX_CHECKS,
+        print(json.dumps({"sources": len(configured_sources()), "limit": MAX_CHECKS,
                           "schedule": "daily", "stream_probe_seconds": PROBE_SECONDS}))
     else:
         report = run()

@@ -55,7 +55,7 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         def fetch(endpoint,params):
             if endpoint=="search":
                 return {"items":[{"id":{"videoId":VID},"snippet":{"channelId":ID,"title":"Live","channelTitle":"DW"}}]}
-            return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live"},"status":{"embeddable":True}}]}
+            return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live","channelId":ID},"status":{"embeddable":True}}]}
         with tempfile.TemporaryDirectory() as d,patch.dict("os.environ",{"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
              patch.object(yt,"STATE",Path(d)/"state.json"), \
              patch.object(yt,"REPORT",Path(d)/"report.json"), \

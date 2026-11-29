@@ -51,10 +51,13 @@ function parseRows(raw,source,forced,requested){
  }
  return items;
 }
+const worldwidePlaylist="https://iptv-org.github.io/iptv/index.m3u";
 function workloads(country,urls,originalCountries){
  const jobs=MERGE_IDS.map(id=>({id,url:urls[id],country:id==="lista-8"?"BR":null}));
  if(country==="ALL"){
-  for(const c of originalCountries)jobs.push({
+  jobs.push({id:"lista-2",url:worldwidePlaylist,country:null});
+  // Keep the original country feeds for entries missing metadata in the world feed.
+  for(const c of originalCountries.slice(0,12))jobs.push({
    id:"lista-2",url:"https://iptv-org.github.io/iptv/countries/"+c+".m3u",country:c.toUpperCase()
   });
  }else if(originalCountries.includes(country.toLowerCase())){
@@ -70,7 +73,7 @@ async function sourceData(country,urls,originalCountries,load){
  return {jobs,settled};
 }
 export async function countryIndex(urls,originalCountries,load){
- // The thirteen independent sources + the original 12 country catalogs.
+ // Seed all official country codes and include any additional codes found in the feeds.
  const {settled}=await sourceData("OTHER",urls,originalCountries,load);
  const codes=new Set(originalCountries.map(c=>c.toUpperCase()));let ok=0;
  for(const result of settled){
@@ -79,10 +82,9 @@ export async function countryIndex(urls,originalCountries,load){
   for(const c of parseRows(job.raw,job.id,job.country,"ALL"))
    if(c.code!=="OTHER")codes.add(c.code);
  }
- if(!ok)throw Error("No source catalogs available");
  let names=null;
  try{names=new Intl.DisplayNames(["pt-BR"],{type:"region"});}catch{}
- const label=c=>{try{return names?names.of(c):c;}catch{return c;}};
+ const label=c=>{try{return names?names.of(c==="UK"?"GB":c):c;}catch{return c;}};
  return {countries:[...codes].sort((a,b)=>label(a).localeCompare(label(b),"pt-BR"))
   .map(code=>({code,name:label(code)})),
   loaded:ok,total:settled.length};

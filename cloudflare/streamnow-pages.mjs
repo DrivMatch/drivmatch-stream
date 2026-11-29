@@ -1,10 +1,17 @@
-import legacy from "./stream-proxy.mjs";
+import legacy, {serveCatalog} from "./stream-proxy.mjs";
 import {filterVerifiedFailedStreams} from "./catalog-health.mjs";
 
 const officialHost = "streamnow-2o1.pages.dev";
 const previewHost = "contas-compartilhadas.streamnow-2o1.pages.dev";
 const pagesAssets = new Set(["/stream/brand.webp", "/stream/icon.webp", "/daily-autopilot.m3u8"]);
 const privateNoStore = {"Cache-Control":"private, no-store"};
+const youtubeAssets = {
+  "/stream/youtube/": ["youtube.html", "text/html; charset=utf-8"],
+  "/stream/youtube.js": ["youtube.js", "text/javascript; charset=utf-8"],
+  "/stream/youtube.css": ["youtube.css", "text/css; charset=utf-8"],
+  "/stream/youtube-report.json": ["youtube-live-report.json", "application/json"],
+  "/stream/youtube-channels.json": ["youtube-official-channel-registry.json", "application/json"]
+};
 const tvAssets = {
   "/stream/tv/": ["tv.html","text/html; charset=utf-8"],
   "/stream/tv/index.html": ["tv.html","text/html; charset=utf-8"],
@@ -37,6 +44,17 @@ export default {
     if (url.pathname === "/" && ["GET","HEAD"].includes(request.method)) {
       return new Response(null,{status:303,headers:{...privateNoStore,Location:"/stream/"}});
     }
+    if (Object.hasOwn(youtubeAssets,url.pathname)) {
+      if (request.method!=="GET"&&request.method!=="HEAD")
+        return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
+      if (!env.ASSETS?.fetch) return new Response(null,{status:503});
+      const [file,type]=youtubeAssets[url.pathname];
+      const asset=await env.ASSETS.fetch(new Request(new URL("/"+file,url.origin),{method:request.method}));
+      return new Response(request.method==="HEAD"?null:asset.body,{status:asset.status,headers:{
+        "Content-Type":type,"Content-Security-Policy":tvCsp,
+        "X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"
+      }});
+    }
     if (pagesAssets.has(url.pathname)) {
       // The current Pages assets are bound to this deployment, including the
       // published brand derivatives and its verified catalog export.
@@ -57,6 +75,18 @@ export default {
     // Use the current Pages UI bundle, but authorize through the existing account authority.
     if (["GET","HEAD"].includes(request.method) && Object.hasOwn(tvAssets,url.pathname)) {
       return currentTvAsset(request,env,url,tvAssets[url.pathname]);
+    }
+
+    if (["GET","HEAD"].includes(request.method) && (
+        url.pathname==="/stream/countries" || url.pathname==="/stream/search" ||
+        (url.pathname==="/stream/catalog" && url.searchParams.get("list")==="lista-2"))) {
+      const session=await env.STREAM_ACCOUNTS.fetch(new Request(new URL("/stream/session",url.origin),
+        {headers:request.headers}));
+      if(!session.ok)return session;
+      const identity=await session.json().catch(()=>null);
+      if(identity?.allowed!==true||!identity.user_id)
+        return new Response("Autenticação necessária.",{status:401,headers:privateNoStore});
+      return serveCatalog(request,env,true);
     }
 
     // Preserve the Pages origin, method and cookies. The existing Worker is the

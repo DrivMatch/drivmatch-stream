@@ -28,7 +28,8 @@ test("Pages routing and deployed auth use real Cloudflare hostname, with no spoo
  assert.match(deploy,/https:\/\/streamnow-2o1\.pages\.dev\//);
  assert.match(deploy,/name="email"/);
  assert.match(deploy,/stream\/session/);
- assert.match(deploy,/STREAM_SUPABASE_PUBLIC_KEY/);
+ assert.match(read("wrangler.streamnow.jsonc"),/STREAM_ACCOUNTS/);
+ assert.doesNotMatch(deploy,/pages secret put|pages project create/);
  assert.doesNotMatch(deploy,/SUPABASE_SECRET_KEY|SUPABASE_SERVICE_ROLE/i);
 });
 test("Public brand name remains Stream Now and no invented access copy",()=>{

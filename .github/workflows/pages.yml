@@ -51,6 +51,8 @@ jobs:
           ! grep -i 'supabase' site/stream.js
           grep -q 'verifySupabaseCredentials' cloudflare/stream-proxy.mjs
           if grep -Fq 'target="_blank"' site/stream.js || grep -Fq 'window.open(' site/stream.js; then exit 1; fi
+      - name: Verify favorite preservation and account isolation
+        run: node --test tests/streamnow_favorites_data_safety.test.mjs tests/streamnow_universal_favorites_scope.test.mjs tests/streamnow_multidevice_favorites.test.mjs tests/streamnow_account_favorites_incident.test.mjs
       - name: Cloudflare Access Worker security unit tests
         run: node --test tests/stream_worker.test.mjs
       - name: Stream Now canonical identity integrity lock
@@ -77,8 +79,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

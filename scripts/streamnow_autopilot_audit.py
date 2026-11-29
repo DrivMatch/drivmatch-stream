@@ -8,7 +8,6 @@ data, credentials or catalog directly.
 """
 from __future__ import annotations
 import argparse
-import base64
 import datetime as dt
 import json
 import os
@@ -16,6 +15,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ZONE = ZoneInfo("America/Sao_Paulo")
@@ -102,12 +102,10 @@ def github_api(url: str, token: str, *, method: str = "GET", data: dict | None =
         raw = resp.read()
     return json.loads(raw) if raw else {}
 
-def repository_file(repo: str, token: str, path: str) -> bytes:
-    url = "https://api.github.com/repos/" + repo + "/contents/" + path + "?ref=main"
-    obj = github_api(url, token)
-    if obj.get("encoding") != "base64":
-        raise ValueError("GitHub content not base64")
-    return base64.b64decode(obj["content"])
+def repository_file(path: str) -> bytes:
+    # Every input comes from the same checked-out main revision, even if a
+    # catalog writer advances main while the audit is running.
+    return (Path(__file__).resolve().parents[1] / path).read_bytes()
 
 def execute(mode: str, *, now: dt.datetime | None = None) -> dict:
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -115,19 +113,19 @@ def execute(mode: str, *, now: dt.datetime | None = None) -> dict:
     repo = os.environ["GITHUB_REPOSITORY"]
     api = "https://api.github.com/repos/" + repo
     errors = []
+    runs = []
     try:
-        runs = github_api(api + "/actions/workflows/" + WORKFLOW + "/runs?per_page=100", token)["workflow_runs"]
-        report = json.loads(repository_file(repo, token, "site/daily-autopilot-report.json"))
-        youtube = json.loads(repository_file(repo, token, "data/youtube-live-report.json"))
+        runs = github_api(api + "/actions/workflows/" + WORKFLOW + "/runs?branch=main&per_page=100", token)["workflow_runs"]
+        report = json.loads(repository_file("site/daily-autopilot-report.json"))
+        youtube = json.loads(repository_file("data/youtube-live-report.json"))
         if mode == "04":
             errors = audit_a(runs, report, now, youtube)
         else:
-            research = json.loads(repository_file(repo, token, "data/global-discovery-report.json"))
-            playlist = repository_file(repo, token, "site/daily-autopilot.m3u8").decode("utf-8", "replace")
+            research = json.loads(repository_file("data/global-discovery-report.json"))
+            playlist = repository_file("site/daily-autopilot.m3u8").decode("utf-8", "replace")
             errors = audit_b(runs, report, research, playlist, now, youtube)
     except (OSError, KeyError, ValueError, TypeError, urllib.error.URLError) as e:
         errors = ["audit-input-unavailable:" + type(e).__name__]
-        runs = []
 
     dispatched = False
     action = "healthy"

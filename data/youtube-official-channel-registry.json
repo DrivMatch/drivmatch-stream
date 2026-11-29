@@ -29,6 +29,78 @@
       "url": "https://www.youtube.com/@CNNbrasil",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
       "identityEvidence": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw"
+    },
+    {
+      "id": "br-goat",
+      "name": "Canal GOAT — lives oficiais",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/@canalgoatbr",
+      "channelId": "UC_oToDrJ6uca7d1dFVBmLtg",
+      "identityEvidence": "https://www.youtube.com/channel/UC_oToDrJ6uca7d1dFVBmLtg"
+    },
+    {
+      "id": "br-xsports",
+      "name": "Xsports Brasil — lives oficiais",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/@xsports.brasil",
+      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
+      "identityEvidence": "https://www.youtube.com/channel/UCH-BU-Os3JSo2L8lBQxE8KA"
+    },
+    {
+      "id": "br-cbf-youtube",
+      "name": "CBF TV — transmissões oficiais",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/@brasil",
+      "channelId": "UCdQuDaRww5NkKpQQ1BJBWww",
+      "identityEvidence": "https://www.youtube.com/channel/UCdQuDaRww5NkKpQQ1BJBWww"
+    },
+    {
+      "id": "br-sbtnews-youtube",
+      "name": "SBT News — ao vivo oficial",
+      "code": "BR",
+      "genre": "news",
+      "url": "https://www.youtube.com/@sbtnews",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "identityEvidence": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA"
+    },
+    {
+      "id": "world-dw-news-youtube",
+      "name": "DW News — internacional (YouTube oficial)",
+      "code": "DE",
+      "genre": "news",
+      "url": "https://www.youtube.com/@dwnews",
+      "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
+      "identityEvidence": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg"
+    },
+    {
+      "id": "world-aljazeera-english-youtube",
+      "name": "Al Jazeera English — ao vivo oficial",
+      "code": "QA",
+      "genre": "news",
+      "url": "https://www.youtube.com/@aljazeeraenglish",
+      "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "identityEvidence": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg"
+    },
+    {
+      "id": "world-athletics-youtube",
+      "name": "World Athletics — eventos oficiais",
+      "code": "UK",
+      "genre": "sports",
+      "url": "https://www.youtube.com/@WorldAthletics",
+      "channelId": "UCQk7fWv15ChjMJLCRVmtApw",
+      "identityEvidence": "https://www.youtube.com/channel/UCQk7fWv15ChjMJLCRVmtApw"
+    },
+    {
+      "id": "olympics-youtube-official",
+      "name": "Olympic Games — canal oficial",
+      "code": "OTHER",
+      "genre": "sports",
+      "url": "https://www.youtube.com/@Olympics",
+      "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
+      "identityEvidence": "https://www.youtube.com/channel/UCTl3QQTvqHFjurroKxexy2Q"
     }
   ]
 }

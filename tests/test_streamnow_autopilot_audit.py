@@ -1,5 +1,7 @@
 import datetime as dt
 import unittest
+from unittest.mock import patch
+from scripts import streamnow_autopilot_audit as audit
 from zoneinfo import ZoneInfo
 from scripts.streamnow_autopilot_audit import audit_a, audit_b, runs_for_day
 
@@ -29,6 +31,21 @@ class AuditAgentsTests(unittest.TestCase):
     def test_old_run_not_used_as_success_for_today(self):
         run={**GOOD,"created_at":"2026-11-24T05:10:00Z"}
         self.assertFalse(runs_for_day([run],NOW))
+    def test_06_reads_the_large_playlist_from_the_checked_out_revision(self):
+        playlist = audit.repository_file("site/daily-autopilot.m3u8")
+        self.assertTrue(playlist.startswith(b"#EXTM3U"))
+        self.assertIn(b"#EXTINF", playlist)
+
+    def test_bad_input_does_not_duplicate_an_in_progress_recovery(self):
+        active = {**GOOD, "event": "workflow_dispatch", "status": "in_progress", "conclusion": None}
+        with patch.dict("os.environ", {"GH_TOKEN": "fake", "GITHUB_REPOSITORY": "owner/repo"}), \
+             patch.object(audit, "github_api", return_value={"workflow_runs": [active]}) as api, \
+             patch.object(audit, "repository_file", side_effect=OSError):
+            result = audit.execute("06", now=NOW)
+        self.assertEqual(result["action"], "scan-already-running")
+        self.assertFalse(result["dispatch_confirmed"])
+        self.assertEqual(api.call_count, 1)
+
     def test_repair_does_not_erase_favorites(self):
         from pathlib import Path
         p=Path(__file__).resolve().parents[1]

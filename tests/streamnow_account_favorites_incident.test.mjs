@@ -59,8 +59,8 @@ test("empty server response never deletes 153 local favorites",()=>{
  assert.equal(f.D("account-import-favorites").hidden,false);
  assert.equal(f.calls.length,1);
  assert.match(f.D("account-favorites-status").textContent,/153/);
- assert.equal(f.D("favorite-count").textContent,"153");
- assert.equal(f.ctx.favorites.length,153);
+ assert.equal(f.D("favorite-count").textContent,"0");
+ assert.equal(f.ctx.favorites.length,0);
  assert.equal(f.storage.size,0);
 });
 test("only explicit owner consent imports 153 additively in batches of 20",()=>{
@@ -99,11 +99,11 @@ test("backend never serves a deletion request, archive/triggers are defined",()=
  assert.match(migration,/BEFORE UPDATE ON stream_favorites/);
 });
 
-test("136 account keys plus 116 distinct device keys are one visible list; no automatic upload",()=>{
+test("136 account keys are counted independently of 116 keys awaiting import",()=>{
  const f=fixture(make(136),Array.from({length:116},(_,i)=>"BR:local-"+i));
  f.ctx.loadAccountFavorites("user-a");
- assert.equal(f.ctx.favorites.length,252);
- assert.equal(f.D("favorite-count").textContent,"252");
+ assert.equal(f.ctx.favorites.length,136);
+ assert.equal(f.D("favorite-count").textContent,"136");
  assert.equal(f.db.size,136);
  assert.equal(f.calls.filter(x=>x.method==="POST").length,0);
 });

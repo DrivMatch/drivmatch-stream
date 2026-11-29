@@ -1,3 +1,4 @@
+import {catalogCountries} from "./catalog-countries.mjs";
 import {countryIndex,mergedCatalog,searchCatalog} from "./catalog-merge.mjs";
 import {filterVerifiedFailedStreams} from "./catalog-health.mjs";
 /**
@@ -199,11 +200,12 @@ function goHome(url,cookie){
  "Location":new URL(url.hostname===STREAM_NOW_HOST?"/":"/stream/",url.origin).toString(),
  ...(cookie?{"Set-Cookie":cookie}:{})}});
 }
-export default {async fetch(request,env){
- try{
- const url=new URL(request.url),host=url.hostname.toLowerCase();
- const preview=host==="drivmatch-stream-proxy.drivmatch.workers.dev";
- const pagesHost=host===STREAM_NOW_HOST;
+const isCatalogPath=path=>["/stream/countries","/stream/search","/stream/catalog"].includes(path);
+
+export async function serveCatalog(request,env,pagesHost){
+ const url=new URL(request.url),path=url.pathname;
+ if(!isCatalogPath(path))return plain(404,"Not Found");
+ if(request.method!=="GET"&&request.method!=="HEAD")return plain(405,"Method Not Allowed");
  const localPlaylist=new URL("/daily-autopilot.m3u8",url.origin).toString();
  const tvUrls=pagesHost?{...TV_SOURCE_URLS,"lista-12":localPlaylist}:TV_SOURCE_URLS;
  const loadRawCatalogue=pagesHost?async (address,id)=>{
@@ -233,6 +235,56 @@ export default {async fetch(request,env){
    })();
    return filterVerifiedFailedStreams(raw,await healthPromise);
  };
+ if(path==="/stream/countries"){
+   if(url.searchParams.get("list")!=="lista-2")return plain(400,"Unsupported list");
+   try{
+     const result=await countryIndex(tvUrls,[...new Set([...TV_COUNTRIES,...catalogCountries])],loadCatalogue);
+     return new Response(request.method==="HEAD"?null:JSON.stringify(result),{
+       status:200,headers:{...appHeaders,"Content-Type":"application/json; charset=utf-8"}});
+   }catch{return plain(502,"Country index temporarily unavailable");}
+ }
+ if(path==="/stream/search"){
+   // Authenticated, bounded search of known sources; no arbitrary URL proxy.
+   const q=(url.searchParams.get("q")||"").trim();
+   if(q.length<2||q.length>60||!/^[\p{L}\p{N} ._+\-–—()'&]+$/u.test(q))
+     return plain(400,"Invalid search query");
+   try{
+     const result=await searchCatalog(q,tvUrls,TV_COUNTRIES,loadCatalogue);
+     return new Response(request.method==="HEAD"?null:result,{
+       status:200,headers:{...appHeaders,"Content-Type":"text/plain; charset=utf-8"}});
+   }catch{return plain(502,"Global search temporarily unavailable");}
+ }
+ if(path==="/stream/catalog"){
+   // Private, fixed-list source catalog only. Never proxy arbitrary URLs or video.
+   const list=url.searchParams.get("list");
+   const code=(url.searchParams.get("country")||"").toLowerCase();
+   try{
+     let body;
+     if(list==="lista-2"){
+       if(!/^[a-z]{2}$/.test(code)&&code!=="all"&&code!=="other")
+         return plain(400,"Unsupported country");
+       body=await mergedCatalog((code==="gb"?"uk":code).toUpperCase(),tvUrls,[...new Set([...TV_COUNTRIES,...catalogCountries])],loadCatalogue);
+     }else if(Object.hasOwn(tvUrls,list||"")){
+       body=await loadCatalogue(tvUrls[list],list);
+        if(list==="lista-9")body=publicBrazilPlaylist(body);
+     }else if(!list){
+       // Keep compatibility with the earlier Samsung TV browser catalogue requests.
+       if(!TV_COUNTRIES.includes(code))return plain(400,"Unsupported country");
+       body=await publicCatalogue("https://iptv-org.github.io/iptv/countries/"+code+".m3u");
+     }else return plain(400,"Unsupported list");
+     if(body.length>9_000_000)return plain(502,"Catalogue too large");
+     return new Response(request.method==="HEAD"?null:body,{
+       status:200,headers:{...appHeaders,"Content-Type":"text/plain; charset=utf-8"}});
+   }catch{return plain(502,"Catalogue temporarily unavailable");}
+ }
+
+}
+
+export default {async fetch(request,env){
+ try{
+ const url=new URL(request.url),host=url.hostname.toLowerCase();
+ const preview=host==="drivmatch-stream-proxy.drivmatch.workers.dev";
+ const pagesHost=host===STREAM_NOW_HOST;
  if(host!=="drivmatch.com"&&!preview&&!pagesHost)return plain(404,"Not Found");
  const path=preview&&url.pathname==="/"?"/stream/":url.pathname;
  if(path!=="/stream/brand.webp"&&path!=="/stream/icon.webp"&&path!=="/"&&path!=="/daily-autopilot.m3u8"&&path!=="/stream"&&path!=="/stream/tv"&&path!=="/stream/listas"&&path!=="/stream/catalog"&&path!=="/stream/session"&&path!=="/stream/login"&&
@@ -328,48 +380,8 @@ export default {async fetch(request,env){
    return new Response(request.method==="HEAD"?null:JSON.stringify({allowed:true}),{
      status:200,headers:{...appHeaders,"Content-Type":"application/json; charset=utf-8"}});
  if(path==="/stream/login")return Response.redirect(new URL(pagesHost?"/":"/stream/",url.origin),303);
- if(path==="/stream/countries"){
-   if(url.searchParams.get("list")!=="lista-2")return plain(400,"Unsupported list");
-   try{
-     const result=await countryIndex(tvUrls,TV_COUNTRIES,loadCatalogue);
-     return new Response(request.method==="HEAD"?null:JSON.stringify(result),{
-       status:200,headers:{...appHeaders,"Content-Type":"application/json; charset=utf-8"}});
-   }catch{return plain(502,"Country index temporarily unavailable");}
- }
- if(path==="/stream/search"){
-   // Authenticated, bounded search of known sources; no arbitrary URL proxy.
-   const q=(url.searchParams.get("q")||"").trim();
-   if(q.length<2||q.length>60||!/^[\p{L}\p{N} ._+\-–—()'&]+$/u.test(q))
-     return plain(400,"Invalid search query");
-   try{
-     const result=await searchCatalog(q,tvUrls,TV_COUNTRIES,loadCatalogue);
-     return new Response(request.method==="HEAD"?null:result,{
-       status:200,headers:{...appHeaders,"Content-Type":"text/plain; charset=utf-8"}});
-   }catch{return plain(502,"Global search temporarily unavailable");}
- }
- if(path==="/stream/catalog"){
-   // Private, fixed-list source catalog only. Never proxy arbitrary URLs or video.
-   const list=url.searchParams.get("list");
-   const code=(url.searchParams.get("country")||"").toLowerCase();
-   try{
-     let body;
-     if(list==="lista-2"){
-       if(!/^[a-z]{2}$/.test(code)&&code!=="all"&&code!=="other")
-         return plain(400,"Unsupported country");
-       body=await mergedCatalog(code.toUpperCase(),tvUrls,TV_COUNTRIES,loadCatalogue);
-     }else if(Object.hasOwn(tvUrls,list||"")){
-       body=await loadCatalogue(tvUrls[list],list);
-        if(list==="lista-9")body=publicBrazilPlaylist(body);
-     }else if(!list){
-       // Keep compatibility with the earlier Samsung TV browser catalogue requests.
-       if(!TV_COUNTRIES.includes(code))return plain(400,"Unsupported country");
-       body=await publicCatalogue("https://iptv-org.github.io/iptv/countries/"+code+".m3u");
-     }else return plain(400,"Unsupported list");
-     if(body.length>9_000_000)return plain(502,"Catalogue too large");
-     return new Response(request.method==="HEAD"?null:body,{
-       status:200,headers:{...appHeaders,"Content-Type":"text/plain; charset=utf-8"}});
-   }catch{return plain(502,"Catalogue temporarily unavailable");}
- }
+ if(path==="/stream/countries"||path==="/stream/search"||path==="/stream/catalog")
+   return serveCatalog(request,env,pagesHost);
 
  try{
    const file=FILES[path];

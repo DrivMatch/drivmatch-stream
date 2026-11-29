@@ -243,7 +243,7 @@ test("all 14 IPTV source entries (including new curated public sources) are whit
     const res=await stream.fetch(new Request(origin+"catalog?list="+encodeURIComponent(list),{headers:{Cookie:c}}),env);
     assert.equal(res.status,400);
   }
-  assert.equal(seen.length,52);
+  assert.equal(seen.length,53);
  }finally{globalThis.fetch=before;}
 });
 
@@ -279,7 +279,7 @@ test("owner-only global search finds CNN across Brazil, Portugal and US and reje
    assert(body.includes(","+name+"\n"),"missing channel "+name);
   }
   assert.equal((body.match(/#EXTINF/g)||[]).length,3);
-  assert.equal(seen.length,25,"13 independent feeds plus 12 country feeds; Lista 2 is their logical merged view");
+  assert.equal(seen.length,26,"13 independent feeds plus world and 12 legacy country feeds; Lista 2 is their logical merged view");
  }finally{globalThis.fetch=old;}
 });
 
@@ -343,8 +343,8 @@ test("List 02 merges sources 1–8 by real country, retains origin and excludes 
    "deduplicate channel labels while retaining two source options");
   const mexico=await request("MX");
   assert.match(await mexico.text(),/Canal México/);
-  assert.equal(seen.filter(u=>u.includes("/countries/mx.m3u")).length,0,
-   "do not invent an IPTV-org country list outside original 12");
+  assert.equal(seen.filter(u=>u.includes("/countries/mx.m3u")).length,1,
+   "load the IPTV-org country feed outside the original 12");
   const unknown=await request("OTHER");
   assert.match(await unknown.text(),/Sem País/);
   const countries=await stream.fetch(new Request(
