@@ -132,6 +132,8 @@ https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="pt" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-27" dm-original-name="TV Padre Cicero" dm-aliases="TV Padre Cicero",TV Padre Cicero
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="pt" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="TV Pai Eterno" dm-aliases="TV Pai Eterno",TV Pai Eterno
+https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="pt" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-27" dm-original-name="TV Passo Fundo" dm-aliases="TV Passo Fundo",TV Passo Fundo
 https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="pt" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-28" dm-original-name="TV Petropolis" dm-aliases="TV Petropolis",TV Petropolis
@@ -208,6 +210,8 @@ https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Porto Canal Ⓢ" dm-aliases="Porto Canal Ⓢ",Porto Canal Ⓢ
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="PT" tvg-language="pt" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Radio Sines" dm-aliases="Radio Sines",Radio Sines
+https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="pt" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="RFPtv" dm-aliases="RFPtv",RFPtv
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-country="PT" tvg-language="pt" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="TV Cancao Nova" dm-aliases="TV Cancao Nova",TV Cancao Nova
@@ -2502,6 +2506,8 @@ https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="NHL AntenaPlay" dm-aliases="NHL AntenaPlay",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8
+#EXTINF:-1 tvg-country="OM" tvg-language="en" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Oman Sports TV" dm-aliases="Oman Sports TV",Oman Sports TV
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-country="AT" tvg-language="de" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="ORF Sport+" dm-aliases="ORF Sport+",ORF Sport+
 https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
 #EXTINF:-1 tvg-country="PH" tvg-language="en" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Premier Sports" dm-aliases="Premier Sports",Premier Sports
@@ -2530,8 +2536,6 @@ https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="it" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Sportitalia Solocalcio" dm-aliases="Sportitalia Solocalcio",Sportitalia Solocalcio
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-country="IT" tvg-language="" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Sportitalia SOLOCALCIO Ⓖ" dm-aliases="Sportitalia SOLOCALCIO Ⓖ",Sportitalia SOLOCALCIO Ⓖ
-https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Sportivnyy" dm-aliases="Sportivnyy",Sportivnyy
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="sports" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="SportsGrid" dm-aliases="SportsGrid",SportsGrid
@@ -2976,8 +2980,6 @@ https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="PY" tvg-language="es" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-28" dm-original-name="AGR FM TV" dm-aliases="AGR FM TV",AGR FM TV
 https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
-#EXTINF:-1 tvg-country="CL" tvg-language="es" group-title="education" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Agricultura TV" dm-aliases="Agricultura TV",Agricultura TV
-https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-27" dm-original-name="Agro TV" dm-aliases="Agro TV",Agro TV
 https://restr2.bgtv.bg/agro/hls/agro.m3u8
 #EXTINF:-1 tvg-country="BG" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Agro TV" dm-aliases="Agro TV",Agro TV
@@ -3694,7 +3696,7 @@ https://bloomberg.com/media-manifest/streams/us-event.m3u8
 https://bloomberg.com/media-manifest/streams/politics.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-27" dm-original-name="Bloomberg USA" dm-aliases="Bloomberg USA",Bloomberg USA
 https://www.bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-country="GE" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="BMG TV" dm-aliases="BMG TV",BMG TV
+#EXTINF:-1 tvg-country="GE" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="BMG TV" dm-aliases="BMG TV",BMG TV
 https://tv.nucast.tv/lb/ge/bmg/index.m3u8
 #EXTINF:-1 tvg-country="ID" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="BMS TV" dm-aliases="BMS TV",BMS TV
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
@@ -4648,8 +4650,6 @@ https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-country="DK" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="DRTV" dm-aliases="DRTV",DRTV
 https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
-#EXTINF:-1 tvg-country="CG" tvg-language="fr" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="DRTV International" dm-aliases="DRTV International",DRTV International
-https://vps122407.serveur-vps.net/hls/drtv.m3u8
 #EXTINF:-1 tvg-country="PE" tvg-language="es" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="DTV" dm-aliases="DTV",DTV
 https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="duckTV" dm-aliases="duckTV",duckTV
@@ -5526,6 +5526,8 @@ https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
 https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Insync" dm-aliases="Insync",Insync
 https://mumt04.tangotv.in/m18aqlK4INSYNC/index.m3u8
+#EXTINF:-1 tvg-country="UA" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Inter+" dm-aliases="Inter+",Inter+
+https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-27" dm-original-name="Interalmeria TV" dm-aliases="Interalmeria TV",Interalmeria TV
 https://interalmeria.tv/directo/live.m3u8
 #EXTINF:-1 tvg-country="TV" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Interalmería TV" dm-aliases="Interalmería TV",Interalmería TV
@@ -8142,8 +8144,6 @@ https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
 https://stream.sferatv.pl/sferatvlive/live.m3u8
 #EXTINF:-1 tvg-country="PL" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Sfera TV (480p) [Not 24/7] Ⓢ" dm-aliases="Sfera TV (480p) [Not 24/7] Ⓢ",Sfera TV (480p) [Not 24/7] Ⓢ
 https://stream.sferatv.pl/sferatvlive/live.m3u8
-#EXTINF:-1 tvg-country="LK" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Shakthi TV" dm-aliases="Shakthi TV",Shakthi TV
-https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Shalom (Global)" dm-aliases="Shalom (Global)",Shalom (Global)
 https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-country="IQ" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Shams TV" dm-aliases="Shams TV",Shams TV
@@ -9782,14 +9782,10 @@ https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Vanitha TV" dm-aliases="Vanitha TV",Vanitha TV
 https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
-#EXTINF:-1 tvg-country="EE" tvg-language="en" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Vantage Classic" dm-aliases="Vantage Classic",Vantage Classic
-https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="music" dm-source="lista-12" dm-auto-checked="2026-11-27" dm-original-name="Vantage Classic" dm-aliases="Vantage Classic",Vantage Classic
 https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-country="EE" tvg-language="en" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-28" dm-original-name="Vantage Dance" dm-aliases="Vantage Dance",Vantage Dance
 https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8
-#EXTINF:-1 tvg-country="EE" tvg-language="en" group-title="music" dm-source="lista-12" dm-auto-checked="2026-11-29" dm-original-name="Vantage Music" dm-aliases="Vantage Music",Vantage Music
-https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
 #EXTINF:-1 tvg-country="EE" tvg-language="en" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-28" dm-original-name="Vantage Rock" dm-aliases="Vantage Rock",Vantage Rock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
 #EXTINF:-1 tvg-country="OTHER" tvg-language="" group-title="other" dm-source="lista-12" dm-auto-checked="2026-11-26" dm-original-name="Vantage TV" dm-aliases="Vantage TV",Vantage TV
