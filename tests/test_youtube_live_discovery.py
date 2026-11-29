@@ -65,4 +65,40 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             self.assertEqual(len(result["api_eligible_curated_lives"]),1)
             self.assertEqual(result["api_eligible_curated_lives"][0]["rights_status"],"UNVERIFIED_TERRITORY_AND_EVENT")
 
+    def test_hourly_rotation_covers_both_topics_and_each_market(self):
+        by_topic = {"news": set(), "sports": set()}
+        for hour in range(len(yt.hourly_market_codes())):
+            queries = yt.hourly_queries(NOW + dt.timedelta(hours=hour))
+            self.assertEqual(len(queries), 2)
+            for genre, country, _, language in queries:
+                by_topic[genre].add(country)
+        expected = set(yt.hourly_market_codes())
+        self.assertEqual(len(expected), 249)
+        self.assertEqual(by_topic, {"news": expected, "sports": expected})
+
+    def test_hourly_confirms_a_new_channel_without_promoting_it_or_touching_daily_reports(self):
+        unknown = "UCaaaaaaaaaaaaaaaaaaaaaa"
+        searches = []
+        def fetch(endpoint, params):
+            if endpoint == "search":
+                searches.append(params)
+                return {"items":[{"id":{"videoId":VID},"snippet":{"channelId":unknown,"title":"Live"}}]}
+            self.assertEqual(params["id"], VID)
+            return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live","channelId":unknown},
+                              "status":{"embeddable":True}}]}
+
+        with tempfile.TemporaryDirectory() as directory:
+            paths = {name: Path(directory) / name for name in ("STATE","REPORT","HOURLY_STATE","HOURLY_REPORT")}
+            with patch.multiple(yt, **paths), patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
+                report = yt.run(NOW, fetch, hourly=True)
+            self.assertFalse(paths["REPORT"].exists())
+            self.assertFalse(paths["STATE"].exists())
+            self.assertEqual(len(searches), 2)
+            self.assertTrue(all(q["eventType"] == "live" and q["regionCode"] for q in searches))
+            self.assertEqual(report["confirmed_channels_for_review"], 1)
+            self.assertEqual(report["auto_published"], 0)
+            self.assertEqual(report["api_eligible_curated_lives"], [])
+            candidate, = json.loads(paths["HOURLY_STATE"].read_text())["candidates"].values()
+            self.assertEqual(candidate["access_state"], "LIVE_CONFIRMED_REVIEW_PENDING")
+
 if __name__=="__main__":unittest.main()

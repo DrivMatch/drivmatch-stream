@@ -6,6 +6,7 @@ No HTML scraping, stream extraction, conversion or HLS proxying.
 No data belonging to users, favorites or watch history is read or written.
 """
 from __future__ import annotations
+import argparse
 import datetime as dt
 import json
 import os
@@ -157,14 +158,83 @@ def selected_queries(now):
     local = [REGIONAL_QUERIES[(day + i) % len(REGIONAL_QUERIES)] for i in (0, 5)]
     return fixed + local + [rotate[(offset+i)%len(rotate)] for i in range(MAX_SEARCHES-len(fixed)-len(local))]
 
-def run(now=None,fetch=None):
+# One local-language search per topic per hour. The UTC slot advances
+# across midnight so results cover different local times on subsequent days.
+HOURLY_MARKETS = (
+    ("BR", "pt", "notícias ao vivo canal oficial", "esportes ao vivo canal oficial"),
+    ("MX", "es", "noticias en vivo canal oficial", "deportes en vivo federación oficial"),
+    ("AR", "es", "noticias en directo televisión", "deportes en vivo club oficial"),
+    ("US", "en", "local news live official broadcaster", "live sports official federation"),
+    ("CA", "fr", "actualités en direct chaîne officielle", "sport en direct fédération officielle"),
+    ("GB", "en", "regional news live broadcaster", "club sport live official"),
+    ("FR", "fr", "journal en direct chaîne officielle", "sport en direct fédération officielle"),
+    ("DE", "de", "Nachrichten live offizieller Sender", "Sport live offizieller Verband"),
+    ("UA", "uk", "новини наживо офіційний канал", "спорт наживо офіційний канал"),
+    ("TR", "tr", "haber canlı yayın resmi kanal", "spor canlı yayın resmi kanal"),
+    ("EG", "ar", "أخبار بث مباشر قناة رسمية", "رياضة بث مباشر قناة رسمية"),
+    ("QA", "ar", "أخبار بث مباشر قناة رسمية", "رياضة بث مباشر اتحاد رسمي"),
+    ("KE", "sw", "habari mubashara kituo rasmi", "michezo mubashara shirikisho rasmi"),
+    ("NG", "en", "Nigeria news live official broadcaster", "Nigeria sports live official"),
+    ("ZA", "en", "South Africa news live broadcaster", "South Africa sports live federation"),
+    ("IN", "hi", "समाचार लाइव आधिकारिक चैनल", "खेल लाइव आधिकारिक चैनल"),
+    ("BD", "bn", "সংবাদ সরাসরি সরকারি চ্যানেল", "খেলা সরাসরি অফিসিয়াল চ্যানেল"),
+    ("TW", "zh", "新聞 直播 官方 頻道", "體育 直播 官方 頻道"),
+    ("JP", "ja", "ニュース ライブ 公式 チャンネル", "スポーツ ライブ 公式 チャンネル"),
+    ("KR", "ko", "뉴스 생방송 공식 채널", "스포츠 생방송 공식 채널"),
+    ("ID", "id", "berita siaran langsung kanal resmi", "olahraga siaran langsung kanal resmi"),
+    ("VN", "vi", "tin tức trực tiếp kênh chính thức", "thể thao trực tiếp kênh chính thức"),
+    ("AU", "en", "Australia news live public broadcaster", "Australia live sport official"),
+    ("NZ", "en", "New Zealand live news public broadcaster", "New Zealand live sport official"),
+    ("JM", "en", "Caribbean live news official broadcaster", "Caribbean live sports official"),
+    ("IT", "it", "notizie in diretta canale ufficiale", "sport in diretta federazione ufficiale"),
+    ("RU", "ru", "новости прямой эфир официальный канал", "спорт прямой эфир официальный канал"),
+    ("TH", "th", "ข่าว ถ่ายทอดสด ช่องทางการ", "กีฬา ถ่ายทอดสด ช่องทางการ"),
+    ("PL", "pl", "wiadomości na żywo oficjalny kanał", "sport na żywo oficjalny kanał"),
+    ("NL", "nl", "nieuws live officiële omroep", "sport live officiële bond"),
+    ("IR", "fa", "اخبار پخش زنده کانال رسمی", "ورزش پخش زنده کانال رسمی"),
+    ("IL", "he", "חדשות בשידור חי ערוץ רשמי", "ספורט בשידור חי ערוץ רשמי"),
+)
+HOURLY_STATE = ROOT / "data/youtube-hourly-research.json"
+HOURLY_REPORT = ROOT / "data/youtube-hourly-report.json"
+
+
+def hourly_market_codes():
+    catalog = (ROOT / "cloudflare/catalog-countries.mjs").read_text(encoding="utf-8")
+    match = re.search(r'catalogCountries = "([a-z ]+)"', catalog)
+    if not match:
+        raise ValueError("Could not read the Stream Now country catalog")
+    return ["GB" if code == "uk" else code.upper() for code in match[1].split()]
+
+
+def hourly_queries(now):
+    utc = now.astimezone(dt.timezone.utc)
+    slot = utc.date().toordinal() * 24 + utc.hour
+    localized = {code: (language, news, sports) for code, language, news, sports in HOURLY_MARKETS}
+    for market, model in {
+        "PT":"BR", "AO":"BR", "MZ":"BR", "ES":"MX", "CL":"AR", "CO":"MX", "PE":"MX",
+        "UY":"AR", "CR":"MX", "CN":"TW", "HK":"TW", "MO":"TW", "AT":"DE",
+        "BE":"FR", "SN":"FR", "MA":"EG", "DZ":"EG", "TN":"EG", "SA":"QA",
+        "AE":"QA", "TZ":"KE", "UG":"KE",
+    }.items():
+        localized[market] = localized[model]
+    pool = hourly_market_codes()
+    result = []
+    for genre, offset, index in [("news", 0, 1), ("sports", len(pool)//2, 2)]:
+        code = pool[(slot + offset) % len(pool)]
+        language, news, sports = localized.get(code, (None, "live news", "live sports"))
+        result.append((genre, code, (language, news, sports)[index], language))
+    return result
+
+
+def run(now=None,fetch=None,*,hourly=False):
     now=now or dt.datetime.now(dt.timezone.utc)
     if now.tzinfo is None: raise ValueError("timezone-aware datetime required")
+    state, output = (HOURLY_STATE, HOURLY_REPORT) if hourly else (STATE, REPORT)
     ids=official_ids()
     existing={}
-    if STATE.exists():
+    if state.exists():
         try:
-            data=json.loads(STATE.read_text(encoding="utf-8"))
+            data=json.loads(state.read_text(encoding="utf-8"))
             if isinstance(data.get("candidates"),dict):existing=data["candidates"]
         except (ValueError,OSError):pass
     records=dict(existing)
@@ -172,12 +242,14 @@ def run(now=None,fetch=None):
     if not os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
-        for genre,code,term in selected_queries(now):
-            scanned.append({"genre":genre,"country":code,"term":term})
+        queries = hourly_queries(now) if hourly else [(*q, None) for q in selected_queries(now)]
+        for genre,code,term,language in queries:
+            scanned.append({"genre":genre,"country":code,"term":term,**({"language":language} if language else {})})
             try:
                 params={"part":"snippet","q":term,"eventType":"live","type":"video","maxResults":10}
                 if re.fullmatch(r"[A-Z]{2}",code):
                     params["regionCode"]=code
+                if language: params["relevanceLanguage"]=language
                 result=api_json("search",params,fetch)
                 checks+=1
                 for item in result.get("items",[]):
@@ -194,10 +266,11 @@ def run(now=None,fetch=None):
                                   "identity":"CURATED_OFFICIAL" if is_curated else "REVIEW_PENDING",
                                   "access_state":"LIVE_SEARCH_CANDIDATE",
                                   "last_seen_utc":now.isoformat()}
-                    if is_curated:verified.append((key,vid,channel))
+                    if is_curated or hourly:verified.append((key,vid,channel))
             except Exception as exc:
                 errors.append("search-error:"+type(exc).__name__)
-        # Only videos from known publisher IDs can be evaluated for embed.
+        # Hourly research also confirms that new leads are actually live.
+        # Only vetted publisher identities can be considered for embed.
         unique=list({vid:(key,channel) for key,vid,channel in verified}.items())
         for offset in range(0,len(unique),50):
             batch=unique[offset:offset+50]
@@ -210,7 +283,10 @@ def run(now=None,fetch=None):
                     sn=item.get("snippet") or {}
                     live=sn.get("liveBroadcastContent")=="live" and sn.get("channelId")==channel
                     embeddable=(item.get("status") or {}).get("embeddable") is True
-                    records[key]["access_state"]="LIVE_EMBED_API_ELIGIBLE" if (live and embeddable) else "NOT_LIVE_OR_EMBED_RESTRICTED"
+                    if channel not in ids:
+                        records[key]["access_state"]="LIVE_CONFIRMED_REVIEW_PENDING" if live else "LIVE_NOT_CONFIRMED"
+                    else:
+                        records[key]["access_state"]="LIVE_EMBED_API_ELIGIBLE" if (live and embeddable) else "NOT_LIVE_OR_EMBED_RESTRICTED"
             except Exception as exc: errors.append("videos-error:"+type(exc).__name__)
     # Research state is metadata only; never store secret API keys or HLS URLs.
     if len(records)>6000:
@@ -232,16 +308,25 @@ def run(now=None,fetch=None):
                           "rights_status":"UNVERIFIED_TERRITORY_AND_EVENT"})
     # Do not replace an existing published catalog if API absent/error. Output
     # remains research-only; publishing requires legal, product and QA review.
-    STATE.parent.mkdir(parents=True,exist_ok=True)
-    STATE.write_text(json.dumps({"schema":1,"updated_at":now.isoformat(),"candidates":records},
+    state.parent.mkdir(parents=True,exist_ok=True)
+    state.write_text(json.dumps({"schema":1,"updated_at":now.isoformat(),"candidates":records},
                                 indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     report={"schema":1,"run_utc":now.isoformat(),"searches_attempted":checks,
             "queries":scanned,"candidates_total":len(records),
             "api_eligible_curated_lives":reviewed,"auto_published":0,
             "errors":errors,"mode":"RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION"}
-    REPORT.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    if hourly:
+        report["confirmed_channels_for_review"] = len({
+            item["channelId"] for item in records.values()
+            if item.get("last_seen_utc")==now.isoformat()
+            and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
+        })
+    output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     return report
 
 if __name__=="__main__":
-    result=run()
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--hourly",action="store_true")
+    args=parser.parse_args()
+    result=run(hourly=args.hourly)
     print(json.dumps({k:v for k,v in result.items() if k!="api_eligible_curated_lives"},ensure_ascii=False))

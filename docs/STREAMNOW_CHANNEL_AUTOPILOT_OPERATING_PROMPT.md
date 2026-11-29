@@ -26,6 +26,9 @@ NÃO USAR `localStorage.clear()`, `removeItem` de favoritos, nenhuma migração 
 
 - Pesquisar **CNN em suas operações oficiais nos diferentes países e idiomas**, **Bloomberg em suas operações oficiais regionais** e **Times Brasil**, sem presumir que qualquer homônimo ou canal afiliado seja operado pela mesma marca. Canais oficiais que alternam períodos de programação e intervalos sem live devem permanecer identificáveis como canal, com o evento atual separado e status verificável.
 
+### Pesquisa horária de notícias e esportes
+O workflow `streamnow-youtube-hourly.yml` tenta executar a cada hora, todos os dias. Cada rodada usa duas buscas da API, uma de notícias e outra de esportes, com rotação pelos 249 mercados do guia. A pesquisa usa termos locais nos idiomas cadastrados e consultas sem preferência de idioma nos demais mercados. A segunda consulta à API confirma se o vídeo está ao vivo e pertence ao canal encontrado. As rodadas usam relatórios próprios para preservar a rotina auditada das 02h, 04h e 06h. O arquivo `data/youtube-hourly-research.json` reúne candidatos para revisão de identidade, direitos e incorporação. Apenas canais aprovados entram pelo cadastro oficial do guia.
+
 ## MÁQUINA 02 — Descoberta integral, sem viés de categorias
 - Pesquisar diariamente rotação equilibrada de categorias: notícias; economia; esportes; filmes/séries; infantil; música/entretenimento; documentários/educação/cultura; ciência/tecnologia; gastronomia/viagens/natureza; religioso; generalista/regional/comunitário; eventos e serviço público. Oportunidade que não encaixar nas classes atuais permanece como categoria provisória, não é descartada.
 - Separar `pesquisado`, `encontrado`, `fonte oficial validada`, `embed elegível`, `sinal testado`, `direitos verificados`, `reproduzido em TV física`. Não promover automaticamente uma playlist comunitária, páginas de busca, vídeo não confirmado ou retransmissão não autorizada.

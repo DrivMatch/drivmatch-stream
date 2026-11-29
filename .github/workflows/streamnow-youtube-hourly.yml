@@ -1,0 +1,61 @@
+name: Stream Now hourly YouTube discovery
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/streamnow-youtube-hourly.yml'
+      - 'scripts/youtube_live_discovery.py'
+      - 'tests/test_youtube_live_discovery.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: streamnow-youtube-hourly
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify discovery and catalog isolation
+        run: |
+          python3 -m unittest discover -s tests -p 'test_youtube_live_discovery.py' -v
+          python3 scripts/streamnow_favorites_release_gate.py --mode catalog
+      - name: Discover and save leads for review
+        if: github.event_name != 'push'
+        env:
+          STREAMNOW_YOUTUBE_DATA_API_KEY: ${{ secrets.STREAMNOW_YOUTUBE_DATA_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "$STREAMNOW_YOUTUBE_DATA_API_KEY" ]; then
+            echo '::warning::YouTube discovery blocked: STREAMNOW_YOUTUBE_DATA_API_KEY is missing.'
+            echo 'YouTube discovery blocked. Configure STREAMNOW_YOUTUBE_DATA_API_KEY.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 scripts/youtube_live_discovery.py --hourly
+          {
+            echo '### Hourly YouTube research'
+            echo 'Confirmed channels remain pending publisher and embed review.'
+            echo '~~~json'
+            cat data/youtube-hourly-report.json
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
+          python3 -c 'import json; from pathlib import Path; report=json.loads(Path("data/youtube-hourly-report.json").read_text()); assert report["auto_published"] == 0 and report["searches_attempted"] > 0, "No successful searches or invalid research output"'
+          git add -- data/youtube-hourly-report.json data/youtube-hourly-research.json
+          git diff --cached --check
+          git diff --cached --name-only | python3 scripts/streamnow_favorites_release_gate.py --mode changed-paths
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'drivmatch-channel-autopilot[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(channels): record hourly YouTube discovery'
+          git pull --rebase origin main
+          git push origin HEAD:main

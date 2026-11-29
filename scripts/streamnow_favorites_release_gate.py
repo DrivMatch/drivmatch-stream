@@ -14,6 +14,8 @@ ALLOWED = {
     "data/global-discovery-report.json",
     "data/youtube-live-report.json",
     "data/youtube-live-research.json",
+    "data/youtube-hourly-report.json",
+    "data/youtube-hourly-research.json",
 }
 FORBIDDEN = ("localStorage.clear(", "localStorage.removeItem(", "drivmatch-tv-guide-favorites-v1",
              "drivmatch-stream-favorites-v1", "drivmatch-iptv-library-fav-v1")
