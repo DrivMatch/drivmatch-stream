@@ -127,4 +127,25 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         self.assertEqual(first["api_eligible_curated_lives"], [])
         self.assertEqual(second["confirmed_external_lives"], [])
 
+    def test_hourly_rotation_checks_approved_channels_and_caps_searches(self):
+        expected = set(yt.official_ids())
+        self.assertTrue({"UC7QZIf0dta-XPXsp9Hv4dTw", "UC-9V-k1ugOGSePgIw3UevTQ",
+                         "UC2T6NU6-JLWzAzaGdqvNyzA"} <= expected)
+        targeted = set()
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.multiple(yt, HOURLY_STATE=Path(directory)/"state.json",
+                                HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
+                for hour in range(len(expected) - 1):
+                    calls = []
+                    def fetch(endpoint, params):
+                        self.assertEqual(endpoint, "search")
+                        calls.append(params.get("channelId"))
+                        return {"items":[]}
+                    yt.run(NOW + dt.timedelta(hours=hour), fetch, hourly=True)
+                    self.assertEqual(len(calls), 3)
+                    self.assertEqual(calls[1], yt.GE_TV_CHANNEL_ID)
+                    targeted.add(calls[2])
+        self.assertEqual(targeted | {yt.GE_TV_CHANNEL_ID}, expected)
+
 if __name__=="__main__":unittest.main()

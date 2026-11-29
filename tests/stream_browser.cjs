@@ -315,18 +315,18 @@ async function main(){
       await page.locator('#channel-items .channel-btn').first().waitFor();
       const now=Date.now();
       hourlyReport={schema:1,run_utc:new Date(now+1000).toISOString(),api_eligible_curated_lives:[{
-        channelId:"UCgCKagVhzGnZcuP9bSMgMCg",videoId:"abcdefghi02",
+        channelId:"UC7QZIf0dta-XPXsp9Hv4dTw",videoId:"abcdefghi02",
         identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
         live_api_checked_at:new Date(now+1000).toISOString(),
         started_utc:new Date(now-30000).toISOString(),expires_at:new Date(now+120000).toISOString()
       }]};
       await page.clock.fastForward(61000);
-      await page.waitForFunction(()=>/ge tv/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
+      await page.waitForFunction(()=>/RTVE Noticias/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
       assert.equal(await page.locator('#official-embed').isVisible(),false);
       const reportApplied=page.waitForResponse(r=>r.url().endsWith('/stream/youtube-hourly.json'));
       await page.clock.fastForward(121000);
       await reportApplied;
-      await page.waitForFunction(()=>!/ge tv/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
+      await page.waitForFunction(()=>!/RTVE Noticias/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
       // The daily fixture is tested separately in a fresh browsing context.
       await context.close();
     }

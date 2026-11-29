@@ -244,14 +244,19 @@ def run(now=None,fetch=None,*,hourly=False):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
         queries = hourly_queries(now) if hourly else [(*q, None) for q in selected_queries(now)]
-        searches = [(*query, None) for query in queries]
         if hourly and ids:
-            # Keep the two discovery searches and explicitly check one
-            # approved publisher per hour, so it is not buried by search rank.
-            publishers = sorted(ids)
-            channel = (GE_TV_CHANNEL_ID if GE_TV_CHANNEL_ID in ids else
-                       publishers[int(now.timestamp() // 3600) % len(publishers)])
-            searches.append((ids[channel]["genre"],ids[channel]["code"],None,None,channel))
+            # Three searches per hour: GE, one rotating approved channel and
+            # one regional discovery query (news and sports alternate).
+            slot = int(now.timestamp() // 3600)
+            rotating = sorted(key for key in ids if key != GE_TV_CHANNEL_ID)
+            targets = [GE_TV_CHANNEL_ID] if GE_TV_CHANNEL_ID in ids else []
+            if rotating:
+                targets.append(rotating[slot % len(rotating)])
+            searches = [(*queries[slot % 2], None)]
+            searches.extend((ids[channel]["genre"],ids[channel]["code"],None,None,channel)
+                            for channel in targets)
+        else:
+            searches = [(*query, None) for query in queries]
         for genre,code,term,language,target in searches:
             scanned.append({"genre":genre,"country":code,"term":term,**({"language":language} if language else {}),
                             **({"channelId":target} if target else {})})
@@ -317,7 +322,7 @@ def run(now=None,fetch=None,*,hourly=False):
                     records[key]["started_utc"]=(item.get("liveStreamingDetails") or {}).get("actualStartTime")
                     if channel not in ids:
                         records[key]["access_state"]="LIVE_CONFIRMED_REVIEW_PENDING" if live else "LIVE_NOT_CONFIRMED"
-                    elif channel == GE_TV_CHANNEL_ID and live and not embeddable:
+                    elif live and not embeddable:
                         records[key]["access_state"]="LIVE_CONFIRMED_EXTERNAL_ONLY"
                     else:
                         records[key]["access_state"]="LIVE_EMBED_API_ELIGIBLE" if (live and embeddable) else "NOT_LIVE_OR_EMBED_RESTRICTED"

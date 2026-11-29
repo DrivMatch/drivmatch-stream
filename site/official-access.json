@@ -33,6 +33,48 @@
       "notes": "Disponibilidade geográfica e navegador não confirmados"
     },
     {
+      "id": "es-rtve-noticias",
+      "name": "RTVE Noticias",
+      "code": "ES",
+      "genre": "news",
+      "lang": "es",
+      "url": "https://www.youtube.com/@rtvenoticias/live",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw"
+      },
+      "access": "Canal oficial no YouTube",
+      "notes": "A reprodução depende da live atual e da permissão de incorporação."
+    },
+    {
+      "id": "es-cope",
+      "name": "COPE",
+      "code": "ES",
+      "genre": "news",
+      "lang": "es",
+      "url": "https://www.youtube.com/@COPE/live",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UC-9V-k1ugOGSePgIw3UevTQ"
+      },
+      "access": "Canal oficial no YouTube",
+      "notes": "A reprodução depende da live atual e da permissão de incorporação."
+    },
+    {
+      "id": "es-el-toro-tv",
+      "name": "El Toro TV",
+      "code": "ES",
+      "genre": "news",
+      "lang": "es",
+      "url": "https://www.youtube.com/@ElToro_TV/live",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA"
+      },
+      "access": "Canal oficial no YouTube",
+      "notes": "A reprodução depende da live atual e da permissão de incorporação."
+    },
+    {
       "id": "br-record-esportes",
       "name": "RecordPlus — canais de esportes",
       "code": "BR",

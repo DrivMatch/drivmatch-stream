@@ -1582,7 +1582,11 @@ function renderChannels(){
     if(visible[i].urls&&visible[i].urls.length)videos++;
     else if(visible[i].officialUrl)external++;
   }
-  if(youtubeMode)T(D("result-count"),all.length+" canais");
+  if(youtubeMode){
+    var liveCount=0;
+    for(i=0;i<all.length;i++)if(youtubeRank(all[i]))liveCount++;
+    T(D("result-count"),liveCount+" ao vivo · "+all.length+" canais oficiais");
+  }
   else if(globalSearchMode){
     var codes={},countries=0;
     for(i=0;i<all.length;i++)if(!codes[all[i].code]){codes[all[i].code]=true;countries++;}
