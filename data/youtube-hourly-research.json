@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T00:36:57.642386+00:00",
+  "updated_at": "2026-11-30T00:47:28.153065+00:00",
   "candidates": {
     "UCdQuDaRww5NkKpQQ1BJBWww:JazGERD1xlE": {
       "videoId": "JazGERD1xlE",
@@ -12,8 +12,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:DjlnFXqdHnI": {
       "videoId": "DjlnFXqdHnI",
@@ -25,8 +26,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T07:06:39Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T07:06:39Z",
+      "region_restrictions": {}
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:ZKrKhH6BUMk": {
       "videoId": "ZKrKhH6BUMk",
@@ -38,8 +40,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:CPsQyvaoQiY": {
       "videoId": "CPsQyvaoQiY",
@@ -51,8 +54,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-28T06:51:58Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-28T06:51:58Z",
+      "region_restrictions": {}
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:q7iOWcK9R1I": {
       "videoId": "q7iOWcK9R1I",
@@ -64,8 +68,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-28T05:19:19Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-28T05:19:19Z",
+      "region_restrictions": {}
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:MtAXZWo1UhY": {
       "videoId": "MtAXZWo1UhY",
@@ -77,8 +82,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:Vcfdt5joLgk": {
       "videoId": "Vcfdt5joLgk",
@@ -90,8 +96,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-27T06:42:03Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-27T06:42:03Z",
+      "region_restrictions": {}
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:FHMs9ubovwk": {
       "videoId": "FHMs9ubovwk",
@@ -103,8 +110,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:y253xs3SBRY": {
       "videoId": "y253xs3SBRY",
@@ -116,8 +124,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:dl2WCYWZz1c": {
       "videoId": "dl2WCYWZz1c",
@@ -129,8 +138,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:PivQ6Ib2Z9M": {
       "videoId": "PivQ6Ib2Z9M",
@@ -142,8 +152,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:XxsJKYXQxp8": {
       "videoId": "XxsJKYXQxp8",
@@ -155,8 +166,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:d-5b6UnrGdo": {
       "videoId": "d-5b6UnrGdo",
@@ -168,8 +180,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:CUzlLgXkCwQ": {
       "videoId": "CUzlLgXkCwQ",
@@ -181,8 +194,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:7rpvE3kgB0c": {
       "videoId": "7rpvE3kgB0c",
@@ -194,8 +208,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCTl3QQTvqHFjurroKxexy2Q:0L57C_gF-H8": {
       "videoId": "0L57C_gF-H8",
@@ -207,8 +222,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:IprSt6FlQlg": {
       "videoId": "IprSt6FlQlg",
@@ -220,8 +236,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:UVAVSfoSYDU": {
       "videoId": "UVAVSfoSYDU",
@@ -233,8 +254,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:bciMNNqzG3k": {
       "videoId": "bciMNNqzG3k",
@@ -246,8 +272,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T16:15:40Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T16:15:40Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:fULKiJKZYYI": {
       "videoId": "fULKiJKZYYI",
@@ -259,8 +290,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:cgjtTJqJAHA": {
       "videoId": "cgjtTJqJAHA",
@@ -272,8 +308,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:fx5lHSZQoa0": {
       "videoId": "fx5lHSZQoa0",
@@ -285,8 +326,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:zoourlftWsI": {
       "videoId": "zoourlftWsI",
@@ -298,8 +344,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:vrTQywf6H8c": {
       "videoId": "vrTQywf6H8c",
@@ -311,8 +362,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T14:00:15Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T14:00:15Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:UpgblpevIxQ": {
       "videoId": "UpgblpevIxQ",
@@ -324,8 +380,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:JRiYEm3kjKA": {
       "videoId": "JRiYEm3kjKA",
@@ -337,8 +394,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T18:29:25Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T18:29:25Z",
+      "region_restrictions": {}
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:cK_voVzTnXM": {
       "videoId": "cK_voVzTnXM",
@@ -350,8 +408,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:4guQtFwjiXQ": {
       "videoId": "4guQtFwjiXQ",
@@ -363,8 +422,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:e-JyrP3cKB8": {
       "videoId": "e-JyrP3cKB8",
@@ -376,8 +436,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:3klagSTmqrU": {
       "videoId": "3klagSTmqrU",
@@ -389,8 +450,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:XxbChWaSXME": {
       "videoId": "XxbChWaSXME",
@@ -402,8 +464,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:tvFQLlbFfu4": {
       "videoId": "tvFQLlbFfu4",
@@ -415,8 +478,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:d29CUw3dp5k": {
       "videoId": "d29CUw3dp5k",
@@ -753,8 +817,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T19:59:53Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T19:59:53Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:_KTG44x1UHA": {
       "videoId": "_KTG44x1UHA",
@@ -844,8 +913,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCQk7fWv15ChjMJLCRVmtApw:Hh7OU0KDI54": {
       "videoId": "Hh7OU0KDI54",
@@ -857,8 +927,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCQk7fWv15ChjMJLCRVmtApw:XXsu2GP5NS0": {
       "videoId": "XXsu2GP5NS0",
@@ -870,8 +941,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCQk7fWv15ChjMJLCRVmtApw:iSX1lf1NDXQ": {
       "videoId": "iSX1lf1NDXQ",
@@ -883,8 +955,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCQk7fWv15ChjMJLCRVmtApw:7BXi52jyIj0": {
       "videoId": "7BXi52jyIj0",
@@ -896,8 +969,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCQk7fWv15ChjMJLCRVmtApw:Lg58qSt3C7k": {
       "videoId": "Lg58qSt3C7k",
@@ -909,8 +983,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCQk7fWv15ChjMJLCRVmtApw:fUemXURBkbQ": {
       "videoId": "fUemXURBkbQ",
@@ -922,8 +997,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCQk7fWv15ChjMJLCRVmtApw:C3TwR58afaE": {
       "videoId": "C3TwR58afaE",
@@ -935,8 +1011,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:myLe4-qgY-8": {
       "videoId": "myLe4-qgY-8",
@@ -948,8 +1025,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:6js9by-awGw": {
       "videoId": "6js9by-awGw",
@@ -961,8 +1039,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:5hZebofq_3k": {
       "videoId": "5hZebofq_3k",
@@ -974,8 +1053,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:Cu1BRN2Jk4Q": {
       "videoId": "Cu1BRN2Jk4Q",
@@ -987,8 +1067,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:UHqkL8rgzW0": {
       "videoId": "UHqkL8rgzW0",
@@ -1000,8 +1081,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:5y97Fx9qSUk": {
       "videoId": "5y97Fx9qSUk",
@@ -1156,8 +1238,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:ELzlG4pjHAc": {
       "videoId": "ELzlG4pjHAc",
@@ -1169,8 +1252,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:G1uxDN0Fdl8": {
       "videoId": "G1uxDN0Fdl8",
@@ -1182,8 +1266,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:ISFLe4s81_0": {
       "videoId": "ISFLe4s81_0",
@@ -1194,9 +1279,10 @@
       "countryHint": "US",
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
-      "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T11:56:49Z"
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T11:56:49Z",
+      "region_restrictions": {}
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:xMql6yThmIc": {
       "videoId": "xMql6yThmIc",
@@ -1208,8 +1294,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:tmDCbBugrKQ": {
       "videoId": "tmDCbBugrKQ",
@@ -1221,8 +1308,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:bM0Gt1AmMbw": {
       "videoId": "bM0Gt1AmMbw",
@@ -1234,8 +1322,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:msxUMR7sEQ8": {
       "videoId": "msxUMR7sEQ8",
@@ -1247,8 +1336,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:kNKRZURQ1go": {
       "videoId": "kNKRZURQ1go",
@@ -1364,8 +1454,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T19:05:08Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T19:05:08Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:nqJnYgcqN5g": {
       "videoId": "nqJnYgcqN5g",
@@ -1468,8 +1563,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T21:07:53Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T21:07:53Z",
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:PfENmffC_0Y": {
       "videoId": "PfENmffC_0Y",
@@ -1480,9 +1576,10 @@
       "countryHint": "ES",
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
-      "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T18:33:54Z"
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:tG7MmDtfzaI": {
       "videoId": "tG7MmDtfzaI",
@@ -1494,8 +1591,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:BbjamPK1uZM": {
       "videoId": "BbjamPK1uZM",
@@ -1507,8 +1605,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:8XG5D5KsOnA": {
       "videoId": "8XG5D5KsOnA",
@@ -1520,8 +1619,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T17:23:22Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T17:23:22Z",
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:Wzq0rCrpVbA": {
       "videoId": "Wzq0rCrpVbA",
@@ -1533,8 +1633,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-29T21:30:10.202154+00:00",
-      "started_utc": "2026-11-29T17:05:42Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T17:05:42Z",
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:jGGhSQ_f3Z0": {
       "videoId": "jGGhSQ_f3Z0",
@@ -1572,8 +1673,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:5FLS_Lvwt9U": {
       "videoId": "5FLS_Lvwt9U",
@@ -1585,8 +1687,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:WSGA3csoVzw": {
       "videoId": "WSGA3csoVzw",
@@ -1598,8 +1701,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:xn3INn447s8": {
       "videoId": "xn3INn447s8",
@@ -1611,8 +1715,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:ZX9kPUKrJik": {
       "videoId": "ZX9kPUKrJik",
@@ -1624,8 +1729,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:7IYjYlNzeg4": {
       "videoId": "7IYjYlNzeg4",
@@ -1637,8 +1743,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:cTWQ1RF04oA": {
       "videoId": "cTWQ1RF04oA",
@@ -1650,8 +1757,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:-_1NyT8yIpM": {
       "videoId": "-_1NyT8yIpM",
@@ -1663,8 +1771,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:QYTjN61sPqQ": {
       "videoId": "QYTjN61sPqQ",
@@ -1675,9 +1784,14 @@
       "countryHint": "BR",
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
-      "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-30T00:28:04Z"
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-30T00:28:04Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:d4ketnbWH90": {
       "videoId": "d4ketnbWH90",
@@ -1689,8 +1803,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:GSP0_mfrZRQ": {
       "videoId": "GSP0_mfrZRQ",
@@ -1702,8 +1817,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:70baKumSFFg": {
       "videoId": "70baKumSFFg",
@@ -1715,8 +1831,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:PRKV28lIhFA": {
       "videoId": "PRKV28lIhFA",
@@ -1728,8 +1845,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:vuMo-La_fZ0": {
       "videoId": "vuMo-La_fZ0",
@@ -1767,8 +1889,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-30T00:30:08Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-30T00:30:08Z",
+      "region_restrictions": {}
     },
     "UCvdwhh_fDyWccR42-rReZLw:asg0RG6Zy-0": {
       "videoId": "asg0RG6Zy-0",
@@ -1780,8 +1903,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T23:36:07Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T23:36:07Z",
+      "region_restrictions": {}
     },
     "UCvdwhh_fDyWccR42-rReZLw:vLp4Q9NTY88": {
       "videoId": "vLp4Q9NTY88",
@@ -1793,8 +1917,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-30T00:15:07Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-30T00:15:07Z",
+      "region_restrictions": {}
     },
     "UCvdwhh_fDyWccR42-rReZLw:HWc9A5ViGx8": {
       "videoId": "HWc9A5ViGx8",
@@ -1806,8 +1931,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-30T00:00:10Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-30T00:00:10Z",
+      "region_restrictions": {}
     },
     "UCvdwhh_fDyWccR42-rReZLw:-ocMr1Jrj8I": {
       "videoId": "-ocMr1Jrj8I",
@@ -1819,8 +1945,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T22:50:24Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T22:50:24Z",
+      "region_restrictions": {}
     },
     "UCvdwhh_fDyWccR42-rReZLw:HUNUBwlFlvQ": {
       "videoId": "HUNUBwlFlvQ",
@@ -1832,8 +1959,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCvdwhh_fDyWccR42-rReZLw:CxoSQP2jTws": {
       "videoId": "CxoSQP2jTws",
@@ -1845,8 +1973,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCvdwhh_fDyWccR42-rReZLw:Mz6fdebYj0Y": {
       "videoId": "Mz6fdebYj0Y",
@@ -1871,8 +2000,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T22:14:00Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T22:14:00Z",
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:LHKtFbyC3NE": {
       "videoId": "LHKtFbyC3NE",
@@ -1884,8 +2014,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T21:40:55Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T21:40:55Z",
+      "region_restrictions": {}
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:pNIWj0a8b-8": {
       "videoId": "pNIWj0a8b-8",
@@ -1897,8 +2028,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T22:31:20Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T22:31:20Z",
+      "region_restrictions": {}
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:zlPlZ0gr-HU": {
       "videoId": "zlPlZ0gr-HU",
@@ -1910,8 +2042,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:OIo9vn2WsQQ": {
       "videoId": "OIo9vn2WsQQ",
@@ -1923,8 +2060,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:tNHOOVNb0lc": {
       "videoId": "tNHOOVNb0lc",
@@ -1936,8 +2078,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:9B4rf0A1Wds": {
       "videoId": "9B4rf0A1Wds",
@@ -2001,8 +2148,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:87zP3hkz_tI": {
       "videoId": "87zP3hkz_tI",
@@ -2014,8 +2162,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:f6DTONAmmGQ": {
       "videoId": "f6DTONAmmGQ",
@@ -2027,8 +2176,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:_jhqj9Fug20": {
       "videoId": "_jhqj9Fug20",
@@ -2040,8 +2190,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:dfDTz6K1z1s": {
       "videoId": "dfDTz6K1z1s",
@@ -2053,8 +2204,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:UEp0hMFa91g": {
       "videoId": "UEp0hMFa91g",
@@ -2066,8 +2218,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:Zi0nO4EkkJI": {
       "videoId": "Zi0nO4EkkJI",
@@ -2079,8 +2232,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:Km2p8cyU_3o": {
       "videoId": "Km2p8cyU_3o",
@@ -2092,8 +2246,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:3xY3UPXSYVc": {
       "videoId": "3xY3UPXSYVc",
@@ -2104,9 +2259,10 @@
       "countryHint": "BR",
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
-      "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-30T00:17:31Z"
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-30T00:17:31Z",
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:TsBF_GS086s": {
       "videoId": "TsBF_GS086s",
@@ -2118,8 +2274,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-30T00:00:09Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-30T00:00:09Z",
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:Z5E2-MgYNvI": {
       "videoId": "Z5E2-MgYNvI",
@@ -2131,8 +2288,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T22:25:06Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T22:25:06Z",
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:Eg8uQxWvUjM": {
       "videoId": "Eg8uQxWvUjM",
@@ -2144,8 +2302,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:9P599zMtdC8": {
       "videoId": "9P599zMtdC8",
@@ -2157,8 +2316,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:InvBgbHurYQ": {
       "videoId": "InvBgbHurYQ",
@@ -2170,8 +2330,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UC376n347Ob5Lwzq2WGzF1AA:aNLjTHe88ZA": {
       "videoId": "aNLjTHe88ZA",
@@ -2196,8 +2357,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:W8ZtqT6jCZM": {
       "videoId": "W8ZtqT6jCZM",
@@ -2209,8 +2371,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T23:08:15Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T23:08:15Z",
+      "region_restrictions": {}
     },
     "UCknLrEdhRCp1aegoMqRaCZg:DeMaQ-ydUI0": {
       "videoId": "DeMaQ-ydUI0",
@@ -2222,8 +2385,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:XMlQdQ3M9nM": {
       "videoId": "XMlQdQ3M9nM",
@@ -2235,8 +2399,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:MKEbG25CDj4": {
       "videoId": "MKEbG25CDj4",
@@ -2248,8 +2413,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:_VRSChbkins": {
       "videoId": "_VRSChbkins",
@@ -2261,8 +2427,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:8kgIxbAGnsc": {
       "videoId": "8kgIxbAGnsc",
@@ -2274,8 +2441,13 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": "2026-11-29T22:52:48Z"
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": "2026-11-29T22:52:48Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      }
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:kwo_hJe17jc": {
       "videoId": "kwo_hJe17jc",
@@ -2287,8 +2459,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:VY5CV6hNdVI": {
       "videoId": "VY5CV6hNdVI",
@@ -2300,8 +2473,9 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
-      "started_utc": null
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "started_utc": null,
+      "region_restrictions": {}
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:CtMCoLTlVA0": {
       "videoId": "CtMCoLTlVA0",
@@ -2328,11 +2502,919 @@
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
       "last_seen_utc": "2026-11-30T00:36:57.642386+00:00",
       "started_utc": null
+    },
+    "UC376n347Ob5Lwzq2WGzF1AA:DY9vW4hQQBA": {
+      "videoId": "DY9vW4hQQBA",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "Reduzir maioridade penal para 14 anos cria vazio institucional, alerta relator | #PoderEmFoco",
+      "channelTitle": "SBT News — ao vivo oficial",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UC376n347Ob5Lwzq2WGzF1AA:MMjyD4N4ipE": {
+      "videoId": "MMjyD4N4ipE",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "Maioridade aos 14 anos é 'populismo'; relator no Senado defende corte aos 16 | #PoderEmFoco",
+      "channelTitle": "SBT News — ao vivo oficial",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCgCKagVhzGnZcuP9bSMgMCg:ToRC7r8wzbk": {
+      "videoId": "ToRC7r8wzbk",
+      "channelId": "UCgCKagVhzGnZcuP9bSMgMCg",
+      "title": "ATLÉTICO-MG 0 X 2 VASCO | MELHORES MOMENTOS | 37ª RODADA | BRASILEIRÃO 2026 | ge.globo",
+      "channelTitle": "ge tv (oficial)",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "started_utc": null
+    },
+    "UCgCKagVhzGnZcuP9bSMgMCg:bi9WtBKtkQQ": {
+      "videoId": "bi9WtBKtkQQ",
+      "channelId": "UCgCKagVhzGnZcuP9bSMgMCg",
+      "title": "OS GOLS DO VASCO CONTRA O ATLÉTICO! | #shorts | ge.globo",
+      "channelTitle": "ge tv (oficial)",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCH-BU-Os3JSo2L8lBQxE8KA:bOPzrYAFokU": {
+      "videoId": "bOPzrYAFokU",
+      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
+      "title": "ATLÉTICO-MG 0 X 2 VASCO | MELHORES MOMENTOS | SÉRIE A | RODADA 37",
+      "channelTitle": "Xsports Brasil — lives oficiais",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCH-BU-Os3JSo2L8lBQxE8KA:cjC-Qgx9wOQ": {
+      "videoId": "cjC-Qgx9wOQ",
+      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
+      "title": "PALMEIRAS CAMPEÃO DA LIBERTADORES E BRIGA NO Z4 | CENTRAL XSPORTS",
+      "channelTitle": "Xsports Brasil — lives oficiais",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "started_utc": null
+    },
+    "UCvdwhh_fDyWccR42-rReZLw:8NfSPRTsJn0": {
+      "videoId": "8NfSPRTsJn0",
+      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
+      "title": "Jerome Cadier vê espaço para crescimento da LATAM em 2027 | É Negócio",
+      "channelTitle": "CNN Brasil — canal oficial",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "LIVE_EMBED_API_ELIGIBLE",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T00:45:08Z"
+    },
+    "UCZiYbVptd3PVPf4f6eR6UaQ:7lE3lCgqvzA": {
+      "videoId": "7lE3lCgqvzA",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "O PALMEIRAS É MERECEDOR! 🤩🏆O Fala Porco falou sobre a festa da torcida alviverde! 💚",
+      "channelTitle": "CazéTV — canal oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "started_utc": null
+    },
+    "UCZiYbVptd3PVPf4f6eR6UaQ:M3JRzCeG-m0": {
+      "videoId": "M3JRzCeG-m0",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "O TRABALHO DO SEEDORF NO CORINTHIANS É DE SE RESPEITAR! 👏",
+      "channelTitle": "CazéTV — canal oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "started_utc": null
+    },
+    "UCZiYbVptd3PVPf4f6eR6UaQ:DMJPMkH7uJM": {
+      "videoId": "DMJPMkH7uJM",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "Tá aprovado, @tokiodk? 😮‍💨🔟",
+      "channelTitle": "CazéTV — canal oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "started_utc": null
+    },
+    "UCZiYbVptd3PVPf4f6eR6UaQ:t5M8Zok-0QY": {
+      "videoId": "t5M8Zok-0QY",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "MELHORES MOMENTOS: CORINTHIANS 3 X 1 GRÊMIO | BRASILEIRÃO 2026 | 37ª RODADA",
+      "channelTitle": "CazéTV — canal oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "started_utc": null
+    },
+    "UCWxlUwW9BgGISaakjGM37aw:cSYkKLjPRlc": {
+      "videoId": "cSYkKLjPRlc",
+      "channelId": "UCWxlUwW9BgGISaakjGM37aw",
+      "title": "🔴LIVE! IM HOME! CLIP QUEUE THEN JASONtheWEENIE&#39;S VALORANT TOURNY THEN GAMES (also live on twitch)",
+      "channelTitle": "Valkyrae",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:44:41Z"
+    },
+    "UC-kOXc3gBwksVfmndSEz7jg:UtWKRvCWXLw": {
+      "videoId": "UtWKRvCWXLw",
+      "channelId": "UC-kOXc3gBwksVfmndSEz7jg",
+      "title": "WILDCAT plays GTA 6 For the FIRST TIME!",
+      "channelTitle": "WILDCAT",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:00:50Z"
+    },
+    "UCJgnsbDihhJ_M8X-u6gyT1w:0LDpZOQ5xjA": {
+      "videoId": "0LDpZOQ5xjA",
+      "channelId": "UCJgnsbDihhJ_M8X-u6gyT1w",
+      "title": "RANKED #1 in the WORLD 55+ Kills PER GAME - 20KD",
+      "channelTitle": "MightaswellbeMac",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T20:40:50Z"
+    },
+    "UC2wKfjlioOCLP4xQMOWNcgg:owr43Im35ZM": {
+      "videoId": "owr43Im35ZM",
+      "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
+      "title": "🔴 LIVE! - PIRATE TOKEN 10-DAY MARATHON in FORTNITE!!",
+      "channelTitle": "Typical Gamer",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T20:06:34Z"
+    },
+    "UCujyjxsq5FZNVnQro51zKSQ:2adCwqHWA3c": {
+      "videoId": "2adCwqHWA3c",
+      "channelId": "UCujyjxsq5FZNVnQro51zKSQ",
+      "title": "DAY 3 OF FUSLAN!!! CAN WE HIT 14K TODAY?!",
+      "channelTitle": "fuslie",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:04:35Z"
+    },
+    "UCnDY7XxQmmKMJYUU6m2KYew:FHxjkfsKyvs": {
+      "videoId": "FHxjkfsKyvs",
+      "channelId": "UCnDY7XxQmmKMJYUU6m2KYew",
+      "title": "49ers vs. Seahawks Live Streaming Scoreboard, Play-By-Play, Highlights, Stats | NFL Week 12",
+      "channelTitle": "49ers Report by Chat Sports",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T20:33:04Z"
+    },
+    "UCtSyweTUP8dhTWfsybLFdRw:ceSiiJt7QGM": {
+      "videoId": "ceSiiJt7QGM",
+      "channelId": "UCtSyweTUP8dhTWfsybLFdRw",
+      "title": "ALPHA HOUR EPISODE 1481 || RAIN OF MIRACLES  || MONDAY, NOVEMBER 30TH, 2026",
+      "channelTitle": "Pastor Elvis Agyemang",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:26:22Z"
+    },
+    "UCV2vWdvIJ8txQw7oDtkLRuA:w1Rlb_yURQc": {
+      "videoId": "w1Rlb_yURQc",
+      "channelId": "UCV2vWdvIJ8txQw7oDtkLRuA",
+      "title": "🔴 LIVE - Getting RICH in GTA 6 😭  - VERTICAL #shorts",
+      "channelTitle": "Eddy Is senpai",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:33:53Z"
+    },
+    "UC7d2WmQqHxc9PTJyj3bVFgw:gPHTKSOMXcI": {
+      "videoId": "gPHTKSOMXcI",
+      "channelId": "UC7d2WmQqHxc9PTJyj3bVFgw",
+      "title": "Trump’s Empire CRUMBLES Overnight… | Ep. 605",
+      "channelTitle": "Dean Withers",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:39:14Z"
+    },
+    "UCQWVmYZE-JtI7BimgasRzTg:DC5oaQYUoUw": {
+      "videoId": "DC5oaQYUoUw",
+      "channelId": "UCQWVmYZE-JtI7BimgasRzTg",
+      "title": "Wardogs (Portrait)",
+      "channelTitle": "GrndpaGaming",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T18:27:24Z"
+    },
+    "UCJg9wBPyKMNA5sRDnvzmkdg:6aEKgJxPryA": {
+      "videoId": "6aEKgJxPryA",
+      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
+      "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest",
+      "channelTitle": "LiveNOW from FOX",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T13:00:42Z"
+    },
+    "UC3sf34ivMTuJEUZMLxFyylw:mHp0Fn4bQjU": {
+      "videoId": "mHp0Fn4bQjU",
+      "channelId": "UC3sf34ivMTuJEUZMLxFyylw",
+      "title": "Islamabad Hair Club  is live!",
+      "channelTitle": "Islamabad Hair Club ",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:57:58Z"
+    },
+    "UCV6mNrW8CrmWtcxWfQXy11g:XRamJLAgtc0": {
+      "videoId": "XRamJLAgtc0",
+      "channelId": "UCV6mNrW8CrmWtcxWfQXy11g",
+      "title": "Breaking GTA 6 and Speedrun Strats - Chapter 2",
+      "channelTitle": "DarkViperAU",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:54:09Z"
+    },
+    "UCt9nYeSz90lnOnaVFjxFJzw:7uMzbZRA--0": {
+      "videoId": "7uMzbZRA--0",
+      "channelId": "UCt9nYeSz90lnOnaVFjxFJzw",
+      "title": "FAMILY FRIENDLY GTA 6! (Day 12)",
+      "channelTitle": "Nick Eh 30",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T14:31:46Z"
+    },
+    "UC7xpeYGGwMo_h3rXmRLfZyg:6xA9dP4puVM": {
+      "videoId": "6xA9dP4puVM",
+      "channelId": "UC7xpeYGGwMo_h3rXmRLfZyg",
+      "title": "🔴IF I LAUGH = STREAM ENDS🔴",
+      "channelTitle": "Ninjagaming",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:25:49Z"
+    },
+    "UCBqj7_4xib9pKATW4394PmQ:HErA2UzPeow": {
+      "videoId": "HErA2UzPeow",
+      "channelId": "UCBqj7_4xib9pKATW4394PmQ",
+      "title": "Come pray with me",
+      "channelTitle": "Last Days",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:43:57Z"
+    },
+    "UCIPCtQv7G-fauKBpSP_3_Jw:gaKRWlIabFU": {
+      "videoId": "gaKRWlIabFU",
+      "channelId": "UCIPCtQv7G-fauKBpSP_3_Jw",
+      "title": "🔴cry baby got humbled by  small baby 💀 #WWE2K26 #shortslive",
+      "channelTitle": "Deco.G.T",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:57:23Z"
+    },
+    "UChlv4GSd7OQl3js-jkLOnFA:NZouUrCcCng": {
+      "videoId": "NZouUrCcCng",
+      "channelId": "UChlv4GSd7OQl3js-jkLOnFA",
+      "title": "[11월 30일 개장시황] 빈센트, 정프로, 이재규, 김열매, 편다송, 권택중 [더블 밸류업]",
+      "channelTitle": "삼프로TV 3PROTV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T20:50:16Z"
+    },
+    "UCWxcAUWjF3B_S6fFLqOh7Rw:uvDZU17sHE4": {
+      "videoId": "uvDZU17sHE4",
+      "channelId": "UCWxcAUWjF3B_S6fFLqOh7Rw",
+      "title": "Part 4 - PLAYING GTA 6 UNTIL I BEAT IT 😎 | GTA 6 MARATHON",
+      "channelTitle": "GamerFleet",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T15:45:12Z"
+    },
+    "UCYn6UEtQ771a_OWSiNBoG8w:N3Q3HcM_YUs": {
+      "videoId": "N3Q3HcM_YUs",
+      "channelId": "UCYn6UEtQ771a_OWSiNBoG8w",
+      "title": "Official SGPC LIVE | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar | 30.11.2026",
+      "channelTitle": "SGPC, Sri Amritsar",
+      "topic": "community",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:29:53Z"
+    },
+    "UCN5KDj44JfmGSIyFgneZEEg:ty30PGNa548": {
+      "videoId": "ty30PGNa548",
+      "channelId": "UCN5KDj44JfmGSIyFgneZEEg",
+      "title": "🚨BOLETIM URGENTE:  GAYER REVELA A VERDADE SOBRE AÚDIO DE WALDEMAR &quot;ELE PRECISA SAIR DA PRESIDÊNCIA?&quot;",
+      "channelTitle": "Crente News",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:15:50Z"
+    },
+    "UCH286Z46HAJH1gu84HyHo5Q:dxU0pSCRBqc": {
+      "videoId": "dxU0pSCRBqc",
+      "channelId": "UCH286Z46HAJH1gu84HyHo5Q",
+      "title": "REACT GRÊMIO X CORINTHIANS COM CAMARGO LUIZ | EU NÃO QUERO JOGAR A SERIE B 2027",
+      "channelTitle": "Cortes Chorume do Gremio",
+      "topic": "entertainment",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T20:53:22Z"
+    },
+    "UCjPm9uI6v8u1LtupAN0JlWg:MGEKFdu4AKI": {
+      "videoId": "MGEKFdu4AKI",
+      "channelId": "UCjPm9uI6v8u1LtupAN0JlWg",
+      "title": "A FAZENDA 18 AO VIVO COM IMAGENS",
+      "channelTitle": "@liberdadecondicionalrap",
+      "topic": "music",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:07:41Z"
+    },
+    "UCJ5z5ChVt9-gnOXvRtidmfw:AHOD8Dc8PIM": {
+      "videoId": "AHOD8Dc8PIM",
+      "channelId": "UCJ5z5ChVt9-gnOXvRtidmfw",
+      "title": "Palmeiras é tetra! Neymar brilha e Corinthians respira | Futebol ao vivo",
+      "channelTitle": "FLAMENGUISTA ORIGINAL ",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:42:33Z"
+    },
+    "UCu3ORkG5SW9sN6g8EH3ma7Q:2kT5Esd0cEk": {
+      "videoId": "2kT5Esd0cEk",
+      "channelId": "UCu3ORkG5SW9sN6g8EH3ma7Q",
+      "title": "🔴DOMINGOU NO FOCO NA RANKZINHA! + DEUSA REVELA PREMIADO!",
+      "channelTitle": "DEUSA S2",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:47:38Z"
+    },
+    "UCrmnzU5nF4-DBtTx114r_hw:Vg7DqKYtNyQ": {
+      "videoId": "Vg7DqKYtNyQ",
+      "channelId": "UCrmnzU5nF4-DBtTx114r_hw",
+      "title": "PÓS-JOGO: INTER 1X0 BRAGANTINO | CORINTHIANS 3X1 GRÊMIO | 37ª RODADA | BRASILEIRÃO | 29/11/26",
+      "channelTitle": "Esporte Band RS",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T19:03:23Z"
+    },
+    "UCBPasXWxj1DYJLqZktw_UWg:xcynarFRYpE": {
+      "videoId": "xcynarFRYpE",
+      "channelId": "UCBPasXWxj1DYJLqZktw_UWg",
+      "title": "▶️ CHIVAS vs PACHUCA EN VIVO LIGA MX CUARTOS DE FINAL (VUELTA)",
+      "channelTitle": "La Secta Deportiva",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "blocked": [
+          "AE",
+          "AU",
+          "DE",
+          "EG",
+          "GB",
+          "IN",
+          "JP",
+          "KR",
+          "MA",
+          "NZ",
+          "QA",
+          "SA",
+          "TN",
+          "ZA"
+        ]
+      },
+      "started_utc": "2026-11-29T22:01:28Z"
+    },
+    "UC_zn2JT_xhoditbv5oaWmyg:ks18tFYDX-E": {
+      "videoId": "ks18tFYDX-E",
+      "channelId": "UC_zn2JT_xhoditbv5oaWmyg",
+      "title": "GLOBO AO VIVO AGORA HOJE 29/11/2026 - DOMINGÃO COM HUCK - FANTÁSTICO AO VIVO",
+      "channelTitle": "TV GLOBO AO VIVO ",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T20:17:28Z"
+    },
+    "UCnf8Ejd3y2RboWNcOqHS24A:U8dAzuqLTLM": {
+      "videoId": "U8dAzuqLTLM",
+      "channelId": "UCnf8Ejd3y2RboWNcOqHS24A",
+      "title": "STRAIGHT TO THE POINT | Nobyembre 30, 2026 - Lunes",
+      "channelTitle": "Atty. Ruphil Fernandez Bañoc",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:05:59Z"
+    },
+    "UCgIfLpQvelloDi8I0Ycbwpg:7zmlAa7eMg4": {
+      "videoId": "7zmlAa7eMg4",
+      "channelId": "UCgIfLpQvelloDi8I0Ycbwpg",
+      "title": "Sレア朝雑談 ✦ あさろめ  色々ありましたね",
+      "channelTitle": "壱百満天原サロメ / Hyakumantenbara Salome",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:18:52Z"
+    },
+    "UC6ESpT0pYVsXsYGLjskbHPg:xQV4fuMYUUc": {
+      "videoId": "xQV4fuMYUUc",
+      "channelId": "UC6ESpT0pYVsXsYGLjskbHPg",
+      "title": "pak media crying SL win Rising star asia cup final | pak a vs sl a final highlights | pak reacts",
+      "channelTitle": "Rapid info",
+      "topic": "entertainment",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T17:23:34Z"
+    },
+    "UCdw7bttktkE_5pr68ODsPyg:orWZsfF5yoY": {
+      "videoId": "orWZsfF5yoY",
+      "channelId": "UCdw7bttktkE_5pr68ODsPyg",
+      "title": "🔴 REACT AO VIVO | INTER PODE CAIR HOJE! DESESPERO NO Z4 E VASCO SONHANDO COM A LIBERTADORES",
+      "channelTitle": "Sentimento Tricolor",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:18:08Z"
+    },
+    "UCAAvO0ehWox1bbym3rXKBZw:JTROp40PJEc": {
+      "videoId": "JTROp40PJEc",
+      "channelId": "UCAAvO0ehWox1bbym3rXKBZw",
+      "title": "김어준의 겸손은힘들다 뉴스공장 2026년 11월 30일 월요일 [정근식, 여론조사, 겸손NSC, 홍사훈X주진우X최민희X이광철, 김용섭X구정우X이수진X김총기, 백세위원회]",
+      "channelTitle": "김어준의 겸손은힘들다 뉴스공장",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:55:10Z"
+    },
+    "UCzCP2FJLfo2wgrKFIjsq3gw:1dlIOFX8hK4": {
+      "videoId": "1dlIOFX8hK4",
+      "channelId": "UCzCP2FJLfo2wgrKFIjsq3gw",
+      "title": "VAQUEJADA AO VIVO - 24º POTRO DO FUTURO DE VAQUEJADA 2026 | PQ. DAS PALMEIRAS | LAGARTO-SE",
+      "channelTitle": "PORTALVAQUEJADALEGAL R3",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T18:18:41Z"
+    },
+    "UCWjgg6SMQiSQY8cUjCm2skg:bLBYjjODnTk": {
+      "videoId": "bLBYjjODnTk",
+      "channelId": "UCWjgg6SMQiSQY8cUjCm2skg",
+      "title": "🔴ESTA POR LLEGAR BEN10 Y SEGUIMOS CON EL RETO DE KILL en FREE FIRE  !!",
+      "channelTitle": "Luay",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:14:07Z"
+    },
+    "UCHxYDy5uZ3tCaM3fn2Y3U-g:dpzL_RLWuSc": {
+      "videoId": "dpzL_RLWuSc",
+      "channelId": "UCHxYDy5uZ3tCaM3fn2Y3U-g",
+      "title": "🔴IND vs NZ 2nd Test Day 4 LIVE | Commentary &amp; Chat | India vs New Zealand Live Match | Iqbal Sports",
+      "channelTitle": "Iqbal Sports",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:00:46Z"
+    },
+    "UC2Dkdvw6-ladrHmWZNx2gRA:jz2twQOa31Q": {
+      "videoId": "jz2twQOa31Q",
+      "channelId": "UC2Dkdvw6-ladrHmWZNx2gRA",
+      "title": "CELLBIT (clone) JOGANDO GTA 6",
+      "channelTitle": "Cellbit Lives",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T19:33:42Z"
+    },
+    "UClWWxUvcn1aE2RdHVuCtWtg:MjWD83FInhQ": {
+      "videoId": "MjWD83FInhQ",
+      "channelId": "UClWWxUvcn1aE2RdHVuCtWtg",
+      "title": "🔴 EN VIVO 🔴 Ecuador | Elecciones Seccionales | Alianza Informativa por la Verdad.",
+      "channelTitle": "Ecuador En Directo",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:01:52Z"
+    },
+    "UCdOSeEq9Cs2Pco7OCn2_i5w:Z2z1b0uE43c": {
+      "videoId": "Z2z1b0uE43c",
+      "channelId": "UCdOSeEq9Cs2Pco7OCn2_i5w",
+      "title": "Important News LIVE Update | महत्त्वाच्या बातम्या लाईव्ह | 29 November 2026 | tv9 Marathi",
+      "channelTitle": "TV9 Marathi",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T12:24:12Z"
+    },
+    "UCcQTRi69dsVYHN3exePtZ1A:Q2W6Nxe9ooY": {
+      "videoId": "Q2W6Nxe9ooY",
+      "channelId": "UCcQTRi69dsVYHN3exePtZ1A",
+      "title": "[🔴속보] 유럽 전면전 위기에 트럼프 비상 제동/러시아 &#39;50만 명 떼죽음&#39; 초비상...푸틴 &#39;피의 한수&#39;/2026년 11월 30일(월)/KBS",
+      "channelTitle": "KBS News",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:31:36Z"
+    },
+    "UC8-Us0P-XZJbVie1DhL55Bw:_QisNL1eb-s": {
+      "videoId": "_QisNL1eb-s",
+      "channelId": "UC8-Us0P-XZJbVie1DhL55Bw",
+      "title": "PÓS-JOGO AO VIVO: Corinthians 3x1 Grêmio; Palmeiras vence a Libertadores | MESA REDONDA (29/11/2026)",
+      "channelTitle": "Mesa Redonda",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T00:00:11Z"
+    },
+    "UC5wKpLWxAZBZrunls3mzwEw:J8JLSoU_B2w": {
+      "videoId": "J8JLSoU_B2w",
+      "channelId": "UC5wKpLWxAZBZrunls3mzwEw",
+      "title": "ถ่ายทอดสด เรื่องเล่าเช้านี้ วันที่ 30 พฤศจิกายน 2569",
+      "channelTitle": "เรื่องเล่าเช้านี้",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:00:46Z"
+    },
+    "UCRUV3nUNSc-xpBrTwQOCQQg:Eum5VYXik-Y": {
+      "videoId": "Eum5VYXik-Y",
+      "channelId": "UCRUV3nUNSc-xpBrTwQOCQQg",
+      "title": "#ENVIVO 🔴 Elecciones Seccionales 2026: Conoce los primeros resultados | Ecuavisa Noticias Ecuador",
+      "channelTitle": "Ecuavisa",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T11:37:42Z"
+    },
+    "UCYUGo6ZfQZCTMrK9rMDijNQ:iGr58P9Ee5k": {
+      "videoId": "iGr58P9Ee5k",
+      "channelId": "UCYUGo6ZfQZCTMrK9rMDijNQ",
+      "title": "🔴LIVE :: 집회 도중 갑자기..&quot;천국에서 온 편지&quot; 전광판에 띄운 AI 이해찬에 &#39;일동 얼음&#39; #반명 #집회 #민주당 #김민석 #최민희 (1130_월)",
+      "channelTitle": "뉴스토마토",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:19:58Z"
+    },
+    "UC8EdTmyUaFIfZvVttJ9lgIA:U8JHPWovjxc": {
+      "videoId": "U8JHPWovjxc",
+      "channelId": "UC8EdTmyUaFIfZvVttJ9lgIA",
+      "title": "🔴 CHILEVISIÓN EN VIVO: Domingo 29 de noviembre de 2026📺",
+      "channelTitle": "Chilevisión",
+      "topic": "entertainment",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T18:00:55Z"
+    },
+    "UCi1noPwDEaeFQUvJY5uQxnw:4FrXkO2CKxo": {
+      "videoId": "4FrXkO2CKxo",
+      "channelId": "UCi1noPwDEaeFQUvJY5uQxnw",
+      "title": "부전시장 재래시장 전통시장 오늘의 게스트 외계인 트로트 댄스 #부산",
+      "channelTitle": "킹혀기 [hyeuki]",
+      "topic": "music",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:41:51Z"
+    },
+    "UCt4t-jeY85JegMlZ-E5UWtA:uNXVfP5t8Kk": {
+      "videoId": "uNXVfP5t8Kk",
+      "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "title": "Delimitation Bill News LIVE: Rahul Gandhi -Mallikarjun Kharge से मुलाकात के बाद Stalin का बड़ा बयान",
+      "channelTitle": "Aaj Tak",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T11:46:23Z"
+    },
+    "UCqUBA96OsqMgSFvTwLXY9yw:7JBeLX1_0FQ": {
+      "videoId": "7JBeLX1_0FQ",
+      "channelId": "UCqUBA96OsqMgSFvTwLXY9yw",
+      "title": "Live : TNN News ข่าวเช้า วันจันทร์ที่ 30 พฤศจิกายน พ.ศ.2569 เวลา 06.00-09.00 น.",
+      "channelTitle": "TNN",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:01:45Z"
+    },
+    "UCqX-wBvNcOrF9XTNVez1NjA:Kwffud6wmPQ": {
+      "videoId": "Kwffud6wmPQ",
+      "channelId": "UCqX-wBvNcOrF9XTNVez1NjA",
+      "title": "Reaccionamos a Gran Hermano Uruguay  EN VIVO GALA DE ELIMINACIÓN | Programa 51| 27/11/2026",
+      "channelTitle": "Gran Hermano Uruguay",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {
+        "blocked": [
+          "BR",
+          "CO",
+          "MX"
+        ]
+      },
+      "started_utc": "2026-11-30T00:02:59Z"
+    },
+    "UCjUrQJqEIfO1e52faNzt04g:8I26ADP1DGc": {
+      "videoId": "8I26ADP1DGc",
+      "channelId": "UCjUrQJqEIfO1e52faNzt04g",
+      "title": "Ted Failon DJ Chacha sa True FM Livestream | November 30, 2026",
+      "channelTitle": "105.9 True FM",
+      "topic": "entertainment",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T00:47:28.153065+00:00",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:07:22Z"
     }
   },
-  "search_cursors": {},
+  "api_meter": {
+    "day": "2026-11-29",
+    "used": 20
+  },
+  "search_cursors": {
+    "world": "CDIQAA"
+  },
   "search_meter": {
     "day": "2026-11-29",
-    "used": 0
-  }
+    "used": 1
+  },
+  "region_metadata": {}
 }
