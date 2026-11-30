@@ -289,21 +289,26 @@ def extract_repository_links(raw: bytes, provider: str) -> list[str]:
             found.append(link)
     return list(dict.fromkeys(found))
 
+def official_publisher_sites():
+    directory = read_json(ROOT / "site" / "official-access.json", {})
+    official = {}
+    for entry in directory.get("publisherResearch", []) + directory.get("free", []):
+        url = entry.get("publisherSite") or entry.get("url", "")
+        if safe_url(url) and urllib.parse.urlsplit(url).hostname not in (
+                "youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"):
+            official.setdefault(url, entry)
+    return official
+
+
 def probe_official_publishers(now, fetcher=fetch_bytes, sources=None):
     day=now.date().toordinal()
     date=now.date().isoformat()
     sources={} if sources is None else sources
-    # Rotate publisher-owned pages already in the existing editorial directory.
     # A reachable page is research evidence, never playback or rights evidence.
-    directory = read_json(ROOT / "site" / "official-access.json", {})
-    official=[]
-    for entry in directory.get("free",[]):
-        url=entry.get("publisherSite") or entry.get("url","")
-        if safe_url(url) and urllib.parse.urlsplit(url).hostname not in ("youtube.com","www.youtube.com"):
-            official.append((entry,url))
+    official = list(official_publisher_sites().items())
     verified_pages = []
-    for offset in range(min(4,len(official))):
-        entry,url = official[(day*4+offset)%len(official)]
+    for offset in range(min(10,len(official))):
+        url,entry = official[(day*10+offset)%len(official)]
         try:
             raw=fetcher(url, 1_500_000).decode("utf-8","replace")
             links=set()

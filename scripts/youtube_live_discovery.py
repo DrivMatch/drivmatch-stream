@@ -2,7 +2,7 @@
 """Stream Now YouTube LIVE discovery (official YouTube Data API only).
 
 Research records are NOT evidence of broadcast rights or embed permission.
-No HTML scraping, stream extraction, conversion or HLS proxying.
+Publisher-page links are checked for identity. No stream extraction, conversion or HLS proxying.
 No data belonging to users, favorites or watch history is read or written.
 """
 from __future__ import annotations
@@ -17,6 +17,13 @@ from pathlib import Path
 import urllib.error
 import urllib.parse
 import urllib.request
+
+try:
+    from . import publisher_qualification as publishers
+    from .global_channel_discovery import official_publisher_sites
+except ImportError:
+    import publisher_qualification as publishers
+    from global_channel_discovery import official_publisher_sites
 
 ROOT=Path(__file__).resolve().parents[1]
 STATE=ROOT/"data/youtube-live-research.json"
@@ -307,6 +314,11 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
     market_codes=set(hourly_market_codes()) if hourly else set()
     checks=0;errors=[];verified=[];scanned=[];ended=[]
     decisions={}
+    qualifications={}
+    publisher_pages=data.get("publisher_pages",{})
+    scanned_publishers=[]
+    sites={}
+    previous_qualifications=data.get("publisher_qualifications",{})
     if not os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
@@ -479,19 +491,29 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
         day=now.date().toordinal()
         region_metadata={channel:value for channel,value in region_metadata.items()
                          if day-value.get("day",0)<7}
-        pending=sorted({item["channelId"] for item in records.values()
-                        if item.get("last_seen_utc")==now.isoformat()
-                        and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
-                        and item["channelId"] not in region_metadata})
+        sites=official_publisher_sites()
+        trusted_domains={publishers.domain(url) for url in sites}
+        current_channels={item["channelId"] for item in records.values()
+                          if item.get("last_seen_utc")==now.isoformat()
+                          and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"}
+        pending=sorted(channel for channel in current_channels
+                       if "publisher_domains" not in region_metadata.get(channel,{}))
         for offset in range(0,len(pending),50):
             batch=pending[offset:offset+50]
             try:
                 data_api=api_json("channels",{"part":"snippet","id":",".join(batch)},fetch)
                 for row in data_api.get("items",[]):
                     if row.get("id") in batch:
-                        code=(row.get("snippet") or {}).get("country")
-                        region_metadata[row["id"]]={"code":code if code in market_codes else "OTHER","day":day}
+                        snippet=row.get("snippet") or {}
+                        code=snippet.get("country")
+                        region_metadata[row["id"]]={"code":code if code in market_codes else "OTHER","day":day,
+                                                    "checked_at":now.isoformat(),
+                                                    **publishers.profile_evidence(snippet,trusted_domains)}
             except Exception as exc: errors.append(api_failure("country",exc))
+        # Rechecks may reuse evidence but never repeat publisher requests.
+        publisher_fetch=publishers.fetch_publisher if transport is None and search_mode!="recheck" else None
+        qualifications,publisher_pages,scanned_publishers=publishers.qualify(
+            now,region_metadata,publisher_pages,sites,fetch=publisher_fetch,active_channels=current_channels)
     sample_audit = None
     if audit_sample and os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         try:
@@ -522,14 +544,14 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
                           "embed_status":("EXTERNAL_ONLY" if item["access_state"]=="LIVE_CONFIRMED_EXTERNAL_ONLY"
                                           else "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"),
                           "rights_status":"UNVERIFIED_TERRITORY_AND_EVENT"})
-    # Do not replace an existing published catalog if API absent/error. Output
-    # remains research-only; publishing requires legal, product and QA review.
+    # The snapshot contains no permanent catalog entries or user data.
     state.parent.mkdir(parents=True,exist_ok=True)
     snapshot={"schema":1,"updated_at":now.isoformat(),"candidates":records,
               "api_meter":{"day":pacific_day,"used":misc_used}}
     if hourly:
         snapshot.update(search_cursors=cursors,search_meter={"day":pacific_day,"used":budget["used"]},
-                        api_meter={"day":pacific_day,"used":misc_used},region_metadata=region_metadata)
+                        api_meter={"day":pacific_day,"used":misc_used},region_metadata=region_metadata,
+                        publisher_pages=publisher_pages,publisher_qualifications=qualifications)
     state.write_text(json.dumps(snapshot,
                                 indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     report={"schema":1,"ended_video_ids":ended,"api_calls":api_counts,"read_quota":{"day":pacific_day,"used":misc_used,"available":allowance_misc},"run_utc":now.isoformat(),"searches_attempted":checks,
@@ -542,7 +564,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
         report["search_quota"]={"day":pacific_day,"used":budget["used"],"available":continuous_quota}
         report["watchlist_responded"]=watchlist_responded
         report["detail_batches"]=detail_batches
-        report["discovered_live_links"] = [
+        discovered = [
             {"id":"ytlive:"+item["videoId"],"name":item["channelTitle"] or item["title"] or item["channelId"],
              "title":item["title"],"code":region_metadata.get(item["channelId"],{}).get("code","OTHER"),
              "genre":item["topic"],
@@ -555,20 +577,45 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
             if item.get("last_seen_utc")==now.isoformat()
             and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
         ]
-        report["confirmed_channels_for_review"] = len({
-            item["channelId"] for item in records.values()
-            if item.get("last_seen_utc")==now.isoformat()
-            and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
-        })
+        pending_channels=set()
+        qualified_embeds=0
+        qualified_external=0
+        report["discovered_live_links"]=[]
+        playback_by_video={item["videoId"]:item.get("playback_policy") for item in records.values()
+                           if item.get("last_seen_utc")==now.isoformat()}
+        for row in discovered:
+            channel=row["channelId"]
+            evidence=qualifications.get(channel)
+            if not evidence:
+                pending_channels.add(channel)
+                report["discovered_live_links"].append(row)
+                continue
+            row.update(identity="PUBLISHER_EVIDENCE_VERIFIED",publisher_evidence=evidence,
+                       rights_status="UNVERIFIED_TERRITORY_AND_EVENT",provider="youtube")
+            if playback_by_video.get(row["videoId"])=="publisher_review_only":
+                row["embed_status"]="API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"
+                report["api_eligible_curated_lives"].append(row)
+                qualified_embeds+=1
+            else:
+                report["confirmed_external_lives"].append(row)
+                qualified_external+=1
+        report["confirmed_channels_for_review"]=len(pending_channels)
+        report["publisher_qualification"]={
+            "sources_qualified":len(qualifications),
+            "sources_newly_qualified":len(qualifications.keys()-previous_qualifications.keys()),
+            "qualified_sources_live":len({row["channelId"] for row in discovered} & qualifications.keys()),
+            "embedded_lives":qualified_embeds,
+            "external_lives":qualified_external,"pending_sources":len(pending_channels),
+            "official_sites_available":len(sites),
+            "sites_checked":scanned_publishers}
     live_links=report.get("discovered_live_links",[])
     report["discovery_decisions"]=decisions
     if sample_audit is not None: report["external_sample_audit"]=sample_audit
     if hourly:
         classes=("youtube_restriction","publisher_review_only","unknown")
         report["external_playback_policy"]={kind:sum(
-            item.get("last_seen_utc")==now.isoformat() and
-            item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING" and
-            item.get("playback_policy","unknown")==kind for item in records.values()) for kind in classes}
+            playback_by_video.get(item["videoId"],"unknown")==kind
+            for item in live_links+report["confirmed_external_lives"]) for kind in classes}
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
         "confirmed_lives":len(reviewed)+len(live_links),
         "eligible_embeds":len(report["api_eligible_curated_lives"]),

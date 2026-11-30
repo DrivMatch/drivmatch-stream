@@ -53,10 +53,24 @@ jobs:
         run: |
           set -euo pipefail
           route="repos/$GITHUB_REPOSITORY/actions/workflows/streamnow-youtube-hourly.yml/runs"
-          active="$(gh api "$route?branch=main&per_page=10" --jq '[.workflow_runs[] | select(.status != "completed")] | length')"
-          if [ "$active" -gt 0 ]; then exit 0; fi
-          if gh api "repos/$GITHUB_REPOSITORY/contents/data/youtube-hourly-report.json?ref=main"               --jq .content | base64 -d > /tmp/streamnow-heartbeat.json &&
-             python3 -c 'import datetime as d,json; r=json.load(open("/tmp/streamnow-heartbeat.json")); t=d.datetime.fromisoformat(r["run_utc"]); raise SystemExit(not 0 <= (d.datetime.now(d.timezone.utc)-t).total_seconds() < 1200)'; then
+          runs="$(gh api "$route?branch=main&per_page=20")"
+          active="$(jq '[.workflow_runs[] | select(.status != "completed")] | length' <<< "$runs")"
+          if [ "$active" -gt 0 ]; then
+            echo 'YouTube recovery skipped: monitoring is already queued or running.'
+            exit 0
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/contents/data/youtube-hourly-report.json?ref=main" \
+            --jq .content | base64 -d > /tmp/streamnow-heartbeat.json
+          age="$(python3 -c 'import datetime as d,json; r=json.load(open("/tmp/streamnow-heartbeat.json")); t=d.datetime.fromisoformat(r["run_utc"]); print(int((d.datetime.now(d.timezone.utc)-t).total_seconds()))')"
+          if [ "$age" -lt 1200 ]; then
+            echo "YouTube recovery skipped: monitoring report is fresh (age ${age}s)."
+            exit 0
+          fi
+          recent="$(jq '[.workflow_runs[] | select(.event == "workflow_dispatch" and
+            (now - (.created_at | fromdateiso8601)) < 1200)] | length' <<< "$runs")"
+          if [ "$recent" -gt 0 ]; then
+            echo 'YouTube recovery skipped: a dispatch has already been attempted within 20 minutes.'
             exit 0
           fi
           gh workflow run streamnow-youtube-hourly.yml --ref main -f monitor_mode=recheck
+          echo "YouTube recovery dispatched in recheck mode (age ${age}s, zero searches)."

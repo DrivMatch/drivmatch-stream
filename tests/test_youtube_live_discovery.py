@@ -138,6 +138,45 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         self.assertEqual(report["discovered_live_links"][0]["code"],"ES")
         self.assertEqual(report["discovered_live_links"][0]["genre"],"news")
 
+    def test_publisher_qualification_embeds_only_current_unrestricted_lives(self):
+        channel="UCaaaaaaaaaaaaaaaaaaaaaa"
+        vids=(VID,"abcdefghi02","abcdefghi03")
+        site="https://www.broadcaster.example/"
+        ended=False
+
+        def fetch(endpoint, params):
+            if endpoint=="search":
+                return {"items":[{"id":{"videoId":vid},"snippet":{"channelId":channel}} for vid in vids]}
+            if endpoint=="channels":
+                return {"items":[{"id":channel,"snippet":{"description":site,"country":"ES"}}]}
+            return {"items":[{"id":vid,"snippet":{"channelId":channel,"liveBroadcastContent":"live"},
+                              "status":{"embeddable":True,"privacyStatus":"public"},
+                              "contentDetails":{"regionRestriction":{"blocked":["BR"]}} if index==1 else {},
+                              "liveStreamingDetails":{"actualEndTime":NOW.isoformat()} if index==2 or ended else {}}
+                             for index,vid in enumerate(vids)]}
+
+        with tempfile.TemporaryDirectory() as directory:
+            state=Path(directory)/"state.json"
+            state.write_text(json.dumps({"publisher_pages":{site:{
+                "day":NOW.date().toordinal(),"checked_at":NOW.isoformat(),
+                "links":{channel:"https://www.youtube.com/channel/"+channel}}}}))
+            with patch.multiple(yt, HOURLY_STATE=state, HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt,"official_ids",return_value={}), \
+                 patch.object(yt,"official_publisher_sites",return_value={site:{"code":"ES"}}):
+                report=yt.run(NOW,fetch,hourly=True,search_mode="release")
+                ended=True
+                recheck=yt.run(NOW+dt.timedelta(minutes=5),fetch,hourly=True,search_mode="recheck")
+        self.assertEqual(report["coverage"]["eligible_embeds"],1)
+        self.assertEqual(report["coverage"]["available_links"],1)
+        self.assertEqual(report["api_eligible_curated_lives"][0]["identity"],"PUBLISHER_EVIDENCE_VERIFIED")
+        self.assertEqual(report["confirmed_external_lives"][0]["videoId"],vids[1])
+        self.assertEqual(report["publisher_qualification"]["sources_qualified"],1)
+        self.assertEqual(report["confirmed_channels_for_review"],0)
+        self.assertEqual(recheck["searches_attempted"],0)
+        self.assertEqual(recheck["coverage"]["confirmed_lives"],0)
+        self.assertEqual(set(recheck["ended_video_ids"]),set(vids[:2]))
+
     def test_external_audit_separates_platform_restriction_and_review(self):
         ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
         report={"run_utc":NOW.isoformat(),"discovered_live_links":[{"videoId":vid,"channelId":ID} for vid in ids]}

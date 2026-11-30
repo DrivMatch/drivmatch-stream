@@ -16,6 +16,10 @@ on:
     paths:
       - '.github/workflows/streamnow-youtube-hourly.yml'
       - 'scripts/youtube_live_discovery.py'
+      - 'scripts/publisher_qualification.py'
+      - 'tests/test_publisher_qualification.py'
+      - 'scripts/global_channel_discovery.py'
+      - 'site/official-access.json'
       - 'tests/test_youtube_live_discovery.py'
 
 permissions:
@@ -36,12 +40,12 @@ jobs:
       - name: Verify discovery and catalog isolation
         run: |
           python3 -m unittest discover -s tests -p 'test_youtube_live_discovery.py' -v
+          python3 -m unittest discover -s tests -p 'test_publisher_qualification.py' -v
           python3 scripts/streamnow_favorites_release_gate.py --mode catalog
       - name: Discover and save leads for review
         env:
           STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA: ${{ vars.STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA }}
           MONITOR_MODE: ${{ inputs.monitor_mode }}
-          PREVIOUS_SHA: ${{ github.event.before }}
           EVENT_NAME: ${{ github.event_name }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
           STREAMNOW_YOUTUBE_DATA_API_KEY: ${{ secrets.STREAMNOW_YOUTUBE_DATA_API_KEY }}
@@ -58,20 +62,13 @@ jobs:
             '17 * * * *') mode=global ;;
             *) mode=recheck ;;
           esac
-          args=()
-          if [ "$EVENT_NAME" = "push" ] && [ -n "$PREVIOUS_SHA" ]; then
-            if git fetch --depth=1 origin "$PREVIOUS_SHA" &&
-               git show "$PREVIOUS_SHA:data/youtube-hourly-report.json" > /tmp/streamnow-previous-live.json; then
-              args+=(--audit-sample /tmp/streamnow-previous-live.json)
-            fi
-          fi
-          python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode" "${args[@]}"
+          python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode"
           if [ "$EVENT_NAME" = "push" ]; then
             jq -e '.searches_attempted > 0 and .queries[0].country == "OTHER"' data/youtube-hourly-report.json >/dev/null
           fi
           {
             echo '### YouTube live monitoring'
-            echo 'Confirmed lives are shared as YouTube links. Publisher and embed review remain required for permanent entries.'
+            echo 'Confirmed lives use the official player when identity and playback checks pass. Other lives remain platform links.'
             echo '~~~json'
             cat data/youtube-hourly-report.json
             echo '~~~'
@@ -105,12 +102,12 @@ jobs:
             if curl -fsS --max-time 12 -D /tmp/streamnow-live-headers.txt \
                 "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                 -o /tmp/streamnow-live-production.json &&
-               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v13' /tmp/streamnow-live-headers.txt &&
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v14' /tmp/streamnow-live-headers.txt &&
                jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and
                  (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
                    (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \
                    /tmp/streamnow-live-production.json >/dev/null; then
-              jq -c '{run_utc,coverage,api_calls,read_quota,search_quota,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
+              jq -c '{run_utc,coverage,api_calls,read_quota,search_quota,publisher_qualification,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
                 /tmp/streamnow-live-production.json | tee -a "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

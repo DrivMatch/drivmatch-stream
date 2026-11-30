@@ -953,13 +953,13 @@ function loadYouTubeEvents(){
     var row=rows[i],checked=Date.parse(row.live_api_checked_at),expires=Date.parse(row.expires_at);
     var started=Date.parse(row.started_utc);
     if(/^UC[A-Za-z0-9_-]{22}$/.test(row.channelId)&&/^[A-Za-z0-9_-]{11}$/.test(row.videoId)&&
-       (row.identity==="CURATED_OFFICIAL"||(row.identity==="YOUTUBE_CHANNEL_UNREVIEWED"&&row.embed_status==="EXTERNAL_ONLY"))&&
+       (row.identity==="CURATED_OFFICIAL"||row.identity==="PUBLISHER_EVIDENCE_VERIFIED"||(row.identity==="YOUTUBE_CHANNEL_UNREVIEWED"&&row.embed_status==="EXTERNAL_ONLY"))&&
        (row.embed_status==="API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"||row.embed_status==="EXTERNAL_ONLY")&&
        checked<=now&&now<expires&&expires-checked<=7200000){
       var rank=started<=checked?started:checked;
       var current=events[row.channelId];
       var event={id:row.videoId,channelId:row.channelId,expires:expires,rank:rank,
-        external:row.embed_status==="EXTERNAL_ONLY",discovered:row.identity==="YOUTUBE_CHANNEL_UNREVIEWED",
+        external:row.embed_status==="EXTERNAL_ONLY",discovered:row.identity!=="CURATED_OFFICIAL",
         name:String(row.name||row.channelId),title:String(row.title||""),genre:String(row.genre||"other"),
         code:/^[A-Z]{2}$/.test(row.code)?(row.code==="GB"?"UK":row.code):"OTHER",
         restricted:!!(row.region_restrictions&&(row.region_restrictions.allowed||row.region_restrictions.blocked))};
