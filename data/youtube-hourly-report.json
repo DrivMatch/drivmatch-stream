@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "3xY3UPXSYVc"
+    "Kj3T8ns8RT8"
   ],
   "api_calls": {
     "channels": 2,
@@ -11,10 +11,10 @@
   },
   "read_quota": {
     "day": "2026-11-30",
-    "used": 22,
+    "used": 44,
     "available": 9950
   },
-  "run_utc": "2026-11-30T09:19:18.841583+00:00",
+  "run_utc": "2026-11-30T09:23:47.831431+00:00",
   "searches_attempted": 1,
   "queries": [
     {
@@ -23,7 +23,7 @@
       "term": null
     }
   ],
-  "candidates_total": 422,
+  "candidates_total": 430,
   "api_eligible_curated_lives": [
     {
       "id": "ytlive:Sd7qvzRlx8U",
@@ -37,10 +37,10 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:50:21Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00",
+      "expires_at": "2026-11-30T09:43:47.831431+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
     },
@@ -56,10 +56,10 @@
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:46:22Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00",
+      "expires_at": "2026-11-30T09:43:47.831431+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
     },
@@ -75,12 +75,41 @@
       "channel_key": "es-el-toro-tv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T05:54:45Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00",
+      "expires_at": "2026-11-30T09:43:47.831431+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
+    },
+    {
+      "id": "ytlive:h2HvOtP6Rm0",
+      "name": "Seneweb TV",
+      "title": "Suivez Matinale.Sn de ce Lundi 30 Novembre 2026",
+      "code": "SN",
+      "genre": "news",
+      "videoId": "h2HvOtP6Rm0",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "started_utc": "2026-11-30T08:01:59Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T09:43:47.831431+00:00",
+      "publisher_evidence": [
+        {
+          "publisher_site": "https://www.seneweb.com/",
+          "publisher_domain": "seneweb.com",
+          "youtube_url": "https://www.youtube.com/@SenewebTV",
+          "channel_id": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+          "checked_at": "2026-11-30T09:23:47.831431+00:00",
+          "profile_checked_at": "2026-11-30T09:23:47.831431+00:00",
+          "criteria": "official_site_named_channel_link_and_api_identity_match_v1",
+          "distribution_rights": "UNVERIFIED"
+        }
+      ],
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube"
     }
   ],
   "confirmed_external_lives": [],
@@ -89,7 +118,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-11-30",
-    "used": 1,
+    "used": 2,
     "available": 96
   },
   "watchlist_responded": 16,
@@ -105,10 +134,10 @@
       "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-29T20:06:34Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:9jqk8of1Sok",
@@ -120,10 +149,10 @@
       "channelId": "UCXm0bpjlfB0AF-ZdPhT0K1A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:56:50Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:S2uqoQRkVQI",
@@ -135,10 +164,10 @@
       "channelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T04:54:50Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:JCii5qFV24E",
@@ -150,10 +179,10 @@
       "channelId": "UCQ2W9GCHctD59vQpvLKVg3g",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T05:28:52Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:COl1HaNYsHg",
@@ -165,10 +194,10 @@
       "channelId": "UC-6FrLSB7eFVXqEeDNADaQg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:12:18Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:e3ze0CmUt3g",
@@ -180,10 +209,10 @@
       "channelId": "UCQ3v4nNWdPOnFe691ZCon9A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:10:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:UHYxMVIZdTo",
@@ -195,10 +224,10 @@
       "channelId": "UCWxcAUWjF3B_S6fFLqOh7Rw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T03:32:05Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:ixDEeb7sS_U",
@@ -210,10 +239,10 @@
       "channelId": "UCirWugW5e03u3DUGA87s58A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:35:31Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:b3Uwedeu8fU",
@@ -225,10 +254,10 @@
       "channelId": "UCv1tOT645xHOJrwdGlzjMaA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:30:37Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:o4bfjYxPK3k",
@@ -240,10 +269,10 @@
       "channelId": "UCe4z-wPhHfa9zoP-87nUOtA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:13:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:e4fs8cTBzQ0",
@@ -255,10 +284,10 @@
       "channelId": "UCtbo6_eDG7zEtaOtcSltJkA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:10:05Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:aywRp1B603U",
@@ -270,10 +299,10 @@
       "channelId": "UCGNuKLTxdlYUFcLCl2oh5nw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:48:53Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:JkRBIhoOFts",
@@ -285,10 +314,10 @@
       "channelId": "UCe4z-wPhHfa9zoP-87nUOtA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:41:25Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:YONSKONfyW8",
@@ -300,10 +329,10 @@
       "channelId": "UCh_ilHTu7pYJ11_XKlT_9sA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:57:47Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:NfHAVwVbFmE",
@@ -315,10 +344,10 @@
       "channelId": "UC5fkmrA5VDTr2IU7lPmpsHA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:00:11Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:pv627ogHPxc",
@@ -330,10 +359,10 @@
       "channelId": "UCkinYTS9IHqOEwR1Sze2JTw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T01:33:34Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:L65gFlGW7m8",
@@ -345,25 +374,10 @@
       "channelId": "UCQIycDaLsBpMKjOCeaKUYVg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:28:06Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
-    },
-    {
-      "id": "ytlive:Kj3T8ns8RT8",
-      "name": "YTN 라디오",
-      "title": "🔴[LIVE] ★서용주X강찬호X조상호★ &quot;정치적 사형 선고 상태&quot; 최민희, 법적 대응 시사? l #이동형 #김민석 #이재명 #정청래 #국민의힘 #최민희 #조희대",
-      "code": "KR",
-      "genre": "news",
-      "videoId": "Kj3T8ns8RT8",
-      "channelId": "UCwRljhjVWtLqAKbsWGPU_OA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
-      "started_utc": "2026-11-30T07:48:25Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:_Dc7O-OBASg",
@@ -375,10 +389,10 @@
       "channelId": "UCV9gIwasozKlwz5U2Sa2q6g",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:50:29Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:CJQXhC-mYM4",
@@ -390,10 +404,10 @@
       "channelId": "UC-JFyL0zDFOsPMpuWu39rPA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:29:14Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:DYEcXuEsXBU",
@@ -405,10 +419,10 @@
       "channelId": "UCkquFW943phrj5RbNqtqj4w",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:37:54Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:JgeXZgY9Z6U",
@@ -420,10 +434,10 @@
       "channelId": "UCAAvO0ehWox1bbym3rXKBZw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:10:05Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:4Nx3nUmkiU0",
@@ -435,10 +449,10 @@
       "channelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:39:16Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:p2fWKn470B4",
@@ -450,10 +464,10 @@
       "channelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:42:02Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:0xIfRRAzm4g",
@@ -465,10 +479,10 @@
       "channelId": "UC8Z-VjXBtDJTvq6aqkIskPg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:07:37Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:KJQw2Wsfb0k",
@@ -480,10 +494,10 @@
       "channelId": "UC2ziCMHFPWkFHjocUMXT__Q",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T05:33:31Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:DbNG_B33jQ8",
@@ -495,10 +509,10 @@
       "channelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:00:15Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:jrxfu8XDTxw",
@@ -510,10 +524,10 @@
       "channelId": "UCYlh4lH762HvHt6mmiecyWQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:31:58Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:GPzx_IdN1EY",
@@ -525,10 +539,10 @@
       "channelId": "UC8Z-VjXBtDJTvq6aqkIskPg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:37:05Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:55L596EXECY",
@@ -540,10 +554,10 @@
       "channelId": "UCrcpw88HvKJ0skdsHniCJtQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:58:22Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:q9os_tSnFrk",
@@ -555,10 +569,10 @@
       "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:25:59Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:P_eOOP9Bc2w",
@@ -570,10 +584,10 @@
       "channelId": "UCbf0XHULBkTfv2hBjaaDw9Q",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:18:32Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:Ke_Sygala8c",
@@ -585,10 +599,10 @@
       "channelId": "UCH7nv1A9xIrAifZJNvt7cgA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T03:00:29Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:JEairkAO7b8",
@@ -600,10 +614,10 @@
       "channelId": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:58:21Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:nBHxfLCo9Uo",
@@ -615,10 +629,10 @@
       "channelId": "UCcQTRi69dsVYHN3exePtZ1A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:18:30Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:8O1oayX87mI",
@@ -630,10 +644,10 @@
       "channelId": "UC-JFyL0zDFOsPMpuWu39rPA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T04:22:45Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:oceWmMaYPaY",
@@ -645,10 +659,10 @@
       "channelId": "UCvmb312cAUQwi90rX1h1ClA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:56:20Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:AjHoWd5ovIU",
@@ -660,10 +674,10 @@
       "channelId": "UCBbpLKJLhIbDd_wX4ubU_Cw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T04:43:11Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:9LLuxicPL5s",
@@ -675,10 +689,10 @@
       "channelId": "UCF7tJpqRL1kVSAOk3UMfSPQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:31:00Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:3eDycsBZTE0",
@@ -690,10 +704,10 @@
       "channelId": "UCIp_SNUx0TK3toy-FOfa0cA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T07:36:50Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:Ke4D4Uz8urs",
@@ -705,10 +719,10 @@
       "channelId": "UCQ2W9GCHctD59vQpvLKVg3g",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:28:29Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:UOzpJNUyUv4",
@@ -720,10 +734,10 @@
       "channelId": "UCW9A1mvMHxVrGViwx4WCbcQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:30:36Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:0J4ktn3vjAE",
@@ -735,10 +749,10 @@
       "channelId": "UCl5YgCiwSRVOiC2Nd1P9v1A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:06:43Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:2pCENQIoCdE",
@@ -750,10 +764,10 @@
       "channelId": "UCgTMlZk7bL7e61Lfm3IXCvQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T08:29:45Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:A2TVIEmKHWg",
@@ -765,10 +779,10 @@
       "channelId": "UCV_19a4G06xvwwLiRBfipnA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:25:30Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:ad6AE9kk4oo",
@@ -780,25 +794,10 @@
       "channelId": "UCtbo6_eDG7zEtaOtcSltJkA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T04:18:49Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
-    },
-    {
-      "id": "ytlive:h2HvOtP6Rm0",
-      "name": "Seneweb TV",
-      "title": "Suivez Matinale.Sn de ce Lundi 30 Novembre 2026",
-      "code": "SN",
-      "genre": "news",
-      "videoId": "h2HvOtP6Rm0",
-      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
-      "started_utc": "2026-11-30T08:01:59Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:_9lW51Zo3zc",
@@ -810,10 +809,10 @@
       "channelId": "UCtFQDgA8J8_iiwc5-KoAQlg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:37:50Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:WOcEjPocmPU",
@@ -825,10 +824,10 @@
       "channelId": "UC_wOU3PYfF5yNQ00nthAkfA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T06:29:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     },
     {
       "id": "ytlive:GdCI3_l8QpQ",
@@ -840,96 +839,172 @@
       "channelId": "UChlv4GSd7OQl3js-jkLOnFA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T09:19:18.841583+00:00",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
       "started_utc": "2026-11-30T04:50:54Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T09:39:18.841583+00:00"
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
+    },
+    {
+      "id": "ytlive:wnHpRY2WWBo",
+      "name": "LT Spider Hero",
+      "title": "Spider-Man: Into The Spider-Verse (2026) | Spider-Man: Brand New Day - Avengers - Thor - Superheroes",
+      "code": "US",
+      "genre": "movies",
+      "videoId": "wnHpRY2WWBo",
+      "channelId": "UCzbMCXJWBPyHWA1E8BOHz2Q",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "started_utc": "2026-11-30T04:35:10Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
+    },
+    {
+      "id": "ytlive:b7oyWsC6hic",
+      "name": "terodigital",
+      "title": "🔴 [LIVE] “กัน จอมพลัง” สยอง ! เปิดม้าตัวที่ 2 โยงกินหรู-อยู่สบาย ? #ถกไม่เถียง",
+      "code": "TH",
+      "genre": "news",
+      "videoId": "b7oyWsC6hic",
+      "channelId": "UCq2_AaNWBd0kxzR1HL2yhsw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "started_utc": "2026-11-30T08:37:37Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
+    },
+    {
+      "id": "ytlive:T9WTtx4hQvA",
+      "name": "News In Nepal",
+      "title": "🔴LIVE:  भर्खरै बालेनले गरे यस्तो निर्णय । मन्त्रीपरिषद् बैठकका बोल्ड निर्णयहरु Balen Cabinet Live",
+      "code": "NP",
+      "genre": "news",
+      "videoId": "T9WTtx4hQvA",
+      "channelId": "UCzZzFbHiKyEGJW1NzM8uy8A",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "started_utc": "2026-11-30T07:33:22Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
+    },
+    {
+      "id": "ytlive:u02-Z9xwtgg",
+      "name": "PuthiyathalaimuraiTV",
+      "title": "🔴LIVE: அனல் பறக்கும் விவாதம்.. பரபரப்பின் உச்சத்தில் நாடாளுமன்றம் | Delimitation Bill | Parliament",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "u02-Z9xwtgg",
+      "channelId": "UCmyKnNRH0wH-r8I-ceP-dsg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "started_utc": "2026-11-30T06:38:33Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
+    },
+    {
+      "id": "ytlive:VChU_-vbQeo",
+      "name": "YK Tv Network",
+      "title": "🔴LIVE: శ్రీకాకుళంలో కౌంటింగ్ జోరు.. మేయర్ పీఠంపై కూర్చునేదెవరు? | Srikakulam Election Results 2026",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "VChU_-vbQeo",
+      "channelId": "UCWal-RiRDJpvvK1_nDvwRaw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "started_utc": "2026-11-30T05:53:34Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T09:43:47.831431+00:00"
     }
   ],
-  "confirmed_channels_for_review": 44,
+  "confirmed_channels_for_review": 47,
   "publisher_qualification": {
-    "sources_qualified": 0,
-    "sources_newly_qualified": 0,
-    "qualified_sources_live": 0,
-    "embedded_lives": 0,
+    "sources_qualified": 1,
+    "sources_newly_qualified": 1,
+    "qualified_sources_live": 1,
+    "embedded_lives": 1,
     "external_lives": 0,
-    "pending_sources": 44,
-    "official_sites_available": 74,
+    "pending_sources": 47,
+    "official_sites_available": 75,
     "sites_checked": [
       {
-        "url": "https://news.kbs.co.kr/",
-        "country": "KR",
+        "url": "https://www.seneweb.com/",
+        "country": "SN",
         "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 1
       },
       {
-        "url": "https://www3.nhk.or.jp/nhkworld/",
-        "country": "JP",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.channelnewsasia.com/",
-        "country": "SG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.aljazeera.com/",
-        "country": "QA",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sabcnews.com/",
+        "url": "https://www.sabcnews.com/sabcnews/",
         "country": "ZA",
         "status": "URLError",
         "identity_links": 0
       },
       {
-        "url": "https://www.cbc.ca/news",
-        "country": "CA",
+        "url": "https://canalonce.mx/",
+        "country": "MX",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.abc.net.au/news",
-        "country": "AU",
+        "url": "https://webtv.un.org/",
+        "country": "OTHER",
         "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.rnz.co.nz/",
-        "country": "NZ",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.ecuavisa.com/",
-        "country": "EC",
-        "status": "HTTPError",
         "identity_links": 0
       },
       {
-        "url": "https://www.tvn.cl/",
-        "country": "CL",
+        "url": "https://www.world.rugby/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://worldathletics.org/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.fiba.basketball/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://en.volleyballworld.com/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nasa.gov/",
+        "country": "US",
         "status": "REACHABLE",
         "identity_links": 1
+      },
+      {
+        "url": "https://www.arte.tv/fr/",
+        "country": "FR",
+        "status": "REACHABLE",
+        "identity_links": 0
       }
     ]
   },
   "discovery_decisions": {
-    "confirmed": 50
+    "confirmed": 54,
+    "ended": 1
   },
   "external_playback_policy": {
     "youtube_restriction": 0,
-    "publisher_review_only": 50,
+    "publisher_review_only": 53,
     "unknown": 0
   },
   "coverage": {
-    "returned_candidates": 178,
-    "confirmed_lives": 53,
-    "eligible_embeds": 3,
-    "available_links": 50
+    "returned_candidates": 183,
+    "confirmed_lives": 56,
+    "eligible_embeds": 4,
+    "available_links": 53
   }
 }
