@@ -75,7 +75,9 @@ class GlobalSportsTests(unittest.TestCase):
             count+=sports.reserve(used,count,40)
         self.assertEqual(count,40)
         queries=[sports.query(index) for index in range(100)]
-        self.assertEqual(len({query[0] for query in queries}),len(sports.DISCIPLINES))
+        self.assertEqual({query[0] for query in queries},set(sports.DISCIPLINES)|{"broad"})
+        self.assertEqual(sum(query[0]=="broad" for query in queries),40)
+        self.assertTrue(all(query[-1] is None for query in queries if query[0]=="broad"))
         self.assertTrue({None,"17"} <= {query[-1] for query in queries})
         self.assertGreater(len({query[1] for query in queries}),15)
 
