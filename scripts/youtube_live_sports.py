@@ -8,7 +8,7 @@ try:
 except ImportError:
     from youtube_live_editorial import normalized
 
-POLICY_REVISION = 2
+POLICY_REVISION = 3
 
 # Event terms are rotated alongside markets and local live-query vocabulary.
 MARKETS = (
@@ -78,6 +78,16 @@ def reserve(used, sports_used, percent):
 
 
 def query(ordinal, worldwide=False, calendar=None):
+    # Broad live searches reproduce the user's discovery pattern without
+    # requiring a federation name, live keyword or YouTube category.
+    broad = (("BR","pt","esporte"),("PT","pt","desporto"),
+             ("ES","es","deportes"),("US","en","sports"),
+             ("BR","pt","futebol"),("MX","es","fútbol"),
+             ("GB","en","sport"),("FR","fr","sport"),
+             ("IT","it","sport"),("DE","de","Sport"))
+    if ordinal % 5 in (0, 1):
+        code, language, term = broad[((ordinal//5)*2+ordinal%5)%len(broad)]
+        return "broad", code, term, language, None
     index=ordinal%len(DISCIPLINES)
     kind=list(DISCIPLINES)[index]
     terms=DISCIPLINES[kind]
