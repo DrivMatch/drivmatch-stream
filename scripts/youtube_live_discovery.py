@@ -616,10 +616,10 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
         report["external_playback_policy"]={kind:sum(
             playback_by_video.get(item["videoId"],"unknown")==kind
             for item in live_links+report["confirmed_external_lives"]) for kind in classes}
+    embeds=len(report["api_eligible_curated_lives"])
+    external=len(report["confirmed_external_lives"])+len(live_links)
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
-        "confirmed_lives":len(reviewed)+len(live_links),
-        "eligible_embeds":len(report["api_eligible_curated_lives"]),
-        "available_links":len(report["confirmed_external_lives"])+len(live_links)}
+        "confirmed_lives":embeds+external,"eligible_embeds":embeds,"available_links":external}
     output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     return report
 

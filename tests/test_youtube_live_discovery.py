@@ -167,8 +167,8 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                 report=yt.run(NOW,fetch,hourly=True,search_mode="release")
                 ended=True
                 recheck=yt.run(NOW+dt.timedelta(minutes=5),fetch,hourly=True,search_mode="recheck")
-        self.assertEqual(report["coverage"]["eligible_embeds"],1)
-        self.assertEqual(report["coverage"]["available_links"],1)
+        self.assertEqual(report["coverage"],{"returned_candidates":3,"confirmed_lives":2,
+                                           "eligible_embeds":1,"available_links":1})
         self.assertEqual(report["api_eligible_curated_lives"][0]["identity"],"PUBLISHER_EVIDENCE_VERIFIED")
         self.assertEqual(report["confirmed_external_lives"][0]["videoId"],vids[1])
         self.assertEqual(report["publisher_qualification"]["sources_qualified"],1)
