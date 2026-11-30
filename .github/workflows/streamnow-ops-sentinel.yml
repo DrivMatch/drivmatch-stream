@@ -11,8 +11,8 @@ on:
       - Stream Now P0 favorites integrity — independent account audits
     types: [completed]
   schedule:
-    # Backup heartbeat every ~15min; events trigger as soon as a workflow finishes.
-    - cron: '8,23,38,53 * * * *'
+    # Backup heartbeat every 5min; events trigger as soon as a workflow finishes.
+    - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -48,7 +48,7 @@ jobs:
         run: node scripts/streamnow_ops_sentinel.mjs
 
       - name: Recover a missed YouTube monitoring cycle
-        if: ${{ !cancelled() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && (github.event.workflow_run.name == 'Stream Now Cloudflare Pages' || (github.event.workflow_run.name == 'Stream Now YouTube live monitoring' && github.event.workflow_run.conclusion != 'success')))) }}
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
