@@ -1003,6 +1003,7 @@ function youtubeChannels(){
   var e=officialFree[i];
   if(!youtubeProvider(e.embed)||
      !/^UC[A-Za-z0-9_-]{22}$/.test(e.embed.channelId)||seen[e.embed.channelId])continue;
+  if(!youtubeEvent(e.embed.channelId))continue;
   seen[e.embed.channelId]=true;
   if(search&&lower(e.name+" "+countryName(e.code)+" "+genreName(e.genre)).indexOf(search)<0)continue;
   results.push({id:"official:"+e.id,source:"official",name:e.name,code:e.code,
@@ -1591,7 +1592,7 @@ function updateFavButton(){
 }
 function noteYouTubeStatus(){
  T(D("catalog-status"),youtubeKeyMissing?
-   "Monitoramento automático indisponível. Selecione um canal cadastrado para tentar assistir no player.":
+   "Monitoramento automático indisponível. Aguarde a próxima verificação.":
    "Selecione um canal para assistir no player.");
 }
 function renderChannels(){
@@ -1600,7 +1601,7 @@ function renderChannels(){
   if(youtubeMode){
     all=youtubeChannels();
     T(D("catalog-title"),"YouTube");
-    T(D("catalog-subtitle"),"Ao vivo e canais cadastrados");
+    T(D("catalog-subtitle"),"Transmissões confirmadas ao vivo");
     noteYouTubeStatus();
   }else if(globalSearchMode){
     for(i=0;i<globalResults.length;i++)if(!isHidden(globalResults[i]))all.push(globalResults[i]);
