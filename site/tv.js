@@ -935,7 +935,7 @@ function loadYouTubeEvents(){
    var report=JSON.parse(body),rows=report.api_eligible_curated_lives,now=Date.now();
    var version=Date.parse(report.run_utc);
    if(report.schema!==1||!Array.isArray(rows)||!(version<=now)||
-      !report.editorial||report.editorial.policy_version!==2||report.editorial.parliamentary_rule_revision!==2)return;
+      !report.editorial||report.editorial.policy_version!==3||report.editorial.parliamentary_rule_revision!==3)return;
    var missing=Array.isArray(report.errors)&&has(report.errors,"YOUTUBE_API_KEY_NOT_CONFIGURED");
    if(hourly||!youtubeHourlyVersion){
     if(youtubeKeyMissing!==missing){
@@ -962,7 +962,7 @@ function loadYouTubeEvents(){
       var current=events[row.channelId];
       var event={id:row.videoId,channelId:row.channelId,expires:expires,rank:rank,
         external:row.embed_status==="EXTERNAL_ONLY",discovered:row.identity!=="CURATED_OFFICIAL",
-        language:String(row.language||"und"),verifiedSource:row.identity!=="YOUTUBE_CHANNEL_UNREVIEWED",
+        language:String(row.language||"und"),sport:row.sport&&row.sport.kind,verifiedSource:row.identity!=="YOUTUBE_CHANNEL_UNREVIEWED",
         name:String(row.name||row.channelId),title:String(row.title||""),genre:String(row.genre||"other"),
         code:/^[A-Z]{2}$/.test(row.code)?(row.code==="GB"?"UK":row.code):"OTHER",
         restricted:!!(row.region_restrictions&&(row.region_restrictions.allowed||row.region_restrictions.blocked))};
@@ -1035,7 +1035,7 @@ function youtubeChannels(code,query){
    officialAccess:"Fonte: YouTube",embed:{provider:"youtube_verified_video",channelId:event.channelId},
    liveId:id,liveTitle:event.title,regionRestricted:event.restricted,
    discovered:event.discovered&&!entry,language:event.language,
-   external:event.external,verifiedSource:event.verifiedSource});
+   external:event.external,sport:event.sport,verifiedSource:event.verifiedSource});
  }
  var languages=["pt-BR","pt-PT","es","en"];
  var relevant=["sports","news","general","tv"];
@@ -1043,6 +1043,7 @@ function youtubeChannels(code,query){
    var x=languages.indexOf(a.language),y=languages.indexOf(b.language);
    x=x<0?(a.language==="und"?5:4):x;y=y<0?(b.language==="und"?5:4):y;
    return (x-y)||(Number(a.external)-Number(b.external))||
+     (Number(b.sport==="event")-Number(a.sport==="event"))||
      (Number(relevant.indexOf(b.genre)>=0)-Number(relevant.indexOf(a.genre)>=0))||
      (Number(b.verifiedSource)-Number(a.verifiedSource))||
      youtubeRank(b)-youtubeRank(a)||(a.id<b.id?-1:a.id>b.id?1:0);
@@ -1684,7 +1685,9 @@ function renderChannels(){
     var btn=E("button","channel-btn");btn.type="button";
     var extra=(!youtubeMode&&c.officialUrl&&(!c.urls||!c.urls.length)?" ↗":"");
     btn.appendChild(E("strong","channel-title",(c.liveTitle||c.name)+extra));
-    btn.appendChild(E("span","channel-classification",classificationName(c)+(c.liveId?" · "+c.name+(c.regionRestricted?" · Restrições territoriais":""):"")+(youtubeMode?
+    var sportLabel={event:"Evento esportivo",commentary_only:"Acompanhamento sem imagens",
+                    program:"Programa esportivo",unverified_format:"Formato esportivo sem confirmação"};
+    btn.appendChild(E("span","channel-classification",classificationName(c)+(sportLabel[c.sport]?" · "+sportLabel[c.sport]:"")+(c.liveId?" · "+c.name+(c.regionRestricted?" · Restrições territoriais":""):"")+(youtubeMode?
       " · "+youtubeGenreName(c.genre)+" · "+(youtubeEvent(c.embed.channelId,c.liveId)?"Ao vivo verificado":"Ao vivo não verificado"):"")));
     var from="";
     if((source==="lista-2"||globalSearchMode)&&c.origins&&c.origins.length){

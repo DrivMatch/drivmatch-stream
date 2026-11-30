@@ -12,6 +12,10 @@ VID="abcdefghi01"
 ID="UCknLrEdhRCp1aegoMqRaCZg"
 
 class YouTubeLiveResearchTests(unittest.TestCase):
+    def setUp(self):
+        settings=patch.dict("os.environ",{"STREAMNOW_YOUTUBE_SPORTS_SHARE":"0"})
+        settings.start()
+        self.addCleanup(settings.stop)
     def test_every_domain_rotation_and_essential_brands(self):
         strings=" ".join(q[2] for q in yt.QUERIES).lower()
         for term in ("cnn","bloomberg","cazétv","ge tv","times brasil",
@@ -295,11 +299,12 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                  patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
                  patch.object(yt,"official_ids",return_value={}):
                 report=yt.run(NOW+dt.timedelta(minutes=5),fetch,hourly=True,search_mode="recheck")
-        self.assertEqual(report["editorial"]["policy_version"],2)
+        self.assertEqual(report["editorial"]["policy_version"],3)
         self.assertEqual(report["editorial"]["confirmed_before_filter"],4)
         self.assertEqual(report["editorial"]["held_video_ids"],dict(zip(videos,(
-            yt.editorial.PARLIAMENTARY,yt.editorial.INDIAN_LANGUAGE,yt.editorial.PHILIPPINE_LANGUAGE))))
-        self.assertEqual([row["videoId"] for row in report["api_eligible_curated_lives"]],[videos[-1]])
+            yt.editorial.PARLIAMENTARY_KEYWORD,yt.editorial.INDIAN_LANGUAGE,yt.editorial.PHILIPPINE_LANGUAGE,
+            yt.editorial.PARLIAMENTARY_KEYWORD))))
+        self.assertEqual(report["api_eligible_curated_lives"],[])
 
     def test_external_audit_separates_platform_restriction_and_review(self):
         ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")

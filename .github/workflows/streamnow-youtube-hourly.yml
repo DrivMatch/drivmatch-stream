@@ -17,6 +17,8 @@ on:
       - '.github/workflows/streamnow-youtube-hourly.yml'
       - 'scripts/youtube_live_discovery.py'
       - 'scripts/youtube_live_editorial.py'
+      - 'scripts/youtube_live_sports.py'
+      - 'tests/test_youtube_live_sports.py'
       - 'tests/test_youtube_live_editorial.py'
       - 'scripts/publisher_qualification.py'
       - 'tests/test_publisher_qualification.py'
@@ -44,9 +46,11 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_youtube_live_discovery.py' -v
           python3 -m unittest discover -s tests -p 'test_publisher_qualification.py' -v
           python3 -m unittest discover -s tests -p 'test_youtube_live_editorial.py' -v
+          python3 -m unittest discover -s tests -p 'test_youtube_live_sports.py' -v
           python3 scripts/streamnow_favorites_release_gate.py --mode catalog
       - name: Discover and save leads for review
         env:
+          STREAMNOW_YOUTUBE_SPORTS_SHARE: ${{ vars.STREAMNOW_YOUTUBE_SPORTS_SHARE }}
           STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA: ${{ vars.STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA }}
           MONITOR_MODE: ${{ inputs.monitor_mode }}
           EVENT_NAME: ${{ github.event_name }}
@@ -112,13 +116,13 @@ jobs:
             if curl -fsS --max-time 12 -D /tmp/streamnow-live-headers.txt \
                 "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                 -o /tmp/streamnow-live-production.json &&
-               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v18' /tmp/streamnow-live-headers.txt &&
-               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and has("player_share") and (.editorial.policy_version == 2 and .editorial.parliamentary_rule_revision == 2) and
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v19' /tmp/streamnow-live-headers.txt &&
+               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and has("sports_discovery")) and
                  (.publisher_qualification | has("baseline_profiles_examined")) and
                  (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
                    (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \
                    /tmp/streamnow-live-production.json >/dev/null; then
-              jq -c '{run_utc,coverage,editorial,player_share,api_calls,read_quota,search_quota,publisher_qualification,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
+              jq -c '{run_utc,coverage,editorial,sports_discovery,player_share,api_calls,read_quota,search_quota,publisher_qualification,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
                 /tmp/streamnow-live-production.json | tee -a "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

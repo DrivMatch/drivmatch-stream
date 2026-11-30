@@ -165,8 +165,8 @@ def language(snippet, declared_country=None, publisher_language=None):
         return ("pt-BR" if declared_country=="BR" else "pt-PT"), "portuguese_and_country"
     return "pt","portuguese_variant_unknown"
 
-POLICY_VERSION = 2
-PARLIAMENTARY_RULE_REVISION = 2
+POLICY_VERSION = 3
+PARLIAMENTARY_RULE_REVISION = 3
 PARLIAMENTARY = "PARLIAMENTARY_LIVE_RESTRICTED_REGION"
 PHILIPPINE_LANGUAGE = "PHILIPPINE_LANGUAGE_EXCLUDED"
 INDIAN_LANGUAGE = "INDIAN_LANGUAGE_EXCLUDED"
@@ -275,4 +275,51 @@ def exclusion_for_language(code):
         return PHILIPPINE_LANGUAGE
     if code in INDIAN_CODES:
         return INDIAN_LANGUAGE
+    return None
+
+PARLIAMENTARY_KEYWORD = "PARLIAMENTARY_KEYWORD_EXCLUDED"
+COMMISSION_KEYWORD = "COMMISSION_KEYWORD_EXCLUDED"
+EXCLUSION_REASONS += (PARLIAMENTARY_KEYWORD, COMMISSION_KEYWORD)
+PARLIAMENT_TERMS = re.compile(
+    r"\b(?:parlamentos?|parlaments?|parlamentari[oa]s?|parlamentares?|parlamentar(?:isch\w*)?|"
+    r"parliaments?|parliamentary|parlements?|parlementair\w*|parlamenti|parlamentsledamot|"
+    r"parlamentet|riksdag|storting|folketing|eduskunta|sejm|seimas|saeima|riigikogu|"
+    r"bundestag|landtag|bundesrat|duma|knesset|majlis|lok sabha|rajya sabha|sansad|"
+    r"national diet|legislative assembly|legislative council|majelis|parlimen|quoc hoi|"
+    r"senates?|senado|senat|senaten|congresso nacional|congreso nacional|house of commons|"
+    r"korte?sy|parlt)\b|\bparl\.(?=\W|$)|парламент\w*|парламентар\w*|βουλη|κοινοβουλ\w*|"
+    r"議会|议会|國會|国会|议院|議院|立法院|의회|국회|البرلمان|برلمان|مجلس النواب|"
+    r"כנסת|پارلمان|संसद|लोकसभा|राज्यसभा|সংসদ|ਰਾਜ ਸਭਾ|વિધાનસભા|பாராளுமன்றம்|"
+    r"శాసన సభ|รัฐสภา|ລັດຖະສະພາ|လွှတ်တော်"
+)
+COMMISSION_TERMS = re.compile(
+    r"\b(?:comissao|comissoes|comision(?:es)?|commission(?:s|ers?|e|i)?|committee(?:s)?|"
+    r"comite(?:s)?|kommission(?:en)?|komitet(?:y|u|ow)?|komisja|komisje|komisji|"
+    r"ausschuss(?:e|es)?|ausschusse|comitato|comitati|commissie(?:s)?|utskott|utvalg|"
+    r"valiokunta|komisi|jawatankuasa|uy ban|komite|kommitt[eé]er?|komisyon|cmte)\b|"
+    r"\b(?:comm|cmte)\.(?=\W|$)|"
+    r"комисси\w*|комиси\w*|комитет\w*|επιτροπ\w*|委員会|委员会|委員會|小委員会|"
+    r"위원회|لجنة|اللجنة|لجان|هيئة|کمیسیون|ועדה|ועדת|समिति|आयोग|কমিটি|কমিশন|"
+    r"ਕਮੇਟੀ|કમિશન|குழு|కమిటీ|ಕಮಿಟಿ|คณะกรรมการ|ကော်မတီ"
+)
+
+
+def global_institutional_filter(snippet):
+    title=normalized(snippet.get("title"))
+    channel=normalized(snippet.get("channelTitle"))
+    context=normalized(str(snippet.get("description") or "")[:1200]+" "+
+                       " ".join(snippet.get("tags") or []))
+    for pattern,reason in ((PARLIAMENT_TERMS,PARLIAMENTARY_KEYWORD),(COMMISSION_TERMS,COMMISSION_KEYWORD)):
+        if pattern.search(title):
+            return reason
+    # A passing mention in news metadata is not an institutional feed.
+    if COVERAGE.search(title):
+        return None
+    direct, _=parliamentary_context(snippet)
+    if not direct and not (PROCEEDING.search(title) and
+                           (PARLIAMENT_TERMS.search(channel) or COMMISSION_TERMS.search(channel))):
+        return None
+    for pattern,reason in ((PARLIAMENT_TERMS,PARLIAMENTARY_KEYWORD),(COMMISSION_TERMS,COMMISSION_KEYWORD)):
+        if pattern.search(channel) or pattern.search(context):
+            return reason
     return None

@@ -22,10 +22,12 @@ import urllib.request
 try:
     from . import publisher_qualification as publishers
     from . import youtube_live_editorial as editorial
+    from . import youtube_live_sports as sports
     from .global_channel_discovery import official_publisher_sites
 except ImportError:
     import publisher_qualification as publishers
     import youtube_live_editorial as editorial
+    import youtube_live_sports as sports
     from global_channel_discovery import official_publisher_sites
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -319,6 +321,15 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     pacific_day=now.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
     meter=data.get("search_meter",{})
     used=int(meter.get("used",0)) if meter.get("day")==pacific_day else 0
+    sport_used=int(meter.get("sports_used",0)) if meter.get("day")==pacific_day else 0
+    try:
+        sport_share=max(0,min(100,int(os.environ.get("STREAMNOW_YOUTUBE_SPORTS_SHARE") or "40")))
+    except ValueError:
+        sport_share=40
+    sport_attempts=0
+    sport_candidate_ids=set()
+    sport_query=None
+    calendar=[]
     quota=int(os.environ.get("STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA") or "100")
     # Leave two scheduled and two recovery calls for the separate daily workflow.
     continuous_quota=max(0,quota-4)
@@ -348,6 +359,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     cached_exclusions={}
     editorial_removed={}
     parliamentary_leads={}
+    exclusion_languages={}
     qualifications={}
     publisher_pages=data.get("publisher_pages",{})
     scanned_publishers=[]
@@ -405,6 +417,13 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                 channels = sorted(ids)
                 channel = channels[(hour*3+utc.minute//20) % len(channels)]
                 searches = [(ids[channel]["genre"],ids[channel]["code"],None,None,channel)]
+            calendar=sports.ongoing_signals(now,publisher_pages,sites)
+            if searches and sports.reserve(used,sport_used,sport_share):
+                ordinal=int(now.timestamp()//86400)*40+sport_used
+                sport_query=sports.query(ordinal,worldwide=mode=="release" or (mode=="global" and hour%2==0),
+                                         calendar=calendar)
+                _,code,term,language,_=sport_query
+                searches=[("sports",code,term,language,None)]
             try:
                 uploads,watchlist_responded,upload_errors=recent_uploads(watch_ids,fetch)
                 errors.extend(upload_errors)
@@ -431,13 +450,21 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                 if re.fullmatch(r"[A-Z]{2}",code):
                     params["regionCode"]=code
                 if language: params["relevanceLanguage"]=language
-                if hourly and not target and code!="OTHER" and hour%4==3:
+                if sport_query:
+                    modality,_,_,_,category=sport_query
+                    scanned[-1].update(dedicated_sports=True,modality=modality)
+                    if category:
+                        params["videoCategoryId"]=category
+                        scanned[-1]["video_category"]=category
+                elif hourly and not target and code!="OTHER" and hour%4==3:
                     categories=("17","25","10","19","24","27","28","29","1","15","23","26")
                     params["videoCategoryId"]=categories[(hour//4)%len(categories)]
                     scanned[-1]["video_category"]=params["videoCategoryId"]
                 cursor_key=target or ("world" if code=="OTHER" else code+(":"+params["videoCategoryId"] if "videoCategoryId" in params else ""))
+                if sport_query:
+                    cursor_key=f"sports:{code}:{term}"
                 if hourly:
-                    broad=not target
+                    broad=not target and not sport_query
                     # Keep the inexpensive watchlist polling independent. The
                     # broad scan shares the approved surplus across 24 slots.
                     extra, remainder = divmod(max(0,continuous_quota-96),24)
@@ -462,6 +489,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                             channel=sn.get("channelId")
                             if not re.fullmatch(r"[A-Za-z0-9_-]{11}",vid or "") or not re.fullmatch(r"UC[A-Za-z0-9_-]{22}",channel or ""):continue
                             if target and channel!=target:continue
+                            if sport_query:sport_candidate_ids.add(vid)
                             key=channel+":"+vid
                             is_curated=channel in ids
                             # All non-curated identities are leads, never published.
@@ -471,12 +499,18 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                           "identity":"CURATED_OFFICIAL" if is_curated else "REVIEW_PENDING",
                                           "access_state":"LIVE_SEARCH_CANDIDATE",
                                           "last_seen_utc":now.isoformat(),
-                                          **{k:existing.get(key,{}).get(k) for k in ("editorial_status","editorial_checked_at","parliamentary_rule_revision") if k in existing.get(key,{})}}
+                                          **{k:existing.get(key,{}).get(k) for k in ("editorial_status","editorial_checked_at","parliamentary_rule_revision","language") if k in existing.get(key,{})}}
                             if is_curated or hourly:verified.append((key,vid,channel))
                 finally:
                     if hourly:
-                        budget["remaining"]-=allowance["used"]-start_used
+                        consumed=allowance["used"]-start_used
+                        budget["remaining"]-=consumed
                         budget["used"]=allowance["used"]
+                        if len(cursors)>160:
+                            cursors.pop(next(iter(cursors)))
+                        if sport_query:
+                            sport_used+=consumed
+                            sport_attempts+=consumed
             except Exception as exc:
                 if hourly and isinstance(exc,urllib.error.HTTPError) and exc.code==400:
                     cursors.pop(cursor_key,None)
@@ -510,6 +544,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                 existing[key].get("parliamentary_rule_revision")==editorial.PARLIAMENTARY_RULE_REVISION)
                            and existing[key].get("editorial_checked_at","")>=recent_cutoff}
         editorial_removed.update(cached_exclusions)
+        exclusion_languages.update({vid:existing[key].get("language","und") for key,vid,_ in verified
+                                    if vid in cached_exclusions})
         unique=list({vid:(key,channel) for key,vid,channel in verified if vid not in cached_exclusions}.items())
         for offset in range(0,len(unique),50):
             batch=unique[offset:offset+50]
@@ -541,14 +577,20 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                     if records[key]["source"]=="youtube-data-api" and channel not in ids:
                         decisions[outcome]=decisions.get(outcome,0)+1
                     if live:
-                        verdict=editorial.classify(sn,channel in ids or channel in previous_qualifications)
+                        trusted=channel in ids or channel in previous_qualifications
+                        verdict=editorial.classify(sn,trusted)
                         country=region_metadata.get(channel,{}).get("code") or ids.get(channel,{}).get("code")
                         if country=="OTHER":
                             country=None
+                        lang,basis=editorial.language(sn,declared_country=country,
+                                                     publisher_language=ids.get(channel,{}).get("language"))
+                        records[key].update(language=lang,language_basis=basis)
+                        if sports.SIMULATION.search(editorial.normalized(sn.get("title"))):
+                            verdict="games"
+                        global_hold=editorial.global_institutional_filter(sn)
+                        if global_hold:
+                            verdict=global_hold
                         if verdict in ("approved","pending"):
-                            lang,basis=editorial.language(sn,declared_country=country,
-                                                         publisher_language=ids.get(channel,{}).get("language"))
-                            records[key].update(language=lang,language_basis=basis)
                             direct,legislature_country=editorial.parliamentary_context(sn)
                             if direct and (legislature_country or country) in editorial.LEGISLATURE_COUNTRIES:
                                 verdict=editorial.PARLIAMENTARY
@@ -557,10 +599,12 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                 verdict=editorial.exclusion_for_language(lang) or verdict
                                 if direct and not country and not legislature_country and verdict=="approved":
                                     parliamentary_leads[key]=channel
+                        records[key]["sport"]=sports.classify(sn,trusted) if verdict=="approved" else {}
                         editor_counts[verdict]=editor_counts.get(verdict,0)+1
                         records[key].update(editorial_status=verdict,editorial_checked_at=now.isoformat())
                         if verdict!="approved":
                             editorial_removed[vid]=verdict
+                            exclusion_languages[vid]=lang
                             records[key].update(access_state="EDITORIAL_HELD",last_seen_utc=now.isoformat())
                             continue
                     if not live and existing.get(key,{}).get("access_state","").startswith(("LIVE_EMBED","LIVE_CONFIRMED")):
@@ -577,7 +621,9 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                 "19":"travel","20":"games","22":"varieties","23":"comedy",
                                 "24":"entertainment","25":"news","26":"lifestyle","27":"education",
                                 "28":"technology","29":"community"}
-                    records[key]["topic"]=categories.get(sn.get("categoryId"), records[key]["topic"])
+                    records[key]["topic"]=("sports" if records[key].get("sport") else
+                                            categories.get(sn.get("categoryId"), "other" if records[key]["topic"]=="sports"
+                                                           else records[key]["topic"]))
                     records[key]["started_utc"]=(item.get("liveStreamingDetails") or {}).get("actualStartTime")
                     if channel not in ids:
                         records[key]["access_state"]="LIVE_CONFIRMED_REVIEW_PENDING" if live else "LIVE_NOT_CONFIRMED"
@@ -625,6 +671,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
             if region_metadata.get(channel,{}).get("code") in editorial.LEGISLATURE_COUNTRIES:
                 item=records[key]
                 editorial_removed[item["videoId"]]=editorial.PARLIAMENTARY
+                exclusion_languages[item["videoId"]]=item.get("language","und")
                 item.update(editorial_status=editorial.PARLIAMENTARY,access_state="EDITORIAL_HELD",
                             parliamentary_rule_revision=editorial.PARLIAMENTARY_RULE_REVISION)
                 editor_counts["approved"]-=1
@@ -685,7 +732,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     snapshot={"schema":1,"updated_at":now.isoformat(),"candidates":records,
               "api_meter":{"day":pacific_day,"used":misc_used}}
     if hourly:
-        snapshot.update(search_cursors=cursors,search_meter={"day":pacific_day,"used":budget["used"]},
+        snapshot.update(search_cursors=cursors,search_meter={"day":pacific_day,"used":budget["used"],"sports_used":sport_used},
                         api_meter={"day":pacific_day,"used":misc_used},region_metadata=region_metadata,
                         publisher_pages=publisher_pages,publisher_qualifications=qualifications,
                         publisher_directory=directory,publisher_entities=entities,publisher_profile_attempts=attempts,
@@ -785,6 +832,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         if lang=="pt" and row["code"] in ("BR","PT"):
             lang,basis=("pt-BR" if row["code"]=="BR" else "pt-PT"),"portuguese_and_country"
         row.update(editorial_status="approved",language=lang,language_basis=basis)
+        if record.get("sport"):
+            row.update(genre="sports",sport=record["sport"])
     report["editorial"]={
         "policy_version":editorial.POLICY_VERSION,
         "parliamentary_rule_revision":editorial.PARLIAMENTARY_RULE_REVISION,
@@ -796,8 +845,25 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         "reasons":{key:editor_counts.get(key,0) for key in
                    editorial.EXCLUSION_REASONS},
         "held_video_ids":editorial_removed,
+        "excluded_languages":dict(Counter(exclusion_languages[vid] for vid,reason in editorial_removed.items()
+                                          if reason!="pending")),
         "languages":dict(Counter(row["language"] for row in approved_rows)),
         "categories":dict(Counter(row["genre"] for row in approved_rows))}
+    sporting=[row for row in approved_rows if row.get("sport")]
+    monitored_sport_sources={channel for channel in watch_ids if ids.get(channel,{}).get("genre")=="sports" or
+                            any(sites.get(proof["publisher_site"],{}).get("sport")
+                                for proof in previous_qualifications.get(channel,[]))}
+    report["sports_discovery"]={
+        "quota_target_percent":sport_share,"searches_attempted":sport_attempts,
+        "quota_used_today":sport_used,"search_candidates":len(sport_candidate_ids),
+        "published_sports_lives":len(sporting),
+        "formats":dict(Counter(row["sport"]["kind"] for row in sporting)),
+        "modalities":dict(Counter(row["sport"]["modality"] for row in sporting)),
+        "countries":dict(Counter(row["code"] for row in sporting)),
+        "sources_monitored":len(monitored_sport_sources),
+        "sports_sites_checked":sum(bool(sites.get(page["url"],{}).get("sport")) for page in scanned_publishers),
+        "active_calendar_signals":len(calendar),
+        "eligible_embeds":sum(row["embed_status"]!="EXTERNAL_ONLY" for row in sporting)}
     embeds=len(report["api_eligible_curated_lives"])
     external=len(report["confirmed_external_lives"])+len(live_links)
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,

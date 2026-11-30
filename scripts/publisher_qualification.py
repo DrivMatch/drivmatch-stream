@@ -85,6 +85,12 @@ class PublisherLinks(HTMLParser):
             del self.landmarks[index:]
 
 
+try:
+    from .youtube_live_sports import calendar_signals
+except ImportError:
+    from youtube_live_sports import calendar_signals
+
+
 DIRECTORY_URL = "https://iptv-org.github.io/api/channels.json"
 WIKIDATA_URL = "https://query.wikidata.org/sparql"
 DIRECTORY_TTL = 7
@@ -302,7 +308,7 @@ def qualify(now, profiles, previous, sites, *, fetch=None, limit=10, active_chan
 
     def due(url):
         snapshot = cache.get(url, {})
-        interval = 7 if snapshot.get("links") or snapshot.get("named_links") else 1
+        interval = 7 if (snapshot.get("links") or snapshot.get("named_links")) and not sites[url].get("sport") else 1
         return day - snapshot.get("day", 0) >= interval
 
     checked = []
@@ -310,15 +316,18 @@ def qualify(now, profiles, previous, sites, *, fetch=None, limit=10, active_chan
         expired = sorted((url for url in sites if due(url)), key=lambda url: cache.get(url, {}).get("day", 0))
         priority = [url for url in expired if names[url] in active_names or domain(url) in target_hosts]
         independent = [url for url in expired if sites[url].get("directory_source")]
-        batch = list(dict.fromkeys(priority[:limit // 3] + independent[:limit // 3] + expired))[:limit]
+        sports = [url for url in expired if sites[url].get("sport")]
+        batch = list(dict.fromkeys(sports[:limit // 4] + priority[:limit // 3] + independent[:limit // 4] + expired))[:limit]
 
         def inspect(url):
             try:
                 parser = PublisherLinks()
-                parser.feed(fetch(url).decode("utf-8", "replace"))
+                html = fetch(url).decode("utf-8", "replace")
+                parser.feed(html)
                 named_links = parser.named_links.get(names[url], {})
                 return {"day": day, "checked_at": now.isoformat(), "status": "REACHABLE",
-                        "links": parser.links, "named_links": named_links, "publisher_name": names[url]}
+                        "links": parser.links, "named_links": named_links, "publisher_name": names[url],
+                        **({"sports_calendar":calendar_signals(html)} if sites[url].get("sport") else {})}
             except (OSError, ValueError, TimeoutError, HTTPException) as exc:
                 return {"day": day, "checked_at": now.isoformat(), "status": type(exc).__name__, "links": {}}
 

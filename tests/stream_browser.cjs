@@ -37,7 +37,7 @@ async function main(){
       const common={identity:"CURATED_OFFICIAL",editorial_status:"approved",language:"pt-BR",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
         live_api_checked_at:new Date(now-60000).toISOString(),expires_at:new Date(now+600000).toISOString()};
       const caz="UCZiYbVptd3PVPf4f6eR6UaQ",goat="UC_oToDrJ6uca7d1dFVBmLtg";
-      res.end(JSON.stringify({schema:1,editorial:{policy_version:2,parliamentary_rule_revision:2},run_utc:new Date(now).toISOString(),api_eligible_curated_lives:[
+      res.end(JSON.stringify({schema:1,editorial:{policy_version:3,parliamentary_rule_revision:3},run_utc:new Date(now).toISOString(),api_eligible_curated_lives:[
         {...common,channelId:caz,videoId:"abcdefghi01",title:"CazéTV · Jogo A",code:"BR",genre:"sports"},
         {...common,channelId:caz,videoId:"abcdefghi04",title:"CazéTV · Jogo B",code:"BR",genre:"sports"},
         {...common,channelId:goat,videoId:"abcdefghi05",title:"Canal GOAT — lives oficiais",code:"BR",genre:"sports"}
@@ -317,7 +317,7 @@ async function main(){
       await page.locator('#guide-youtube').click();
       await page.locator('#channel-items .channel-btn').first().waitFor();
       const now=Date.now();
-      hourlyReport={schema:1,editorial:{policy_version:2,parliamentary_rule_revision:2},run_utc:new Date(now+1000).toISOString(),api_eligible_curated_lives:[{
+      hourlyReport={schema:1,editorial:{policy_version:3,parliamentary_rule_revision:3},run_utc:new Date(now+1000).toISOString(),api_eligible_curated_lives:[{
         channelId:"UC7QZIf0dta-XPXsp9Hv4dTw",videoId:"abcdefghi02",
         editorial_status:"approved",language:"es",identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
         live_api_checked_at:new Date(now+1000).toISOString(),
@@ -346,7 +346,8 @@ async function main(){
       ]){
         hourlyReport.api_eligible_curated_lives.push({
           ...hourlyReport.api_eligible_curated_lives[0],channelId:"UCdddddddddddddddddddddd",
-          videoId:"abcdefghi0"+suffix,name,language,editorial_status:status
+          videoId:"abcdefghi0"+suffix,name,language,editorial_status:status,
+          sport:language==="en"?{kind:"event"}:language==="fr"?{kind:"commentary_only"}:null
         });
       }
       await page.clock.fastForward(121000);
@@ -359,6 +360,8 @@ async function main(){
         'Emissora verificada automaticamente','Live pública temporária','RTVE Noticias',
         'English TV','Télévision FM','Canal de variedades'
       ]);
+      assert.match(await rows.filter({hasText:"English TV"}).textContent(),/Evento esportivo/);
+      assert.match(await rows.filter({hasText:"Télévision FM"}).textContent(),/Acompanhamento sem imagens/);
       assert.equal(await page.locator('#official-embed').isVisible(),false);
       const discovered=page.locator('#channel-items .channel-btn').filter({hasText:'Canal de variedades'});
       await discovered.waitFor();
