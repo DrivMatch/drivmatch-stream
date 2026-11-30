@@ -250,7 +250,7 @@ def search_pages(params, fetch, budget, saved, *, continue_search):
 def playback_policy(item):
     status=item.get("status") or {}
     restrictions=(item.get("contentDetails") or {}).get("regionRestriction") or {}
-    territorial=any(isinstance(restrictions.get(key),list) for key in ("allowed","blocked"))
+    territorial=(isinstance(restrictions.get("allowed"),list) and "BR" not in restrictions["allowed"]) or (isinstance(restrictions.get("blocked"),list) and "BR" in restrictions["blocked"])
     embed=status.get("embeddable")
     if embed is False or territorial:
         return "youtube_restriction"

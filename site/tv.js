@@ -963,7 +963,7 @@ function loadYouTubeEvents(){
     var started=Date.parse(row.started_utc);
     if(row.editorial_status==="approved"&&/^UC[A-Za-z0-9_-]{22}$/.test(row.channelId)&&/^[A-Za-z0-9_-]{11}$/.test(row.videoId)&&
        (row.identity==="CURATED_OFFICIAL"||row.identity==="PUBLISHER_EVIDENCE_VERIFIED"||(row.identity==="YOUTUBE_CHANNEL_UNREVIEWED"&&(row.embed_status==="EXTERNAL_ONLY"||
-         (row.playback_basis==="public_youtube_embed"&&!(row.region_restrictions&&(row.region_restrictions.allowed||row.region_restrictions.blocked))))))&&
+         (row.playback_basis==="public_youtube_embed"&&!(row.region_restrictions&&((Array.isArray(row.region_restrictions.allowed)&&row.region_restrictions.allowed.indexOf("BR")<0)||(Array.isArray(row.region_restrictions.blocked)&&row.region_restrictions.blocked.indexOf("BR")>=0)))))))&&
        (row.embed_status==="API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"||row.embed_status==="EXTERNAL_ONLY")&&
        checked<=now&&now<expires+7200000&&expires-checked<=7200000){
       var rank=started<=checked?started:checked;

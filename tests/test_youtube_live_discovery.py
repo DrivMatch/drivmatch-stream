@@ -190,6 +190,9 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                          "audience_restriction")
         for details, expected in [
             ({"regionRestriction":{"blocked":["BR"]}}, "platform_or_territorial_restriction"),
+            ({"regionRestriction":{"allowed":["BR"]}}, "public_youtube_embed"),
+            ({"regionRestriction":{"allowed":["US"]}}, "platform_or_territorial_restriction"),
+            ({"regionRestriction":{"blocked":["US"]}}, "public_youtube_embed"),
             ({"contentRating":{"ytRating":"ytAgeRestricted"}}, "audience_restriction"),
         ]:
             self.assertEqual(yt.temporary_embed_policy({"status":public,"contentDetails":details}),expected)
@@ -322,8 +325,8 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         with patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
             result=yt.audit_external_sample(report,fetch)
         self.assertEqual(result["sample_size"],4)
-        self.assertEqual(result["publisher_review_only"],1)
-        self.assertEqual(result["youtube_restriction"],2)
+        self.assertEqual(result["publisher_review_only"],2)
+        self.assertEqual(result["youtube_restriction"],1)
         self.assertEqual(result["unknown"],1)
         self.assertEqual(result["still_live"],3)
 
