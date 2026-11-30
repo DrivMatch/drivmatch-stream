@@ -149,7 +149,7 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                 return {"items":[{"id":{"videoId":vid},"snippet":{"channelId":channel}} for vid in vids]}
             if endpoint=="channels":
                 return {"items":[{"id":channel,"snippet":{"description":site,"country":"ES"}}]}
-            return {"items":[{"id":vid,"snippet":{"channelId":channel,"liveBroadcastContent":"live"},
+            return {"items":[{"id":vid,"snippet":{"channelId":channel,"liveBroadcastContent":"live","categoryId":"25"},
                               "status":{"embeddable":True,"privacyStatus":"public"},
                               "contentDetails":{"regionRestriction":{"blocked":["BR"]}} if index==1 else {},
                               "liveStreamingDetails":{"actualEndTime":NOW.isoformat()} if index==2 or ended else {}}
@@ -242,6 +242,32 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         self.assertEqual(report["publisher_qualification"]["qualified_sources_monitored"],1)
         self.assertEqual(report["publisher_qualification"]["baseline_profiles_examined"],1)
 
+    def test_recheck_reclassifies_preexisting_catalog_and_caches_exclusion(self):
+        channel="UCaaaaaaaaaaaaaaaaaaaaaa"
+        key=channel+":"+VID
+        attempts=[]
+        def fetch(endpoint,params):
+            self.assertEqual(endpoint,"videos")
+            attempts.append(endpoint)
+            return {"items":[{"id":VID,"snippet":{"channelId":channel,"title":"JR CANDY TOWER",
+                          "liveBroadcastContent":"live","categoryId":"20"},
+                          "status":{"embeddable":True,"privacyStatus":"public"}}]}
+        with tempfile.TemporaryDirectory() as directory:
+            state=Path(directory)/"state.json"
+            state.write_text(json.dumps({"candidates":{key:{"channelId":channel,"videoId":VID,
+                "source":"youtube-data-api","access_state":"LIVE_CONFIRMED_REVIEW_PENDING",
+                "last_seen_utc":NOW.isoformat()}}}))
+            with patch.multiple(yt, HOURLY_STATE=state, HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt,"official_ids",return_value={}):
+                report=yt.run(NOW+dt.timedelta(minutes=1),fetch,hourly=True,search_mode="recheck")
+                self.assertEqual(report["editorial"]["confirmed_before_filter"],1)
+                self.assertEqual(report["editorial"]["reasons"]["games"],1)
+                self.assertEqual(report["editorial"]["held_video_ids"],{VID:"games"})
+                self.assertEqual(report["coverage"]["confirmed_lives"],0)
+                self.assertEqual(report["discovered_live_links"],[])
+        self.assertEqual(attempts,["videos"])
+
     def test_external_audit_separates_platform_restriction_and_review(self):
         ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
         report={"run_utc":NOW.isoformat(),"discovered_live_links":[{"videoId":vid,"channelId":ID} for vid in ids]}
@@ -274,7 +300,7 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                 searches.append(params)
                 return {"items":[{"id":{"videoId":VID},"snippet":{"channelId":unknown,"title":"Live"}}]}
             self.assertEqual(params["id"], VID)
-            return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live","channelId":unknown},
+            return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live","channelId":unknown,"title":"Public news report"},
                               "status":{"embeddable":True}}]}
 
         with tempfile.TemporaryDirectory() as directory:

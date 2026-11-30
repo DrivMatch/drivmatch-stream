@@ -34,10 +34,10 @@ async function main(){
     if(req.url==="/stream/youtube-report.json"){
       const now=Date.now();
       res.writeHead(200,{"Content-Type":"application/json"});
-      const common={identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      const common={identity:"CURATED_OFFICIAL",editorial_status:"approved",language:"pt-BR",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
         live_api_checked_at:new Date(now-60000).toISOString(),expires_at:new Date(now+600000).toISOString()};
       const caz="UCZiYbVptd3PVPf4f6eR6UaQ",goat="UC_oToDrJ6uca7d1dFVBmLtg";
-      res.end(JSON.stringify({schema:1,run_utc:new Date(now).toISOString(),api_eligible_curated_lives:[
+      res.end(JSON.stringify({schema:1,editorial:{},run_utc:new Date(now).toISOString(),api_eligible_curated_lives:[
         {...common,channelId:caz,videoId:"abcdefghi01",title:"CazéTV · Jogo A",code:"BR",genre:"sports"},
         {...common,channelId:caz,videoId:"abcdefghi04",title:"CazéTV · Jogo B",code:"BR",genre:"sports"},
         {...common,channelId:goat,videoId:"abcdefghi05",title:"Canal GOAT — lives oficiais",code:"BR",genre:"sports"}
@@ -317,15 +317,15 @@ async function main(){
       await page.locator('#guide-youtube').click();
       await page.locator('#channel-items .channel-btn').first().waitFor();
       const now=Date.now();
-      hourlyReport={schema:1,run_utc:new Date(now+1000).toISOString(),api_eligible_curated_lives:[{
+      hourlyReport={schema:1,editorial:{},run_utc:new Date(now+1000).toISOString(),api_eligible_curated_lives:[{
         channelId:"UC7QZIf0dta-XPXsp9Hv4dTw",videoId:"abcdefghi02",
-        identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+        editorial_status:"approved",language:"es",identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
         live_api_checked_at:new Date(now+1000).toISOString(),
         started_utc:new Date(now-30000).toISOString(),expires_at:new Date(now+180000).toISOString()
       }]};
       hourlyReport.discovered_live_links=[{
         channelId:"UCaaaaaaaaaaaaaaaaaaaaaa",videoId:"abcdefghi03",name:"Canal de variedades",
-        title:"Variedades ao vivo",genre:"varieties",identity:"YOUTUBE_CHANNEL_UNREVIEWED",embed_status:"EXTERNAL_ONLY",
+        title:"Variedades ao vivo",genre:"varieties",editorial_status:"approved",language:"und",identity:"YOUTUBE_CHANNEL_UNREVIEWED",embed_status:"EXTERNAL_ONLY",
         live_api_checked_at:new Date(now+1000).toISOString(),
         started_utc:new Date(now-60000).toISOString(),expires_at:new Date(now+180000).toISOString()
       }];
@@ -333,16 +333,32 @@ async function main(){
         ...hourlyReport.api_eligible_curated_lives[0],
         channelId:"UCbbbbbbbbbbbbbbbbbbbbbb",videoId:"abcdefghi04",
         name:"Emissora verificada automaticamente",identity:"PUBLISHER_EVIDENCE_VERIFIED",
-        code:"BR",genre:"news",started_utc:new Date(now-90000).toISOString()
+        code:"BR",genre:"news",language:"pt-BR",started_utc:new Date(now-90000).toISOString()
       });
       hourlyReport.api_eligible_curated_lives.push({
         ...hourlyReport.api_eligible_curated_lives[0],
         channelId:"UCcccccccccccccccccccccc",videoId:"abcdefghi06",
         name:"Live pública temporária",identity:"YOUTUBE_CHANNEL_UNREVIEWED",
-        playback_basis:"public_youtube_embed",started_utc:new Date(now-120000).toISOString()
+        playback_basis:"public_youtube_embed",language:"pt-PT",started_utc:new Date(now-120000).toISOString()
       });
+      for(const [suffix,language,name,status] of [
+        [7,"en","English TV","approved"],[8,"fr","Télévision FM","approved"],[9,"pt-BR","GTA6","games"]
+      ]){
+        hourlyReport.api_eligible_curated_lives.push({
+          ...hourlyReport.api_eligible_curated_lives[0],channelId:"UCdddddddddddddddddddddd",
+          videoId:"abcdefghi0"+suffix,name,language,editorial_status:status
+        });
+      }
       await page.clock.fastForward(121000);
-      await page.waitForFunction(()=>/RTVE Noticias/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
+      const rows=page.locator('#channel-items .channel-btn');
+      await rows.filter({hasText:'English TV'}).waitFor();
+      assert.deepEqual(await rows.allTextContents().then(items=>items.map(row=>[
+        'Emissora verificada automaticamente','Live pública temporária','RTVE Noticias',
+        'English TV','Télévision FM','Canal de variedades'
+      ].find(label=>row.includes(label)))),[
+        'Emissora verificada automaticamente','Live pública temporária','RTVE Noticias',
+        'English TV','Télévision FM','Canal de variedades'
+      ]);
       assert.equal(await page.locator('#official-embed').isVisible(),false);
       const discovered=page.locator('#channel-items .channel-btn').filter({hasText:'Canal de variedades'});
       await discovered.waitFor();

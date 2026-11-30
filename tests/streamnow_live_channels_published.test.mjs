@@ -8,7 +8,9 @@ test("TV landing screen exposes publisher-backed playable channel choices, not b
  assert.match(js,/Canais oficiais para assistir/);
  assert.match(js,/if\(country==="ALL"&&!globalSearchMode&&!youtubeMode\)drawOfficialHome\(\)/);
  assert.match(js,/on\(btn,"click",function\(\)\{play\(c\);\}\)/);
- assert.match(js,/youtube\.com\/embed\/live_stream\?channel=/);
+ assert.doesNotMatch(js,/youtube\.com\/embed\/live_stream\?channel=/);
+ assert.match(js,/row\.editorial_status==="approved"/);
+ assert.match(js,/youtube\.com\/embed\/"\+event\.id/);
  assert.match(js,/toggleFavorite\(c\)/);
 });
 test("channel directory contains official anchors and verified-source URL fallback",()=>{

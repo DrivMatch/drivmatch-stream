@@ -7,6 +7,7 @@ No data belonging to users, favorites or watch history is read or written.
 """
 from __future__ import annotations
 import argparse
+from collections import Counter
 import datetime as dt
 import json
 import os
@@ -20,9 +21,11 @@ import urllib.request
 
 try:
     from . import publisher_qualification as publishers
+    from . import youtube_live_editorial as editorial
     from .global_channel_discovery import official_publisher_sites
 except ImportError:
     import publisher_qualification as publishers
+    import youtube_live_editorial as editorial
     from global_channel_discovery import official_publisher_sites
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -136,7 +139,8 @@ def official_ids():
         ident=embed.get("channelId")
         if embed.get("provider") in ("youtube_live_channel", "youtube_verified_video") and isinstance(ident,str) and len(ident)==24 and ident.startswith("UC"):
             result[ident]={"name":entry["name"],"code":entry.get("code","OTHER"),
-                           "genre":entry.get("genre","other"),"url":entry["url"],"id":entry["id"]}
+                           "genre":entry.get("genre","other"),"url":entry["url"],"id":entry["id"],
+                           "language":entry.get("lang")}
     # Independently reviewed identities do not automatically enter the user's
     # public TV guide. This separate registry only authorizes API examination.
     try:
@@ -340,6 +344,9 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     market_codes=set(hourly_market_codes()) if hourly else set()
     checks=0;errors=[];verified=[];scanned=[];ended=[]
     decisions={}
+    editor_counts={}
+    cached_exclusions={}
+    editorial_removed={}
     qualifications={}
     publisher_pages=data.get("publisher_pages",{})
     scanned_publishers=[]
@@ -424,7 +431,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                     params["regionCode"]=code
                 if language: params["relevanceLanguage"]=language
                 if hourly and not target and code!="OTHER" and hour%4==3:
-                    categories=("17","25","10","22","19","24","27","28","29","1","15","20","23","26")
+                    categories=("17","25","10","19","24","27","28","29","1","15","23","26")
                     params["videoCategoryId"]=categories[(hour//4)%len(categories)]
                     scanned[-1]["video_category"]=params["videoCategoryId"]
                 cursor_key=target or ("world" if code=="OTHER" else code+(":"+params["videoCategoryId"] if "videoCategoryId" in params else ""))
@@ -462,7 +469,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                           "topic":genre,"countryHint":code,"source":"youtube-data-api",
                                           "identity":"CURATED_OFFICIAL" if is_curated else "REVIEW_PENDING",
                                           "access_state":"LIVE_SEARCH_CANDIDATE",
-                                          "last_seen_utc":now.isoformat()}
+                                          "last_seen_utc":now.isoformat(),
+                                          **{k:existing.get(key,{}).get(k) for k in ("editorial_status","editorial_checked_at") if k in existing.get(key,{})}}
                             if is_curated or hourly:verified.append((key,vid,channel))
                 finally:
                     if hourly:
@@ -491,7 +499,13 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                 verified.append((key, vid, channel))
         # Hourly research also confirms that new leads are actually live.
         # Video availability and publisher identity are evaluated separately.
-        unique=list({vid:(key,channel) for key,vid,channel in verified}.items())
+        recent_cutoff=(now-dt.timedelta(hours=6)).isoformat()
+        cached_exclusions={vid:existing[key]["editorial_status"] for key,vid,channel in verified
+                           if existing.get(key,{}).get("editorial_status") in
+                              {"games","product_sales","course_and_mentoring_sales","other_commercial"}
+                           and existing[key].get("editorial_checked_at","")>=recent_cutoff}
+        editorial_removed.update(cached_exclusions)
+        unique=list({vid:(key,channel) for key,vid,channel in verified if vid not in cached_exclusions}.items())
         for offset in range(0,len(unique),50):
             batch=unique[offset:offset+50]
             try:
@@ -521,6 +535,18 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                     live=outcome=="confirmed"
                     if records[key]["source"]=="youtube-data-api" and channel not in ids:
                         decisions[outcome]=decisions.get(outcome,0)+1
+                    if live:
+                        verdict=editorial.classify(sn,channel in ids or channel in previous_qualifications)
+                        editor_counts[verdict]=editor_counts.get(verdict,0)+1
+                        records[key].update(editorial_status=verdict,editorial_checked_at=now.isoformat())
+                        if verdict!="approved":
+                            editorial_removed[vid]=verdict
+                            records[key].update(access_state="EDITORIAL_HELD",last_seen_utc=now.isoformat())
+                            continue
+                        code=region_metadata.get(channel,{}).get("code") or ids.get(channel,{}).get("code")
+                        lang,basis=editorial.language(sn,declared_country=code,
+                                                     publisher_language=ids.get(channel,{}).get("language"))
+                        records[key].update(language=lang,language_basis=basis)
                     if not live and existing.get(key,{}).get("access_state","").startswith(("LIVE_EMBED","LIVE_CONFIRMED")):
                         ended.append(vid)
                     embeddable=status.get("embeddable") is True
@@ -725,6 +751,26 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         report["external_playback_policy"]={kind:sum(
             (item.get("playback_basis") or permission_by_video.get(item["videoId"]))==kind
             for item in live_links+report["confirmed_external_lives"]) for kind in classes}
+    confirmed_records={item["videoId"]:item for item in records.values()
+                       if item.get("last_seen_utc")==now.isoformat() and item.get("editorial_status")=="approved"}
+    approved_rows=report["api_eligible_curated_lives"]+report["confirmed_external_lives"]+live_links
+    for row in approved_rows:
+        record=confirmed_records[row["videoId"]]
+        lang,basis=record.get("language","und"),record.get("language_basis","insufficient_evidence")
+        if lang=="pt" and row["code"] in ("BR","PT"):
+            lang,basis=("pt-BR" if row["code"]=="BR" else "pt-PT"),"portuguese_and_country"
+        row.update(editorial_status="approved",language=lang,language_basis=basis)
+    report["editorial"]={
+        "confirmed_before_filter":sum(editor_counts.values()),
+        "approved":editor_counts.get("approved",0),
+        "excluded":sum(count for key,count in editor_counts.items() if key not in ("approved","pending")),
+        "pending":editor_counts.get("pending",0),
+        "cached_exclusions":len(cached_exclusions),
+        "reasons":{key:editor_counts.get(key,0) for key in
+                   ("games","product_sales","course_and_mentoring_sales","other_commercial")},
+        "held_video_ids":editorial_removed,
+        "languages":dict(Counter(row["language"] for row in approved_rows)),
+        "categories":dict(Counter(row["genre"] for row in approved_rows))}
     embeds=len(report["api_eligible_curated_lives"])
     external=len(report["confirmed_external_lives"])+len(live_links)
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
