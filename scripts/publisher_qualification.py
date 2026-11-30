@@ -14,7 +14,12 @@ YOUTUBE_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com"}
 CHANNEL = re.compile(r"UC[A-Za-z0-9_-]{22}")
 HANDLE = re.compile(r"@[^\s/?#%\\@]{3,30}")
 IDENTITY_TAGS = {"header", "footer", "nav"}
-RULE = "official_site_identity_link_and_channel_site_match_v1"
+CROSS_LINK_RULE = "official_site_identity_link_and_channel_site_match_v1"
+PUBLISHER_NAME_RULE = "official_site_named_channel_link_and_api_identity_match_v1"
+
+
+def normalized_name(name):
+    return " ".join(name.casefold().split())
 
 
 def domain(url):
@@ -40,6 +45,8 @@ class PublisherLinks(HTMLParser):
         super().__init__()
         self.landmarks = []
         self.links = {}
+        self.named_links = {}
+        self.anchor = None
 
     def handle_starttag(self, tag, attrs):
         if tag in IDENTITY_TAGS:
@@ -47,14 +54,28 @@ class PublisherLinks(HTMLParser):
         if tag != "a":
             return
         attrs = dict(attrs)
+        href = attrs.get("href") or ""
+        ident = youtube_identity(href)
+        if not ident:
+            self.anchor = None
+            return
+        parsed = urlsplit(href)
+        link = "https://" + parsed.hostname + parsed.path
         if self.landmarks or "me" in (attrs.get("rel") or "").lower().split():
-            href = attrs.get("href") or ""
-            ident = youtube_identity(href)
-            if ident:
-                parsed = urlsplit(href)
-                self.links[ident] = "https://" + parsed.hostname + parsed.path
+            self.links[ident] = link
+        self.anchor = (ident, link, attrs.get("aria-label") or "", [])
+
+    def handle_data(self, data):
+        if self.anchor:
+            self.anchor[3].append(data)
 
     def handle_endtag(self, tag):
+        if tag == "a" and self.anchor:
+            ident, link, label, fragments = self.anchor
+            for name in {normalized_name(label), normalized_name("".join(fragments))} - {""}:
+                if len(name) <= 120:
+                    self.named_links.setdefault(name, {})[ident] = link
+            self.anchor = None
         if tag in self.landmarks:
             index = len(self.landmarks) - 1 - self.landmarks[::-1].index(tag)
             del self.landmarks[index:]
@@ -74,10 +95,7 @@ def fetch_publisher(url):
     with build_opener(PublisherRedirect()).open(req, timeout=8) as response:
         if response.headers.get_content_type() not in ("text/html", "application/xhtml+xml"):
             raise ValueError("Publisher page is not HTML")
-        raw = response.read(1_500_001)
-        if len(raw) > 1_500_000:
-            raise ValueError("Publisher page is too large")
-        return raw
+        return response.read(1_500_000)
 
 
 def profile_evidence(snippet, trusted_domains):
@@ -91,6 +109,7 @@ def profile_evidence(snippet, trusted_domains):
         except ValueError:
             continue
     return {"publisher_domains": sorted(hosts),
+            "title": normalized_name(snippet.get("title", "")),
             "handle": custom.casefold() if HANDLE.fullmatch(custom) else None}
 
 
@@ -100,23 +119,27 @@ def qualify(now, profiles, previous, sites, *, fetch=None, limit=10, active_chan
     cache = {url: snapshot for url, snapshot in previous.items() if url in sites}
     active = profiles.keys() if active_channels is None else active_channels
     target_hosts = {host for channel in active for host in profiles.get(channel, {}).get("publisher_domains", [])}
+    active_names = {profiles[channel].get("title") for channel in active if channel in profiles} - {None, ""}
+    names = {url: normalized_name(entry.get("publisherName", "")) for url, entry in sites.items()}
 
     def due(url):
         snapshot = cache.get(url, {})
-        interval = 7 if snapshot.get("links") else 1
+        interval = 7 if snapshot.get("links") or snapshot.get("named_links") else 1
         return day - snapshot.get("day", 0) >= interval
 
     checked = []
     if fetch:
         expired = sorted((url for url in sites if due(url)), key=lambda url: cache.get(url, {}).get("day", 0))
-        priority = [url for url in expired if domain(url) in target_hosts]
+        priority = [url for url in expired if names[url] in active_names or domain(url) in target_hosts]
         batch = list(dict.fromkeys(priority[:limit // 2] + expired))[:limit]
 
         def inspect(url):
             try:
                 parser = PublisherLinks()
                 parser.feed(fetch(url).decode("utf-8", "replace"))
-                return {"day": day, "checked_at": now.isoformat(), "status": "REACHABLE", "links": parser.links}
+                named_links = parser.named_links.get(names[url], {})
+                return {"day": day, "checked_at": now.isoformat(), "status": "REACHABLE",
+                        "links": parser.links, "named_links": named_links, "publisher_name": names[url]}
             except (OSError, ValueError, TimeoutError) as exc:
                 return {"day": day, "checked_at": now.isoformat(), "status": type(exc).__name__, "links": {}}
 
@@ -124,25 +147,38 @@ def qualify(now, profiles, previous, sites, *, fetch=None, limit=10, active_chan
             for url, snapshot in zip(batch, pool.map(inspect, batch)):
                 cache[url] = snapshot
                 checked.append({"url": url, "country": sites[url].get("code"),
-                                "status": snapshot["status"], "identity_links": len(snapshot["links"])})
+                                "status": snapshot["status"], "identity_links": len(snapshot["links"].keys() | snapshot.get("named_links", {}).keys())})
 
     by_domain = {}
+    by_name = {}
     for url, snapshot in cache.items():
-        if snapshot.get("links") and not due(url):
-            by_domain.setdefault(domain(url), []).append((url, snapshot))
+        if not due(url):
+            if snapshot.get("links"):
+                by_domain.setdefault(domain(url), []).append((url, snapshot))
+            if names[url] and (snapshot.get("links") or snapshot.get("named_links")):
+                by_name.setdefault(names[url], []).append((url, snapshot))
 
     verified = {}
     for channel, profile in profiles.items():
-        matches = []
-        for host in profile.get("publisher_domains", []):
-            for url, snapshot in by_domain.get(host, []):
-                official_link = snapshot["links"].get(channel) or snapshot["links"].get(profile.get("handle"))
-                if official_link:
-                    matches.append({"publisher_site": url, "publisher_domain": host,
-                                    "youtube_url": official_link, "channel_id": channel,
-                                    "checked_at": snapshot["checked_at"], "profile_checked_at": profile.get("checked_at"),
-                                    "criteria": RULE,
-                                    "distribution_rights": "UNVERIFIED"})
+        matches = {}
+        observations = [
+            (url, snapshot, snapshot["links"], CROSS_LINK_RULE)
+            for host in profile.get("publisher_domains", [])
+            for url, snapshot in by_domain.get(host, [])
+        ]
+        for url, snapshot in by_name.get(profile.get("title"), []):
+            links = dict(snapshot.get("links", {}))
+            if snapshot.get("publisher_name") == names[url]:
+                links.update(snapshot.get("named_links", {}))
+            observations.append((url, snapshot, links, PUBLISHER_NAME_RULE))
+        for url, snapshot, links, rule in observations:
+            link = links.get(channel) or links.get(profile.get("handle"))
+            if link:
+                matches.setdefault(url, {"publisher_site": url, "publisher_domain": domain(url),
+                                         "youtube_url": link, "channel_id": channel,
+                                         "checked_at": snapshot["checked_at"],
+                                         "profile_checked_at": profile.get("checked_at"),
+                                         "criteria": rule, "distribution_rights": "UNVERIFIED"})
         if matches:
-            verified[channel] = sorted(matches, key=lambda match: match["publisher_site"])
+            verified[channel] = [matches[url] for url in sorted(matches)]
     return verified, cache, checked

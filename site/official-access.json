@@ -4,11 +4,12 @@
   "status": "OFFICIAL_CHANNEL_REFERENCE_NOT_PLAYBACK_VERIFIED",
   "notes": "Os canais individuais adicionais representam a programação/rede identificada em fontes oficiais ou diretórios setoriais, não transmissões gratuitas. Nenhuma URL de vídeo paga é fornecida. A existência de um canal no catálogo não comprova que este possa ser reproduzido pela Samsung. Incluídas referências adicionais de canais oficiais YouTube e FAST: links para descobertas/embeds experimentais não comprovam live ativa ou direito a reprodução fora dos players oficiais. Novos canais de notícia/esporte foram listados por identidade oficial pública; embed só usa player do YouTube com sua atribuição, sem re-streaming ou remoção de marcas. A presença de um link não garante evento ao vivo ou direito de retransmissão. Catálogo de canais oficiais: reprodução apenas pelo YouTube/player da emissora quando disponibilizado; link oficial caso contrário. Lista não equivale a lives confirmadas.",
   "publisherResearch": [
+    {"id": "publisher-seneweb", "code": "SN", "url": "https://www.seneweb.com/", "publisherName": "Seneweb TV"},
     {"id": "publisher-kbs", "code": "KR", "url": "https://news.kbs.co.kr/"},
     {"id": "publisher-nhk", "code": "JP", "url": "https://www3.nhk.or.jp/nhkworld/"},
     {"id": "publisher-cna", "code": "SG", "url": "https://www.channelnewsasia.com/"},
     {"id": "publisher-aljazeera", "code": "QA", "url": "https://www.aljazeera.com/"},
-    {"id": "publisher-sabc", "code": "ZA", "url": "https://www.sabcnews.com/"},
+    {"id": "publisher-sabc", "code": "ZA", "url": "https://www.sabcnews.com/sabcnews/", "publisherName": "SABC News"},
     {"id": "publisher-cbc", "code": "CA", "url": "https://www.cbc.ca/news"},
     {"id": "publisher-abc-australia", "code": "AU", "url": "https://www.abc.net.au/news"},
     {"id": "publisher-rnz", "code": "NZ", "url": "https://www.rnz.co.nz/"},

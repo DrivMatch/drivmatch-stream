@@ -497,7 +497,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
                           if item.get("last_seen_utc")==now.isoformat()
                           and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"}
         pending=sorted(channel for channel in current_channels
-                       if "publisher_domains" not in region_metadata.get(channel,{}))
+                       if "title" not in region_metadata.get(channel,{}))
         for offset in range(0,len(pending),50):
             batch=pending[offset:offset+50]
             try:

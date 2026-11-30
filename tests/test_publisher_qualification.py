@@ -52,3 +52,17 @@ class PublisherQualificationTests(unittest.TestCase):
             fetch=lambda _: f'<a rel="me" href="https://www.youtube.com/channel/{CHANNEL}">'.encode())
         self.assertIn(CHANNEL, cache[SITE]["links"])
         self.assertFalse(verified)
+
+    def test_exact_named_channel_link_is_independent_evidence(self):
+        sites = {SITE: {"code": "BR", "publisherName": "Example TV"}}
+        profile = publishers.profile_evidence({"title": "Example TV", "customUrl": "@exampletv"}, set())
+        body = b'<a href="https://www.youtube.com/@exampletv"><span>Example</span> TV</a>'
+        verified, cache, _ = publishers.qualify(NOW, {CHANNEL: profile}, {}, sites, fetch=lambda _: body)
+        self.assertEqual(verified[CHANNEL][0]["criteria"], publishers.PUBLISHER_NAME_RULE)
+
+        different_channel = {**profile, "handle": "@exampletv2"}
+        unverified, _, _ = publishers.qualify(NOW, {CHANNEL: different_channel}, cache, sites)
+        self.assertFalse(unverified)
+        different_title = {**profile, "title": "example tv news"}
+        unverified, _, _ = publishers.qualify(NOW, {CHANNEL: different_title}, cache, sites)
+        self.assertFalse(unverified)
