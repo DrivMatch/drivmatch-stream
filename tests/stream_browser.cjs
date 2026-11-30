@@ -296,6 +296,46 @@ async function main(){
       await context.close();
     }
 
+    // Replay the actual published snapshot under a clock, both expired and fresh.
+    if(process.env.STREAMNOW_GUIDE_REPORT){
+      const snapshot=JSON.parse(fs.readFileSync(process.env.STREAMNOW_GUIDE_REPORT,"utf8"));
+      const context=await setup(true);
+      const page=await context.newPage();
+      const verifiedAt=Date.parse(snapshot.run_utc);
+      await page.clock.install({time:new Date(verifiedAt+25*60000)});
+      let report=snapshot;
+      await page.route("**/stream/youtube-hourly.json",route=>route.fulfill({json:report}));
+      await page.route("**/stream/youtube-report.json",route=>route.fulfill({status:404}));
+      await page.route("https://www.youtube.com/embed/**",route=>route.fulfill({body:"Official player fixture"}));
+      await page.goto(origin+"/stream/tv/");
+      await page.locator("#youtube-shortcut").click();
+      await page.locator("#catalog-status").getByText(/expirou/).waitFor();
+      assert.equal(await page.locator("#channel-items .channel-btn").count(),0);
+      await page.locator("#guide-tv").click();
+      await page.locator("#channel-items .channel-btn").filter({hasText:"TV Brasil"}).waitFor();
+      const freshTime=new Date(verifiedAt+25*60000);
+      report=JSON.parse(JSON.stringify(snapshot));
+      report.run_utc=freshTime.toISOString();
+      for(const row of [...report.api_eligible_curated_lives,...report.confirmed_external_lives,
+                       ...report.discovered_live_links]){
+        row.live_api_checked_at=freshTime.toISOString();
+        row.expires_at=new Date(+freshTime+20*60000).toISOString();
+      }
+      await page.clock.fastForward(1000);
+      await page.locator("#guide-youtube").click();
+      const expected=report.coverage.confirmed_lives;
+      await page.locator("#result-count").getByText(expected+" transmissões ao vivo",{exact:true}).waitFor();
+      assert.equal(await page.locator("#channel-items .channel-btn").count(),Math.min(expected,60));
+      const embedded=report.api_eligible_curated_lives.find(row=>row.genre==="sports")||
+                     report.api_eligible_curated_lives[0];
+      assert.ok(embedded,"The production snapshot must include an embeddable row");
+      await page.locator("#search").fill(embedded.title);
+      await page.locator('.channel-btn[data-channel-id="youtube-video:'+embedded.videoId+'"]').click();
+      assert.match(await page.locator("#official-embed").getAttribute("src"),
+                   new RegExp("/embed/"+embedded.videoId+"\\?"));
+      await context.close();
+    }
+
     // The YouTube guide filters and plays within the shared Stream Now layout.
     {
       const context=await setup(true);

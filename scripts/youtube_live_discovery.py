@@ -306,6 +306,11 @@ def audit_external_sample(report, fetch):
     return {"reference_run_utc":report.get("run_utc"),"sample_size":len(keys),**totals}
 
 
+def outdated_institutional_hold(record):
+    return (record.get("editorial_status") in editorial.INSTITUTIONAL_KEYWORD_REASONS and
+            record.get("institutional_metadata_revision")!=editorial.INSTITUTIONAL_METADATA_REVISION)
+
+
 def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,reference_report=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     if now.tzinfo is None: raise ValueError("timezone-aware datetime required")
@@ -502,7 +507,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                           "identity":"CURATED_OFFICIAL" if is_curated else "REVIEW_PENDING",
                                           "access_state":"LIVE_SEARCH_CANDIDATE",
                                           "last_seen_utc":now.isoformat(),
-                                          **{k:existing.get(key,{}).get(k) for k in ("editorial_status","editorial_checked_at","parliamentary_rule_revision","language") if k in existing.get(key,{})}}
+                                          **{k:existing.get(key,{}).get(k) for k in ("editorial_status","editorial_checked_at","parliamentary_rule_revision","institutional_metadata_revision","language") if k in existing.get(key,{})}}
                             if is_curated or hourly:verified.append((key,vid,channel))
                 finally:
                     if hourly:
@@ -531,6 +536,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                 channel, vid = record.get("channelId"), record.get("videoId")
                 if (key != f"{channel}:{vid}" or
                     (record.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY","LIVE_CONFIRMED_REVIEW_PENDING")
+                     and not outdated_institutional_hold(record)
                      and not (record.get("editorial_status")==editorial.PARLIAMENTARY
                               and record.get("parliamentary_rule_revision")!=editorial.PARLIAMENTARY_RULE_REVISION)) or
                     record.get("last_seen_utc","") < (now - LIVE_TTL).isoformat()):
@@ -545,6 +551,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                               editorial.EXCLUSION_REASONS
                            and (existing[key]["editorial_status"]!=editorial.PARLIAMENTARY or
                                 existing[key].get("parliamentary_rule_revision")==editorial.PARLIAMENTARY_RULE_REVISION)
+                           and not outdated_institutional_hold(existing[key])
                            and existing[key].get("editorial_checked_at","")>=recent_cutoff}
         editorial_removed.update(cached_exclusions)
         exclusion_languages.update({vid:existing[key].get("language","und") for key,vid,_ in verified
@@ -593,6 +600,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                         global_hold=editorial.global_institutional_filter(sn)
                         if global_hold:
                             verdict=global_hold
+                            records[key]["institutional_metadata_revision"]=editorial.INSTITUTIONAL_METADATA_REVISION
                         if verdict in ("approved","pending"):
                             direct,legislature_country=editorial.parliamentary_context(sn)
                             if direct and (legislature_country or country) in editorial.LEGISLATURE_COUNTRIES:

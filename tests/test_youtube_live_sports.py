@@ -28,6 +28,27 @@ class GlobalSportsTests(unittest.TestCase):
             "title":"Full unedited session and voting", "channelTitle":"House Committee"}),
             editorial.COMMISSION_KEYWORD)
 
+    def test_incidental_commission_metadata_does_not_block_sports_or_news(self):
+        for snippet in (
+            {"title":"Day 1 | Session 1 | Swimming Final", "channelTitle":"Olympic Committee",
+             "description":"Coverage sponsored by the national sports commission."},
+            {"title":"Análise do orçamento", "channelTitle":"TV Autoridade",
+             "tags":["Parliament","committee"]},
+            {"title":"Session 1 | World Table Tennis", "channelTitle":"Olympic Committee",
+             "tags":["commission"]},
+        ):
+            with self.subTest(title=snippet["title"]):
+                self.assertIsNone(editorial.global_institutional_filter(snippet))
+        self.assertEqual(editorial.global_institutional_filter({
+            "title":"House Committee hears budget testimony", "channelTitle":"Sports TV"}),
+            editorial.COMMISSION_KEYWORD)
+
+    def test_old_keyword_holds_are_rechecked_once(self):
+        record={"editorial_status":editorial.COMMISSION_KEYWORD}
+        self.assertTrue(discovery.outdated_institutional_hold(record))
+        record["institutional_metadata_revision"]=editorial.INSTITUTIONAL_METADATA_REVISION
+        self.assertFalse(discovery.outdated_institutional_hold(record))
+
     def test_sports_formats_and_simulators(self):
         for title,expected in (
             ("Futebol: Flamengo vs Palmeiras — Com imagens","event"),

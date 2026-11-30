@@ -20,6 +20,7 @@ export async function serveYouTubeReport(request, {assets} = {}) {
       ? await assets.fetch(new Request(new URL("/" + files[url.pathname], url.origin), {method:request.method}))
       : await fetch(upstreamURL, {
           method:request.method,
+          headers:hourly ? {"Cache-Control":"no-cache"} : {},
           signal:AbortSignal.timeout(5000),
           cf:{cacheEverything:true,cacheTtlByStatus:{"200":60,"404":30,"500-599":0}}
         });
@@ -28,7 +29,7 @@ export async function serveYouTubeReport(request, {assets} = {}) {
     return new Response(request.method === "HEAD" ? null : upstream.body, {headers:{
       "Content-Type":"application/json",
       "X-Content-Type-Options":"nosniff",
-      "X-StreamNow-YouTube-Guide":"live-events-v20",
+      "X-StreamNow-YouTube-Guide":"live-events-v21",
       "Cache-Control":local ? "no-cache" : "public, max-age=60"
     }});
   } catch {

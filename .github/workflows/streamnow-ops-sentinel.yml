@@ -47,7 +47,7 @@ jobs:
         run: node scripts/streamnow_ops_sentinel.mjs
 
       - name: Recover a missed YouTube monitoring cycle
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.name == 'Stream Now Cloudflare Pages')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -62,14 +62,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/contents/data/youtube-hourly-report.json?ref=main" \
             --jq .content | base64 -d > /tmp/streamnow-heartbeat.json
           age="$(python3 -c 'import datetime as d,json; r=json.load(open("/tmp/streamnow-heartbeat.json")); t=d.datetime.fromisoformat(r["run_utc"]); print(int((d.datetime.now(d.timezone.utc)-t).total_seconds()))')"
-          if [ "$age" -lt 1200 ]; then
+          # Refresh with time to spare before the 20 minute editorial expiry.
+          if [ "$age" -lt 600 ]; then
             echo "YouTube recovery skipped: monitoring report is fresh (age ${age}s)."
             exit 0
           fi
           recent="$(jq '[.workflow_runs[] | select(.event == "workflow_dispatch" and
-            (now - (.created_at | fromdateiso8601)) < 1200)] | length' <<< "$runs")"
+            (now - (.created_at | fromdateiso8601)) < 600)] | length' <<< "$runs")"
           if [ "$recent" -gt 0 ]; then
-            echo 'YouTube recovery skipped: a dispatch has already been attempted within 20 minutes.'
+            echo 'YouTube recovery skipped: a dispatch has already been attempted within 10 minutes.'
             exit 0
           fi
           gh workflow run streamnow-youtube-hourly.yml --ref main -f monitor_mode=recheck

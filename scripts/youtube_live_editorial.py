@@ -279,6 +279,8 @@ def exclusion_for_language(code):
 
 PARLIAMENTARY_KEYWORD = "PARLIAMENTARY_KEYWORD_EXCLUDED"
 COMMISSION_KEYWORD = "COMMISSION_KEYWORD_EXCLUDED"
+INSTITUTIONAL_METADATA_REVISION = 2
+INSTITUTIONAL_KEYWORD_REASONS = (PARLIAMENTARY_KEYWORD, COMMISSION_KEYWORD)
 EXCLUSION_REASONS += (PARLIAMENTARY_KEYWORD, COMMISSION_KEYWORD)
 PARLIAMENT_TERMS = re.compile(
     r"\b(?:parlamentos?|parlaments?|parlamentari[oa]s?|parlamentares?|parlamentar(?:isch\w*)?|"
@@ -316,10 +318,16 @@ def global_institutional_filter(snippet):
     if COVERAGE.search(title):
         return None
     direct, _=parliamentary_context(snippet)
-    if not direct and not (PROCEEDING.search(title) and
-                           (PARLIAMENT_TERMS.search(channel) or COMMISSION_TERMS.search(channel))):
+    # Committee/commission in a federation, sponsor or description is not
+    # evidence of a legislature. Only an institutional feed can promote a
+    # secondary mention to an exclusion; titles remain unconditional above.
+    legislative_context = bool(re.search(
+        r"\b(?:house committee|senate committee|legislative hearing|legislative session|comissao legislativa|"
+        r"audiencia legislativa|official parliamentary feed|sinal oficial da sessao)\b",
+        channel+" "+context))
+    if not direct and not (legislative_context and PROCEEDING.search(title)):
         return None
     for pattern,reason in ((PARLIAMENT_TERMS,PARLIAMENTARY_KEYWORD),(COMMISSION_TERMS,COMMISSION_KEYWORD)):
-        if pattern.search(channel) or pattern.search(context):
+        if pattern.search(channel) or (legislative_context and pattern.search(context)):
             return reason
     return None
