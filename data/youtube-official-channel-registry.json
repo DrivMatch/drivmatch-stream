@@ -4,6 +4,16 @@
   "notes": "Identity only. YouTube source does not prove ongoing live, event rights, paid access, geo availability, playable Samsung embedding or a commercial license. No automatic publication.",
   "channels": [
     {
+      "id": "world-wtt",
+      "name": "World Table Tennis",
+      "code": "SG",
+      "genre": "sports",
+      "sportModality": "table_tennis",
+      "url": "https://www.youtube.com/@WTTGlobal",
+      "channelId": "UC9ckyA_A3MfXUa0ttxMoIZw",
+      "identityEvidence": "https://www.ittf.com/2025/05/16/everything-you-need-to-know-ittf-world-table-tennis-championships-finals-doha-2025/"
+    },
+    {
       "id": "ph-one-sports",
       "name": "One Sports",
       "code": "PH",

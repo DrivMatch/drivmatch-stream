@@ -28,6 +28,7 @@
     {"id": "publisher-sport-uci", "sport": true, "code": "OTHER", "url": "https://www.uci.org/", "publisherName": "UCI"},
     {"id": "publisher-sport-ijf", "sport": true, "code": "OTHER", "url": "https://www.ijf.org/", "publisherName": "Judo"},
     {"id": "publisher-sport-world-aquatics", "sport": true, "code": "OTHER", "url": "https://www.worldaquatics.com/", "publisherName": "World Aquatics"},
+    {"id": "publisher-sport-wtt", "sport": true, "code": "SG", "url": "https://www.worldtabletennis.com/", "publisherName": "World Table Tennis"},
     {"id": "publisher-sport-ittf", "sport": true, "code": "OTHER", "url": "https://www.ittf.com/", "publisherName": "Table Tennis"},
     {"id": "publisher-sport-thefa", "sport": true, "code": "GB", "url": "https://www.thefa.com/", "publisherName": "England Football"},
     {"id": "publisher-sport-cbf", "sport": true, "code": "BR", "url": "https://www.cbf.com.br/", "publisherName": "CBF"},

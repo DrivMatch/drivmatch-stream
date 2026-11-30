@@ -112,7 +112,9 @@ def classify(snippet, trusted=False, default_modality=None):
         return {"kind":"commentary_only","modality":modality or "other"}
     if PROGRAM.search(title) or REPLAY.search(title+" "+description[:300]):
         return {"kind":"program","modality":modality or "other"}
-    if EVENT.search(title) and (trusted or IMAGES.search(title+" "+description[:700])):
+    table_session = (trusted and default_modality=="table_tennis" and
+                     re.search(r"\bwtt\s+.+\bsession\s+\d+\b",title))
+    if (EVENT.search(title) or table_session) and (trusted or IMAGES.search(title+" "+description[:700])):
         return {"kind":"event","modality":modality or "other",
                 "images_evidence":"declared" if IMAGES.search(title+" "+description[:700]) else "official_source"}
     return {"kind":"unverified_format","modality":modality or "other",

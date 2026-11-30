@@ -42,6 +42,9 @@ class GlobalSportsTests(unittest.TestCase):
                 self.assertEqual(sports.classify({"title":title,"categoryId":"17"})["kind"],expected)
         self.assertTrue(sports.classify({"title":"Trinity vs Forest Live Basketball","categoryId":"17"})["claims_event"])
         self.assertEqual(sports.classify({"title":"Criss Cross vs FEU — Full Match","categoryId":"17"},True,"volleyball")["kind"],"event")
+        title="LIVE! | T1 | Day 1 | WTT Feeder Gdansk 2026 | Session 1"
+        self.assertEqual(sports.classify({"title":title,"categoryId":"17"},True,"table_tennis")["kind"],"event")
+        self.assertEqual(sports.classify({"title":title,"categoryId":"17"},False)["kind"],"unverified_format")
         self.assertTrue(sports.SIMULATION.search(editorial.normalized("iRacing official live race")))
         self.assertEqual(editorial.classify({"title":"FIFA gameplay","categoryId":"17"}),"games")
 
