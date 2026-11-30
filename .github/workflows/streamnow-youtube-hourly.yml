@@ -62,7 +62,14 @@ jobs:
             '17 * * * *') mode=global ;;
             *) mode=recheck ;;
           esac
-          python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode"
+          reference=()
+          # Keep the original 52-source audit cohort through catalog refreshes.
+          if [ "$EVENT_NAME" = "push" ] && ! jq -e '.qualification_baseline_reference == "2026-11-30T09:27:21.393368+00:00"' data/youtube-hourly-research.json >/dev/null; then
+            git fetch --depth=1 origin 02a8e9f8e04d28acc398c1f34b555dc073b5cdfc
+            git show FETCH_HEAD:data/youtube-hourly-report.json > /tmp/streamnow-qualification-reference.json
+            reference=(--qualification-reference /tmp/streamnow-qualification-reference.json)
+          fi
+          python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode" "${reference[@]}"
           if [ "$EVENT_NAME" = "push" ]; then
             jq -e '.searches_attempted > 0 and .queries[0].country == "OTHER"' data/youtube-hourly-report.json >/dev/null
           fi

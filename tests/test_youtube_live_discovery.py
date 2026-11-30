@@ -200,6 +200,48 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         self.assertFalse(yt.research_watchlist(NOW,profile,proof,{},{}))
         self.assertFalse(yt.research_watchlist(NOW+dt.timedelta(days=7),profile,proof,{site:{}},{}))
 
+    def test_research_uploads_discover_live_without_promoting_source_and_preserve_audit_cohort(self):
+        site="https://station.example/"
+        channel="UCaaaaaaaaaaaaaaaaaaaaaa"
+        prior="UCbbbbbbbbbbbbbbbbbbbbbb"
+        day=NOW.date().toordinal()
+        proof={"checked_at":NOW.isoformat(),"publisher_site":site}
+        profile={"checked_at":NOW.isoformat(),"name":"Station","title":"station",
+                 "publisher_domains":["station.example"],"candidate_domains":["station.example"],"day":day}
+        reference={"run_utc":"reference","discovered_live_links":[{"channelId":prior}]}
+
+        def fetch(endpoint, params):
+            if endpoint=="channels" and params["part"]=="contentDetails":
+                self.assertEqual(params["id"],channel)
+                return {"items":[{"id":channel,"contentDetails":{"relatedPlaylists":{"uploads":"uploads"}}}]}
+            if endpoint=="playlistItems":
+                return {"items":[{"contentDetails":{"videoId":VID},"snippet":{"title":"Test"}}]}
+            if endpoint=="videos":
+                return {"items":[{"id":VID,"snippet":{"liveBroadcastContent":"live","channelId":channel},
+                                  "status":{"embeddable":True,"privacyStatus":"public"}}]}
+            if endpoint=="channels":
+                self.assertIn(prior,params["id"])
+                return {"items":[{"id":prior,"snippet":{"title":"Prior"}}]}
+            return {"items":[]}
+
+        with tempfile.TemporaryDirectory() as directory:
+            state=Path(directory)/"state.json"
+            state.write_text(json.dumps({"qualification_baseline":[], "region_metadata":{channel:profile},
+                "publisher_pages":{site:{"day":day,"checked_at":NOW.isoformat(),
+                "links":{channel:"https://www.youtube.com/channel/"+channel}}},
+                "publisher_qualifications":{channel:[proof]}}))
+            with patch.multiple(yt, HOURLY_STATE=state, HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt,"official_ids",return_value={}), \
+                 patch.object(yt,"official_publisher_sites",return_value={site:{}}):
+                report=yt.run(NOW,fetch,hourly=True,search_mode="release",reference_report=reference)
+            self.assertEqual(json.loads(state.read_text())["qualification_baseline"],[prior])
+        self.assertFalse(report["errors"])
+        self.assertEqual(report["coverage"]["eligible_embeds"],1)
+        self.assertEqual(report["api_eligible_curated_lives"][0]["identity"],"PUBLISHER_EVIDENCE_VERIFIED")
+        self.assertEqual(report["publisher_qualification"]["qualified_sources_monitored"],1)
+        self.assertEqual(report["publisher_qualification"]["baseline_profiles_examined"],1)
+
     def test_external_audit_separates_platform_restriction_and_review(self):
         ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
         report={"run_utc":NOW.isoformat(),"discovered_live_links":[{"videoId":vid,"channelId":ID} for vid in ids]}

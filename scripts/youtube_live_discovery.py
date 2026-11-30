@@ -298,7 +298,7 @@ def audit_external_sample(report, fetch):
     return {"reference_run_utc":report.get("run_utc"),"sample_size":len(keys),**totals}
 
 
-def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
+def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,reference_report=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     if now.tzinfo is None: raise ValueError("timezone-aware datetime required")
     state, output = (HOURLY_STATE, HOURLY_REPORT) if hourly else (STATE, REPORT)
@@ -347,13 +347,21 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
     entities=data.get("publisher_entities",{})
     attempts=data.get("publisher_profile_attempts",{})
     qualification_baseline=data.get("qualification_baseline")
-    if hourly and qualification_baseline is None:
-        try:
-            prior=json.loads(output.read_text(encoding="utf-8"))
-            qualification_baseline=sorted({row["channelId"] for row in prior.get("discovered_live_links",[])
-                                           if publishers.CHANNEL.fullmatch(row.get("channelId",""))})
-        except (OSError,ValueError):
-            qualification_baseline=[]
+    baseline_reference=data.get("qualification_baseline_reference")
+    if hourly and (reference_report is not None or qualification_baseline is None):
+        prior=reference_report
+        if prior is None:
+            try:
+                prior=json.loads(output.read_text(encoding="utf-8"))
+            except (OSError,ValueError):
+                prior={}
+        qualification_baseline=sorted({row["channelId"] for row in prior.get("discovered_live_links",[])
+                                       if publishers.CHANNEL.fullmatch(row.get("channelId",""))})
+        baseline_reference=prior.get("run_utc")
+        if reference_report is not None:
+            # Prioritize the restored cohort in the external indexes once.
+            directory.pop("attempt_day",None)
+            entities.pop("attempt_day",None)
     editorial_sites=official_publisher_sites() if hourly else {}
     sites=dict(editorial_sites)
     prior_pending=set(qualification_baseline or [])
@@ -395,9 +403,10 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
                 for channel,vid,title,name in uploads:
                     key=channel+":"+vid
                     records.setdefault(key,{"videoId":vid,"channelId":channel,"title":str(title)[:180],
-                        "channelTitle":str(name)[:140],"topic":ids[channel]["genre"],
-                        "countryHint":ids[channel]["code"],"source":"youtube-uploads",
-                        "identity":"CURATED_OFFICIAL","access_state":"LIVE_SEARCH_CANDIDATE",
+                        "channelTitle":str(name)[:140],"topic":ids.get(channel,{}).get("genre","other"),
+                        "countryHint":ids.get(channel,{}).get("code","OTHER"),"source":"youtube-uploads",
+                        "identity":"CURATED_OFFICIAL" if channel in ids else "REVIEW_PENDING",
+                        "access_state":"LIVE_SEARCH_CANDIDATE",
                         "last_seen_utc":now.isoformat()})
                     verified.append((key,vid,channel))
             except Exception as exc:
@@ -629,7 +638,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
                         api_meter={"day":pacific_day,"used":misc_used},region_metadata=region_metadata,
                         publisher_pages=publisher_pages,publisher_qualifications=qualifications,
                         publisher_directory=directory,publisher_entities=entities,publisher_profile_attempts=attempts,
-                        qualification_baseline=qualification_baseline)
+                        qualification_baseline=qualification_baseline,
+                        qualification_baseline_reference=baseline_reference)
     state.write_text(json.dumps(snapshot,
                                 indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     report={"schema":1,"ended_video_ids":ended,"api_calls":api_counts,"read_quota":{"day":pacific_day,"used":misc_used,"available":allowance_misc},"run_utc":now.isoformat(),"searches_attempted":checks,
@@ -698,6 +708,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
             "directory_markets":directory.get("markets",[]),
             "entity_directory_status":entities.get("status"),
             "entity_directory_sites":len(entities.get("sites",{})),
+            "baseline_reference":baseline_reference,
             "baseline_sources":len(prior_pending),
             "baseline_profiles_examined":len(prior_pending & (region_metadata.keys() | attempts.keys())),
             "baseline_sources_qualified":len(prior_pending & qualifications.keys()),
@@ -728,7 +739,9 @@ if __name__=="__main__":
     parser.add_argument("--hourly",action="store_true")
     parser.add_argument("--search-mode",choices=("global","region","channel","recheck","release"))
     parser.add_argument("--audit-sample",type=Path)
+    parser.add_argument("--qualification-reference",type=Path)
     args=parser.parse_args()
     result=run(hourly=args.hourly,search_mode=args.search_mode,
-               audit_sample=json.loads(args.audit_sample.read_text()) if args.audit_sample else None)
+               audit_sample=json.loads(args.audit_sample.read_text()) if args.audit_sample else None,
+               reference_report=json.loads(args.qualification_reference.read_text()) if args.qualification_reference else None)
     print(json.dumps({k:v for k,v in result.items() if k!="api_eligible_curated_lives"},ensure_ascii=False))
