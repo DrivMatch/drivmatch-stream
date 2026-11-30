@@ -288,7 +288,8 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             state=Path(directory)/"state.json"
             state.write_text(json.dumps({"candidates":{channel+":"+vid:{"channelId":channel,"videoId":vid,
                 "source":"youtube-data-api","topic":"news","channelTitle":"Parliament TV","title":"Previous live",
-                "access_state":"LIVE_CONFIRMED_REVIEW_PENDING","last_seen_utc":NOW.isoformat()}
+                "access_state":"EDITORIAL_HELD","editorial_status":yt.editorial.PARLIAMENTARY,
+                "editorial_checked_at":NOW.isoformat(),"last_seen_utc":NOW.isoformat()}
                 for vid in videos}}))
             with patch.multiple(yt, HOURLY_STATE=state, HOURLY_REPORT=Path(directory)/"report.json"), \
                  patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \

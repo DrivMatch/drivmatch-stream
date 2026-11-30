@@ -130,6 +130,11 @@ def language(snippet, declared_country=None, publisher_language=None):
         scores = sorted(((len(words & terms),code) for code,terms in STOPWORDS.items()), reverse=True)
         if scores[0][0] < 2 or scores[0][0] == scores[1][0]:
             description=snippet.get("description","")[:240]
+            letters = sum(char.isalpha() for char in description)
+            for code,script in LANGUAGE_SCRIPTS:
+                count = sum(char.isalpha() for char in re.findall(script,description))
+                if count>=12 and count*3>=letters*2:
+                    return code,"description_script"
             text_words=set(re.findall(r"[a-z]+", normalized(description)))
             hinted=sorted(((len(text_words & terms),code) for code,terms in STOPWORDS.items()), reverse=True)
             if hinted[0][0]>=3 and hinted[0][0]>hinted[1][0]:
@@ -161,6 +166,7 @@ def language(snippet, declared_country=None, publisher_language=None):
     return "pt","portuguese_variant_unknown"
 
 POLICY_VERSION = 2
+PARLIAMENTARY_RULE_REVISION = 2
 PARLIAMENTARY = "PARLIAMENTARY_LIVE_RESTRICTED_REGION"
 PHILIPPINE_LANGUAGE = "PHILIPPINE_LANGUAGE_EXCLUDED"
 INDIAN_LANGUAGE = "INDIAN_LANGUAGE_EXCLUDED"
@@ -250,13 +256,17 @@ def parliamentary_context(snippet):
     description = normalized(snippet.get("description"))[:600]
     if COVERAGE.search(title) or re.search(r"\b(?:coverage|jornalismo|cobertura|explained|headlines|resumo)\b", title):
         return False, None
-    scope = next((code for code, pattern in LEGISLATURE_NAMES
-                  if pattern.search(title) or pattern.search(channel)), None)
-    institutional = bool(INSTITUTION.search(channel) or scope)
+    title_scope = next((code for code, pattern in LEGISLATURE_NAMES if pattern.search(title)), None)
+    channel_scope = next((code for code, pattern in LEGISLATURE_NAMES if pattern.search(channel)), None)
+    scope = title_scope or channel_scope
+    institutional = bool(INSTITUTION.search(channel) or channel_scope)
     direct = (institutional and (PROCEEDING.search(title) or INSTITUTION.search(title) or
-                                  re.search(r"\b(?:live|ao vivo|direct|direto)\b", title)))
-    direct = direct or (INSTITUTION.search(title) and
-                        (PROCEEDING.search(title) or PROCEEDING.search(description)))
+                                 re.search(r"\b(?:live|ao vivo|direct|direto)\b", title)))
+    explicit_feed = re.search(
+        r"\b(?:official parliamentary feed|full unedited session|sinal oficial da sessao|"
+        r"transmissao integral da sessao|senal oficial del parlamento)\b", title+" "+description)
+    if (not channel or explicit_feed) and INSTITUTION.search(title) and PROCEEDING.search(title):
+        direct = True
     return bool(direct), scope
 
 

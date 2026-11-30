@@ -471,7 +471,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                           "identity":"CURATED_OFFICIAL" if is_curated else "REVIEW_PENDING",
                                           "access_state":"LIVE_SEARCH_CANDIDATE",
                                           "last_seen_utc":now.isoformat(),
-                                          **{k:existing.get(key,{}).get(k) for k in ("editorial_status","editorial_checked_at") if k in existing.get(key,{})}}
+                                          **{k:existing.get(key,{}).get(k) for k in ("editorial_status","editorial_checked_at","parliamentary_rule_revision") if k in existing.get(key,{})}}
                             if is_curated or hourly:verified.append((key,vid,channel))
                 finally:
                     if hourly:
@@ -493,7 +493,9 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
             for key, record in recent.items():
                 channel, vid = record.get("channelId"), record.get("videoId")
                 if (key != f"{channel}:{vid}" or
-                    record.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY","LIVE_CONFIRMED_REVIEW_PENDING") or
+                    (record.get("access_state") not in ("LIVE_EMBED_API_ELIGIBLE","LIVE_CONFIRMED_EXTERNAL_ONLY","LIVE_CONFIRMED_REVIEW_PENDING")
+                     and not (record.get("editorial_status")==editorial.PARLIAMENTARY
+                              and record.get("parliamentary_rule_revision")!=editorial.PARLIAMENTARY_RULE_REVISION)) or
                     record.get("last_seen_utc","") < (now - LIVE_TTL).isoformat()):
                     continue
                 records.setdefault(key, dict(record))
@@ -504,6 +506,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         cached_exclusions={vid:existing[key]["editorial_status"] for key,vid,channel in verified
                            if existing.get(key,{}).get("editorial_status") in
                               editorial.EXCLUSION_REASONS
+                           and (existing[key]["editorial_status"]!=editorial.PARLIAMENTARY or
+                                existing[key].get("parliamentary_rule_revision")==editorial.PARLIAMENTARY_RULE_REVISION)
                            and existing[key].get("editorial_checked_at","")>=recent_cutoff}
         editorial_removed.update(cached_exclusions)
         unique=list({vid:(key,channel) for key,vid,channel in verified if vid not in cached_exclusions}.items())
@@ -548,6 +552,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                             direct,legislature_country=editorial.parliamentary_context(sn)
                             if direct and (legislature_country or country) in editorial.LEGISLATURE_COUNTRIES:
                                 verdict=editorial.PARLIAMENTARY
+                                records[key]["parliamentary_rule_revision"]=editorial.PARLIAMENTARY_RULE_REVISION
                             else:
                                 verdict=editorial.exclusion_for_language(lang) or verdict
                                 if direct and not country and not legislature_country and verdict=="approved":
@@ -620,7 +625,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
             if region_metadata.get(channel,{}).get("code") in editorial.LEGISLATURE_COUNTRIES:
                 item=records[key]
                 editorial_removed[item["videoId"]]=editorial.PARLIAMENTARY
-                item.update(editorial_status=editorial.PARLIAMENTARY,access_state="EDITORIAL_HELD")
+                item.update(editorial_status=editorial.PARLIAMENTARY,access_state="EDITORIAL_HELD",
+                            parliamentary_rule_revision=editorial.PARLIAMENTARY_RULE_REVISION)
                 editor_counts["approved"]-=1
                 editor_counts[editorial.PARLIAMENTARY]=editor_counts.get(editorial.PARLIAMENTARY,0)+1
 
@@ -781,6 +787,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         row.update(editorial_status="approved",language=lang,language_basis=basis)
     report["editorial"]={
         "policy_version":editorial.POLICY_VERSION,
+        "parliamentary_rule_revision":editorial.PARLIAMENTARY_RULE_REVISION,
         "confirmed_before_filter":sum(editor_counts.values()),
         "approved":editor_counts.get("approved",0),
         "excluded":sum(count for key,count in editor_counts.items() if key not in ("approved","pending")),

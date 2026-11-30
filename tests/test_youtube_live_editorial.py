@@ -54,7 +54,10 @@ class LiveEditorialTests(unittest.TestCase):
                 self.assertTrue(institutional)
                 self.assertEqual((inferred or code) in editor.LEGISLATURE_COUNTRIES,code!="CA")
         self.assertEqual(editor.parliamentary_context({"title":"House of Commons plenary session",
-                                                       "channelTitle":"Australia TV"}),(True,"GB"))
+                                                       "channelTitle":"Australia TV"}),(False,"GB"))
+        self.assertEqual(editor.parliamentary_context({
+            "title":"Delimitation Bill: Lok Sabha seat share",
+            "channelTitle":"The Indian Express"}),(False,"IN"))
         for title in ("Knesset voting: news coverage", "Reportagem sobre o Parlamento da Austrália"):
             self.assertEqual(editor.parliamentary_context({"title":title}), (False,None))
 
