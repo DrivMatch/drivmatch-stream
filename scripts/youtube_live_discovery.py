@@ -347,6 +347,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     editor_counts={}
     cached_exclusions={}
     editorial_removed={}
+    parliamentary_leads={}
     qualifications={}
     publisher_pages=data.get("publisher_pages",{})
     scanned_publishers=[]
@@ -397,8 +398,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                 markets = hourly_market_codes()
                 market=markets[(hour//2)%len(markets)]
                 languages={"BR":"pt","PT":"pt","MX":"es","ES":"es","AR":"es","CA":"fr","FR":"fr",
-                           "DE":"de","UA":"uk","EG":"ar","IN":"hi","JP":"ja","ID":"id","TR":"tr",
-                           "VN":"vi","CN":"zh","KR":"ko","RU":"ru","BD":"bn","KE":"sw"}
+                           "DE":"de","UA":"uk","EG":"ar","IN":"en","PH":"en","JP":"ja","ID":"id","TR":"tr",
+                           "VN":"vi","CN":"zh","KR":"ko","RU":"ru","BD":"en","KE":"sw"}
                 searches = [("all",market,None,languages.get(market),None)]
             elif mode == "channel":
                 channels = sorted(ids)
@@ -502,7 +503,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         recent_cutoff=(now-dt.timedelta(hours=6)).isoformat()
         cached_exclusions={vid:existing[key]["editorial_status"] for key,vid,channel in verified
                            if existing.get(key,{}).get("editorial_status") in
-                              {"games","product_sales","course_and_mentoring_sales","other_commercial"}
+                              editorial.EXCLUSION_REASONS
                            and existing[key].get("editorial_checked_at","")>=recent_cutoff}
         editorial_removed.update(cached_exclusions)
         unique=list({vid:(key,channel) for key,vid,channel in verified if vid not in cached_exclusions}.items())
@@ -537,16 +538,26 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                         decisions[outcome]=decisions.get(outcome,0)+1
                     if live:
                         verdict=editorial.classify(sn,channel in ids or channel in previous_qualifications)
+                        country=region_metadata.get(channel,{}).get("code") or ids.get(channel,{}).get("code")
+                        if country=="OTHER":
+                            country=None
+                        if verdict in ("approved","pending"):
+                            lang,basis=editorial.language(sn,declared_country=country,
+                                                         publisher_language=ids.get(channel,{}).get("language"))
+                            records[key].update(language=lang,language_basis=basis)
+                            direct,legislature_country=editorial.parliamentary_context(sn)
+                            if direct and (legislature_country or country) in editorial.LEGISLATURE_COUNTRIES:
+                                verdict=editorial.PARLIAMENTARY
+                            else:
+                                verdict=editorial.exclusion_for_language(lang) or verdict
+                                if direct and not country and not legislature_country and verdict=="approved":
+                                    parliamentary_leads[key]=channel
                         editor_counts[verdict]=editor_counts.get(verdict,0)+1
                         records[key].update(editorial_status=verdict,editorial_checked_at=now.isoformat())
                         if verdict!="approved":
                             editorial_removed[vid]=verdict
                             records[key].update(access_state="EDITORIAL_HELD",last_seen_utc=now.isoformat())
                             continue
-                        code=region_metadata.get(channel,{}).get("code") or ids.get(channel,{}).get("code")
-                        lang,basis=editorial.language(sn,declared_country=code,
-                                                     publisher_language=ids.get(channel,{}).get("language"))
-                        records[key].update(language=lang,language_basis=basis)
                     if not live and existing.get(key,{}).get("access_state","").startswith(("LIVE_EMBED","LIVE_CONFIRMED")):
                         ended.append(vid)
                     embeddable=status.get("embeddable") is True
@@ -577,7 +588,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         current_channels={item["channelId"] for item in records.values()
                           if item.get("last_seen_utc")==now.isoformat()
                           and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"}
-        pending=sorted(channel for channel in current_channels | prior_pending
+        pending=sorted(channel for channel in current_channels | prior_pending | set(parliamentary_leads.values())
                        if "candidate_domains" not in region_metadata.get(channel,{})
                        and day-attempts.get(channel,0)>=1)[:150]
 
@@ -604,6 +615,14 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
             batch=pending[offset:offset+50]
             attempts.update(dict.fromkeys(batch,day))
             get_profiles({"id":",".join(batch)},set(batch))
+
+        for key,channel in parliamentary_leads.items():
+            if region_metadata.get(channel,{}).get("code") in editorial.LEGISLATURE_COUNTRIES:
+                item=records[key]
+                editorial_removed[item["videoId"]]=editorial.PARLIAMENTARY
+                item.update(editorial_status=editorial.PARLIAMENTARY,access_state="EDITORIAL_HELD")
+                editor_counts["approved"]-=1
+                editor_counts[editorial.PARLIAMENTARY]=editor_counts.get(editorial.PARLIAMENTARY,0)+1
 
         publisher_fetch=publishers.fetch_publisher if transport is None and mode!="recheck" else None
         directory=publishers.directory_sites(now,directory,region_metadata,market_codes,
@@ -761,13 +780,14 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
             lang,basis=("pt-BR" if row["code"]=="BR" else "pt-PT"),"portuguese_and_country"
         row.update(editorial_status="approved",language=lang,language_basis=basis)
     report["editorial"]={
+        "policy_version":editorial.POLICY_VERSION,
         "confirmed_before_filter":sum(editor_counts.values()),
         "approved":editor_counts.get("approved",0),
         "excluded":sum(count for key,count in editor_counts.items() if key not in ("approved","pending")),
         "pending":editor_counts.get("pending",0),
         "cached_exclusions":len(cached_exclusions),
         "reasons":{key:editor_counts.get(key,0) for key in
-                   ("games","product_sales","course_and_mentoring_sales","other_commercial")},
+                   editorial.EXCLUSION_REASONS},
         "held_video_ids":editorial_removed,
         "languages":dict(Counter(row["language"] for row in approved_rows)),
         "categories":dict(Counter(row["genre"] for row in approved_rows))}

@@ -268,6 +268,38 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                 self.assertEqual(report["discovered_live_links"],[])
         self.assertEqual(attempts,["videos"])
 
+    def test_v2_reprocesses_existing_lives_with_channel_country_and_audio(self):
+        channel="UCaaaaaaaaaaaaaaaaaaaaaa"
+        videos=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
+        snippets=({"title":"Question time — parliamentary session","channelTitle":"Parliament TV",
+                   "defaultAudioLanguage":"en","categoryId":"25"},
+                  {"title":"Broadcast news","defaultAudioLanguage":"bn-BD","categoryId":"25"},
+                  {"title":"Broadcast news","defaultAudioLanguage":"ceb-PH","categoryId":"25"},
+                  {"title":"Parliament session news coverage","defaultAudioLanguage":"en-IN","categoryId":"25"})
+
+        def fetch(endpoint,params):
+            if endpoint=="channels":
+                return {"items":[{"id":channel,"snippet":{"country":"AU","title":"Parliament TV"}}]}
+            return {"items":[{"id":vid,"snippet":dict(snippet,channelId=channel,liveBroadcastContent="live"),
+                              "status":{"privacyStatus":"public","embeddable":True}}
+                             for vid,snippet in zip(videos,snippets)]}
+
+        with tempfile.TemporaryDirectory() as directory:
+            state=Path(directory)/"state.json"
+            state.write_text(json.dumps({"candidates":{channel+":"+vid:{"channelId":channel,"videoId":vid,
+                "source":"youtube-data-api","topic":"news","channelTitle":"Parliament TV","title":"Previous live",
+                "access_state":"LIVE_CONFIRMED_REVIEW_PENDING","last_seen_utc":NOW.isoformat()}
+                for vid in videos}}))
+            with patch.multiple(yt, HOURLY_STATE=state, HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt,"official_ids",return_value={}):
+                report=yt.run(NOW+dt.timedelta(minutes=5),fetch,hourly=True,search_mode="recheck")
+        self.assertEqual(report["editorial"]["policy_version"],2)
+        self.assertEqual(report["editorial"]["confirmed_before_filter"],4)
+        self.assertEqual(report["editorial"]["held_video_ids"],dict(zip(videos,(
+            yt.editorial.PARLIAMENTARY,yt.editorial.INDIAN_LANGUAGE,yt.editorial.PHILIPPINE_LANGUAGE))))
+        self.assertEqual([row["videoId"] for row in report["api_eligible_curated_lives"]],[videos[-1]])
+
     def test_external_audit_separates_platform_restriction_and_review(self):
         ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
         report={"run_utc":NOW.isoformat(),"discovered_live_links":[{"videoId":vid,"channelId":ID} for vid in ids]}

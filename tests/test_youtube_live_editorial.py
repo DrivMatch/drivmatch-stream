@@ -39,3 +39,43 @@ class LiveEditorialTests(unittest.TestCase):
         self.assertEqual(editor.language({"title":"Ao vivo agora, você no noticiário"},"PT")[0],"pt-BR")
         self.assertEqual(editor.language({"title":"Live"},"BR")[0],"und")
         self.assertEqual(editor.language({"title":"東京都のニュースです"},"BR")[0],"ja")
+
+    def test_parliamentary_sessions_use_institution_and_regional_scope(self):
+        for text,code in (
+            ({"title":"Question Time – Australian Parliament"},"AU"),
+            ({"title":"衆議院 本会議","channelTitle":"衆議院"},"JP"),
+            ({"title":"الجلسة العامة","channelTitle":"مجلس الشورى"},"QA"),
+            ({"title":"Live: Knesset plenary sitting"},"IL"),
+            ({"title":"National Assembly Committee hearing","channelTitle":"Parliament TV"},"NZ"),
+            ({"title":"Séance: Parliament Committee","channelTitle":"Parliament of Canada"},"CA"),
+        ):
+            with self.subTest(code=code):
+                institutional, inferred = editor.parliamentary_context(text)
+                self.assertTrue(institutional)
+                self.assertEqual((inferred or code) in editor.LEGISLATURE_COUNTRIES,code!="CA")
+        self.assertEqual(editor.parliamentary_context({"title":"House of Commons plenary session",
+                                                       "channelTitle":"Australia TV"}),(True,"GB"))
+        for title in ("Knesset voting: news coverage", "Reportagem sobre o Parlamento da Austrália"):
+            self.assertEqual(editor.parliamentary_context({"title":title}), (False,None))
+
+    def test_local_languages_use_audio_variants_or_predominant_text(self):
+        for tag, reason in [
+            ("fil-PH",editor.PHILIPPINE_LANGUAGE),("ceb-PH",editor.PHILIPPINE_LANGUAGE),
+            ("war",editor.PHILIPPINE_LANGUAGE),("tgl",editor.PHILIPPINE_LANGUAGE),
+            ("pa-Guru-IN",editor.INDIAN_LANGUAGE),("bn-BD",editor.INDIAN_LANGUAGE),
+            ("sat-Olck",editor.INDIAN_LANGUAGE),("mni-Mtei",editor.INDIAN_LANGUAGE),
+            ("urd",editor.INDIAN_LANGUAGE),("mai-IN",editor.INDIAN_LANGUAGE),
+            ("en-IN",None),("en-PH",None),("abk",None),("ja-JP",None),
+        ]:
+            with self.subTest(tag=tag):
+                language,_=editor.language({"defaultAudioLanguage":tag},"US")
+                self.assertEqual(editor.exclusion_for_language(language),reason)
+        for title, reason in (
+            ("தமிழ் செய்திகள் நேரலை",editor.INDIAN_LANGUAGE),
+            ("আজকের বাংলা সংবাদ",editor.INDIAN_LANGUAGE),
+            ("Mga balita ngayong gabi para sa mga Pilipino",editor.PHILIPPINE_LANGUAGE),
+        ):
+            language,_=editor.language({"title":title,"defaultLanguage":"en"},"DE")
+            self.assertEqual(editor.exclusion_for_language(language),reason)
+            actual_audio,_=editor.language({"title":title,"defaultAudioLanguage":"en-PH"},"PH")
+            self.assertEqual(actual_audio,"en")

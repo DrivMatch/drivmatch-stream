@@ -102,12 +102,25 @@ PT = {"telemovel","autocarro","comboio","concelho","noticiario","direto","direct
 
 def language(snippet, declared_country=None, publisher_language=None):
     audio = snippet.get("defaultAudioLanguage")
+    if str(audio or "").lower() in {"und","zxx","mul","mis"}:
+        audio = None
     explicit = audio or snippet.get("defaultLanguage")
     title = snippet.get("title") or ""
     words = set(re.findall(r"[a-z]+", normalized(title).replace("ao vivo", "aovivo")))
+    if not audio:
+        letters = sum(char.isalpha() for char in title)
+        for code,script in LANGUAGE_SCRIPTS:
+            count = sum(char.isalpha() for char in re.findall(script,title))
+            if count >= 4 and count * 2 > letters:
+                return code, "title_script"
+        lexical = set(re.findall(r"[^\W\d_]+",normalized(title)))
+        scores_local = sorted(((len(lexical & terms),code) for code,terms in LOCAL_TERMS.items()), reverse=True)
+        if scores_local[0][0]>=3 and scores_local[0][0]>scores_local[1][0]:
+            return scores_local[0][1],"title"
     if explicit:
         language_tag = explicit.replace("_","-").lower()
         primary = language_tag.split("-")[0]
+        primary = LANGUAGE_ALIASES.get(primary, primary)
         if re.fullmatch(r"[a-z]{2,3}",primary) and primary not in {"und","zxx","mul","mis"}:
             if primary != "pt":
                 return primary, "audio" if audio else "declared"
@@ -126,7 +139,7 @@ def language(snippet, declared_country=None, publisher_language=None):
             else:
                 primary=None
             for code,script in (("ja",r"[ぁ-ヿ]"),("ko",r"[가-힣]"),("zh",r"[一-龯]"),
-                                ("hi",r"[ऀ-ॿ]"),("th",r"[฀-๿]")):
+                                ("th",r"[฀-๿]")):
                 if len(re.findall(script,title))>=3:
                     return code, "title_script"
             if not primary:
@@ -146,3 +159,110 @@ def language(snippet, declared_country=None, publisher_language=None):
     if declared_country in {"BR","PT"}:
         return ("pt-BR" if declared_country=="BR" else "pt-PT"), "portuguese_and_country"
     return "pt","portuguese_variant_unknown"
+
+POLICY_VERSION = 2
+PARLIAMENTARY = "PARLIAMENTARY_LIVE_RESTRICTED_REGION"
+PHILIPPINE_LANGUAGE = "PHILIPPINE_LANGUAGE_EXCLUDED"
+INDIAN_LANGUAGE = "INDIAN_LANGUAGE_EXCLUDED"
+EXCLUSION_REASONS = ("games", "product_sales", "course_and_mentoring_sales", "other_commercial",
+                     PARLIAMENTARY, PHILIPPINE_LANGUAGE, INDIAN_LANGUAGE)
+# Geographic scope is applied to the legislature, never to the viewer or the
+# market used for search. Egypt is included in the Middle East scope.
+LEGISLATURE_COUNTRIES = frozenset("""
+    AF AM AS AU AZ BD BH BN BT CC CK CN CX CY EG FJ FM GE GU HK ID IL IN IO IQ IR
+    JO JP KG KH KI KP KR KW KZ LA LB LK MH MM MN MO MP MV MY NC NF NP NR NU NZ OM
+    PF PG PH PK PN PS PW QA SA SB SG SY TH TJ TK TL TM TO TR TV TW UZ VN VU WF WS YE AE
+""".split())
+
+PHILIPPINE_CODES = frozenset("""
+    fil tl tgl ceb ilo hil war bik bcl bhk bln bto cts fbl pam pag akl abl
+    krj cgc cbk mdh mrw tsg yka sgd sgb psb ibg ivv itv isd agn
+    bnc ifk ifu ify ifb kkg ksc knb kml kmd bno bku tbw plw pmf agt agy atd
+    msb mbb mbt msk mbd mtw obk sse tdt xnn ygi
+""".split())
+INDIAN_CODES = frozenset("""
+    hi hin bn ben ta tam te tel mr mar gu guj kn kan ml mal pa pan pnb ur urd
+    or ori od asm as bho mai kok gom knn sd snd ks kas doi dgo sat mni
+    brx sa san ne nep npi awa mag bgc raj rwr mtr mup wbr hoj hne gbm kfy
+    gbg bfy kha lus grt trp ria mjw kha lep lbm lif sck unr kru khr khw kfc
+    gon gno ggo kff saz tcy kex kfr bfy bfz bh bhb bns cdh dhd dgo mjl mwr
+    srx xnr thr brh
+""".split())
+LANGUAGE_ALIASES = {
+    "eng": "en", "por": "pt", "spa": "es", "tgl": "tl", "hin": "hi",
+    "ben": "bn", "tam": "ta", "tel": "te", "mar": "mr", "guj": "gu",
+    "kan": "kn", "mal": "ml", "pan": "pa", "urd": "ur", "ori": "or",
+    "asm": "as", "snd": "sd", "kas": "ks", "san": "sa", "nep": "ne",
+}
+LANGUAGE_SCRIPTS = (
+    ("bn", r"[\u0980-\u09ff]"), ("pa", r"[\u0a00-\u0a7f]"),
+    ("gu", r"[\u0a80-\u0aff]"), ("or", r"[\u0b00-\u0b7f]"),
+    ("ta", r"[\u0b80-\u0bff]"), ("te", r"[\u0c00-\u0c7f]"),
+    ("kn", r"[\u0c80-\u0cff]"), ("ml", r"[\u0d00-\u0d7f]"),
+    ("mni", r"[\uabc0-\uabff]"), ("sat", r"[\u1c50-\u1c7f]"),
+    ("tl", r"[\u1700-\u177f]"), ("hi", r"[\u0900-\u097f]"),
+)
+LOCAL_TERMS = {
+    "tl": {"ang","mga","ngayon","balita","para","tungkol","natin","mula","ito"},
+    "ceb": {"karon","mga","ug","gikan","alang","balita","dinhi"},
+    "ilo": {"ita","nga","dagiti","kag","ken","news","manipud"},
+    "hil": {"sang","subong","kag","halin","mga","balita"},
+    "war": {"yana","ngan","tikang","mga","kita"},
+    "ur": {"خبریں","اور","آج","کے","میں","ہے"},
+    "hi": {"aaj","khabar","samachar","mein","ki","hai"},
+}
+INSTITUTION = re.compile(
+    r"\b(?:parliaments?|parlamentos?|parlement|legislative assembly|legislative council|house of representatives|"
+    r"legislative yuan|national diet|national assembly|majlis|knesset|lok sabha|rajya sabha|dewan rakyat|"
+    r"dewan negara|sansad|shura council|duma|senate|senado|majelis permusyawaratan rakyat)\b|"
+    r"国会|國會|議會|议会|立法院|众议院|參議院|衆議院|국회|의회|مجلس النواب|مجلس الشورى|البرلمان|کنست|"
+    r"כנסת|संसद|लोकसभा|राज्यसभा|জাতীয় সংসদ|รัฐสภา|สภาผู้แทนราษฎร|quoc hoi")
+PROCEEDING = re.compile(
+    r"\b(?:sessions?|sessao|sesion|sittings?|plenary|plenario|committee|comissao|comite|hearing|audiencia|"
+    r"proceedings|debates?|question time|roll call|voting|votacao|debate legislativo|assembly debate|order paper|"
+    r"live from the chamber)\b|本会議|本会议|會議|开会|質疑|委員会|委员会|본회의|"
+    r"상임위원회|청문회|جلسة|الجلسة|تصويت|جلسه|सत्र|बैठक|अधिवेशन|ประชุม|ky hop|phien hop")
+LEGISLATURE_NAMES = (
+    ("GB", r"\b(?:uk parliament|british parliament|house of commons|house of lords)\b"),
+    ("CA", r"\b(?:canadian parliament|parliament of canada)\b"),
+    ("US", r"\b(?:u\.?s\.? congress|united states congress|u\.?s\.? senate)\b"),
+    ("EU", r"\b(?:european parliament|parlamento europeu|parlement europeen)\b"),
+    ("BR", r"\b(?:senado federal|congresso nacional|camara dos deputados do brasil)\b"),
+    ("RU", r"\b(?:state duma|russian parliament)\b|государственная дума"),
+    ("IN", r"\b(?:lok sabha|rajya sabha|sansad tv|parliament of india)\b|लोकसभा|राज्यसभा"),
+    ("AU", r"\b(?:australian parliament|parliament of australia|australia parliament)\b"),
+    ("NZ", r"\b(?:new zealand parliament|parliament of new zealand|nz parliament)\b"),
+    ("IL", r"\bknesset\b|כנסת"),
+    ("JP", r"\bnational diet\b|衆議院|参議院"),
+    ("MY", r"\b(?:dewan rakyat|dewan negara|parlimen malaysia)\b"),
+    ("TW", r"\blegislative yuan\b|立法院"),
+    ("SG", r"\b(?:singapore parliament|parliament of singapore)\b"),
+    ("PH", r"\b(?:congress of the philippines|senate of the philippines|philippine senate)\b"),
+    ("TR", r"\b(?:turkiye buyuk millet meclisi|grand national assembly of turkey)\b"),
+    ("VN", r"\bquoc hoi viet nam\b"),
+)
+LEGISLATURE_NAMES = tuple((code, re.compile(pattern)) for code,pattern in LEGISLATURE_NAMES)
+
+
+def parliamentary_context(snippet):
+    title = normalized(snippet.get("title"))
+    channel = normalized(snippet.get("channelTitle"))
+    description = normalized(snippet.get("description"))[:600]
+    if COVERAGE.search(title) or re.search(r"\b(?:coverage|jornalismo|cobertura|explained|headlines|resumo)\b", title):
+        return False, None
+    scope = next((code for code, pattern in LEGISLATURE_NAMES
+                  if pattern.search(title) or pattern.search(channel)), None)
+    institutional = bool(INSTITUTION.search(channel) or scope)
+    direct = (institutional and (PROCEEDING.search(title) or INSTITUTION.search(title) or
+                                  re.search(r"\b(?:live|ao vivo|direct|direto)\b", title)))
+    direct = direct or (INSTITUTION.search(title) and
+                        (PROCEEDING.search(title) or PROCEEDING.search(description)))
+    return bool(direct), scope
+
+
+def exclusion_for_language(code):
+    if code in PHILIPPINE_CODES:
+        return PHILIPPINE_LANGUAGE
+    if code in INDIAN_CODES:
+        return INDIAN_LANGUAGE
+    return None

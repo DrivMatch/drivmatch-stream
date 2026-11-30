@@ -934,7 +934,8 @@ function loadYouTubeEvents(){
   try{
    var report=JSON.parse(body),rows=report.api_eligible_curated_lives,now=Date.now();
    var version=Date.parse(report.run_utc);
-   if(report.schema!==1||!Array.isArray(rows)||!(version<=now))return;
+   if(report.schema!==1||!Array.isArray(rows)||!(version<=now)||
+      !report.editorial||report.editorial.policy_version!==2)return;
    var missing=Array.isArray(report.errors)&&has(report.errors,"YOUTUBE_API_KEY_NOT_CONFIGURED");
    if(hourly||!youtubeHourlyVersion){
     if(youtubeKeyMissing!==missing){
@@ -946,7 +947,6 @@ function loadYouTubeEvents(){
     if(version<youtubeHourlyVersion||now-version>=1200000)return;
     youtubeHourlyVersion=version;
    }else if(version<youtubeReportVersion||now-youtubeHourlyVersion<1200000)return;
-   if(!report.editorial)return;
    if(Array.isArray(report.confirmed_external_lives))rows=rows.concat(report.confirmed_external_lives);
    if(Array.isArray(report.discovered_live_links))rows=rows.concat(report.discovered_live_links);
    var events={},videos={};
