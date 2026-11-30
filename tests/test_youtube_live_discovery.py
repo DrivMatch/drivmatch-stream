@@ -138,6 +138,27 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         self.assertEqual(report["discovered_live_links"][0]["code"],"ES")
         self.assertEqual(report["discovered_live_links"][0]["genre"],"news")
 
+    def test_external_audit_separates_platform_restriction_and_review(self):
+        ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
+        report={"run_utc":NOW.isoformat(),"discovered_live_links":[{"videoId":vid,"channelId":ID} for vid in ids]}
+        def fetch(endpoint, params):
+            self.assertEqual(endpoint,"videos")
+            self.assertEqual(params["id"],",".join(ids))
+            base={"snippet":{"channelId":ID,"liveBroadcastContent":"live"}}
+            return {"items":[
+                {**base,"id":ids[0],"status":{"embeddable":True}},
+                {**base,"id":ids[1],"status":{"embeddable":True},
+                 "contentDetails":{"regionRestriction":{"allowed":["BR"]}}},
+                {**base,"id":ids[2],"status":{"embeddable":False}},
+            ]}
+        with patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}):
+            result=yt.audit_external_sample(report,fetch)
+        self.assertEqual(result["sample_size"],4)
+        self.assertEqual(result["publisher_review_only"],1)
+        self.assertEqual(result["youtube_restriction"],2)
+        self.assertEqual(result["unknown"],1)
+        self.assertEqual(result["still_live"],3)
+
     def test_regional_rotation_uses_complete_guide(self):
         self.assertEqual(len(set(yt.hourly_market_codes())), 249)
 

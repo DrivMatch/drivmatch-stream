@@ -6,6 +6,11 @@ on:
     - cron: '17 * * * *'
     - cron: '37,57 * * * *'
   workflow_dispatch:
+    inputs:
+      monitor_mode:
+        type: choice
+        options: [release, recheck, global]
+        default: release
   push:
     branches: [main]
     paths:
@@ -35,6 +40,8 @@ jobs:
       - name: Discover and save leads for review
         env:
           STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA: ${{ vars.STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA }}
+          MONITOR_MODE: ${{ inputs.monitor_mode }}
+          PREVIOUS_SHA: ${{ github.event.before }}
           EVENT_NAME: ${{ github.event_name }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
           STREAMNOW_YOUTUBE_DATA_API_KEY: ${{ secrets.STREAMNOW_YOUTUBE_DATA_API_KEY }}
@@ -43,15 +50,22 @@ jobs:
           if [ -z "$STREAMNOW_YOUTUBE_DATA_API_KEY" ]; then
             echo '::warning::YouTube discovery blocked: STREAMNOW_YOUTUBE_DATA_API_KEY is missing.'
             echo 'YouTube discovery blocked. Configure STREAMNOW_YOUTUBE_DATA_API_KEY.' >> "$GITHUB_STEP_SUMMARY"
-            exit 0
+            exit 1
           fi
           case "$EVENT_SCHEDULE" in
-            '') mode=release ;;
+            '') mode=${MONITOR_MODE:-release} ;;
             '7,27,47 * * * *') mode=channel ;;
             '17 * * * *') mode=global ;;
             *) mode=recheck ;;
           esac
-          python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode"
+          args=()
+          if [ "$EVENT_NAME" = "push" ] && [ -n "$PREVIOUS_SHA" ]; then
+            if git fetch --depth=1 origin "$PREVIOUS_SHA" &&
+               git show "$PREVIOUS_SHA:data/youtube-hourly-report.json" > /tmp/streamnow-previous-live.json; then
+              args+=(--audit-sample /tmp/streamnow-previous-live.json)
+            fi
+          fi
+          python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode" "${args[@]}"
           if [ "$EVENT_NAME" = "push" ]; then
             jq -e '.searches_attempted > 0 and .queries[0].country == "OTHER"' data/youtube-hourly-report.json >/dev/null
           fi
@@ -72,6 +86,16 @@ jobs:
           git commit -m 'chore(channels): record YouTube live monitoring'
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Probe publisher sites using the daily Autopilot
+        if: github.event_name == 'push'
+        run: |
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import datetime as dt
+          import json
+          from scripts.global_channel_discovery import probe_official_publishers
+          print(json.dumps({"official_publisher_pages":probe_official_publishers(dt.datetime.now(dt.timezone.utc))},
+                           ensure_ascii=False))
+          PY
       - name: Check the current live report on Stream Now production
         if: github.event_name == 'push'
         run: |
@@ -86,7 +110,7 @@ jobs:
                  (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
                    (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \
                    /tmp/streamnow-live-production.json >/dev/null; then
-              jq -c '{run_utc,coverage,api_calls,read_quota,search_quota,discovery_decisions}' \
+              jq -c '{run_utc,coverage,api_calls,read_quota,search_quota,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
                 /tmp/streamnow-live-production.json | tee -a "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

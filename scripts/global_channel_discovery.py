@@ -289,6 +289,40 @@ def extract_repository_links(raw: bytes, provider: str) -> list[str]:
             found.append(link)
     return list(dict.fromkeys(found))
 
+def probe_official_publishers(now, fetcher=fetch_bytes, sources=None):
+    day=now.date().toordinal()
+    date=now.date().isoformat()
+    sources={} if sources is None else sources
+    # Rotate publisher-owned pages already in the existing editorial directory.
+    # A reachable page is research evidence, never playback or rights evidence.
+    directory = read_json(ROOT / "site" / "official-access.json", {})
+    official=[]
+    for entry in directory.get("free",[]):
+        url=entry.get("publisherSite") or entry.get("url","")
+        if safe_url(url) and urllib.parse.urlsplit(url).hostname not in ("youtube.com","www.youtube.com"):
+            official.append((entry,url))
+    verified_pages = []
+    for offset in range(min(4,len(official))):
+        entry,url = official[(day*4+offset)%len(official)]
+        try:
+            raw=fetcher(url, 1_500_000).decode("utf-8","replace")
+            links=set()
+            for href in re.findall(r'href=["\']([^"\']+)["\']',raw,re.I):
+                candidate=urllib.parse.urljoin(url,href)
+                parsed=urllib.parse.urlsplit(candidate)
+                if (parsed.hostname==urllib.parse.urlsplit(url).hostname and
+                    re.search(r"(?:^|/)(?:live|directo|en-directo|ao-vivo|en-vivo|diretta|live-stream)(?:/|$)",parsed.path,re.I)
+                    and safe_url(candidate)):
+                    links.add(urllib.parse.urlunsplit((parsed.scheme,parsed.netloc,parsed.path,"","")))
+            verified_pages.append({"id":entry["id"],"country":entry.get("code"),"status":"REACHABLE",
+                                   "publisher_live_links":sorted(links)[:20]})
+            sources[url] = {"type":"publisher_page","country":entry.get("code"),
+                            "last_checked":date,"state":"RESEARCH_ONLY"}
+        except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
+            verified_pages.append({"id":entry["id"],"country":entry.get("code"),"status":type(exc).__name__})
+    return verified_pages
+
+
 def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
     now = now or dt.datetime.now(dt.timezone.utc)
     day = now.date().toordinal()
@@ -354,23 +388,7 @@ def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
         except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
             errors[provider] = type(exc).__name__
             queries.append({"provider": provider, "status": "UNAVAILABLE"})
-    # Rotate publisher-owned pages already in the existing editorial directory.
-    # A reachable page is research evidence, never playback or rights evidence.
-    directory = read_json(ROOT / "site" / "official-access.json", {})
-    official = [entry for entry in directory.get("free", [])
-                if safe_url(entry.get("url","")) and
-                urllib.parse.urlsplit(entry["url"]).hostname not in ("youtube.com","www.youtube.com")]
-    verified_pages = []
-    for offset in range(min(4,len(official))):
-        entry = official[(day*4+offset)%len(official)]
-        url = entry["url"]
-        try:
-            fetcher(url, 1_500_000)
-            verified_pages.append({"id":entry["id"],"country":entry.get("code"),"status":"REACHABLE"})
-            sources[url] = {"type":"publisher_page","country":entry.get("code"),
-                            "last_checked":date,"state":"RESEARCH_ONLY"}
-        except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
-            verified_pages.append({"id":entry["id"],"country":entry.get("code"),"status":type(exc).__name__})
+    verified_pages = probe_official_publishers(now,fetcher,sources)
     report = {
         "schema": 1, "state": "COMPLETED" if not errors else "PARTIAL",
         "date_utc": date, "started_at_utc": now.isoformat(),

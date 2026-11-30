@@ -232,7 +232,40 @@ def search_pages(params, fetch, budget, saved, *, continue_search):
             break
 
 
-def run(now=None,fetch=None,*,hourly=False,search_mode=None):
+def playback_policy(item):
+    status=item.get("status") or {}
+    restrictions=(item.get("contentDetails") or {}).get("regionRestriction") or {}
+    territorial=any(isinstance(restrictions.get(key),list) for key in ("allowed","blocked"))
+    embed=status.get("embeddable")
+    if embed is False or territorial:
+        return "youtube_restriction"
+    if embed is True:
+        return "publisher_review_only"
+    return "unknown"
+
+
+def audit_external_sample(report, fetch):
+    source={row["videoId"]:row["channelId"] for row in report.get("discovered_live_links",[])
+            if re.fullmatch(r"[A-Za-z0-9_-]{11}",row.get("videoId",""))}
+    totals=dict.fromkeys(("youtube_restriction","publisher_review_only","unknown","still_live"),0)
+    keys=list(source)
+    for pos in range(0,len(keys),50):
+        batch=keys[pos:pos+50]
+        result=api_json("videos",{"part":"snippet,status,liveStreamingDetails,contentDetails","id":",".join(batch)},fetch)
+        items={row.get("id"):row for row in result.get("items",[])}
+        for key in batch:
+            item=items.get(key,{})
+            snippet=item.get("snippet") or {}
+            if snippet.get("channelId")!=source[key]:
+                totals["unknown"]+=1
+                continue
+            totals[playback_policy(item)]+=1
+            if snippet.get("liveBroadcastContent")=="live" and not (item.get("liveStreamingDetails") or {}).get("actualEndTime"):
+                totals["still_live"]+=1
+    return {"reference_run_utc":report.get("run_utc"),"sample_size":len(keys),**totals}
+
+
+def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     if now.tzinfo is None: raise ValueError("timezone-aware datetime required")
     state, output = (HOURLY_STATE, HOURLY_REPORT) if hourly else (STATE, REPORT)
@@ -424,6 +457,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                         ended.append(vid)
                     embeddable=status.get("embeddable") is True
                     region=(item.get("contentDetails") or {}).get("regionRestriction") or {}
+                    records[key]["playback_policy"]=playback_policy(item)
                     records[key]["region_restrictions"]={side:[code for code in region[side]
                         if isinstance(code,str) and re.fullmatch(r"[A-Z]{2}",code)]
                         for side in ("allowed","blocked") if isinstance(region.get(side),list)}
@@ -458,6 +492,11 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                         code=(row.get("snippet") or {}).get("country")
                         region_metadata[row["id"]]={"code":code if code in market_codes else "OTHER","day":day}
             except Exception as exc: errors.append(api_failure("country",exc))
+    sample_audit = None
+    if audit_sample and os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
+        try:
+            sample_audit=audit_external_sample(audit_sample,fetch)
+        except Exception as exc: errors.append(api_failure("sample-audit",exc))
     # Research state is metadata only; never store secret API keys or HLS URLs.
     if len(records)>6000:
         # Keep every confirmed event from this round in the ranking.
@@ -523,6 +562,13 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
         })
     live_links=report.get("discovered_live_links",[])
     report["discovery_decisions"]=decisions
+    if sample_audit is not None: report["external_sample_audit"]=sample_audit
+    if hourly:
+        classes=("youtube_restriction","publisher_review_only","unknown")
+        report["external_playback_policy"]={kind:sum(
+            item.get("last_seen_utc")==now.isoformat() and
+            item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING" and
+            item.get("playback_policy","unknown")==kind for item in records.values()) for kind in classes}
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
         "confirmed_lives":len(reviewed)+len(live_links),
         "eligible_embeds":len(report["api_eligible_curated_lives"]),
@@ -534,6 +580,8 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--hourly",action="store_true")
     parser.add_argument("--search-mode",choices=("global","region","channel","recheck","release"))
+    parser.add_argument("--audit-sample",type=Path)
     args=parser.parse_args()
-    result=run(hourly=args.hourly,search_mode=args.search_mode)
+    result=run(hourly=args.hourly,search_mode=args.search_mode,
+               audit_sample=json.loads(args.audit_sample.read_text()) if args.audit_sample else None)
     print(json.dumps({k:v for k,v in result.items() if k!="api_eligible_curated_lives"},ensure_ascii=False))

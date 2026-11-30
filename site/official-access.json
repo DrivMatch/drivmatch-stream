@@ -771,6 +771,21 @@
       }
     },
     {
+      "id": "us-livenow-fox-youtube",
+      "name": "LiveNOW from FOX",
+      "code": "US",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.youtube.com/channel/UCJg9wBPyKMNA5sRDnvzmkdg/live",
+      "publisherSite": "https://www.livenowfox.com/where-to-watch",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg"
+      },
+      "access": "Canal oficial no YouTube",
+      "notes": "O site da emissora aponta para o canal. Cada live depende da verificação atual e da permissão de incorporação do YouTube."
+    },
+    {
       "id": "us-bloomberg-tv-live",
       "name": "Bloomberg Television — transmissão oficial",
       "code": "US",
