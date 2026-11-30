@@ -1,50 +1,35 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "Kx5TSsF1gbY"
+    "nmVkk9QfWx8",
+    "ISFLe4s81_0",
+    "U8dAzuqLTLM",
+    "bLBYjjODnTk",
+    "xRIEcZTYVNc",
+    "pwkIlGJqtHI"
   ],
   "api_calls": {
-    "channels": 1,
+    "channels": 2,
     "playlistItems": 16,
     "search": 1,
-    "videos": 4
+    "videos": 5
   },
   "read_quota": {
     "day": "2026-11-29",
-    "used": 126,
+    "used": 149,
     "available": 9950
   },
-  "run_utc": "2026-11-30T02:12:34.134208+00:00",
+  "run_utc": "2026-11-30T02:43:18.371365+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "news",
-      "country": "DE",
-      "term": null,
-      "channelId": "UCknLrEdhRCp1aegoMqRaCZg"
+      "genre": "all",
+      "country": "OTHER",
+      "term": null
     }
   ],
-  "candidates_total": 286,
+  "candidates_total": 333,
   "api_eligible_curated_lives": [
-    {
-      "id": "ytlive:ISFLe4s81_0",
-      "name": "Bloomberg Television — canal oficial",
-      "code": "US",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=ISFLe4s81_0",
-      "videoId": "ISFLe4s81_0",
-      "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "title": "Holiday Entertainment, Leadership Lessons, Crisis Response  |  Bloomberg This Weekend: Nov 29, 2026",
-      "channel_key": "us-bloomberg-tv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
-      "started_utc": "2026-11-29T11:56:49Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
-    },
     {
       "id": "ytlive:3xY3UPXSYVc",
       "name": "SBT News — ao vivo oficial",
@@ -57,10 +42,10 @@
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T00:17:31Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00",
+      "expires_at": "2026-11-30T03:03:18.371365+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
     },
@@ -76,29 +61,10 @@
       "channel_key": "us-livenow-fox-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T13:00:42Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
-    },
-    {
-      "id": "ytlive:nmVkk9QfWx8",
-      "name": "CNN Brasil — canal oficial",
-      "code": "BR",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=nmVkk9QfWx8",
-      "videoId": "nmVkk9QfWx8",
-      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: O BRASIL AINDA É GOVERNÁVEL? | WW ESPECIAL - 29/11/2026",
-      "channel_key": "br-cnn",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
-      "started_utc": "2026-11-30T00:50:25Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00",
+      "expires_at": "2026-11-30T03:03:18.371365+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
     },
@@ -114,10 +80,10 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T02:05:26Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00",
+      "expires_at": "2026-11-30T03:03:18.371365+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
     },
@@ -133,10 +99,10 @@
       "channel_key": "world-dw-news-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2025-03-31T17:50:08Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00",
+      "expires_at": "2026-11-30T03:03:18.371365+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT"
     }
@@ -147,11 +113,11 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-11-29",
-    "used": 5,
+    "used": 6,
     "available": 96
   },
   "watchlist_responded": 16,
-  "detail_batches": 4,
+  "detail_batches": 5,
   "discovered_live_links": [
     {
       "id": "ytlive:cSYkKLjPRlc",
@@ -163,10 +129,10 @@
       "channelId": "UCWxlUwW9BgGISaakjGM37aw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T21:44:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:owr43Im35ZM",
@@ -178,10 +144,10 @@
       "channelId": "UC2wKfjlioOCLP4xQMOWNcgg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T20:06:34Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:2adCwqHWA3c",
@@ -193,10 +159,10 @@
       "channelId": "UCujyjxsq5FZNVnQro51zKSQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T21:04:35Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:w1Rlb_yURQc",
@@ -208,10 +174,10 @@
       "channelId": "UCV2vWdvIJ8txQw7oDtkLRuA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T21:33:53Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:gPHTKSOMXcI",
@@ -223,10 +189,10 @@
       "channelId": "UC7d2WmQqHxc9PTJyj3bVFgw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T23:39:14Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:DC5oaQYUoUw",
@@ -238,10 +204,10 @@
       "channelId": "UCQWVmYZE-JtI7BimgasRzTg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T18:27:24Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:XRamJLAgtc0",
@@ -253,25 +219,25 @@
       "channelId": "UCV6mNrW8CrmWtcxWfQXy11g",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T21:54:09Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:NZouUrCcCng",
       "name": "삼프로TV 3PROTV",
-      "title": "당신의 투자 고민, 시원하게 날려주는 맞춤형 투자상담 방송!_26.11.30. | 여도은, 허재무, 강승원 [아침N투자]",
+      "title": "여러분의 계좌를 PLUS 해드립니다 | 김동환, 서동주, 박상혁, 안유화 [크립토 PLUS]",
       "code": "KR",
       "genre": "news",
       "videoId": "NZouUrCcCng",
       "channelId": "UChlv4GSd7OQl3js-jkLOnFA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T20:50:16Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:uvDZU17sHE4",
@@ -283,10 +249,10 @@
       "channelId": "UCWxcAUWjF3B_S6fFLqOh7Rw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T15:45:12Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:N3Q3HcM_YUs",
@@ -298,10 +264,10 @@
       "channelId": "UCYn6UEtQ771a_OWSiNBoG8w",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T22:29:53Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:ty30PGNa548",
@@ -313,25 +279,10 @@
       "channelId": "UCN5KDj44JfmGSIyFgneZEEg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T22:15:50Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
-    },
-    {
-      "id": "ytlive:U8dAzuqLTLM",
-      "name": "Atty. Ruphil Fernandez Bañoc",
-      "title": "STRAIGHT TO THE POINT | Nobyembre 30, 2026 - Lunes",
-      "code": "PH",
-      "genre": "news",
-      "videoId": "U8dAzuqLTLM",
-      "channelId": "UCnf8Ejd3y2RboWNcOqHS24A",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
-      "started_utc": "2026-11-29T22:05:59Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:xQV4fuMYUUc",
@@ -343,25 +294,10 @@
       "channelId": "UC6ESpT0pYVsXsYGLjskbHPg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T17:23:34Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
-    },
-    {
-      "id": "ytlive:bLBYjjODnTk",
-      "name": "Luay",
-      "title": "🔴ESTA POR LLEGAR BEN10 Y SEGUIMOS CON EL RETO DE KILL en FREE FIRE  !!",
-      "code": "PE",
-      "genre": "games",
-      "videoId": "bLBYjjODnTk",
-      "channelId": "UCWjgg6SMQiSQY8cUjCm2skg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
-      "started_utc": "2026-11-29T23:14:07Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:dpzL_RLWuSc",
@@ -373,10 +309,10 @@
       "channelId": "UCHxYDy5uZ3tCaM3fn2Y3U-g",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T22:00:46Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:jz2twQOa31Q",
@@ -388,10 +324,10 @@
       "channelId": "UC2Dkdvw6-ladrHmWZNx2gRA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T19:33:42Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:MjWD83FInhQ",
@@ -403,10 +339,10 @@
       "channelId": "UClWWxUvcn1aE2RdHVuCtWtg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T21:01:52Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:Z2z1b0uE43c",
@@ -418,10 +354,10 @@
       "channelId": "UCdOSeEq9Cs2Pco7OCn2_i5w",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T12:24:12Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:Q2W6Nxe9ooY",
@@ -433,25 +369,25 @@
       "channelId": "UCcQTRi69dsVYHN3exePtZ1A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T21:31:36Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:Eum5VYXik-Y",
       "name": "Ecuavisa",
-      "title": "#ENVIVO 🔴 Elecciones Seccionales 2026: Conoce los primeros resultados | Ecuavisa Noticias Ecuador",
+      "title": "#ENVIVO 🔴 Elecciones Seccionales 2026: así avanzan los resultados en Ecuador | Ecuavisa Noticias",
       "code": "EC",
       "genre": "news",
       "videoId": "Eum5VYXik-Y",
       "channelId": "UCRUV3nUNSc-xpBrTwQOCQQg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T11:37:42Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:7NEFuQRvt0k",
@@ -463,14 +399,14 @@
       "channelId": "UCFoe1tg8MuHjRzmqXtV816A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-28T15:08:08Z",
       "region_restrictions": {
         "blocked": [
           "TR"
         ]
       },
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:2uvWwMdbK_c",
@@ -482,10 +418,10 @@
       "channelId": "UCcQTRi69dsVYHN3exePtZ1A",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T13:40:16Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:WRZhDBToc4U",
@@ -497,10 +433,10 @@
       "channelId": "UCAcesv8qLL5-4BLI6bhHKxg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T22:37:43Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:l_-xMyJYans",
@@ -512,10 +448,10 @@
       "channelId": "UC65i3Fyq91uiUkIS0i5GLNQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T20:00:52Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:F1qth8tc0E4",
@@ -527,14 +463,14 @@
       "channelId": "UC7-qqihebX3OWGJNPNVh4Ug",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T16:45:19Z",
       "region_restrictions": {
         "blocked": [
           "IN"
         ]
       },
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:zJS0CZssnUo",
@@ -546,10 +482,10 @@
       "channelId": "UCPP3etACgdUWvizcES1dJ8Q",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T15:20:45Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:aBPLutcdO1I",
@@ -561,10 +497,10 @@
       "channelId": "UCERUmrDh9hmqEXBsnYFNTIA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T20:32:26Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:Vh8076DIyIc",
@@ -576,10 +512,10 @@
       "channelId": "UCgr3x9amdu2LNrOPvUV17hA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T00:20:09Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:1wYYUTvPdU0",
@@ -591,10 +527,10 @@
       "channelId": "UCb9iyrxkhvfG2mLUuI_1eUQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T00:19:45Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:e1LroS3sd-I",
@@ -606,25 +542,10 @@
       "channelId": "UCrPseYLGpNygVi34QpGNqpA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T00:50:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
-    },
-    {
-      "id": "ytlive:xRIEcZTYVNc",
-      "name": "ข่าวเวิร์คพอยท์ 23",
-      "title": "🔴Live ตลาดข่าว - ข่าวเวิร์คพอยท์ | “นายกฯ” หารือผู้นำเมียนมา แก้ปัญหาเหมืองก่อสารพิษ | 30 พ.ย.69",
-      "code": "TH",
-      "genre": "news",
-      "videoId": "xRIEcZTYVNc",
-      "channelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
-      "started_utc": "2026-11-29T22:26:58Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:d-Lp0BGio8Y",
@@ -636,10 +557,10 @@
       "channelId": "UC--5TQCGo0KzYRjVi3OsPAQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T00:49:09Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:TjrWZtUy6SA",
@@ -651,25 +572,10 @@
       "channelId": "UCY3qNbCdxhfEIjSBpC24X6g",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T00:03:15Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
-    },
-    {
-      "id": "ytlive:pwkIlGJqtHI",
-      "name": "soloryee",
-      "title": "🔴 RANKED CON LOS MEJORES DE COLOMBIA ft. GEL Y POLLO 🔴",
-      "code": "OTHER",
-      "genre": "games",
-      "videoId": "pwkIlGJqtHI",
-      "channelId": "UCbGqSouuDWFNvYzDNNGMyRg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
-      "started_utc": "2026-11-29T23:45:33Z",
-      "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:yD-lF-qVnvY",
@@ -681,10 +587,10 @@
       "channelId": "UCLCCMz3exOqYc59IN0VOLlA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-30T00:28:18Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     },
     {
       "id": "ytlive:uDvUt2x9c6k",
@@ -696,26 +602,686 @@
       "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-11-30T02:12:34.134208+00:00",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
       "started_utc": "2026-11-29T21:38:24Z",
       "region_restrictions": {},
-      "expires_at": "2026-11-30T02:32:34.134208+00:00"
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:pgRvBwkfAPs",
+      "name": "ANC 24/7",
+      "title": "LIVE: DUTERTE SA ICC | The ABS-CBN News Special Coverage (November 30, 2026)",
+      "code": "PH",
+      "genre": "news",
+      "videoId": "pgRvBwkfAPs",
+      "channelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T23:55:48Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:-AU7ub5Nlzs",
+      "name": "KOMPASTV GORONTALO",
+      "title": "BREAKING NEWS - Jenderal Listyo Sigit Jalani Sidang Etik Terkait Kasus Makar",
+      "code": "OTHER",
+      "genre": "news",
+      "videoId": "-AU7ub5Nlzs",
+      "channelId": "UC7oxKuCAh5IO4a32VKz7ZMQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:32:10Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:BokdheWi2CA",
+      "name": "中天電視",
+      "title": "【中天直播 #LIVE】國民黨召開選後檢討會議 鄭麗文面臨黨內撻伐聲浪 20261130 @中天新聞CtiNews",
+      "code": "TW",
+      "genre": "news",
+      "videoId": "BokdheWi2CA",
+      "channelId": "UC5l1Yto5oOIgRXlI4p4VKbw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:56:31Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:wHwqoGGLbzY",
+      "name": "Lafadz Doa",
+      "title": "Dzikir Pagi Pembuka Rezeki Hari Senin | Doa Pembuka Rezeki Dari Segala Penjuru | Zikir Pagi",
+      "code": "ID",
+      "genre": "varieties",
+      "videoId": "wHwqoGGLbzY",
+      "channelId": "UCN2ySyRgxARVmENnOZ70rbg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T21:00:05Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:9aP_9TcC9-A",
+      "name": "日テレNEWS",
+      "title": "【朝ニュースライブ】最新ニュースと生活情報（11月30日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "code": "JP",
+      "genre": "news",
+      "videoId": "9aP_9TcC9-A",
+      "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T19:59:12Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:e7k38D3Ka9A",
+      "name": "TV9 USA",
+      "title": "4 Minutes 24 Headlines LIVE | Top News | 30-11-2026 - TV9",
+      "code": "US",
+      "genre": "news",
+      "videoId": "e7k38D3Ka9A",
+      "channelId": "UC7qRyUvlsuXGnfGuOrLRG0g",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:56:21Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:k_gWpMY3Pvs",
+      "name": "Kanak News",
+      "title": "🔴LIVE | ସକାଳର ବଡ଼ ଖବର | 7AM Bulletin | Odisha | Weather Update | Odisha News Today | Kanak News",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "k_gWpMY3Pvs",
+      "channelId": "UC90RW5ZmBBqp4r2QIQxfACA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:30:04Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:g3p_fOrA3vY",
+      "name": "NewsTamil 24X7",
+      "title": "🔴LIVE: Today Headlines in Tamil | 30 November 2026 | காலை 8 மணி தலைப்புச் செய்திகள் | NewsTamil 24x7",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "g3p_fOrA3vY",
+      "channelId": "UCtbo6_eDG7zEtaOtcSltJkA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T00:32:45Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:WGd_XiMx3EY",
+      "name": "民視新聞網 Formosa TV News network",
+      "title": "【直播完整版】1130 選情後各黨執行新規劃! 民進黨團回應說明 ｜民視快新聞｜",
+      "code": "TW",
+      "genre": "news",
+      "videoId": "WGd_XiMx3EY",
+      "channelId": "UC2VmWn8dAqkzlQqvy02E1PA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:39:22Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:wvm2GhbLZQY",
+      "name": "ABP ANANDA",
+      "title": "MK Stalin News LIVE |বিলের পক্ষে অনড় DMK-NCP | Rahul Gandhi | Delimitation Bill 2026 | Sharad Pawar",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "wvm2GhbLZQY",
+      "channelId": "UCv3rFzn-GHGtqzXiaq3sWNg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:22:57Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:vID7btNMGQ4",
+      "name": "Zee Business",
+      "title": "First Trade 30th November 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "vID7btNMGQ4",
+      "channelId": "UCkXopQ3ubd-rnXnStZqCl2w",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:26:42Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:O74gAuEf6q8",
+      "name": "TV9 Telugu Live",
+      "title": "News 100 LIVE | Speed News | News Express | 30-11-2026 - TV9",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "O74gAuEf6q8",
+      "channelId": "UCPXTXMecYqnRKNdqdVOGSFg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:31:45Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:i_Zo4l15hEw",
+      "name": "NDTV India",
+      "title": "Aaj Ki Taaza Khabar LIVE | Bengal Encounter News | Pariseeman Bill | Yogi | Akhilesh | Modi | BJP",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "i_Zo4l15hEw",
+      "channelId": "UC9CYT9gSNLevX5ey2_6CK0Q",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T23:48:05Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:aXYKWW1ibDU",
+      "name": "ABP NEWS",
+      "title": "Rahul-MK Stalin-Sharad Pawar Meeting LIVE: राहुल का प्लान B! | Delimitation Bill News | DMK Congress",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "aXYKWW1ibDU",
+      "channelId": "UCRWFSbif-RFENbBrSiez1DA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T16:40:07Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:iqjF3GLcgWI",
+      "name": "IndiaTV",
+      "title": "Delimitation Bill 2026 LIVE: परिसीमन पर राहुल को स्टालिन-पवार ने दिया झटका! INDI Bloc | DMK",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "iqjF3GLcgWI",
+      "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:06:46Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:r4NqYXOSq2o",
+      "name": "PuthiyathalaimuraiTV",
+      "title": "🔴LIVE: காலை முக்கிய தலைப்புச் செய்திகள் - Today Headlines - 30.11.2026 | Delimitation | MK Stalin",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "r4NqYXOSq2o",
+      "channelId": "UCmyKnNRH0wH-r8I-ceP-dsg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:03:38Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:mxXjZJLkzIs",
+      "name": "三立新聞網SETN",
+      "title": "【#新聞直播中】雲林縣長驗票！638個票匭完成查封　「2選舉名冊、3袋用餘票」還沒找到｜三立新聞網 SETN.com",
+      "code": "TW",
+      "genre": "news",
+      "videoId": "mxXjZJLkzIs",
+      "channelId": "UCIU8ha-NHmLjtUwU7dFiXUA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T02:00:19Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:L3cIT4AghaA",
+      "name": "Ei Nerd",
+      "title": "DESCOBRINDO OS EASTER EGGS DO GTA VI",
+      "code": "BR",
+      "genre": "games",
+      "videoId": "L3cIT4AghaA",
+      "channelId": "UCt_4wzTQqmcUvemNkeO0plA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:15:42Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:U4e2_ar3BQg",
+      "name": "Iqbal Sports",
+      "title": "LIVE: India vs New Zealand 2nd Test Day 4 LIVE | IND vs NZ Live Score &amp; IND batting | Iqbal Sports",
+      "code": "IN",
+      "genre": "sports",
+      "videoId": "U4e2_ar3BQg",
+      "channelId": "UCHxYDy5uZ3tCaM3fn2Y3U-g",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T02:09:36Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:k8wT3VoVmDk",
+      "name": "KOMPASTV DEWATA",
+      "title": "BREAKING NEWS - Sidang Etik Listyo Sigit Prabowo Kasus Dugaan Makar dan Penyadapan Presiden",
+      "code": "ID",
+      "genre": "news",
+      "videoId": "k8wT3VoVmDk",
+      "channelId": "UCUVrUZlvvm3WJ_Vz4VsOMEw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:33:16Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:givSSIJ3rSA",
+      "name": "News18 Tamil Nadu",
+      "title": "🔴LIVE: Today Headlines - 30.11.2026 | காலை 8 மணி தலைப்புச் செய்திகள் | Rahul Gandhi | MK Stalin",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "givSSIJ3rSA",
+      "channelId": "UCat88i6_rELqI_prwvjspRA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T00:30:29Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:4l8DJX91oDg",
+      "name": "シュート。",
+      "title": "月曜ガチャ更新使いまくる配信【eFootballアプリ2027/イーフト】",
+      "code": "JP",
+      "genre": "games",
+      "videoId": "4l8DJX91oDg",
+      "channelId": "UCKU0SVkIPRqwiZaXJ9rXhdw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:59:05Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:gnzUmtkvzQA",
+      "name": "TOP NEWS LIVE  ",
+      "title": "Live ภาคเช้า | 30 พฤศจิกายน 2569",
+      "code": "TH",
+      "genre": "entertainment",
+      "videoId": "gnzUmtkvzQA",
+      "channelId": "UCeF5sxjXSdWq80n3RA9gBpw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T23:10:09Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:-wxtzzdAx-U",
+      "name": "Mike Maquina del Mal TV",
+      "title": "REACCION CHIVAS VS PACHUCA Y CRUZ AZUL LEON",
+      "code": "OTHER",
+      "genre": "sports",
+      "videoId": "-wxtzzdAx-U",
+      "channelId": "UC8llDPcolyIim5LM6SmdHVQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:03:35Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:abJqaggL3Mw",
+      "name": "Fã de Reality",
+      "title": "🔴 A FAZENDA 18 ao vivo; PROVA DE FOGO VALENDO LAMPIÃO DO PODER E FORMAÇÃO DA BAIA",
+      "code": "BR",
+      "genre": "entertainment",
+      "videoId": "abJqaggL3Mw",
+      "channelId": "UCsklkiz0GYxjR0U93rH-OZg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T00:59:38Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:-3ct7wBDulU",
+      "name": "JTV뉴스",
+      "title": "[🔴LIVE ]  더불어민주당 최고위원회의 (11월 30일)",
+      "code": "KR",
+      "genre": "news",
+      "videoId": "-3ct7wBDulU",
+      "channelId": "UCWGk_-J9WJxgFBAgJXi4ilA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T23:25:33Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:jIdouAk4fOY",
+      "name": "EL GATO",
+      "title": "O CLAUDE ME SABOTOU! SORTEIO 20 CHAVES BETA! QUEM QUER SER UM HEROI? ELGATO E SUPER HERO MAIOR Q GTA",
+      "code": "BR",
+      "genre": "games",
+      "videoId": "jIdouAk4fOY",
+      "channelId": "UCZF-E96KcMU1GQGaV-R7_-A",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T23:15:21Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:8rJERvbO_VY",
+      "name": "The Mexican Family",
+      "title": "🚨 EEUU BAJO ATAQUE!! TRUMP COMETE UN ERROR FATAL Y BOMBAZO EN IOWA | RESUMEN SEMANAL",
+      "code": "CA",
+      "genre": "news",
+      "videoId": "8rJERvbO_VY",
+      "channelId": "UCKNW2TrrUlof4ES2y1BWjpA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T23:45:22Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:U6BU6Xmnjiw",
+      "name": "CNBC Awaaz.",
+      "title": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | India GDP Q2 FY27 | 30th November 2026",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "U6BU6Xmnjiw",
+      "channelId": "UCQIycDaLsBpMKjOCeaKUYVg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:09:07Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:dx6SF0DQTXU",
+      "name": "Desafío Toronto JC 🇨🇦",
+      "title": "¡PÁNICO FINANCIERO! Quiebra Banco y Fallan Pagos en EE.UU. | DesafioTorontoJC",
+      "code": "CA",
+      "genre": "news",
+      "videoId": "dx6SF0DQTXU",
+      "channelId": "UCFeTI_tw9FOc4NwuYps2vxQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:55:20Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:9GDt6NKTgq8",
+      "name": "Primera Plana ECU",
+      "title": "Resultados 29N. Elecciones seccionales 29 de noviembre de 2026. Cadena medios digitales",
+      "code": "EC",
+      "genre": "news",
+      "videoId": "9GDt6NKTgq8",
+      "channelId": "UCDgNFf2uVcby6TlPMkb1Cxw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T20:53:58Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:-u430-lZkbM",
+      "name": "KOMPASTV LAMPUNG",
+      "title": "BREAKING NEWS - Sidang Etik Listyo Sigit Prabowo Kasus Dugaan Makar dan Penyadapan Presiden",
+      "code": "ID",
+      "genre": "news",
+      "videoId": "-u430-lZkbM",
+      "channelId": "UCy4fLUWnyddMCJfiXxtQ51w",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:37:08Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:hLLQI1hqlOU",
+      "name": "ETV Andhra Pradesh",
+      "title": "పంచాయతీ ఎలక్షన్ రిజల్ట్స్ | Panchayat Election Results :🔴LIVE Updates",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "hLLQI1hqlOU",
+      "channelId": "UCJi8M0hRKjz8SLPvJKEVTOg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T09:06:50Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:1dw8CErHrvs",
+      "name": "Alexis Omman",
+      "title": "Fiesta en la Ciudad Real de GTA6 - Parte 8",
+      "code": "MX",
+      "genre": "varieties",
+      "videoId": "1dw8CErHrvs",
+      "channelId": "UCC8DLho9GFOr-VNVLAe9-Bg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:00:40Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:X3Bo0Qf7EUg",
+      "name": "펜앤마이크TV",
+      "title": "李지지율 폭락...민주31.8%, 국힘42.6%  ▌ 친청계, 金사퇴 넘어 이재명에 전쟁선포 [굿모닝 대한민국]",
+      "code": "KR",
+      "genre": "news",
+      "videoId": "X3Bo0Qf7EUg",
+      "channelId": "UCOqCunaF9qVN8bXwsK0HT3g",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T23:51:28Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:cC34OyGk6AY",
+      "name": "TV9 Bharatvarsh",
+      "title": "Delimitation Bill Updates: Sharad Pawar से मुलाकात के बाद Rahul Gandhi का बड़ा बयान! NCP | Congress",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "cC34OyGk6AY",
+      "channelId": "UCOutOIcn_oho8pyVN3Ng-Pg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T17:51:22Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:4OZUEtN-1sw",
+      "name": "Polimer News",
+      "title": "🔴LIVE: Today Headlines - 30 NOVEMBER 2026 | 8 மணி தலைப்புச் செய்திகள் | HEADLINES | CM VIJAY",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "4OZUEtN-1sw",
+      "channelId": "UC8Z-VjXBtDJTvq6aqkIskPg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T00:32:33Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:_kZTnZ1NJYY",
+      "name": "Hạt TV",
+      "title": "🔴[Trực Tiếp] Tin Dự Báo Bão Mới: MƯA RẤT TO DIỆN RỘNG | Dự báo thời tiết hôm nay ngày 30/11 mới nhất",
+      "code": "VN",
+      "genre": "lifestyle",
+      "videoId": "_kZTnZ1NJYY",
+      "channelId": "UCCRoYXO-fIHMGALNV-kMxEQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T22:29:42Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:PyUDOhs5Ijk",
+      "name": "OTV",
+      "title": "🔴Live | ସକାଳର ଖବର | 7AM Bulletin | 30th November 2026 | Odisha News | Odia News | OTV",
+      "code": "IN",
+      "genre": "news",
+      "videoId": "PyUDOhs5Ijk",
+      "channelId": "UCCgLMMp4lv7fSD2sBz1Ai6Q",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:30:41Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:RgTYTZb4mhQ",
+      "name": "PLM-PRIÈRE DU SOIR",
+      "title": "PRIÈRE DU SOIR | PSAUMES 126 | 21 JOURS DE SEMENCES | PLM AMEN 3 FOIS | DIMANCHE 29 NOV 2026",
+      "code": "US",
+      "genre": "varieties",
+      "videoId": "RgTYTZb4mhQ",
+      "channelId": "UCUuXPmYQ_IlCsjyWxEu9bGg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T00:45:21Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:rtlzUSSBdlc",
+      "name": "헬마라이브",
+      "title": "&quot;정치적 사형선고&quot; 법적 대응 예고한 최민희 | &quot;반드시 돌아온다&quot; 전면전 예고한 한동훈 [김완X김민하 헬마라이브🔥]",
+      "code": "KR",
+      "genre": "news",
+      "videoId": "rtlzUSSBdlc",
+      "channelId": "UCyeVEuBHGDRZGt4krdMOhMA",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:56:07Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:QowTrv1fcOs",
+      "name": " JHOMA, Humor e entretenimento ",
+      "title": "A FAZENDA 18 AO VIVO COM IMAGENS",
+      "code": "BR",
+      "genre": "varieties",
+      "videoId": "QowTrv1fcOs",
+      "channelId": "UCopNFhkiWPXUanV1_EUYILw",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-29T21:06:47Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:X-6inKVqbsE",
+      "name": "KOMPASTV PALEMBANG",
+      "title": "🔴BREAKING NEWS - Sidang Etik Listyo Sigit Prabowo Kasus Dugaan Makar dan Penyadapan Presiden",
+      "code": "ID",
+      "genre": "news",
+      "videoId": "X-6inKVqbsE",
+      "channelId": "UCJJ7d4mQzWxQ3sOPH_CVnig",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T01:09:46Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
+    },
+    {
+      "id": "ytlive:TCyT0YQHtO8",
+      "name": "張震股市盤中家教班",
+      "title": "2026/11/30(一)張震  股市盤中家教班",
+      "code": "OTHER",
+      "genre": "entertainment",
+      "videoId": "TCyT0YQHtO8",
+      "channelId": "UCPqyYS3n6yyXL2jygauXpzg",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-11-30T02:43:18.371365+00:00",
+      "started_utc": "2026-11-30T02:01:37Z",
+      "region_restrictions": {},
+      "expires_at": "2026-11-30T03:03:18.371365+00:00"
     }
   ],
-  "confirmed_channels_for_review": 35,
+  "confirmed_channels_for_review": 74,
   "discovery_decisions": {
-    "confirmed": 36,
-    "ended": 1
+    "confirmed": 76,
+    "ended": 4
   },
   "external_playback_policy": {
     "youtube_restriction": 2,
-    "publisher_review_only": 34,
+    "publisher_review_only": 74,
     "unknown": 0
   },
   "coverage": {
-    "returned_candidates": 167,
-    "confirmed_lives": 42,
-    "eligible_embeds": 6,
-    "available_links": 36
+    "returned_candidates": 211,
+    "confirmed_lives": 80,
+    "eligible_embeds": 4,
+    "available_links": 76
   }
 }
