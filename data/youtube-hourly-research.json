@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T10:00:30.105729+00:00",
+  "updated_at": "2026-11-30T10:03:03.455220+00:00",
   "candidates": {
     "UCdQuDaRww5NkKpQQ1BJBWww:JazGERD1xlE": {
       "videoId": "JazGERD1xlE",
@@ -12,10 +12,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:DjlnFXqdHnI": {
       "videoId": "DjlnFXqdHnI",
@@ -27,10 +28,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T07:06:39Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:ZKrKhH6BUMk": {
       "videoId": "ZKrKhH6BUMk",
@@ -42,10 +44,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:CPsQyvaoQiY": {
       "videoId": "CPsQyvaoQiY",
@@ -57,10 +60,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-28T06:51:58Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:q7iOWcK9R1I": {
       "videoId": "q7iOWcK9R1I",
@@ -72,10 +76,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-28T05:19:19Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:MtAXZWo1UhY": {
       "videoId": "MtAXZWo1UhY",
@@ -87,10 +92,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:Vcfdt5joLgk": {
       "videoId": "Vcfdt5joLgk",
@@ -102,10 +108,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-27T06:42:03Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCdQuDaRww5NkKpQQ1BJBWww:FHMs9ubovwk": {
       "videoId": "FHMs9ubovwk",
@@ -117,10 +124,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:y253xs3SBRY": {
       "videoId": "y253xs3SBRY",
@@ -132,10 +140,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:dl2WCYWZz1c": {
       "videoId": "dl2WCYWZz1c",
@@ -147,10 +156,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:PivQ6Ib2Z9M": {
       "videoId": "PivQ6Ib2Z9M",
@@ -162,10 +172,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:XxsJKYXQxp8": {
       "videoId": "XxsJKYXQxp8",
@@ -177,10 +188,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:d-5b6UnrGdo": {
       "videoId": "d-5b6UnrGdo",
@@ -192,10 +204,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:CUzlLgXkCwQ": {
       "videoId": "CUzlLgXkCwQ",
@@ -207,10 +220,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:7rpvE3kgB0c": {
       "videoId": "7rpvE3kgB0c",
@@ -222,10 +236,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCTl3QQTvqHFjurroKxexy2Q:0L57C_gF-H8": {
       "videoId": "0L57C_gF-H8",
@@ -237,10 +252,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC_oToDrJ6uca7d1dFVBmLtg:IprSt6FlQlg": {
       "videoId": "IprSt6FlQlg",
@@ -252,7 +268,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {
         "allowed": [
@@ -272,7 +288,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {
         "allowed": [
@@ -292,7 +308,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T16:15:40Z",
       "region_restrictions": {
         "allowed": [
@@ -312,7 +328,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {
         "allowed": [
@@ -332,7 +348,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {
         "allowed": [
@@ -352,7 +368,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {
         "allowed": [
@@ -372,7 +388,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {
         "allowed": [
@@ -392,7 +408,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T14:00:15Z",
       "region_restrictions": {
         "allowed": [
@@ -412,10 +428,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:JRiYEm3kjKA": {
       "videoId": "JRiYEm3kjKA",
@@ -427,10 +444,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T18:29:25Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:cK_voVzTnXM": {
       "videoId": "cK_voVzTnXM",
@@ -442,10 +460,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:4guQtFwjiXQ": {
       "videoId": "4guQtFwjiXQ",
@@ -457,10 +476,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:e-JyrP3cKB8": {
       "videoId": "e-JyrP3cKB8",
@@ -472,10 +492,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:3klagSTmqrU": {
       "videoId": "3klagSTmqrU",
@@ -487,10 +508,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:XxbChWaSXME": {
       "videoId": "XxbChWaSXME",
@@ -502,10 +524,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC-9V-k1ugOGSePgIw3UevTQ:tvFQLlbFfu4": {
       "videoId": "tvFQLlbFfu4",
@@ -954,10 +977,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCQk7fWv15ChjMJLCRVmtApw:Hh7OU0KDI54": {
       "videoId": "Hh7OU0KDI54",
@@ -969,10 +993,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCQk7fWv15ChjMJLCRVmtApw:XXsu2GP5NS0": {
       "videoId": "XXsu2GP5NS0",
@@ -984,10 +1009,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCQk7fWv15ChjMJLCRVmtApw:iSX1lf1NDXQ": {
       "videoId": "iSX1lf1NDXQ",
@@ -999,10 +1025,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCQk7fWv15ChjMJLCRVmtApw:7BXi52jyIj0": {
       "videoId": "7BXi52jyIj0",
@@ -1014,10 +1041,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCQk7fWv15ChjMJLCRVmtApw:Lg58qSt3C7k": {
       "videoId": "Lg58qSt3C7k",
@@ -1029,10 +1057,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCQk7fWv15ChjMJLCRVmtApw:fUemXURBkbQ": {
       "videoId": "fUemXURBkbQ",
@@ -1044,10 +1073,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCQk7fWv15ChjMJLCRVmtApw:C3TwR58afaE": {
       "videoId": "C3TwR58afaE",
@@ -1059,10 +1089,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:myLe4-qgY-8": {
       "videoId": "myLe4-qgY-8",
@@ -1074,10 +1105,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:6js9by-awGw": {
       "videoId": "6js9by-awGw",
@@ -1089,10 +1121,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:5hZebofq_3k": {
       "videoId": "5hZebofq_3k",
@@ -1104,10 +1137,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:Cu1BRN2Jk4Q": {
       "videoId": "Cu1BRN2Jk4Q",
@@ -1119,10 +1153,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:UHqkL8rgzW0": {
       "videoId": "UHqkL8rgzW0",
@@ -1535,14 +1570,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-30T03:40:54Z",
       "playback_policy": "youtube_restriction",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
-      }
+      },
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:E-g0VeFGm5w": {
       "videoId": "E-g0VeFGm5w",
@@ -1632,10 +1668,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T21:07:53Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:PfENmffC_0Y": {
       "videoId": "PfENmffC_0Y",
@@ -1647,10 +1684,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T18:33:54Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:tG7MmDtfzaI": {
       "videoId": "tG7MmDtfzaI",
@@ -1662,10 +1700,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:BbjamPK1uZM": {
       "videoId": "BbjamPK1uZM",
@@ -1868,14 +1907,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-30T00:28:04Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "playback_policy": "youtube_restriction"
+      "playback_policy": "youtube_restriction",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:d4ketnbWH90": {
       "videoId": "d4ketnbWH90",
@@ -2092,10 +2132,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T22:14:00Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:LHKtFbyC3NE": {
       "videoId": "LHKtFbyC3NE",
@@ -2107,10 +2148,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T21:40:55Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:pNIWj0a8b-8": {
       "videoId": "pNIWj0a8b-8",
@@ -2122,10 +2164,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T22:31:20Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:zlPlZ0gr-HU": {
       "videoId": "zlPlZ0gr-HU",
@@ -2137,14 +2180,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "playback_policy": "youtube_restriction"
+      "playback_policy": "youtube_restriction",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:OIo9vn2WsQQ": {
       "videoId": "OIo9vn2WsQQ",
@@ -2245,10 +2289,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:87zP3hkz_tI": {
       "videoId": "87zP3hkz_tI",
@@ -2260,10 +2305,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:f6DTONAmmGQ": {
       "videoId": "f6DTONAmmGQ",
@@ -2275,10 +2321,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:_jhqj9Fug20": {
       "videoId": "_jhqj9Fug20",
@@ -2468,10 +2515,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:W8ZtqT6jCZM": {
       "videoId": "W8ZtqT6jCZM",
@@ -2483,10 +2531,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": "2026-11-29T23:08:15Z",
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:DeMaQ-ydUI0": {
       "videoId": "DeMaQ-ydUI0",
@@ -2498,10 +2547,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "started_utc": null,
       "region_restrictions": {},
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:XMlQdQ3M9nM": {
       "videoId": "XMlQdQ3M9nM",
@@ -2663,14 +2713,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
       "started_utc": null,
-      "playback_policy": "youtube_restriction"
+      "playback_policy": "youtube_restriction",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:bi9WtBKtkQQ": {
       "videoId": "bi9WtBKtkQQ",
@@ -2682,10 +2733,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "region_restrictions": {},
       "started_utc": null,
-      "playback_policy": "publisher_review_only"
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:bOPzrYAFokU": {
       "videoId": "bOPzrYAFokU",
@@ -2746,14 +2798,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
       "started_utc": null,
-      "playback_policy": "youtube_restriction"
+      "playback_policy": "youtube_restriction",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:M3JRzCeG-m0": {
       "videoId": "M3JRzCeG-m0",
@@ -2765,14 +2818,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
       "started_utc": null,
-      "playback_policy": "youtube_restriction"
+      "playback_policy": "youtube_restriction",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:DMJPMkH7uJM": {
       "videoId": "DMJPMkH7uJM",
@@ -2784,14 +2838,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
       "started_utc": null,
-      "playback_policy": "youtube_restriction"
+      "playback_policy": "youtube_restriction",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ:t5M8Zok-0QY": {
       "videoId": "t5M8Zok-0QY",
@@ -2803,14 +2858,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
       "started_utc": null,
-      "playback_policy": "youtube_restriction"
+      "playback_policy": "youtube_restriction",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCWxlUwW9BgGISaakjGM37aw:cSYkKLjPRlc": {
       "videoId": "cSYkKLjPRlc",
@@ -3119,11 +3175,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-29T20:06:34Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-29T20:06:34Z"
     },
     "UCujyjxsq5FZNVnQro51zKSQ:2adCwqHWA3c": {
       "videoId": "2adCwqHWA3c",
@@ -4270,14 +4326,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "youtube_restriction",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UC376n347Ob5Lwzq2WGzF1AA:2x3XdsWI3R0": {
       "videoId": "2x3XdsWI3R0",
@@ -4304,10 +4361,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:pwR_zTKvSAE": {
       "videoId": "pwR_zTKvSAE",
@@ -4319,10 +4377,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:4Qa3jkT6jbg": {
       "videoId": "4Qa3jkT6jbg",
@@ -4334,10 +4393,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:zg4W0E51t0A": {
       "videoId": "zg4W0E51t0A",
@@ -4349,10 +4409,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:MJoakX1jixw": {
       "videoId": "MJoakX1jixw",
@@ -4364,10 +4425,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:ToFyQz7QgOk": {
       "videoId": "ToFyQz7QgOk",
@@ -4379,10 +4441,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:PrfoEtkGmYM": {
       "videoId": "PrfoEtkGmYM",
@@ -4394,10 +4457,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:GacGWcyg5rE": {
       "videoId": "GacGWcyg5rE",
@@ -4409,10 +4473,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:QpbpioRlZvQ": {
       "videoId": "QpbpioRlZvQ",
@@ -4424,14 +4489,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "youtube_restriction",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:22UO13S7wSk": {
       "videoId": "22UO13S7wSk",
@@ -4443,10 +4509,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCERUmrDh9hmqEXBsnYFNTIA:aBPLutcdO1I": {
       "videoId": "aBPLutcdO1I",
@@ -4668,14 +4735,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "youtube_restriction",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:Sa1wU_FIX30": {
       "videoId": "Sa1wU_FIX30",
@@ -4747,10 +4815,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:FOFHEULr5FQ": {
       "videoId": "FOFHEULr5FQ",
@@ -4837,10 +4906,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCvi6hEzLM-Z_unKPSuuzKvg:pgRvBwkfAPs": {
       "videoId": "pgRvBwkfAPs",
@@ -4927,8 +4997,9 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T02:43:18.371365+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
       "started_utc": "2026-11-30T01:56:21Z"
     },
@@ -5512,14 +5583,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "youtube_restriction",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "started_utc": "2026-11-29T16:47:46Z"
+      "started_utc": "2026-11-29T16:47:46Z",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:oYtBypTTQds": {
       "videoId": "oYtBypTTQds",
@@ -5531,14 +5603,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "youtube_restriction",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "started_utc": "2026-11-29T13:33:45Z"
+      "started_utc": "2026-11-29T13:33:45Z",
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:GcSCOa1y2pE": {
       "videoId": "GcSCOa1y2pE",
@@ -5550,10 +5623,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:mdygfJPgsh8": {
       "videoId": "mdygfJPgsh8",
@@ -5565,10 +5639,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:ulZpF39d_6I": {
       "videoId": "ulZpF39d_6I",
@@ -5580,10 +5655,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:hMd14p2ESqs": {
       "videoId": "hMd14p2ESqs",
@@ -5595,10 +5671,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCH-BU-Os3JSo2L8lBQxE8KA:UVgCkzdBJaE": {
       "videoId": "UVgCkzdBJaE",
@@ -5610,10 +5687,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCknLrEdhRCp1aegoMqRaCZg:PRWEhrZ0rCE": {
       "videoId": "PRWEhrZ0rCE",
@@ -5625,10 +5703,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:LbX-fbALydQ": {
       "videoId": "LbX-fbALydQ",
@@ -5640,10 +5719,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:aiwC64SvOHQ": {
       "videoId": "aiwC64SvOHQ",
@@ -5655,10 +5735,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:j8RmhhzC3pE": {
       "videoId": "j8RmhhzC3pE",
@@ -5670,10 +5751,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:p11K4tKMZOg": {
       "videoId": "p11K4tKMZOg",
@@ -5685,10 +5767,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:vsbX4w-bHic": {
       "videoId": "vsbX4w-bHic",
@@ -5700,10 +5783,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:tS6KTapCvHw": {
       "videoId": "tS6KTapCvHw",
@@ -5715,10 +5799,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:5jaNwngDzh0": {
       "videoId": "5jaNwngDzh0",
@@ -5730,10 +5815,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:sYlY1EUCOXI": {
       "videoId": "sYlY1EUCOXI",
@@ -5760,10 +5846,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCvdwhh_fDyWccR42-rReZLw:Sd7qvzRlx8U": {
       "videoId": "Sd7qvzRlx8U",
@@ -5775,7 +5862,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T08:50:21Z",
@@ -5791,7 +5878,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": null,
@@ -5807,7 +5894,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": null,
@@ -5823,14 +5910,15 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "youtube_restriction",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "platform_or_territorial_restriction"
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:B9NuRMwbivU": {
       "videoId": "B9NuRMwbivU",
@@ -5842,10 +5930,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCgCKagVhzGnZcuP9bSMgMCg:Kh-xo188W4I": {
       "videoId": "Kh-xo188W4I",
@@ -5857,10 +5946,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC376n347Ob5Lwzq2WGzF1AA:IUidyOXVwO8": {
       "videoId": "IUidyOXVwO8",
@@ -5872,7 +5962,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T08:46:22Z",
@@ -5918,10 +6008,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:V7K345EYE4E": {
       "videoId": "V7K345EYE4E",
@@ -5933,10 +6024,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:jcjOMbfRRTk": {
       "videoId": "jcjOMbfRRTk",
@@ -5948,10 +6040,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:V2_-HK2YB_U": {
       "videoId": "V2_-HK2YB_U",
@@ -5963,10 +6056,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:7wtGfoAomr8": {
       "videoId": "7wtGfoAomr8",
@@ -5978,10 +6072,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:XLf2hV8y7Jk": {
       "videoId": "XLf2hV8y7Jk",
@@ -5993,10 +6088,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:98czwZd5RX8": {
       "videoId": "98czwZd5RX8",
@@ -6038,7 +6134,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T09:54:01Z",
@@ -6054,10 +6150,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:lk2OSISeJow": {
       "videoId": "lk2OSISeJow",
@@ -6069,10 +6166,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:WPadGsK4C1I": {
       "videoId": "WPadGsK4C1I",
@@ -6084,10 +6182,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC2T6NU6-JLWzAzaGdqvNyzA:GVgnrt-90Mo": {
       "videoId": "GVgnrt-90Mo",
@@ -6099,10 +6198,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T05:54:45Z"
+      "started_utc": "2026-11-30T05:54:45Z",
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:C67R-XveweQ": {
       "videoId": "C67R-XveweQ",
@@ -6114,7 +6214,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T09:43:59Z",
@@ -6145,11 +6245,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T04:54:50Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T04:54:50Z"
     },
     "UCQ2W9GCHctD59vQpvLKVg3g:JCii5qFV24E": {
       "videoId": "JCii5qFV24E",
@@ -6161,11 +6261,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T05:28:52Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T05:28:52Z"
     },
     "UC-6FrLSB7eFVXqEeDNADaQg:COl1HaNYsHg": {
       "videoId": "COl1HaNYsHg",
@@ -6177,7 +6277,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T08:12:18Z",
@@ -6193,7 +6293,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:10:41Z",
@@ -6209,11 +6309,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T03:32:05Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T03:32:05Z"
     },
     "UCirWugW5e03u3DUGA87s58A:ixDEeb7sS_U": {
       "videoId": "ixDEeb7sS_U",
@@ -6225,7 +6325,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:35:31Z",
@@ -6241,11 +6341,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T07:30:37Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T07:30:37Z"
     },
     "UCe4z-wPhHfa9zoP-87nUOtA:o4bfjYxPK3k": {
       "videoId": "o4bfjYxPK3k",
@@ -6257,7 +6357,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T07:13:41Z",
@@ -6273,11 +6373,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T08:10:05Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T08:10:05Z"
     },
     "UCGNuKLTxdlYUFcLCl2oh5nw:aywRp1B603U": {
       "videoId": "aywRp1B603U",
@@ -6289,7 +6389,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:48:53Z",
@@ -6305,7 +6405,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:41:25Z",
@@ -6321,7 +6421,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T07:57:47Z",
@@ -6352,11 +6452,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T01:33:34Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T01:33:34Z"
     },
     "UCQIycDaLsBpMKjOCeaKUYVg:L65gFlGW7m8": {
       "videoId": "L65gFlGW7m8",
@@ -6368,11 +6468,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T08:28:06Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T08:28:06Z"
     },
     "UCwRljhjVWtLqAKbsWGPU_OA:Kj3T8ns8RT8": {
       "videoId": "Kj3T8ns8RT8",
@@ -6392,18 +6492,18 @@
     "UCV9gIwasozKlwz5U2Sa2q6g:_Dc7O-OBASg": {
       "videoId": "_Dc7O-OBASg",
       "channelId": "UCV9gIwasozKlwz5U2Sa2q6g",
-      "title": "🔴LIVE [철이와 영희] &#39;최민희 중징계&#39; 후폭풍…“김민석 사퇴” 집회까지",
+      "title": "🔴LIVE [한판 인터뷰] 신동욱 국민의힘 최고위원 - “한동훈 가처분? 친한계 내부 단속용”",
       "channelTitle": "박재홍의 한판승부",
       "topic": "news",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T08:50:29Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T08:50:29Z"
     },
     "UC-JFyL0zDFOsPMpuWu39rPA:CJQXhC-mYM4": {
       "videoId": "CJQXhC-mYM4",
@@ -6415,11 +6515,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:29:14Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:29:14Z"
     },
     "UCkquFW943phrj5RbNqtqj4w:DYEcXuEsXBU": {
       "videoId": "DYEcXuEsXBU",
@@ -6431,11 +6531,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:37:54Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:37:54Z"
     },
     "UCAAvO0ehWox1bbym3rXKBZw:JgeXZgY9Z6U": {
       "videoId": "JgeXZgY9Z6U",
@@ -6462,11 +6562,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T07:39:16Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T07:39:16Z"
     },
     "UCF4Wxdo3inmxP-Y59wXDsFw:p2fWKn470B4": {
       "videoId": "p2fWKn470B4",
@@ -6478,11 +6578,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T07:42:02Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T07:42:02Z"
     },
     "UC8Z-VjXBtDJTvq6aqkIskPg:0xIfRRAzm4g": {
       "videoId": "0xIfRRAzm4g",
@@ -6494,11 +6594,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T07:07:37Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T07:07:37Z"
     },
     "UC2ziCMHFPWkFHjocUMXT__Q:KJQw2Wsfb0k": {
       "videoId": "KJQw2Wsfb0k",
@@ -6510,7 +6610,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T05:33:31Z",
@@ -6541,27 +6641,27 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:31:58Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:31:58Z"
     },
     "UC8Z-VjXBtDJTvq6aqkIskPg:GPzx_IdN1EY": {
       "videoId": "GPzx_IdN1EY",
       "channelId": "UC8Z-VjXBtDJTvq6aqkIskPg",
-      "title": "🔴LIVE : Today Headlines - 30 NOVEMBER 2026 | 2 மணி தலைப்புச் செய்திகள் | HEADLINES | CM VIJAY",
+      "title": "🔴LIVE : Today Headlines - 30 NOVEMBER 2026 | 3 மணி தலைப்புச் செய்திகள் | HEADLINES | CM VIJAY",
       "channelTitle": "Polimer News",
       "topic": "news",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T08:37:05Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T08:37:05Z"
     },
     "UCrcpw88HvKJ0skdsHniCJtQ:55L596EXECY": {
       "videoId": "55L596EXECY",
@@ -6572,8 +6672,8 @@
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
-      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:58:22Z",
@@ -6589,11 +6689,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T07:25:59Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T07:25:59Z"
     },
     "UCbf0XHULBkTfv2hBjaaDw9Q:P_eOOP9Bc2w": {
       "videoId": "P_eOOP9Bc2w",
@@ -6605,11 +6705,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:18:32Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:18:32Z"
     },
     "UCH7nv1A9xIrAifZJNvt7cgA:Ke_Sygala8c": {
       "videoId": "Ke_Sygala8c",
@@ -6621,7 +6721,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T03:00:29Z",
@@ -6652,11 +6752,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:18:30Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:18:30Z"
     },
     "UC-JFyL0zDFOsPMpuWu39rPA:8O1oayX87mI": {
       "videoId": "8O1oayX87mI",
@@ -6668,11 +6768,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T04:22:45Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T04:22:45Z"
     },
     "UCvmb312cAUQwi90rX1h1ClA:oceWmMaYPaY": {
       "videoId": "oceWmMaYPaY",
@@ -6699,11 +6799,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T04:43:11Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T04:43:11Z"
     },
     "UCF7tJpqRL1kVSAOk3UMfSPQ:9LLuxicPL5s": {
       "videoId": "9LLuxicPL5s",
@@ -6715,11 +6815,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:31:00Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:31:00Z"
     },
     "UCIp_SNUx0TK3toy-FOfa0cA:3eDycsBZTE0": {
       "videoId": "3eDycsBZTE0",
@@ -6731,11 +6831,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T07:36:50Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T07:36:50Z"
     },
     "UCQ2W9GCHctD59vQpvLKVg3g:Ke4D4Uz8urs": {
       "videoId": "Ke4D4Uz8urs",
@@ -6747,7 +6847,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:28:29Z",
@@ -6763,11 +6863,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:30:36Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:30:36Z"
     },
     "UCl5YgCiwSRVOiC2Nd1P9v1A:0J4ktn3vjAE": {
       "videoId": "0J4ktn3vjAE",
@@ -6779,11 +6879,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T08:06:43Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T08:06:43Z"
     },
     "UCgTMlZk7bL7e61Lfm3IXCvQ:2pCENQIoCdE": {
       "videoId": "2pCENQIoCdE",
@@ -6810,7 +6910,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:25:30Z",
@@ -6826,11 +6926,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T04:18:49Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T04:18:49Z"
     },
     "UCUotxi5bHZo2hVxyn6Ss6RQ:h2HvOtP6Rm0": {
       "videoId": "h2HvOtP6Rm0",
@@ -6842,11 +6942,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T08:01:59Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T08:01:59Z"
     },
     "UCtFQDgA8J8_iiwc5-KoAQlg:_9lW51Zo3zc": {
       "videoId": "_9lW51Zo3zc",
@@ -6858,11 +6958,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T06:37:50Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T06:37:50Z"
     },
     "UC_wOU3PYfF5yNQ00nthAkfA:WOcEjPocmPU": {
       "videoId": "WOcEjPocmPU",
@@ -6874,7 +6974,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:29:41Z",
@@ -6889,8 +6989,8 @@
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
-      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T04:50:54Z",
@@ -6951,7 +7051,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T04:35:10Z",
@@ -6966,8 +7066,8 @@
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
-      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T08:37:37Z",
@@ -6983,7 +7083,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T07:33:22Z",
@@ -7014,7 +7114,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T05:53:34Z",
@@ -7030,7 +7130,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": null,
@@ -7046,10 +7146,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC376n347Ob5Lwzq2WGzF1AA:V37ldu-siTo": {
       "videoId": "V37ldu-siTo",
@@ -7061,10 +7162,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC5jpxDZx4yoBo324pMQ91Ww:kS7H3OQ2p-c": {
       "videoId": "kS7H3OQ2p-c",
@@ -7076,11 +7178,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T05:23:29Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T05:23:29Z"
     },
     "UCQiojTHkAvFvdCSajklqUXA:RhKxt9Rlobc": {
       "videoId": "RhKxt9Rlobc",
@@ -7107,7 +7209,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T06:50:53Z",
@@ -7123,11 +7225,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T08:38:34Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T08:38:34Z"
     },
     "UC1p3fnK58a7UcMOD8Lr16MQ:XLjS7Rtmae8": {
       "videoId": "XLjS7Rtmae8",
@@ -7139,7 +7241,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": "2026-11-30T08:38:11Z",
@@ -7155,11 +7257,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T09:05:18Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T09:05:18Z"
     },
     "UC2ziCMHFPWkFHjocUMXT__Q:DNrc_0uNznE": {
       "videoId": "DNrc_0uNznE",
@@ -7186,11 +7288,11 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
-      "started_utc": "2026-11-30T05:43:00Z",
-      "temporary_embed_policy": "public_youtube_embed"
+      "started_utc": "2026-11-30T05:43:00Z"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:u27IsAqM2P8": {
       "videoId": "u27IsAqM2P8",
@@ -7202,10 +7304,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:hczS9MKqpHo": {
       "videoId": "hczS9MKqpHo",
@@ -7217,10 +7320,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC376n347Ob5Lwzq2WGzF1AA:uHhet_c9MS0": {
       "videoId": "uHhet_c9MS0",
@@ -7232,10 +7336,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC376n347Ob5Lwzq2WGzF1AA:6pdaGaD5uKY": {
       "videoId": "6pdaGaD5uKY",
@@ -7247,10 +7352,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC376n347Ob5Lwzq2WGzF1AA:5BZggM8Cl7I": {
       "videoId": "5BZggM8Cl7I",
@@ -7262,10 +7368,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UC376n347Ob5Lwzq2WGzF1AA:Ia4gfi6O9mg": {
       "videoId": "Ia4gfi6O9mg",
@@ -7277,10 +7384,11 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:09.242516+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
-      "started_utc": null
+      "started_utc": null,
+      "temporary_embed_policy": "public_youtube_embed"
     },
     "UCvdwhh_fDyWccR42-rReZLw:jXWqAu7iCG4": {
       "videoId": "jXWqAu7iCG4",
@@ -7292,7 +7400,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": null,
@@ -7308,7 +7416,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": null,
@@ -7324,7 +7432,7 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": null,
@@ -7340,21 +7448,567 @@
       "source": "youtube-uploads",
       "identity": "CURATED_OFFICIAL",
       "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
-      "last_seen_utc": "2026-11-30T10:00:30.105729+00:00",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
       "playback_policy": "publisher_review_only",
       "region_restrictions": {},
       "started_utc": null,
       "temporary_embed_policy": "public_youtube_embed"
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:65KiC1BTaGE": {
+      "videoId": "65KiC1BTaGE",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "LAISSE MOI TE DIRE DE MISS GUYANE AU DESIGN BIOPHILIQUE : GLAWDYS APAILLY",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:keh6a2U8MGA": {
+      "videoId": "keh6a2U8MGA",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "L AGENDA DU 23 NOV LES ÉVÉNEMENTS EMPLOI ET FORMATION À NE PAS MANQUER AUX ANTILLES-GUYANE",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:2dQad08fIdU": {
+      "videoId": "2dQad08fIdU",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "JOURNAL DE L'EMPLOI - QUI SONT LES CADRES EN GUADELOUPE ? L’APEC RÉPOND",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:Se69Zonjblk": {
+      "videoId": "Se69Zonjblk",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "EMISSION SPECIALE SALON WINDY PLANTIER HANDICAP AU TRAVAIL : LE RÔLE DE LA  RÉGION GUADELOUPE",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:FENNUzSyPek": {
+      "videoId": "FENNUzSyPek",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "EMISSION SPECIALE SALON EMPLOYEURS ET HANDICAP : FRANCE TRAVAIL VOUS ACCOMPAGNE |  PRISCILIA LOGIS",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:ZsYzY-4XcXI": {
+      "videoId": "ZsYzY-4XcXI",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "JOURNAL DE L'EMPLOI - IL TRANSFORME LES DÉCHETS DE BANANIERS EN PAPIER :UNE INNOVATION LOCALE",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:ZnMoU3beBMY": {
+      "videoId": "ZnMoU3beBMY",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "EMISSION SPECIALE FAIRE RECONNAÎTRE SON HANDICAP POUR MIEUX VIVRE ET TRAVAILLER |",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCk0xtFq8lE8dU54OQG0jHfQ:Q6As6Vrs2p0": {
+      "videoId": "Q6As6Vrs2p0",
+      "channelId": "UCk0xtFq8lE8dU54OQG0jHfQ",
+      "title": "JOURNAL DE L'EMPLOI - ENTREPRENDRE AUX ANTILLES-GUYANE : TRANSFORMER LES CONTRAINTES EN FORCE",
+      "channelTitle": "DEMAIN OUTREMER",
+      "topic": "varieties",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UC376n347Ob5Lwzq2WGzF1AA:Wggy9Vv8V4Y": {
+      "videoId": "Wggy9Vv8V4Y",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "Congresso decreta luto de três dias pela morte de Eunício Oliveira | #NewsPrimeiraEdição",
+      "channelTitle": "SBT News — ao vivo oficial",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCUotxi5bHZo2hVxyn6Ss6RQ:4oycW4hSz48": {
+      "videoId": "4oycW4hSz48",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "title": "Revue des titres de ce mercredi 30 novembre 2026 avec Babacar Kébé",
+      "channelTitle": "Seneweb TV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCUotxi5bHZo2hVxyn6Ss6RQ:jaCeobVImko": {
+      "videoId": "jaCeobVImko",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "title": "Suivez La Grande Interview Du PR Diomaye Faye",
+      "channelTitle": "Seneweb TV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T21:04:31Z"
+    },
+    "UCUotxi5bHZo2hVxyn6Ss6RQ:47JWOCvf34k": {
+      "videoId": "47JWOCvf34k",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "title": "Réaction Musclée Cheikh Bara À L'acte Diomaye: \" Ragal Sonko Motax Mu...\"",
+      "channelTitle": "Seneweb TV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T23:05:08Z"
+    },
+    "UCUotxi5bHZo2hVxyn6Ss6RQ:p--nZN1KgF0": {
+      "videoId": "p--nZN1KgF0",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "title": "\"Sonko Est Le Chef De...\": Ngouda Mboup Prend Le Contre-pied De Diomaye",
+      "channelTitle": "Seneweb TV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:35:10Z"
+    },
+    "UCUotxi5bHZo2hVxyn6Ss6RQ:Madffl178C0": {
+      "videoId": "Madffl178C0",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "title": "\"Sonko Teudiouma Kasso, Saay Sumako Waré Wo Dinaako Wo Téléphone Pour...\": Mots Forts De Diomaye",
+      "channelTitle": "Seneweb TV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:26:05Z"
+    },
+    "UCUotxi5bHZo2hVxyn6Ss6RQ:KV54mHk0hc8": {
+      "videoId": "KV54mHk0hc8",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "title": "Exclusion - Diomaye Donne Raison Au Pastef: \"En Créant Un Parti, J'ai Démissionné\"",
+      "channelTitle": "Seneweb TV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T22:24:43Z"
+    },
+    "UCUotxi5bHZo2hVxyn6Ss6RQ:ug_X78_Fqhw": {
+      "videoId": "ug_X78_Fqhw",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "title": "Les jeunes fuient le Sénégal: les politiques d'emploi ont-elles échoué?",
+      "channelTitle": "Seneweb TV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-uploads",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_NOT_CONFIRMED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-29T19:58:11Z"
+    },
+    "UCIALMKvObZNtJ6AmdCLP7Lg:1Txa9jH9sv4": {
+      "videoId": "1Txa9jH9sv4",
+      "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "title": "The Tech Comeback Trade Is Roaring Again: Market Analysis",
+      "channelTitle": "Bloomberg Television — canal oficial",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-uploads",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "NOT_LIVE_OR_EMBED_RESTRICTED",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": null
+    },
+    "UCHCR4UFsGwd_VcDa0-a4haw:MzCo4Ec6AZA": {
+      "videoId": "MzCo4Ec6AZA",
+      "channelId": "UCHCR4UFsGwd_VcDa0-a4haw",
+      "title": "BIG BREAKING | মমতার প্রশ্ন শুনেই কী বললেন শুভেন্দু? | SUVENDU ADHIKARI | MAMATA BANERJEE | #TV9D",
+      "channelTitle": "TV9 Bangla",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T09:08:31Z"
+    },
+    "UCzVgCrOcBAWYEHTtVOMPAtw:95CeXr6s-hA": {
+      "videoId": "95CeXr6s-hA",
+      "channelId": "UCzVgCrOcBAWYEHTtVOMPAtw",
+      "title": "VCT 2027 開幕特番",
+      "channelTitle": "VALORANT // JAPAN",
+      "topic": "games",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T09:41:52Z"
+    },
+    "UCirZPTc9IoKM_DsA9aKbc4g:JZqkYLwInKQ": {
+      "videoId": "JZqkYLwInKQ",
+      "channelId": "UCirZPTc9IoKM_DsA9aKbc4g",
+      "title": "ถ่ายทอดสด รายการเรื่องเด่นเย็นนี้ วันที่ 30 พฤศจิกายน 2569",
+      "channelTitle": "ครอบครัวข่าว3",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T09:26:11Z"
+    },
+    "UCAjBd-r8JWfnRjfhg23nqLQ:KsI9aRb7nx8": {
+      "videoId": "KsI9aRb7nx8",
+      "channelId": "UCAjBd-r8JWfnRjfhg23nqLQ",
+      "title": "Newlywed Bride Found Dead In Narayanpur | নাৰায়ণপুৰত  বিবাহৰ ৪দিন পিছতে ন-কইনাৰ ৰহস্যজনক মৃত্যু",
+      "channelTitle": "News18 Assam/Northeast",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T07:33:06Z"
+    },
+    "UC1WBRpr2G-NQvm_-jv-i6gg:6rQ5AYwLmus": {
+      "videoId": "6rQ5AYwLmus",
+      "channelId": "UC1WBRpr2G-NQvm_-jv-i6gg",
+      "title": "【政治一點明】民眾黨提名6席全數當選　台北市議員選舉大獲全勝？傳沈伯洋支持者轉印罷免連署書　蔣萬安沒就職新大罷免來了？ #樊啓明 #許甫 20261130",
+      "channelTitle": "國民大會",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T09:20:15Z"
+    },
+    "UCVbsFo8aCgvIRIO9RYwsQMA:OFE9NQRL1DE": {
+      "videoId": "OFE9NQRL1DE",
+      "channelId": "UCVbsFo8aCgvIRIO9RYwsQMA",
+      "title": "Delimitation Bill Special Session LIVE | लोकसभेचं अधिवेशन मराठीतून LIVE | Zee24Taas",
+      "channelTitle": "Zee 24 Taas",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T05:36:47Z"
+    },
+    "UC8dnBi4WUErqYQHZ4PfsLTg:2UkwNRCReDI": {
+      "videoId": "2UkwNRCReDI",
+      "channelId": "UC8dnBi4WUErqYQHZ4PfsLTg",
+      "title": "🔴LIVE | Special Parliament Session: ರಾಷ್ಟ್ರವಾದಿ ಕಾಂಗ್ರೆಸ್ ಪಕ್ಷಕ್ಕೆ ಸುನೀಲ್ ಮಾನೆ ರಾಜೀನಾಮೆ | #tv9d",
+      "channelTitle": "TV9 Kannada",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T09:21:20Z"
+    },
+    "UCBiZg7ojHPU8ShY7s8xQ6bg:lfVL_UK1Qqc": {
+      "videoId": "lfVL_UK1Qqc",
+      "channelId": "UCBiZg7ojHPU8ShY7s8xQ6bg",
+      "title": "RIC Notícias Manhã ao Vivo - 30/11/2026",
+      "channelTitle": "Ric RECORD Paraná",
+      "topic": "entertainment",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T09:27:10Z"
+    },
+    "UCXDG9ue-emCN8Ad3h7lERqQ:6bI4FJEvkr8": {
+      "videoId": "6bI4FJEvkr8",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "title": "LIVE: EAC vs SAN BEDA | NCAA SEASON 102 MEN’S BASKETBALL FINAL FOUR | NOV 30, 2026",
+      "channelTitle": "One Sports",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T08:45:18Z"
+    },
+    "UCLkH40KZQXWKUWERAPhcVDg:U-Euux1vyoM": {
+      "videoId": "U-Euux1vyoM",
+      "channelId": "UCLkH40KZQXWKUWERAPhcVDg",
+      "title": "LIVE - 574 वी- DAY 1 -श्रीमद्भागवत कथा । श्री अनिरुद्धाचार्य जी महाराज 30.11.2026 . वृन्दावन",
+      "channelTitle": "Gauri Gopal Ashram",
+      "topic": "music",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T08:19:19Z"
+    },
+    "UCYPvAwZP8pZhSMW8qs7cVCw:xBeUG47WKNU": {
+      "videoId": "xBeUG47WKNU",
+      "channelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
+      "title": "Delimitation Debate LIVE: Special Parliament Session On Delimitation Bill | Modi Govt vs Opposition",
+      "channelTitle": "India Today",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T05:33:25Z"
+    },
+    "UCJEDFSxHHOW1PpBccdSxOTA:YsmMDW_QkL4": {
+      "videoId": "YsmMDW_QkL4",
+      "channelId": "UCJEDFSxHHOW1PpBccdSxOTA",
+      "title": "Delimitation Bill 2026: Centre Proposes Freeze on States’ Lok Sabha Seat Share Until 2051",
+      "channelTitle": "The Indian Express",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T06:33:46Z"
+    },
+    "UCF4Wxdo3inmxP-Y59wXDsFw:dyzX-l6Rthc": {
+      "videoId": "dyzX-l6Rthc",
+      "channelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
+      "title": "[속보] &#39;헌법재판관 미임명&#39; 1심..한덕수 징역 3년·정진석 징역2년 - [MBC 뉴스속보] MBC뉴스 2026년 11월 30일",
+      "channelTitle": "MBCNEWS",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T06:26:54Z"
+    },
+    "UCt4t-jeY85JegMlZ-E5UWtA:ek1v0MaO_ro": {
+      "videoId": "ek1v0MaO_ro",
+      "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "title": "Delimitation Bill Introduced In Lok Sabha LIVE: लोकसभा में परिसीमन बिल पेश | India Bloc | Parliament",
+      "channelTitle": "Aaj Tak",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T05:41:01Z"
+    },
+    "UCKwucPzHZ7zCUIf7If-Wo1g:GD6H1bpDGXU": {
+      "videoId": "GD6H1bpDGXU",
+      "channelId": "UCKwucPzHZ7zCUIf7If-Wo1g",
+      "title": "Lok Sabha LIVE : परिसीमन बिल | Delimitation Bill | Parliament Session | Amit Shah   | Akhilesh Yadav",
+      "channelTitle": "DD News",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T09:06:25Z"
+    },
+    "UCBbpLKJLhIbDd_wX4ubU_Cw:zLwRIU2xEJY": {
+      "videoId": "zLwRIU2xEJY",
+      "channelId": "UCBbpLKJLhIbDd_wX4ubU_Cw",
+      "title": "Delimitation Bill पर संसद में हंगामा LIVE |PM Modi |India Alliance |Controversy |#dblive",
+      "channelTitle": "DB Live",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T05:34:34Z"
+    },
+    "UCttspZesZIDEwwpVIgoZtWQ:tNkAPhTFLTY": {
+      "videoId": "tNkAPhTFLTY",
+      "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
+      "title": "Delimitation Bill in Parliament LIVE: परिसीमन बिल पर संसद से सीधा | Amit Shah",
+      "channelTitle": "IndiaTV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_CONFIRMED_REVIEW_PENDING",
+      "last_seen_utc": "2026-11-30T10:03:03.455220+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-30T05:21:46Z"
     }
   },
   "api_meter": {
     "day": "2026-11-30",
-    "used": 113
+    "used": 141
   },
-  "search_cursors": {},
+  "search_cursors": {
+    "world": "CDIQAA"
+  },
   "search_meter": {
     "day": "2026-11-30",
-    "used": 4
+    "used": 5
   },
   "region_metadata": {
     "UCYUGo6ZfQZCTMrK9rMDijNQ": {
@@ -7436,8 +8090,12 @@
     "UCAAvO0ehWox1bbym3rXKBZw": {
       "code": "KR",
       "day": 739950,
-      "checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "name": "김어준의 겸손은힘들다 뉴스공장",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
       "publisher_domains": [],
+      "candidate_domains": [
+        "bit.ly"
+      ],
       "title": "김어준의 겸손은힘들다 뉴스공장",
       "handle": "@gyeomsonisnothing"
     },
@@ -7447,7 +8105,15 @@
     },
     "UCt4t-jeY85JegMlZ-E5UWtA": {
       "code": "IN",
-      "day": 739950
+      "day": 739950,
+      "name": "Aaj Tak",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [
+        "aajtak.in"
+      ],
+      "title": "aaj tak",
+      "handle": "@aajtak"
     },
     "UCV2vWdvIJ8txQw7oDtkLRuA": {
       "code": "US",
@@ -7665,7 +8331,13 @@
     },
     "UCttspZesZIDEwwpVIgoZtWQ": {
       "code": "IN",
-      "day": 739950
+      "day": 739950,
+      "name": "IndiaTV",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "indiatv",
+      "handle": "@indiatv"
     },
     "UCat88i6_rELqI_prwvjspRA": {
       "code": "IN",
@@ -7673,7 +8345,13 @@
     },
     "UC7qRyUvlsuXGnfGuOrLRG0g": {
       "code": "US",
-      "day": 739950
+      "day": 739950,
+      "name": "TV9 USA",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "tv9 usa",
+      "handle": "@tv9usa"
     },
     "UCRWFSbif-RFENbBrSiez1DA": {
       "code": "IN",
@@ -7724,8 +8402,10 @@
     "UCmyKnNRH0wH-r8I-ceP-dsg": {
       "code": "IN",
       "day": 739950,
-      "checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "name": "PuthiyathalaimuraiTV",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
       "publisher_domains": [],
+      "candidate_domains": [],
       "title": "puthiyathalaimuraitv",
       "handle": "@puthiyathalaimuraitv"
     },
@@ -7844,8 +8524,10 @@
     "UCpu3bemTQwAU8PqM4kJdoEQ": {
       "code": "TW",
       "day": 739950,
-      "checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "name": "中天新聞",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
       "publisher_domains": [],
+      "candidate_domains": [],
       "title": "中天新聞",
       "handle": "@中天新聞ctinews"
     },
@@ -7936,8 +8618,10 @@
     "UC5fkmrA5VDTr2IU7lPmpsHA": {
       "code": "TW",
       "day": 739950,
-      "checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "name": "新聞大白話",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
       "publisher_domains": [],
+      "candidate_domains": [],
       "title": "新聞大白話",
       "handle": "@tvbstalk"
     },
@@ -8043,8 +8727,13 @@
     "UCgTMlZk7bL7e61Lfm3IXCvQ": {
       "code": "JP",
       "day": 739950,
-      "checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "name": "後田泰孝のマーケット解説",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
       "publisher_domains": [],
+      "candidate_domains": [
+        "kis-official.com",
+        "krosy.co.jp"
+      ],
       "title": "後田泰孝のマーケット解説",
       "handle": "@yasutakaushiroda"
     },
@@ -8081,8 +8770,10 @@
     "UCvmb312cAUQwi90rX1h1ClA": {
       "code": "ID",
       "day": 739950,
-      "checked_at": "2026-11-30T09:23:47.831431+00:00",
+      "name": "Refly Harun",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
       "publisher_domains": [],
+      "candidate_domains": [],
       "title": "refly harun",
       "handle": "@reflyharunofficial"
     },
@@ -8273,8 +8964,10 @@
     "UCQiojTHkAvFvdCSajklqUXA": {
       "code": "IE",
       "day": 739950,
-      "checked_at": "2026-11-30T09:27:21.393368+00:00",
+      "name": "Terroriser",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
       "publisher_domains": [],
+      "candidate_domains": [],
       "title": "terroriser",
       "handle": "@terroriser"
     },
@@ -8377,6 +9070,189 @@
       "candidate_domains": [],
       "title": "rnz",
       "handle": "@rnznewzealand"
+    },
+    "UCAjBd-r8JWfnRjfhg23nqLQ": {
+      "code": "IN",
+      "day": 739950,
+      "name": "News18 Assam/Northeast",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [
+        "facebook.com",
+        "onelink.to",
+        "tinyurl.com",
+        "twitter.com"
+      ],
+      "title": "news18 assam/northeast",
+      "handle": "@news18assamnortheastlive"
+    },
+    "UCzVgCrOcBAWYEHTtVOMPAtw": {
+      "code": "JP",
+      "day": 739950,
+      "name": "VALORANT // JAPAN",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [
+        "playvalorant.com",
+        "twitter.com"
+      ],
+      "title": "valorant // japan",
+      "handle": "@valorantjp"
+    },
+    "UCXDG9ue-emCN8Ad3h7lERqQ": {
+      "code": "PH",
+      "day": 739950,
+      "name": "One Sports",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "one sports",
+      "handle": "@onesportsphl"
+    },
+    "UCLkH40KZQXWKUWERAPhcVDg": {
+      "code": "IN",
+      "day": 739950,
+      "name": "Gauri Gopal Ashram",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "gauri gopal ashram",
+      "handle": "@gaurigopalashramvrindavan"
+    },
+    "UCYPvAwZP8pZhSMW8qs7cVCw": {
+      "code": "IN",
+      "day": 739950,
+      "name": "India Today",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "india today",
+      "handle": "@indiatoday"
+    },
+    "UCKwucPzHZ7zCUIf7If-Wo1g": {
+      "code": "IN",
+      "day": 739950,
+      "name": "DD News",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "dd news",
+      "handle": "@ddnews"
+    },
+    "UCVbsFo8aCgvIRIO9RYwsQMA": {
+      "code": "IN",
+      "day": 739950,
+      "name": "Zee 24 Taas",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [
+        "zee24taas.com"
+      ],
+      "title": "zee 24 taas",
+      "handle": "@zee24taas"
+    },
+    "UCJEDFSxHHOW1PpBccdSxOTA": {
+      "code": "IN",
+      "day": 739950,
+      "name": "The Indian Express",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "the indian express",
+      "handle": "@indianexpress"
+    },
+    "UCHCR4UFsGwd_VcDa0-a4haw": {
+      "code": "IN",
+      "day": 739950,
+      "name": "TV9 Bangla",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [
+        "facebook.com",
+        "instagram.com",
+        "shorturl.at",
+        "tv9bangla.com"
+      ],
+      "title": "tv9 bangla",
+      "handle": "@tv9banglalive"
+    },
+    "UCirZPTc9IoKM_DsA9aKbc4g": {
+      "code": "TH",
+      "day": 739950,
+      "name": "ครอบครัวข่าว3",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [
+        "3plusnews.com",
+        "facebook.com",
+        "instagram.com",
+        "x.com"
+      ],
+      "title": "ครอบครัวข่าว3",
+      "handle": "@krobkruakao3"
+    },
+    "UC1WBRpr2G-NQvm_-jv-i6gg": {
+      "code": "OTHER",
+      "day": 739950,
+      "name": "國民大會",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "國民大會",
+      "handle": "@tvbscitizenclub"
+    },
+    "UC8dnBi4WUErqYQHZ4PfsLTg": {
+      "code": "IN",
+      "day": 739950,
+      "name": "TV9 Kannada",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "tv9 kannada",
+      "handle": "@tv9kannada"
+    },
+    "UCBiZg7ojHPU8ShY7s8xQ6bg": {
+      "code": "BR",
+      "day": 739950,
+      "name": "Ric RECORD Paraná",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [
+        "instagram.com",
+        "ric.com.br"
+      ],
+      "title": "ric record paraná",
+      "handle": "@ricrecordpr"
+    },
+    "UCFcGxVIBPlx_l5eXfEl7jgw": {
+      "code": "GY",
+      "day": 739950,
+      "name": "Parliament of Guyana",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "parliament of guyana",
+      "handle": "@parliamentofguyana1710"
+    },
+    "UC5-nnatn3WY3eKsw96H6Oew": {
+      "code": "HK",
+      "day": 739950,
+      "name": "Miao Mi",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "miao mi",
+      "handle": "@miaomi"
+    },
+    "UCYrjVcpEHS7Y2CehF7uuUOg": {
+      "code": "US",
+      "day": 739950,
+      "name": "NCN Guyana",
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "publisher_domains": [],
+      "candidate_domains": [],
+      "title": "ncn guyana",
+      "handle": "@ncn.guyana"
     }
   },
   "publisher_pages": {
@@ -8717,6 +9593,124 @@
       "checked_at": "2026-11-30T10:00:30.105729+00:00",
       "status": "SSLCertVerificationError",
       "links": {}
+    },
+    "https://www.aajtak.in/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "ValueError",
+      "links": {}
+    },
+    "https://www.tv9bangla.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {
+        "UCHCR4UFsGwd_VcDa0-a4haw": "https://www.youtube.com/channel/UCHCR4UFsGwd_VcDa0-a4haw"
+      },
+      "named_links": {},
+      "publisher_name": "tv9 bangla"
+    },
+    "https://tv.solmediaeg.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "ValueError",
+      "links": {}
+    },
+    "https://www.cosmote.gr/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "ValueError",
+      "links": {}
+    },
+    "https://www.cretetv.gr/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {},
+      "named_links": {},
+      "publisher_name": "kriti tv"
+    },
+    "https://canal30tvbethel.blogspot.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {},
+      "named_links": {},
+      "publisher_name": "canal 30 tv bethel"
+    },
+    "https://canal3regional.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "gaierror",
+      "links": {}
+    },
+    "https://publicfiles.fcc.gov/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "ValueError",
+      "links": {}
+    },
+    "https://star101.gu/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {},
+      "named_links": {},
+      "publisher_name": "star 101 fm"
+    },
+    "https://www.radiobantaba.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {},
+      "named_links": {},
+      "publisher_name": "radio tv bantaba"
+    },
+    "https://ncnguyana.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {
+        "@ncn.guyana": "https://www.youtube.com/@ncn.guyana"
+      },
+      "named_links": {},
+      "publisher_name": "ncn"
+    },
+    "https://parliament.gov.gy/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {
+        "UCFcGxVIBPlx_l5eXfEl7jgw": "https://www.youtube.com/channel/UCFcGxVIBPlx_l5eXfEl7jgw"
+      },
+      "named_links": {},
+      "publisher_name": "the parliament of guyana"
+    },
+    "https://www.medialink.com.hk/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {},
+      "named_links": {},
+      "publisher_name": "ani-one"
+    },
+    "https://www.miaomi-tv.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {
+        "@miaomi": "https://www.youtube.com/@MiaoMi"
+      },
+      "named_links": {},
+      "publisher_name": "miao mi"
+    },
+    "https://radiofiestademilagros.com/": {
+      "day": 739950,
+      "checked_at": "2026-11-30T10:03:03.455220+00:00",
+      "status": "REACHABLE",
+      "links": {},
+      "named_links": {},
+      "publisher_name": "radio fiesta de milagros tv"
     }
   },
   "publisher_qualifications": {
@@ -8744,6 +9738,36 @@
         "distribution_rights": "UNVERIFIED",
         "directory_source": "https://iptv-org.github.io/api/channels.json",
         "directory_entry": "DEMAINOutremer.gp",
+        "directory_day": 739950
+      }
+    ],
+    "UCHCR4UFsGwd_VcDa0-a4haw": [
+      {
+        "publisher_site": "https://www.tv9bangla.com/",
+        "publisher_domain": "tv9bangla.com",
+        "youtube_url": "https://www.youtube.com/channel/UCHCR4UFsGwd_VcDa0-a4haw",
+        "channel_id": "UCHCR4UFsGwd_VcDa0-a4haw",
+        "checked_at": "2026-11-30T10:03:03.455220+00:00",
+        "profile_checked_at": "2026-11-30T10:03:03.455220+00:00",
+        "criteria": "independent_directory_and_official_site_youtube_identity_v1",
+        "distribution_rights": "UNVERIFIED",
+        "directory_source": "https://iptv-org.github.io/api/channels.json",
+        "directory_entry": "TV9Bangla.in",
+        "directory_day": 739950
+      }
+    ],
+    "UC5-nnatn3WY3eKsw96H6Oew": [
+      {
+        "publisher_site": "https://www.miaomi-tv.com/",
+        "publisher_domain": "miaomi-tv.com",
+        "youtube_url": "https://www.youtube.com/@MiaoMi",
+        "channel_id": "UC5-nnatn3WY3eKsw96H6Oew",
+        "checked_at": "2026-11-30T10:03:03.455220+00:00",
+        "profile_checked_at": "2026-11-30T10:03:03.455220+00:00",
+        "criteria": "independent_directory_and_official_site_youtube_identity_v1",
+        "distribution_rights": "UNVERIFIED",
+        "directory_source": "https://iptv-org.github.io/api/channels.json",
+        "directory_entry": "MiaoMi.hk",
         "directory_day": 739950
       }
     ]
@@ -9050,9 +10074,22 @@
         "publisherName": "ET Now",
         "directory_day": 739950,
         "directory_source": "https://iptv-org.github.io/api/channels.json"
+      },
+      "https://www.aajtak.in/": {
+        "id": "AajTak.in",
+        "code": "IN",
+        "publisherName": "Aaj Tak",
+        "directory_day": 739950,
+        "directory_source": "https://iptv-org.github.io/api/channels.json"
+      },
+      "https://www.tv9bangla.com/": {
+        "id": "TV9Bangla.in",
+        "code": "IN",
+        "publisherName": "TV9 Bangla",
+        "directory_day": 739950,
+        "directory_source": "https://iptv-org.github.io/api/channels.json"
       }
     },
-    "attempt_day": 739950,
     "status": "REACHABLE",
     "markets": [
       "GI",
@@ -9075,7 +10112,8 @@
       "IE",
       "IL",
       "IN"
-    ]
+    ],
+    "attempt_day": 739950
   },
   "publisher_entities": {
     "sites": {
@@ -9232,8 +10270,8 @@
         }
       }
     },
-    "attempt_day": 739950,
-    "status": "REACHABLE"
+    "status": "TimeoutError",
+    "attempt_day": 739950
   },
   "publisher_profile_attempts": {
     "UC-6FrLSB7eFVXqEeDNADaQg": 739950,
@@ -9287,7 +10325,33 @@
     "@nasa": 739950,
     "@rnznewzealand": 739950,
     "UC-WcLKibqKABNMgvkbSMEkg": 739950,
-    "UCaVaCaiG6qRzDiJDuEGKOhQ": 739950
+    "UCaVaCaiG6qRzDiJDuEGKOhQ": 739950,
+    "UC1WBRpr2G-NQvm_-jv-i6gg": 739950,
+    "UC5fkmrA5VDTr2IU7lPmpsHA": 739950,
+    "UC7qRyUvlsuXGnfGuOrLRG0g": 739950,
+    "UC8dnBi4WUErqYQHZ4PfsLTg": 739950,
+    "UCAAvO0ehWox1bbym3rXKBZw": 739950,
+    "UCAjBd-r8JWfnRjfhg23nqLQ": 739950,
+    "UCBiZg7ojHPU8ShY7s8xQ6bg": 739950,
+    "UCHCR4UFsGwd_VcDa0-a4haw": 739950,
+    "UCJEDFSxHHOW1PpBccdSxOTA": 739950,
+    "UCKwucPzHZ7zCUIf7If-Wo1g": 739950,
+    "UCLkH40KZQXWKUWERAPhcVDg": 739950,
+    "UCQiojTHkAvFvdCSajklqUXA": 739950,
+    "UCVbsFo8aCgvIRIO9RYwsQMA": 739950,
+    "UCXDG9ue-emCN8Ad3h7lERqQ": 739950,
+    "UCYPvAwZP8pZhSMW8qs7cVCw": 739950,
+    "UCgTMlZk7bL7e61Lfm3IXCvQ": 739950,
+    "UCirZPTc9IoKM_DsA9aKbc4g": 739950,
+    "UCmyKnNRH0wH-r8I-ceP-dsg": 739950,
+    "UCpu3bemTQwAU8PqM4kJdoEQ": 739950,
+    "UCt4t-jeY85JegMlZ-E5UWtA": 739950,
+    "UCttspZesZIDEwwpVIgoZtWQ": 739950,
+    "UCvmb312cAUQwi90rX1h1ClA": 739950,
+    "UCzVgCrOcBAWYEHTtVOMPAtw": 739950,
+    "@miaomi": 739950,
+    "@ncn.guyana": 739950,
+    "UCFcGxVIBPlx_l5eXfEl7jgw": 739950
   },
   "qualification_baseline": [
     "UC-6FrLSB7eFVXqEeDNADaQg",
@@ -9297,9 +10361,11 @@
     "UC2wKfjlioOCLP4xQMOWNcgg",
     "UC2ziCMHFPWkFHjocUMXT__Q",
     "UC5NQ49FVRIAuWE1el6L2gkg",
+    "UC5fkmrA5VDTr2IU7lPmpsHA",
     "UC5jpxDZx4yoBo324pMQ91Ww",
     "UC8Z-VjXBtDJTvq6aqkIskPg",
     "UC8yH-uI81UUtEMDsowQyx1g",
+    "UCAAvO0ehWox1bbym3rXKBZw",
     "UCBbpLKJLhIbDd_wX4ubU_Cw",
     "UCF4Wxdo3inmxP-Y59wXDsFw",
     "UCF7tJpqRL1kVSAOk3UMfSPQ",
@@ -9310,6 +10376,7 @@
     "UCQ2W9GCHctD59vQpvLKVg3g",
     "UCQ3v4nNWdPOnFe691ZCon9A",
     "UCQIycDaLsBpMKjOCeaKUYVg",
+    "UCQiojTHkAvFvdCSajklqUXA",
     "UCV9gIwasozKlwz5U2Sa2q6g",
     "UCV_19a4G06xvwwLiRBfipnA",
     "UCW9A1mvMHxVrGViwx4WCbcQ",
@@ -9321,19 +10388,24 @@
     "UCbf0XHULBkTfv2hBjaaDw9Q",
     "UCcQTRi69dsVYHN3exePtZ1A",
     "UCe4z-wPhHfa9zoP-87nUOtA",
+    "UCgTMlZk7bL7e61Lfm3IXCvQ",
     "UCh_ilHTu7pYJ11_XKlT_9sA",
     "UChlv4GSd7OQl3js-jkLOnFA",
     "UCirWugW5e03u3DUGA87s58A",
     "UCkinYTS9IHqOEwR1Sze2JTw",
     "UCkquFW943phrj5RbNqtqj4w",
     "UCl5YgCiwSRVOiC2Nd1P9v1A",
+    "UCmyKnNRH0wH-r8I-ceP-dsg",
+    "UCpu3bemTQwAU8PqM4kJdoEQ",
     "UCq2_AaNWBd0kxzR1HL2yhsw",
     "UCrcpw88HvKJ0skdsHniCJtQ",
     "UCsU-I-vHLiaMfV_ceaYz5rQ",
     "UCtFQDgA8J8_iiwc5-KoAQlg",
     "UCtbo6_eDG7zEtaOtcSltJkA",
     "UCv1tOT645xHOJrwdGlzjMaA",
+    "UCvmb312cAUQwi90rX1h1ClA",
     "UCzZzFbHiKyEGJW1NzM8uy8A",
     "UCzbMCXJWBPyHWA1E8BOHz2Q"
-  ]
+  ],
+  "qualification_baseline_reference": "2026-11-30T09:27:21.393368+00:00"
 }
