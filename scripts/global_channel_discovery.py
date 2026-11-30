@@ -354,6 +354,23 @@ def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
         except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
             errors[provider] = type(exc).__name__
             queries.append({"provider": provider, "status": "UNAVAILABLE"})
+    # Rotate publisher-owned pages already in the existing editorial directory.
+    # A reachable page is research evidence, never playback or rights evidence.
+    directory = read_json(ROOT / "site" / "official-access.json", {})
+    official = [entry for entry in directory.get("free", [])
+                if safe_url(entry.get("url","")) and
+                urllib.parse.urlsplit(entry["url"]).hostname not in ("youtube.com","www.youtube.com")]
+    verified_pages = []
+    for offset in range(min(4,len(official))):
+        entry = official[(day*4+offset)%len(official)]
+        url = entry["url"]
+        try:
+            fetcher(url, 1_500_000)
+            verified_pages.append({"id":entry["id"],"country":entry.get("code"),"status":"REACHABLE"})
+            sources[url] = {"type":"publisher_page","country":entry.get("code"),
+                            "last_checked":date,"state":"RESEARCH_ONLY"}
+        except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
+            verified_pages.append({"id":entry["id"],"country":entry.get("code"),"status":type(exc).__name__})
     report = {
         "schema": 1, "state": "COMPLETED" if not errors else "PARTIAL",
         "date_utc": date, "started_at_utc": now.isoformat(),
@@ -363,7 +380,7 @@ def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
         "channels_examined": examined, "new_research_channel_records": new_records,
         "new_stream_alternatives_in_research": new_alternatives,
         "total_research_channels": len(channels), "total_sources_recorded": len(sources),
-        "new_research_sources": new_sources, "multilingual_searches": queries,
+        "official_publisher_pages": verified_pages, "new_research_sources": new_sources, "multilingual_searches": queries,
         "errors": errors, "auto_promoted_to_player": 0,
         "note": "Research-only registry. No newly discovered URLs or repository links are automatically promoted into the playable catalog."
     }

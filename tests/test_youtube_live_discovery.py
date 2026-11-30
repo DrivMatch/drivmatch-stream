@@ -110,6 +110,33 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         self.assertEqual(reset["searches_attempted"],1)
         self.assertEqual(reset["search_quota"]["used"],1)
 
+    def test_country_evidence_and_usage_are_reported_only_for_public_live_videos(self):
+        channel="UCaaaaaaaaaaaaaaaaaaaaaa"
+        def fetch(endpoint, params):
+            if endpoint=="search":
+                return {"items":[{"id":{"videoId":key},"snippet":{"channelId":channel}}
+                                 for key in (VID,"abcdefghi02","abcdefghi03")]}
+            if endpoint=="channels":
+                return {"items":[{"id":channel,"snippet":{"country":"ES"}}]}
+            return {"items":[{"id":key,"snippet":{"channelId":channel,
+                      "liveBroadcastContent":"live","categoryId":"25"},
+                      "status":{"privacyStatus":privacy},
+                      "liveStreamingDetails":{"actualEndTime":end}}
+                    for key,privacy,end in ((VID,"public",None),
+                      ("abcdefghi02","private",None),("abcdefghi03","public",NOW.isoformat()))]}
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.multiple(yt, HOURLY_STATE=Path(directory)/"state.json",
+                                HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ", {"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt,"official_ids",return_value={}):
+                report=yt.run(NOW,fetch,hourly=True,search_mode="release")
+        self.assertEqual(report["coverage"]["confirmed_lives"],1)
+        self.assertEqual(report["coverage"]["returned_candidates"],3)
+        self.assertEqual(report["api_calls"],{"search":1,"videos":1,"channels":1})
+        self.assertEqual(report["read_quota"]["used"],2)
+        self.assertEqual(report["discovered_live_links"][0]["code"],"ES")
+        self.assertEqual(report["discovered_live_links"][0]["genre"],"news")
+
     def test_regional_rotation_uses_complete_guide(self):
         self.assertEqual(len(set(yt.hourly_market_codes())), 249)
 

@@ -174,9 +174,15 @@ def hourly_market_codes():
 def recent_uploads(ids, fetch):
     if not ids:
         return [], 0, []
-    result = api_json("channels", {"part":"contentDetails", "id":",".join(ids)}, fetch)
-    candidates, responded, errors = [], 0, []
-    for item in result.get("items", []):
+    channels=list(ids)
+    candidates, responded, errors, listings = [], 0, [], []
+    for offset in range(0,len(channels),50):
+        batch=channels[offset:offset+50]
+        try:
+            result=api_json("channels",{"part":"contentDetails","id":",".join(batch)},fetch)
+            listings.extend(result.get("items",[]))
+        except Exception as exc: errors.append(api_failure("watchlist",exc))
+    for item in listings:
         channel = item.get("id")
         playlist = item.get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
         if channel not in ids or not playlist:
@@ -191,8 +197,20 @@ def recent_uploads(ids, fetch):
                     snippet = upload.get("snippet", {})
                     candidates.append((channel, video, snippet.get("title",""), ids[channel]["name"]))
         except Exception as exc:
-            errors.append("uploads-error:"+type(exc).__name__)
+            errors.append(api_failure("uploads",exc))
     return candidates, responded, errors
+
+
+def api_failure(stage, exc):
+    if isinstance(exc, urllib.error.HTTPError):
+        try:
+            reason = json.loads(exc.read(16384))["error"]["errors"][0]["reason"]
+        except (KeyError, IndexError, ValueError, TypeError):
+            reason = None
+        if reason in ("quotaExceeded","dailyLimitExceeded","keyInvalid","accessNotConfigured","rateLimitExceeded","invalidPageToken"):
+            return f"{stage}:{reason}"
+        return f"{stage}:HTTP_{exc.code}"
+    return f"{stage}:{type(exc).__name__}"
 
 
 def search_pages(params, fetch, budget, saved, *, continue_search):
@@ -238,7 +256,23 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
     watchlist_responded=0
     detail_batches=0
     ttl=dt.timedelta(minutes=20) if hourly else LIVE_TTL
-    checks=0;errors=[];verified=[];scanned=[]
+    misc_meter=data.get("api_meter",{})
+    misc_used=int(misc_meter.get("used",0)) if misc_meter.get("day")==pacific_day else 0
+    api_counts={}
+    transport=fetch
+    allowance_misc=9950 if hourly else 50
+    def metered(endpoint,params):
+        nonlocal misc_used
+        if endpoint!="search":
+            if misc_used>=allowance_misc:
+                raise RuntimeError("daily-read-quota-exhausted")
+            misc_used+=1
+        api_counts[endpoint]=api_counts.get(endpoint,0)+1
+        return api_json(endpoint,params,transport)
+    fetch=metered
+    region_metadata=data.get("region_metadata",{}) if hourly else {}
+    market_codes=set(hourly_market_codes()) if hourly else set()
+    checks=0;errors=[];verified=[];scanned=[];ended=[]
     if not os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
@@ -249,11 +283,15 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
             if mode is None:
                 mode = "channel" if utc.minute%20<10 else "global" if utc.minute<20 else "recheck"
             searches = []
-            if mode == "global" and hour%2==0:
+            if mode=="release" or (mode=="global" and hour%2==0):
                 searches = [("all","OTHER",None,None,None)]
             elif mode in ("global","region") or (mode == "channel" and not ids):
                 markets = hourly_market_codes()
-                searches = [("all",markets[(hour//2) % len(markets)],None,None,None)]
+                market=markets[(hour//2)%len(markets)]
+                languages={"BR":"pt","PT":"pt","MX":"es","ES":"es","AR":"es","CA":"fr","FR":"fr",
+                           "DE":"de","UA":"uk","EG":"ar","IN":"hi","JP":"ja","ID":"id","TR":"tr",
+                           "VN":"vi","CN":"zh","KR":"ko","RU":"ru","BD":"bn","KE":"sw"}
+                searches = [("all",market,None,languages.get(market),None)]
             elif mode == "channel":
                 channels = sorted(ids)
                 channel = channels[(hour*3+utc.minute//20) % len(channels)]
@@ -270,7 +308,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                         "last_seen_utc":now.isoformat()})
                     verified.append((key,vid,channel))
             except Exception as exc:
-                errors.append("watchlist-error:"+type(exc).__name__)
+                errors.append(api_failure("watchlist",exc))
         else:
             searches = [(*query, None, None) for query in selected_queries(now)]
         for genre,code,term,language,target in searches:
@@ -283,7 +321,11 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                 if re.fullmatch(r"[A-Z]{2}",code):
                     params["regionCode"]=code
                 if language: params["relevanceLanguage"]=language
-                cursor_key=target or ("world" if code=="OTHER" else code)
+                if hourly and not target and code!="OTHER" and hour%4==3:
+                    categories=("17","25","10","22","19","24","27","28","29","1","15","20","23","26")
+                    params["videoCategoryId"]=categories[(hour//4)%len(categories)]
+                    scanned[-1]["video_category"]=params["videoCategoryId"]
+                cursor_key=target or ("world" if code=="OTHER" else code+(":"+params["videoCategoryId"] if "videoCategoryId" in params else ""))
                 if hourly:
                     broad=not target
                     # Keep the inexpensive watchlist polling independent. The
@@ -327,7 +369,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
             except Exception as exc:
                 if hourly and isinstance(exc,urllib.error.HTTPError) and exc.code==400:
                     cursors.pop(cursor_key,None)
-                errors.append("search-error:"+type(exc).__name__)
+                errors.append(api_failure("search",exc))
         if hourly:
             # Recheck known live videos even when this hour's regional searches
             # do not return them. Seed from the daily scan as well.
@@ -351,15 +393,25 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
         for offset in range(0,len(unique),50):
             batch=unique[offset:offset+50]
             try:
-                detail=api_json("videos",{"part":"snippet,status,liveStreamingDetails",
+                detail=api_json("videos",{"part":"snippet,status,liveStreamingDetails,contentDetails",
                                          "id":",".join(vid for vid,_ in batch)},fetch)
                 detail_batches+=1
                 by_id={v.get("id"):v for v in detail.get("items",[])}
                 for vid,(key,channel) in batch:
                     item=by_id.get(vid) or {}
                     sn=item.get("snippet") or {}
-                    live=sn.get("liveBroadcastContent")=="live" and sn.get("channelId")==channel
-                    embeddable=(item.get("status") or {}).get("embeddable") is True
+                    status=item.get("status") or {}
+                    timings=item.get("liveStreamingDetails") or {}
+                    live=(sn.get("liveBroadcastContent")=="live" and sn.get("channelId")==channel
+                          and not timings.get("actualEndTime") and status.get("privacyStatus","public")=="public"
+                          and status.get("uploadStatus","processed")=="processed")
+                    if not live and existing.get(key,{}).get("access_state","").startswith(("LIVE_EMBED","LIVE_CONFIRMED")):
+                        ended.append(vid)
+                    embeddable=status.get("embeddable") is True
+                    region=(item.get("contentDetails") or {}).get("regionRestriction") or {}
+                    records[key]["region_restrictions"]={side:[code for code in region[side]
+                        if isinstance(code,str) and re.fullmatch(r"[A-Z]{2}",code)]
+                        for side in ("allowed","blocked") if isinstance(region.get(side),list)}
                     records[key]["last_seen_utc"]=now.isoformat()
                     categories={"1":"movies","10":"music","15":"animals","17":"sports",
                                 "19":"travel","20":"games","22":"varieties","23":"comedy",
@@ -373,7 +425,24 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                         records[key]["access_state"]="LIVE_CONFIRMED_EXTERNAL_ONLY"
                     else:
                         records[key]["access_state"]="LIVE_EMBED_API_ELIGIBLE" if (live and embeddable) else "NOT_LIVE_OR_EMBED_RESTRICTED"
-            except Exception as exc: errors.append("videos-error:"+type(exc).__name__)
+            except Exception as exc: errors.append(api_failure("videos",exc))
+    if hourly and os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
+        day=now.date().toordinal()
+        region_metadata={channel:value for channel,value in region_metadata.items()
+                         if day-value.get("day",0)<7}
+        pending=sorted({item["channelId"] for item in records.values()
+                        if item.get("last_seen_utc")==now.isoformat()
+                        and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
+                        and item["channelId"] not in region_metadata})
+        for offset in range(0,len(pending),50):
+            batch=pending[offset:offset+50]
+            try:
+                data_api=api_json("channels",{"part":"snippet","id":",".join(batch)},fetch)
+                for row in data_api.get("items",[]):
+                    if row.get("id") in batch:
+                        code=(row.get("snippet") or {}).get("country")
+                        region_metadata[row["id"]]={"code":code if code in market_codes else "OTHER","day":day}
+            except Exception as exc: errors.append(api_failure("country",exc))
     # Research state is metadata only; never store secret API keys or HLS URLs.
     if len(records)>6000:
         # Keep every confirmed event from this round in the ranking.
@@ -394,6 +463,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                           "provider":"youtube","identity":"CURATED_OFFICIAL",
                           "live_api_checked_at":now.isoformat(),
                           "started_utc":item.get("started_utc"),
+                          "region_restrictions":item.get("region_restrictions",{}),
                           "expires_at":(now+ttl).isoformat(),
                           "embed_status":("EXTERNAL_ONLY" if item["access_state"]=="LIVE_CONFIRMED_EXTERNAL_ONLY"
                                           else "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"),
@@ -401,12 +471,14 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
     # Do not replace an existing published catalog if API absent/error. Output
     # remains research-only; publishing requires legal, product and QA review.
     state.parent.mkdir(parents=True,exist_ok=True)
-    snapshot={"schema":1,"updated_at":now.isoformat(),"candidates":records}
+    snapshot={"schema":1,"updated_at":now.isoformat(),"candidates":records,
+              "api_meter":{"day":pacific_day,"used":misc_used}}
     if hourly:
-        snapshot.update(search_cursors=cursors,search_meter={"day":pacific_day,"used":budget["used"]})
+        snapshot.update(search_cursors=cursors,search_meter={"day":pacific_day,"used":budget["used"]},
+                        api_meter={"day":pacific_day,"used":misc_used},region_metadata=region_metadata)
     state.write_text(json.dumps(snapshot,
                                 indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-    report={"schema":1,"run_utc":now.isoformat(),"searches_attempted":checks,
+    report={"schema":1,"ended_video_ids":ended,"api_calls":api_counts,"read_quota":{"day":pacific_day,"used":misc_used,"available":allowance_misc},"run_utc":now.isoformat(),"searches_attempted":checks,
             "queries":scanned,"candidates_total":len(records),
             "api_eligible_curated_lives":[item for item in reviewed if item["embed_status"]!="EXTERNAL_ONLY"],
             "confirmed_external_lives":[item for item in reviewed if item["embed_status"]=="EXTERNAL_ONLY"],
@@ -418,10 +490,12 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
         report["detail_batches"]=detail_batches
         report["discovered_live_links"] = [
             {"id":"ytlive:"+item["videoId"],"name":item["channelTitle"] or item["title"] or item["channelId"],
-             "title":item["title"],"code":"OTHER","genre":item["topic"],
+             "title":item["title"],"code":region_metadata.get(item["channelId"],{}).get("code","OTHER"),
+             "genre":item["topic"],
              "videoId":item["videoId"],"channelId":item["channelId"],
              "identity":"YOUTUBE_CHANNEL_UNREVIEWED","embed_status":"EXTERNAL_ONLY",
              "live_api_checked_at":now.isoformat(),"started_utc":item.get("started_utc"),
+                          "region_restrictions":item.get("region_restrictions",{}),
              "expires_at":(now+ttl).isoformat()}
             for item in records.values()
             if item.get("last_seen_utc")==now.isoformat()
@@ -432,13 +506,18 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
             if item.get("last_seen_utc")==now.isoformat()
             and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
         })
+    live_links=report.get("discovered_live_links",[])
+    report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
+        "confirmed_lives":len(reviewed)+len(live_links),
+        "eligible_embeds":len(report["api_eligible_curated_lives"]),
+        "available_links":len(report["confirmed_external_lives"])+len(live_links)}
     output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     return report
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--hourly",action="store_true")
-    parser.add_argument("--search-mode",choices=("global","region","channel","recheck"))
+    parser.add_argument("--search-mode",choices=("global","region","channel","recheck","release"))
     args=parser.parse_args()
     result=run(hourly=args.hourly,search_mode=args.search_mode)
     print(json.dumps({k:v for k,v in result.items() if k!="api_eligible_curated_lives"},ensure_ascii=False))

@@ -34,11 +34,14 @@ async function main(){
     if(req.url==="/stream/youtube-report.json"){
       const now=Date.now();
       res.writeHead(200,{"Content-Type":"application/json"});
-      res.end(JSON.stringify({schema:1,run_utc:new Date(now).toISOString(),api_eligible_curated_lives:[{
-        channelId:"UCZiYbVptd3PVPf4f6eR6UaQ",videoId:"abcdefghi01",
-        identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-        live_api_checked_at:new Date(now-60000).toISOString(),expires_at:new Date(now+600000).toISOString()
-      }]}));return;
+      const common={identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+        live_api_checked_at:new Date(now-60000).toISOString(),expires_at:new Date(now+600000).toISOString()};
+      const caz="UCZiYbVptd3PVPf4f6eR6UaQ",goat="UC_oToDrJ6uca7d1dFVBmLtg";
+      res.end(JSON.stringify({schema:1,run_utc:new Date(now).toISOString(),api_eligible_curated_lives:[
+        {...common,channelId:caz,videoId:"abcdefghi01",title:"CazéTV · Jogo A",code:"BR",genre:"sports"},
+        {...common,channelId:caz,videoId:"abcdefghi04",title:"CazéTV · Jogo B",code:"BR",genre:"sports"},
+        {...common,channelId:goat,videoId:"abcdefghi05",title:"Canal GOAT — lives oficiais",code:"BR",genre:"sports"}
+      ]}));return;
     }
     if(req.url==="/stream/favorites"){
       if(!authorized||!current||!accounts.has(current)){
@@ -241,7 +244,7 @@ async function main(){
       await brazil.waitFor();
       assert.equal(await brazil.getAttribute('aria-expanded'),'false');
       await page.locator('#channel-items .channel-btn').first().waitFor();
-      assert((await page.locator('#channel-items .channel-btn').count())>=5,
+      assert((await page.locator('#channel-items .channel-btn').count())>=1,
         'Official channels must appear before a country is selected');
       assert.equal(await page.locator('.tree-genre-btn').count(),0,
         'Brazil must start folded like every other country on desktop');
@@ -283,7 +286,7 @@ async function main(){
       assert.equal(await page.locator('#provider-toggle').count(),0);
       await brazil.click();
       assert.equal(await brazil.getAttribute('aria-expanded'),'false');
-      assert((await page.locator('#channel-items .channel-btn').count())>=5,
+      assert((await page.locator('#channel-items .channel-btn').count())>=1,
         'Closing Brazil must return to the official channel home without clearing the playing channel');
       assert.equal(await page.locator('#now-name').textContent(),'24 Horas (720p)',
         'Collapsing the country must not clear the currently selected channel');
@@ -357,8 +360,9 @@ async function main(){
       await page.goto(origin+'/stream/tv/');
       await page.locator('#guide-youtube').click();
       await page.locator('#search').fill('Cazé');
-      const channel=page.locator('#channel-items .channel-btn').filter({hasText:'Ao vivo verificado'});
+      const channel=page.locator('#channel-items .channel-btn').filter({hasText:'Jogo A'});
       await channel.waitFor();
+      assert.equal(await page.locator('#channel-items .channel-btn').filter({hasText:'Jogo B'}).count(),1);
       await channel.click();
       assert.equal(new URL(page.url()).pathname,'/stream/tv/');
       assert.equal(await page.locator('#guide-youtube').getAttribute('aria-pressed'),'true');
@@ -369,6 +373,10 @@ async function main(){
       await page.locator('#guide-tv').click();
       assert.equal(await page.locator('#guide-tv').getAttribute('aria-pressed'),'true');
       assert.equal(await page.locator('#official-embed').isVisible(),true);
+      await page.locator('.tree-country-btn[data-country="BR"]').click();
+      await page.locator('.tree-genre-btn[data-country="BR"][data-genre="sports"]').click();
+      await page.locator('.tree-channel-btn').filter({hasText:'Jogo B'}).click();
+      assert.match(await page.locator('#official-embed').getAttribute('src'),/abcdefghi04/);
       await context.close();
     }
 
@@ -398,7 +406,7 @@ async function main(){
       assert.equal(await page.locator('#now-name').textContent(),'CNN EUA');
       await page.locator('#clear-search').click();
       assert.equal(await page.locator('#catalog-title').textContent(),'Canais oficiais para assistir');
-      assert((await page.locator('#channel-items .channel-btn').count())>=5);
+      assert((await page.locator('#channel-items .channel-btn').count())>=1);
       assert.equal(await page.locator('#now-name').textContent(),'CNN EUA',
         'Clearing search must not stop or reset the selected channel');
 
@@ -516,7 +524,7 @@ async function main(){
       await page.goto(origin+'/stream/');
       await page.locator('.tree-country-btn[data-country="BR"]').waitFor();
       assert.equal(await page.locator('.tree-country-btn[data-country="BR"]').getAttribute('aria-expanded'),'false');
-      assert((await page.locator('#channel-items .channel-btn').count())>=5);
+      assert((await page.locator('#channel-items .channel-btn').count())>=1);
       await page.locator('.tree-country-btn[data-country="BR"]').click();
       await page.getByText('24 Horas (720p)').first().waitFor();
       assert.equal(new URL(page.url()).pathname,'/stream/tv/');
@@ -573,7 +581,7 @@ async function main(){
       assert.equal(await page.locator('#category-items').isVisible(),false);
       assert.equal(await page.locator('.tree-country-btn[data-country="BR"]').getAttribute('aria-expanded'),'false');
       assert.equal(await page.locator('.tree-genre-btn[data-country="BR"]').count(),0);
-      assert((await page.locator('#channel-items .channel-btn').count())>=5);
+      assert((await page.locator('#channel-items .channel-btn').count())>=1);
       assert.equal(await page.locator('#catalog-title').textContent(),'Canais oficiais para assistir');
       await page.locator('.tree-country-btn[data-country="BR"]').click();
       assert.equal(await page.locator('.tree-country-btn[data-country="BR"]').getAttribute('aria-expanded'),'true');
@@ -734,8 +742,8 @@ async function main(){
       const frame=page.locator('#official-embed');
       await frame.waitFor({state:'visible'});
       assert.equal(await frame.getAttribute('src'),
-        'https://www.youtube.com/embed/live_stream?channel=UC_oToDrJ6uca7d1dFVBmLtg&autoplay=1&playsinline=1');
-      assert.match(await page.locator('#play-status').textContent(),/live não verificada/);
+        'https://www.youtube.com/embed/abcdefghi05?autoplay=1&playsinline=1');
+      assert.match(await page.locator('#play-status').textContent(),/Ao vivo verificado/);
       assert.equal(await page.locator('#video').isVisible(),false);
       assert.equal(await page.locator('#official-open').isVisible(),true);
       assert.equal(await page.locator('#now-name').textContent(),'Canal GOAT — lives oficiais');

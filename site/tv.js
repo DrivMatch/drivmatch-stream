@@ -754,6 +754,7 @@ function hasRecent(key){
 function recordVisit(c){
  if(!c||!c.name||!c.code)return;
  var data=safeSnapshot(c),next=[data];
+ if(c.discovered&&c.embed)data.key="youtube:"+c.code+":"+c.embed.channelId;
  for(var i=0;i<recent.length&&next.length<25;i++)
   if(recent[i].key!==data.key)next.push(recent[i]);
  recent=next;
@@ -856,6 +857,13 @@ function openQuickChannel(record,kind){
  var code=repaired.code!=="OTHER"?repaired.code:String(record.code||"OTHER").toUpperCase();
  if(!/^[A-Z]{2}$/.test(code))code="OTHER";
  var name=repaired.name||record.name;
+ if(repaired.origin==="youtube"&&/^UC[A-Za-z0-9_-]{22}$/.test(name)){
+  var streams=youtubeChannels();
+  for(var i=0;i<streams.length;i++)if(streams[i].embed.channelId===name){
+   playFromQuick(streams[i],record,kind);return;
+  }
+  T(D("catalog-status"),"Este canal não tem uma live confirmada agora.");return;
+ }
  if(repaired.origin==="paid"){
   T(D("catalog-status"),"Favorito de plataforma externa preservado; não é canal IPTV.");return;
  }
@@ -902,20 +910,21 @@ function detectLanguage(info,group){
 function validOfficialUrl(url){return /^https:\/\/[^/@\s]+(?:\/|$)/i.test(String(url||""));}
 /* Only publisher-backed providers with a validated channel ID may be framed.
  * Never embed arbitrary links, scrape streaming URLs or bypass restrictions. */
-function youtubeEvent(channelId){
- var event=youtubeEvents[channelId];
+function youtubeEvent(channelId,videoId){
+ var event=videoId?youtubeVideos[videoId]:youtubeEvents[channelId];
  return event&&Date.now()<event.expires?event:null;
 }
-var youtubeReportVersion=0,youtubeHourlyVersion=0,youtubeRankSignature="",youtubeKeyMissing=false;
+var youtubeVideos={},youtubeReportVersion=0,youtubeHourlyVersion=0,youtubeRankSignature="",youtubeKeyMissing=false;
 function updateYouTubeRanking(){
  var active=[];
- for(var id in youtubeEvents)if(youtubeEvent(id))active.push(id+":"+youtubeEvents[id].id+":"+youtubeEvents[id].rank+":"+youtubeEvents[id].external);
+ for(var id in youtubeVideos)if(youtubeEvent(null,id))active.push(id+":"+youtubeVideos[id].rank+":"+youtubeVideos[id].external);
  var signature=active.sort().join("|");
  if(signature===youtubeRankSignature)return;
  youtubeRankSignature=signature;
  var focus=document.activeElement,channel=focus&&focus.getAttribute("data-channel-id");
- if(youtubeMode||(!globalSearchMode&&source==="lista-2"&&country==="ALL")){
-   renderChannels();
+ if(youtubeMode||globalSearchMode||source==="lista-2"){
+   if(!youtubeMode&&!globalSearchMode&&country==="ALL")drawOfficialHome();else renderChannels();
+   if(!youtubeMode&&country!=="ALL")drawCountries();
    if(channel)focusChannelAfterRender(channel,(" "+focus.className+" ").indexOf(" fav-btn ")>=0);
  }
 }
@@ -939,7 +948,7 @@ function loadYouTubeEvents(){
    }else if(version<youtubeReportVersion||now-youtubeHourlyVersion<1200000)return;
    if(Array.isArray(report.confirmed_external_lives))rows=rows.concat(report.confirmed_external_lives);
    if(Array.isArray(report.discovered_live_links))rows=rows.concat(report.discovered_live_links);
-   var events={};
+   var events={},videos={};
    for(var i=0;i<rows.length;i++){
     var row=rows[i],checked=Date.parse(row.live_api_checked_at),expires=Date.parse(row.expires_at);
     var started=Date.parse(row.started_utc);
@@ -949,13 +958,23 @@ function loadYouTubeEvents(){
        checked<=now&&now<expires&&expires-checked<=7200000){
       var rank=started<=checked?started:checked;
       var current=events[row.channelId];
-      if(!current||current.rank<rank)events[row.channelId]={id:row.videoId,expires:expires,rank:rank,external:row.embed_status==="EXTERNAL_ONLY",
-          discovered:row.identity==="YOUTUBE_CHANNEL_UNREVIEWED",name:String(row.name||row.channelId),
-          title:String(row.title||""),genre:String(row.genre||"other")};
+      var event={id:row.videoId,channelId:row.channelId,expires:expires,rank:rank,
+        external:row.embed_status==="EXTERNAL_ONLY",discovered:row.identity==="YOUTUBE_CHANNEL_UNREVIEWED",
+        name:String(row.name||row.channelId),title:String(row.title||""),genre:String(row.genre||"other"),
+        code:/^[A-Z]{2}$/.test(row.code)?(row.code==="GB"?"UK":row.code):"OTHER",
+        restricted:!!(row.region_restrictions&&(row.region_restrictions.allowed||row.region_restrictions.blocked))};
+      videos[event.id]=event;
+      if(!current||current.rank<rank)events[row.channelId]=event;
     }
    }
    youtubeReportVersion=version;
-   youtubeEvents=events;
+   youtubeEvents=events;youtubeVideos=videos;
+   if(selected&&selected.liveId&&Array.isArray(report.ended_video_ids)&&has(report.ended_video_ids,selected.liveId)){
+    clearOfficialFrame();visibleEl(D("player-empty"),true);
+    T(D("play-status"),"Transmissão encerrada");
+    visibleEl(D("official-open"),false);
+    D("player-retry").disabled=true;D("player-fullscreen").disabled=true;
+   }
    updateYouTubeRanking();
   }catch(e){}
  }
@@ -965,10 +984,10 @@ function loadYouTubeEvents(){
 function youtubeGenreName(genre){
  var labels={animals:"Animais",travel:"Viagens",games:"Jogos",varieties:"Variedades",comedy:"Humor",
    entertainment:"Entretenimento",lifestyle:"Estilo de vida",technology:"Tecnologia",community:"Comunidade"};
- return labels[genre]||genreName(genre);
+ return labels[genre]||(genre==="movies"?"Filmes e séries":genreName(genre));
 }
 function youtubeRank(entry){
- var event=entry.embed&&youtubeEvent(entry.embed.channelId);
+ var event=entry.embed&&youtubeEvent(entry.embed.channelId,entry.liveId);
  return event?event.rank:0;
 }
 function setGuideMode(youtube){
@@ -986,47 +1005,35 @@ function openYouTube(){
 function youtubeProvider(embed){
  return embed&&(embed.provider==="youtube_live_channel"||embed.provider==="youtube_verified_video");
 }
-function discoveredYouTubeChannels(seen){
- var entries=[];
- for(var channelId in youtubeEvents){
-  var event=youtubeEvent(channelId);
-  if(!event||!event.discovered||seen[channelId])continue;
-  entries.push({id:"youtube:"+channelId,name:event.name,code:"OTHER",genre:event.genre,
-   url:"https://www.youtube.com/watch?v="+event.id,access:"Fonte: YouTube",
-   embed:{provider:"youtube_verified_video",channelId:channelId},discovered:true,title:event.title});
+function youtubeChannels(code,query){
+ var results=[],known={},i,entry;
+ for(i=0;i<officialFree.length;i++){
+  entry=officialFree[i];
+  if(youtubeProvider(entry.embed))known[entry.embed.channelId]=entry;
  }
- return entries;
-}
-function youtubeChannels(){
- var results=[],seen={};
- for(var i=0;i<officialFree.length;i++){
-  var e=officialFree[i];
-  if(!youtubeProvider(e.embed)||
-     !/^UC[A-Za-z0-9_-]{22}$/.test(e.embed.channelId)||seen[e.embed.channelId])continue;
-  if(!youtubeEvent(e.embed.channelId))continue;
-  seen[e.embed.channelId]=true;
-  if(search&&lower(e.name+" "+countryName(e.code)+" "+genreName(e.genre)).indexOf(search)<0)continue;
-  results.push({id:"official:"+e.id,source:"official",name:e.name,code:e.code,
-   genre:e.genre||"other",urls:[],officialUrl:"https://www.youtube.com/channel/"+e.embed.channelId+"/live",
-   officialAccess:"Fonte: YouTube",embed:e.embed,position:i});
+ for(var id in youtubeVideos){
+  var event=youtubeEvent(null,id);
+  if(!event)continue;
+  entry=known[event.channelId];
+  var market=entry?entry.code:event.code,genre=(event.genre==="all"||event.genre==="other")?(entry?entry.genre:"other"):event.genre;
+  var name=entry?entry.name:event.name;
+  if(code&&market!==code)continue;
+  if(query&&lower(name+" "+event.title+" "+countryName(market)+" "+youtubeGenreName(genre)).indexOf(query)<0)continue;
+  results.push({id:"youtube-video:"+id,source:entry?"official":"youtube",name:name,code:market,
+   genre:genre,urls:[],officialUrl:"https://www.youtube.com/watch?v="+id,
+   officialAccess:"Fonte: YouTube",embed:{provider:"youtube_verified_video",channelId:event.channelId},
+   liveId:id,liveTitle:event.title,regionRestricted:event.restricted,
+   discovered:event.discovered&&!entry});
  }
- var discovered=discoveredYouTubeChannels(seen);
- for(var d=0;d<discovered.length;d++){
-  var row=discovered[d];
-  if(search&&lower(row.name+" "+row.title+" "+youtubeGenreName(row.genre)).indexOf(search)<0)continue;
-  results.push({id:row.id,source:"youtube",name:row.name,code:row.code,genre:row.genre,
-   urls:[],officialUrl:row.url,officialAccess:row.access,embed:row.embed,position:officialFree.length+d,discovered:true});
- }
- results.sort(function(a,b){
-  return youtubeRank(b)-youtubeRank(a)||a.position-b.position;
- });
+ results.sort(function(a,b){return youtubeRank(b)-youtubeRank(a)||(a.id<b.id?-1:1);});
  return results;
 }
 function officialEmbedUrl(c){
  if(!c||c.premium||c.urls&&c.urls.length||!c.embed)return "";
  var e=c.embed;
+ if(c.liveId&&!youtubeEvent(e.channelId,c.liveId))return "";
  if(youtubeProvider(e)&&/^UC[A-Za-z0-9_-]{22}$/.test(e.channelId||"")){
-   var event=youtubeEvent(e.channelId);
+   var event=youtubeEvent(e.channelId,c.liveId);
    if(event)return event.external?"":"https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1";
    return e.provider==="youtube_live_channel"?
      "https://www.youtube.com/embed/live_stream?channel="+e.channelId+"&autoplay=1&playsinline=1":"";
@@ -1211,9 +1218,15 @@ function hasCountry(code){
   return false;
 }
 
+function countryCatalog(items,code){
+ var filtered=(items||[]).filter(function(c){
+  return !youtubeProvider(c.embed)||c.liveId||(c.urls&&c.urls.length);
+ });
+ return filtered.concat(youtubeChannels(code));
+}
 function treeKey(code,genre){return code+":"+genre;}
 function treeGroups(code,genre){
- var src=cache["lista-2:"+code]||[],items=[];
+ var src=countryCatalog(cache["lista-2:"+code],code),items=[];
  for(var i=0;i<src.length;i++)if(genreFits(src[i],genre)&&!isHidden(src[i]))items.push(src[i]);
  items.sort(function(a,b){
   var x=lower(a.originalName||a.name),y=lower(b.originalName||b.name);
@@ -1237,7 +1250,8 @@ function drawCountries(){
  var area=D("country-items");clear(area);
  // "Todos" is a search/filter, not a geographical country.
  for(var i=1;i<COUNTRY.length;i++){(function(entry){
-  var code=entry[0],opened=!!openCountries[code],items=cache["lista-2:"+code];
+  var code=entry[0],opened=!!openCountries[code],cached=cache["lista-2:"+code];
+  var items=(opened||cached)?countryCatalog(cached,code):null;
   var wrap=E("div","tree-country");area.appendChild(wrap);
   var btn=E("button","country-btn tree-country-btn"+(country===code?" active":""));
   btn.type="button";btn.setAttribute("data-country",code);
@@ -1249,10 +1263,15 @@ function drawCountries(){
   on(btn,"click",function(){chooseCountry(code);});wrap.appendChild(btn);
   if(!opened)return;
   var subtree=E("div","tree-categories");wrap.appendChild(subtree);
-  if(treeErrors[code]){subtree.appendChild(E("p","tree-error","Falha no catálogo. Selecione novamente."));return;}
+  if(treeErrors[code]&&!items.length){subtree.appendChild(E("p","tree-error","Falha no catálogo. Selecione novamente."));return;}
   if(!items){subtree.appendChild(E("p","tree-loading","Carregando canais…"));return;}
   if(!items.length){subtree.appendChild(E("p","tree-loading","Nenhum canal encontrado."));return;}
-  for(var g=0;g<TREE_GENRES.length;g++){(function(genre){
+  var genres=TREE_GENRES.slice(),genreIds={};
+  for(var m=0;m<genres.length;m++)genreIds[genres[m][0]]=true;
+  for(m=0;m<items.length;m++)if(items[m].liveId&&!genreIds[items[m].genre]){
+   genreIds[items[m].genre]=true;genres.push([items[m].genre,youtubeGenreName(items[m].genre)]);
+  }
+  for(var g=0;g<genres.length;g++){(function(genre){
     var id=genre[0],filtered=treeGroups(code,id);
     if(!filtered.length)return;
     var key=treeKey(code,id),expanded=!!openGenres[key];
@@ -1271,7 +1290,7 @@ function drawCountries(){
       ch.type="button";ch.setAttribute("data-channel-id",channel.id);
       ch.setAttribute("data-country",code);
       ch.appendChild(E("span","tree-channel-name",
-        channel.name+(channel.officialUrl&&(!channel.urls||!channel.urls.length)?" ↗":"")));
+        (channel.liveTitle||channel.name)+(channel.officialUrl&&(!channel.urls||!channel.urls.length)?" ↗":"")));
       ch.appendChild(E("span","tree-channel-class",classificationName(channel)));
       if(channel.officialUrl&&(!channel.urls||!channel.urls.length))
         ch.setAttribute("title","Site/app oficial externo — "+channel.name);
@@ -1286,7 +1305,7 @@ function drawCountries(){
       });
       list.appendChild(more);
     }
-  }(TREE_GENRES[g]));}
+  }(genres[g]));}
  }(COUNTRY[i]));}
 }
 function focusTreeChannel(code,id){
@@ -1325,16 +1344,8 @@ function drawOfficialHome(){
    if(x.id===priority[i]&&validOfficialUrl(x.url)){entries.push(x);break;}
   }
  }
- // Surface active approved channels even if they are outside the default shortlist.
- var live=[],known={};
- for(i=0;i<officialFree.length;i++){
-  x=officialFree[i];
-  if(x.embed)known[x.embed.channelId]=true;
-  if(youtubeRank(x)&&validOfficialUrl(x.url)&&!has(live,x))live.push(x);
- }
- live=live.concat(discoveredYouTubeChannels(known));
- live.sort(function(a,b){return youtubeRank(b)-youtubeRank(a)||officialFree.indexOf(a)-officialFree.indexOf(b);});
- entries=live.concat(entries.filter(function(entry){return !has(live,entry);}));
+ var active=youtubeChannels();
+ entries=active.concat(entries.filter(function(entry){return !youtubeProvider(entry.embed);}));
  T(D("catalog-title"),"Canais oficiais para assistir");
  T(D("catalog-subtitle"),"Escolha um canal. Lives do YouTube só reproduzem se estiverem ativas e permitirem incorporação; outras fontes abrem no site oficial.");
  T(D("result-count"),entries.length+" fontes oficiais");
@@ -1343,7 +1354,7 @@ function drawOfficialHome(){
    "Carregando canais oficiais…");
  visibleEl(D("show-more"),false);
  for(i=0;i<entries.length;i++){(function(entry){
-  var c={id:"official:"+entry.id,source:"official",name:entry.name,
+  var c=entry.liveId?entry:{id:"official:"+entry.id,source:"official",name:entry.name,
    code:entry.code,genre:entry.genre||"other",group:"Emissora oficial",discovered:entry.discovered,
    origins:["Fonte oficial"],premium:false,urls:[],lang:entry.lang||"",
    officialUrl:entry.url,officialAccess:entry.access,
@@ -1351,9 +1362,9 @@ function drawOfficialHome(){
   var row=E("div","channel-row");
   var btn=E("button","channel-btn");btn.type="button";
   btn.setAttribute("data-channel-id",c.id);
-  btn.appendChild(E("strong","channel-title",c.name));
+  btn.appendChild(E("strong","channel-title",c.liveTitle||c.name));
   btn.appendChild(E("span","channel-classification",
-   youtubeRank(entry)?"● Ao vivo · YouTube":entry.embed?"YouTube oficial · live conforme programação":"Site oficial · assistir na emissora"));
+   entry.liveId?"● Ao vivo · "+entry.name+" · YouTube":entry.embed?"YouTube oficial · live conforme programação":"Site oficial · assistir na emissora"));
   on(btn,"click",function(){play(c);});
   row.appendChild(btn);
   var starred=isFavorited(c);
@@ -1560,7 +1571,7 @@ function runGlobalSearch(){
 }
 
 function toggleFavorite(c){
-  if(!c)return;
+  if(!c||c.discovered)return;
   if(!accountFavoritesReady){
    noteAccountFav("Alteração bloqueada: não foi possível confirmar os favoritos da conta.");
    return;
@@ -1599,12 +1610,16 @@ function renderChannels(){
   if(!youtubeMode&&!globalSearchMode&&source==="lista-2"&&country==="ALL"){showCountryPrompt();return;}
   var all=[],i,area=D("channel-items");clear(area);
   if(youtubeMode){
-    all=youtubeChannels();
+    all=youtubeChannels(null,search);
     T(D("catalog-title"),"YouTube");
     T(D("catalog-subtitle"),"Transmissões confirmadas ao vivo");
     noteYouTubeStatus();
   }else if(globalSearchMode){
-    for(i=0;i<globalResults.length;i++)if(!isHidden(globalResults[i]))all.push(globalResults[i]);
+    all=youtubeChannels(null,search);
+    for(i=0;i<globalResults.length;i++){
+      if(!isHidden(globalResults[i])&&(!youtubeProvider(globalResults[i].embed)||globalResults[i].urls.length))
+        all.push(globalResults[i]);
+    }
     var rank={BR:0,PT:1,US:2};
     all.sort(function(a,b){
       var ar=Object.prototype.hasOwnProperty.call(rank,a.code)?rank[a.code]:3;
@@ -1618,7 +1633,8 @@ function renderChannels(){
     T(D("catalog-subtitle"),"Busca global: "+D("search").value);
     T(D("catalog-status"),globalStatus);
   }else{
-    for(i=0;i<channels.length;i++)if(fits(channels[i]))all.push(channels[i]);
+    var countryRows=source==="lista-2"?countryCatalog(channels,country):channels;
+    for(i=0;i<countryRows.length;i++)if(fits(countryRows[i]))all.push(countryRows[i]);
     all.sort(function(a,b){var x=lower(a.originalName||a.name),y=lower(b.originalName||b.name);return x<y?-1:x>y?1:0;});
   }
   visible=all;
@@ -1630,7 +1646,7 @@ function renderChannels(){
   if(youtubeMode){
     var liveCount=0;
     for(i=0;i<all.length;i++)if(youtubeRank(all[i]))liveCount++;
-    T(D("result-count"),liveCount+" ao vivo · "+all.length+" canais");
+    T(D("result-count"),liveCount+" transmissões ao vivo");
   }
   else if(globalSearchMode){
     var codes={},countries=0;
@@ -1647,9 +1663,9 @@ function renderChannels(){
     row.appendChild(E("span","channel-number",String(j+1)));
     var btn=E("button","channel-btn");btn.type="button";
     var extra=(!youtubeMode&&c.officialUrl&&(!c.urls||!c.urls.length)?" ↗":"");
-    btn.appendChild(E("strong","channel-title",c.name+extra));
-    btn.appendChild(E("span","channel-classification",classificationName(c)+(youtubeMode?
-      " · "+youtubeGenreName(c.genre)+" · "+(youtubeEvent(c.embed.channelId)?"Ao vivo verificado":"Ao vivo não verificado"):"")));
+    btn.appendChild(E("strong","channel-title",(c.liveTitle||c.name)+extra));
+    btn.appendChild(E("span","channel-classification",classificationName(c)+(c.liveId?" · "+c.name+(c.regionRestricted?" · Restrições territoriais":""):"")+(youtubeMode?
+      " · "+youtubeGenreName(c.genre)+" · "+(youtubeEvent(c.embed.channelId,c.liveId)?"Ao vivo verificado":"Ao vivo não verificado"):"")));
     var from="";
     if((source==="lista-2"||globalSearchMode)&&c.origins&&c.origins.length){
       from="Origem: "+c.origins.map(function(x){return x.replace(/^lista-/,"Lista ");}).join(", ");
@@ -1660,7 +1676,7 @@ function renderChannels(){
       (youtubeMode?" · Fonte: YouTube":c.officialUrl?" · Site/app oficial externo":"")+
       (from?" · "+from:"");
     btn.setAttribute("title",details);
-    btn.setAttribute("aria-label",c.name+" · "+classificationName(c)+" · "+details);
+    btn.setAttribute("aria-label",(c.liveTitle||c.name)+" · "+c.name+" · "+classificationName(c)+" · "+details);
     btn.setAttribute("data-channel-id",c.id);
     on(btn,"click",function(){play(c);});row.appendChild(btn);
     var starred=isFavorited(c);
@@ -1674,12 +1690,15 @@ function renderChannels(){
   T(D("show-more"),"Mostrar mais "+Math.min(60,Math.max(0,all.length-limit))+" canais");
 }
 function play(c,fromTree){
+  if(c.liveId&&!youtubeEvent(c.embed.channelId,c.liveId)){
+    renderChannels();return;
+  }
   clearPlaybackWatch();clearOfficialFrame();recordVisit(c);
   visibleEl(D("official-open"),!!c.officialUrl);
   T(D("official-open"),c.discovered?"Assistir no YouTube":c.premium?"Abrir plataforma oficial":"Abrir no site/app oficial");
   if(c.officialUrl&&(!c.urls||!c.urls.length)&&!c.premium){
     try{video.pause();video.removeAttribute("src");video.load();}catch(e){}
-    selected=c;T(D("now-name"),c.name);
+    selected=c;T(D("now-name"),c.liveTitle||c.name);
     T(D("now-meta"),countryName(c.code)+" · "+(c.officialAccess||"Site oficial"));
     var url=officialEmbedUrl(c),framed=!!url&&!!officialFrame;
     if(framed){
@@ -1687,10 +1706,10 @@ function play(c,fromTree){
       officialFrame.src=url;
       officialFrame.title="Player oficial · "+c.name;
       visibleEl(officialFrame,true);
-      var event=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId);
+      var event=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);
       T(D("play-status"),event?"YouTube · Ao vivo verificado":"Player oficial · live não verificada");
       if(event)youtubeExpiryTimer=setTimeout(function expireSelected(){
-        var refreshed=youtubeEvent(c.embed.channelId);
+        var refreshed=youtubeEvent(c.embed.channelId,c.liveId);
         if(refreshed&&refreshed.id===event.id){
           youtubeExpiryTimer=setTimeout(expireSelected,Math.max(1,refreshed.expires-Date.now()));
           return;
@@ -1703,17 +1722,17 @@ function play(c,fromTree){
         D("player-fullscreen").disabled=true;
         if(youtubeMode)renderChannels();
       },Math.max(0,event.expires-Date.now()));
-      T(D("player-error"),"Player oficial incorporado. O Stream não confirma "+
+      T(D("player-error"),event?"Se o player do YouTube recusar a reprodução, tente abrir a live no YouTube.":"Player oficial incorporado. O Stream não confirma "+
         "se há transmissão agora. Se não houver imagem, pode estar encerrada, "+
         "restrita ou com incorporação bloqueada. Tente Abrir no site/app oficial.");
     }else{
-      var liveLink=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId);
+      var liveLink=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);
       T(D("play-status"),liveLink?(c.discovered?"YouTube · Ao vivo":"YouTube · Ao vivo no canal oficial"):"Acesso oficial externo");
       T(D("player-error"),"Este serviço abre no site ou aplicativo oficial; "+
         "não há player incorporável verificado para esta fonte.");
     }
     visibleEl(D("player-empty"),!framed);visibleEl(video,false);
-    visibleEl(D("player-error"),!event&&(!framed||!youtubeMode));
+    visibleEl(D("player-error"),!framed||(!event&&!youtubeMode));
     D("player-retry").disabled=!framed;D("player-fullscreen").disabled=!framed;
     updateFavButton();renderChannels();drawCountries();
     if(fromTree)focusTreeChannel(c.code,c.id);else focusChannelAfterRender(c.id,false);
@@ -1756,7 +1775,7 @@ function columnOf(el){
   return null;
 }
 function focusableItems(col){
-  var nodes=col.querySelectorAll(".quick-toggle,.quick-entry-btn,.country-btn,.tree-genre-btn,.tree-channel-btn,.tree-more-btn,.channel-btn,.fav-btn,#guide-tv,#guide-youtube,#search,#clear-search,#refresh,#restore-hidden,#show-more,#official-open,#provider-toggle,#technical-toggle,.provider-entry,#player-favorite,#player-retry,#player-fullscreen,#video");
+  var nodes=col.querySelectorAll(".quick-toggle,.quick-entry-btn,.country-btn,.tree-genre-btn,.tree-channel-btn,.tree-more-btn,.channel-btn,.fav-btn,#youtube-shortcut,#guide-tv,#guide-youtube,#search,#clear-search,#refresh,#restore-hidden,#show-more,#official-open,#provider-toggle,#technical-toggle,.provider-entry,#player-favorite,#player-retry,#player-fullscreen,#video");
   var out=[];
   for(var i=0;i<nodes.length;i++){
     var x=nodes[i];
@@ -1865,6 +1884,7 @@ function init(){
   on(D("clear-search"),"click",function(){D("search").value="";runGlobalSearch();});
   on(D("refresh"),"click",refresh);
   on(D("guide-youtube"),"click",openYouTube);
+  on(D("youtube-shortcut"),"click",openYouTube);
   on(D("guide-tv"),"click",function(){showCountryPrompt();drawCountries();});
   on(D("restore-hidden"),"click",restoreHidden);
   on(D("show-more"),"click",function(){
@@ -1877,7 +1897,7 @@ function init(){
   on(D("official-open"),"click",function(){
     if(selected&&validOfficialUrl(selected.officialUrl))
       {
-        var event=youtubeProvider(selected.embed)&&youtubeEvent(selected.embed.channelId);
+        var event=youtubeProvider(selected.embed)&&youtubeEvent(selected.embed.channelId,selected.liveId);
         window.location.href=event?"https://www.youtube.com/watch?v="+event.id:selected.officialUrl;
       }
   });
@@ -1890,6 +1910,14 @@ function init(){
     var target=officialFrame&&!officialFrame.hidden?officialFrame:video;
     var fn=target.requestFullscreen||target.webkitRequestFullscreen||target.webkitRequestFullScreen||target.webkitEnterFullscreen;
     if(fn)try{fn.call(target);}catch(e){}
+  });
+  on(officialFrame,"error",function(){
+   if(!selected||!youtubeProvider(selected.embed)||officialFrame.hidden)return;
+   clearOfficialFrame();visibleEl(D("player-empty"),true);
+   T(D("play-status"),"Player do YouTube indisponível");
+   T(D("player-error"),"Use o botão para abrir a transmissão no YouTube.");
+   visibleEl(D("player-error"),true);
+   D("player-fullscreen").disabled=true;
   });
   on(video,"playing",function(){
     completePlayback();

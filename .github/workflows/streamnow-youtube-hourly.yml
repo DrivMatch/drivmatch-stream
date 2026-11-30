@@ -33,9 +33,9 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_youtube_live_discovery.py' -v
           python3 scripts/streamnow_favorites_release_gate.py --mode catalog
       - name: Discover and save leads for review
-        if: github.event_name != 'push'
         env:
           STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA: ${{ vars.STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA }}
+          EVENT_NAME: ${{ github.event_name }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
           STREAMNOW_YOUTUBE_DATA_API_KEY: ${{ secrets.STREAMNOW_YOUTUBE_DATA_API_KEY }}
         run: |
@@ -46,12 +46,15 @@ jobs:
             exit 0
           fi
           case "$EVENT_SCHEDULE" in
-            '') mode=global ;;
+            '') mode=release ;;
             '7,27,47 * * * *') mode=channel ;;
             '17 * * * *') mode=global ;;
             *) mode=recheck ;;
           esac
           python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode"
+          if [ "$EVENT_NAME" = "push" ]; then
+            jq -e '.searches_attempted > 0 and .queries[0].country == "OTHER"' data/youtube-hourly-report.json >/dev/null
+          fi
           {
             echo '### YouTube live monitoring'
             echo 'Confirmed lives are shared as YouTube links. Publisher and embed review remain required for permanent entries.'
