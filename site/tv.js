@@ -1029,6 +1029,7 @@ function youtubeRank(entry){
 }
 function setGuideMode(youtube){
  youtubeMode=youtube;
+ if(!youtube&&D("youtube-category-filter"))D("youtube-category-filter").style.display="none";
  D("guide-tv").setAttribute("aria-pressed",youtube?"false":"true");
  D("guide-youtube").setAttribute("aria-pressed",youtube?"true":"false");
  D("guide-tv").className="filter-btn"+(youtube?"":" active");
@@ -1652,11 +1653,45 @@ function updateFavButton(){
 function noteYouTubeStatus(){
  T(D("catalog-status"),youtubeStatus());
 }
+var youtubeCategory="all";
+function youtubeCategoryGroup(c){
+ var g=c.genre;
+ if(g==="sports"||g==="news"||g==="music"||g==="travel")return g;
+ if(g==="webcam"||g==="webcams"||g==="camera"||g==="cameras")return "cameras";
+ if(g==="animals"||g==="nature")return "nature";
+ if(g==="culture"||g==="documentary"||g==="documentaries"||g==="education")return "culture";
+ if(g==="general"||g==="tv"||g==="varieties"||g==="entertainment"||g==="movies"||g==="comedy")return "varieties";
+ return "other";
+}
+function youtubeCategoryControl(area,rows){
+ var control=D("youtube-category-filter");
+ if(!control){
+   control=E("select","filter-btn");control.id="youtube-category-filter";
+   control.setAttribute("aria-label","Categoria de transmissões do YouTube");
+   control.style.width="100%";control.style.marginBottom="8px";
+   control.onchange=function(){youtubeCategory=control.value;limit=60;renderChannels();};
+   area.parentNode.insertBefore(control,area);
+ }
+ control.style.display=youtubeMode?"":"none";
+ if(!youtubeMode)return;
+ var groups=[["all","Todas as transmissões"],["sports","Esportes"],["news","Notícias"],["varieties","Variedades"],["music","Música"],["travel","Turismo e viagens"],["cameras","Câmeras ao vivo"],["culture","Cultura e educação"],["nature","Natureza"],["other","Outras categorias"]];
+ var counts={all:rows.length};
+ for(var i=0;i<rows.length;i++){var g=youtubeCategoryGroup(rows[i]);counts[g]=(counts[g]||0)+1;}
+ clear(control);
+ for(var j=0;j<groups.length;j++){
+   var option=E("option","",groups[j][1]+" ("+(counts[groups[j][0]]||0)+")");
+   option.value=groups[j][0];control.appendChild(option);
+ }
+ control.value=youtubeCategory;
+}
 function renderChannels(){
+  if(!youtubeMode&&D("youtube-category-filter"))D("youtube-category-filter").style.display="none";
   if(!youtubeMode&&!globalSearchMode&&source==="lista-2"&&country==="ALL"){showCountryPrompt();return;}
   var all=[],i,area=D("channel-items");clear(area);
   if(youtubeMode){
     all=youtubeChannels(null,search);
+    youtubeCategoryControl(area,all);
+    if(youtubeCategory!=="all")all=all.filter(function(c){return youtubeCategoryGroup(c)===youtubeCategory;});
     T(D("catalog-title"),"YouTube");
     T(D("catalog-subtitle"),"Transmissões confirmadas ao vivo");
     noteYouTubeStatus();
