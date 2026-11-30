@@ -1,108 +1,104 @@
 {
   "auto_promoted_to_player": 0,
-  "channels_examined": 542,
-  "countries_scanned": 8,
+  "channels_examined": 626,
+  "countries_scanned": 7,
   "country_scans": [
     {
-      "country": "DO",
-      "entries": 139,
+      "country": "GT",
+      "entries": 20,
       "region": "north_central_america_caribbean"
     },
     {
-      "country": "PY",
-      "entries": 32,
+      "country": "BR",
+      "entries": 278,
       "region": "south_america"
     },
     {
-      "country": "CH",
-      "entries": 120,
-      "region": "western_europe"
-    },
-    {
-      "country": "TR",
-      "entries": 159,
+      "country": "RU",
+      "entries": 251,
       "region": "eastern_europe_caucasus"
     },
     {
-      "country": "NG",
-      "entries": 46,
+      "country": "KE",
+      "entries": 6,
       "region": "africa_middle_east"
     },
     {
-      "country": "PH",
-      "entries": 14,
+      "country": "TH",
+      "entries": 61,
       "region": "asia"
     },
     {
-      "country": "NZ",
-      "entries": 26,
+      "country": "FJ",
+      "entries": 1,
       "region": "oceania"
     },
     {
-      "country": "SX",
-      "entries": 6,
+      "country": "SY",
+      "entries": 9,
       "region": "additional_world_country"
     }
   ],
-  "date_utc": "2026-11-29",
+  "date_utc": "2026-11-30",
   "errors": {
     "codeberg": "HTTPError",
-    "github:business": "HTTPError",
-    "github:events": "HTTPError",
-    "github:faith": "HTTPError",
-    "github:general": "HTTPError",
+    "github:education": "HTTPError",
+    "github:kids": "HTTPError",
+    "github:music": "HTTPError",
+    "western_europe:GB": "HTTPError",
     "youtube": "ValueError"
   },
   "multilingual_searches": [
     {
       "found": 0,
-      "provider": "github:el",
+      "provider": "github:es",
+      "status": "OK"
+    },
+    {
+      "found": 2,
+      "provider": "github:zh",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:ro",
+      "provider": "github:ja",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:ur",
+      "provider": "github:id",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:ru",
+      "provider": "github:ar",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:pl",
+      "provider": "github:news",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:science",
+      "provider": "github:sports",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:travel",
+      "provider": "github:movies",
       "status": "OK"
     },
     {
-      "provider": "github:general",
+      "provider": "github:kids",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:faith",
+      "provider": "github:music",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:business",
-      "status": "UNAVAILABLE"
-    },
-    {
-      "provider": "github:events",
+      "provider": "github:education",
       "status": "UNAVAILABLE"
     },
     {
@@ -129,25 +125,93 @@
       "status": "OK"
     }
   ],
-  "new_research_channel_records": 0,
-  "new_research_sources": 0,
+  "new_research_channel_records": 625,
+  "new_research_sources": 1,
   "new_stream_alternatives_in_research": 0,
   "note": "Research-only registry. No newly discovered URLs or repository links are automatically promoted into the playable catalog.",
+  "official_publisher_pages": [
+    {
+      "country": "US",
+      "id": "publisher-pbs",
+      "publisher_live_links": [
+        "https://www.pbs.org/newshour/live"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "VE",
+      "id": "publisher-telesur",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "KE",
+      "id": "publisher-ntv",
+      "publisher_live_links": [
+        "https://ntvkenya.co.ke/live"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "SN",
+      "id": "publisher-dakar",
+      "publisher_live_links": [
+        "https://www.rts.sn/radios/live/rsi"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "BR",
+      "id": "br-record-esportes",
+      "publisher_live_links": [
+        "https://record.r7.com/love-school-escola-amor/ao-vivo/"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "BR",
+      "id": "br-agromais",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "BR",
+      "id": "br-recordnews",
+      "status": "ValueError"
+    },
+    {
+      "country": "BR",
+      "id": "br-redebrasil",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "BR",
+      "id": "br-tvbrasil",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "BR",
+      "id": "br-canalgov",
+      "status": "HTTPError"
+    }
+  ],
   "region_count": 7,
   "regions_selected": {
-    "additional_world_country": "SX",
-    "africa_middle_east": "NG",
-    "asia": "PH",
-    "eastern_europe_caucasus": "TR",
-    "north_central_america_caribbean": "DO",
-    "oceania": "NZ",
-    "south_america": "PY",
-    "western_europe": "CH"
+    "additional_world_country": "SY",
+    "africa_middle_east": "KE",
+    "asia": "TH",
+    "eastern_europe_caucasus": "RU",
+    "north_central_america_caribbean": "GT",
+    "oceania": "FJ",
+    "south_america": "BR",
+    "western_europe": "GB"
   },
   "scheduled_local": "02:00 America/Sao_Paulo",
   "schema": 1,
-  "started_at_utc": "2026-11-29T17:50:10.985622+00:00",
+  "started_at_utc": "2026-11-30T16:35:20.431324+00:00",
   "state": "PARTIAL",
-  "total_research_channels": 3721,
-  "total_sources_recorded": 87
+  "total_research_channels": 4346,
+  "total_sources_recorded": 102
 }

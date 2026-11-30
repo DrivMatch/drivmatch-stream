@@ -1,5 +1,34 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T17:36:55.103314+00:00",
-  "candidates": {}
+  "updated_at": "2026-11-30T16:23:23.151603+00:00",
+  "candidates": {
+    "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
+      "videoId": "Oi4tNAgFBXo",
+      "channelId": "UCpeti2s-VGBKOrzHv6HE8LQ",
+      "title": "🔴 AO VIVO: Brasil Sub-17 x Moçambique Sub-17 | Copa do Mundo Sub-17 (16 avos de final) | Simulação",
+      "channelTitle": "Monika Live",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-11-30T16:23:23.151603+00:00"
+    },
+    "UCkkCF9u2Lu4GEvEecjziq7A:Hc9tGEpZwE0": {
+      "videoId": "Hc9tGEpZwE0",
+      "channelId": "UCkkCF9u2Lu4GEvEecjziq7A",
+      "title": "🔴Megawati Seperti Menampar Saya! Pengakuan Kang Sung Hyung Usai Megawati Raih MVP &amp; Top Skor!?",
+      "channelTitle": "METROPOLITAN ",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-11-30T16:23:23.151603+00:00"
+    }
+  },
+  "api_meter": {
+    "day": "2026-11-30",
+    "used": 0
+  }
 }

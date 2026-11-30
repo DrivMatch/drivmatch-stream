@@ -1,13 +1,79 @@
 {
   "schema": 1,
-  "run_utc": "2026-11-29T17:36:55.103314+00:00",
-  "searches_attempted": 0,
-  "queries": [],
-  "candidates_total": 0,
-  "api_eligible_curated_lives": [],
-  "auto_published": 0,
-  "errors": [
-    "YOUTUBE_API_KEY_NOT_CONFIGURED"
+  "ended_video_ids": [],
+  "api_calls": {
+    "search": 2
+  },
+  "read_quota": {
+    "day": "2026-11-30",
+    "used": 0,
+    "available": 50
+  },
+  "run_utc": "2026-11-30T16:23:23.151603+00:00",
+  "searches_attempted": 2,
+  "queries": [
+    {
+      "genre": "sports",
+      "country": "BR",
+      "term": "CBF TV ao vivo futebol"
+    },
+    {
+      "genre": "sports",
+      "country": "OTHER",
+      "term": "live official volleyball FIVB"
+    }
   ],
-  "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION"
+  "candidates_total": 2,
+  "api_eligible_curated_lives": [],
+  "confirmed_external_lives": [],
+  "auto_published": 0,
+  "errors": [],
+  "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
+  "discovery_decisions": {},
+  "editorial": {
+    "policy_version": 3,
+    "parliamentary_rule_revision": 3,
+    "confirmed_before_filter": 0,
+    "approved": 0,
+    "excluded": 0,
+    "pending": 0,
+    "cached_exclusions": 0,
+    "reasons": {
+      "games": 0,
+      "product_sales": 0,
+      "course_and_mentoring_sales": 0,
+      "other_commercial": 0,
+      "PARLIAMENTARY_LIVE_RESTRICTED_REGION": 0,
+      "PHILIPPINE_LANGUAGE_EXCLUDED": 0,
+      "INDIAN_LANGUAGE_EXCLUDED": 0,
+      "PARLIAMENTARY_KEYWORD_EXCLUDED": 0,
+      "COMMISSION_KEYWORD_EXCLUDED": 0
+    },
+    "held_video_ids": {},
+    "excluded_languages": {},
+    "languages": {},
+    "categories": {}
+  },
+  "sports_discovery": {
+    "policy_revision": 3,
+    "quota_target_percent": 40,
+    "searches_attempted": 0,
+    "event_claims_held": 0,
+    "quota_used_today": 0,
+    "search_candidates": 0,
+    "published_sports_lives": 0,
+    "formats": {},
+    "modalities": {},
+    "countries": {},
+    "sources_monitored": 10,
+    "sports_sites_checked": 0,
+    "active_calendar_signals": 0,
+    "eligible_embeds": 0
+  },
+  "coverage": {
+    "returned_candidates": 0,
+    "confirmed_lives": 0,
+    "eligible_embeds": 0,
+    "available_links": 0
+  }
 }
