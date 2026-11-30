@@ -72,3 +72,25 @@ jobs:
           git commit -m 'chore(channels): record YouTube live monitoring'
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Check the current live report on Stream Now production
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          expected="$(jq -r '.run_utc' data/youtube-hourly-report.json)"
+          for attempt in {1..20}; do
+            if curl -fsS --max-time 12 -D /tmp/streamnow-live-headers.txt \
+                "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
+                -o /tmp/streamnow-live-production.json &&
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v13' /tmp/streamnow-live-headers.txt &&
+               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and
+                 (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
+                   (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \
+                   /tmp/streamnow-live-production.json >/dev/null; then
+              jq -c '{run_utc,coverage,api_calls,read_quota,search_quota,discovery_decisions}' \
+                /tmp/streamnow-live-production.json | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 8
+          done
+          echo '::error::Stream Now production did not return the current verified YouTube feed.'
+          exit 1
