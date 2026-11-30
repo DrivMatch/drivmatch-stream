@@ -89,14 +89,23 @@ test("old YouTube address opens the integrated guide and report remains availabl
 
 test("the hourly ranking uses the latest public report without a Pages rebuild",async()=>{
   const original=globalThis.fetch;
+  const upstream=[];
+  const originalNow=Date.now;
+  let clock=60000;
+  Date.now=()=>clock;
   globalThis.fetch=async url=>{
-    assert.equal(url,"https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/youtube-hourly-report.json");
+    upstream.push(url);
     return Response.json({schema:1,api_eligible_curated_lives:[]});
   };
   try {
     const response=await pages.fetch(request(official,"/stream/youtube-hourly.json"),{});
     assert.equal(response.status,200);
     assert.deepEqual((await response.json()).api_eligible_curated_lives,[]);
+    await pages.fetch(request(official,"/stream/youtube-hourly.json?verify=untrusted"),{});
+    clock+=60000;
+    await pages.fetch(request(official,"/stream/youtube-hourly.json"),{});
+    const base="https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/youtube-hourly-report.json";
+    assert.deepEqual(upstream,[base+"?minute=1",base+"?minute=1",base+"?minute=2"]);
     assert.equal((await pages.fetch(request(official,"/stream/youtube-hourly.json",{method:"POST"}),{})).status,405);
-  } finally {globalThis.fetch=original;}
+  } finally {globalThis.fetch=original; Date.now=originalNow;}
 });

@@ -142,3 +142,28 @@ jobs:
           done
           echo "::error::Cloudflare did not serve the exact approved Stream Now playlist and YouTube directory"
           exit 1
+
+      - name: Verify the published live playback report
+        if: github.ref == 'refs/heads/main'
+        run: |
+          set -euo pipefail
+          expected="$(jq -r '.run_utc' data/youtube-hourly-report.json)"
+          for attempt in {1..15}; do
+            if curl -fsS --max-time 12 -D /tmp/streamnow-hourly-headers.txt \
+                  "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
+                  -o /tmp/streamnow-hourly-production.json &&
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v15' /tmp/streamnow-hourly-headers.txt &&
+               jq -e --arg expected "$expected" '.run_utc >= $expected and has("player_share") and
+                 .coverage.confirmed_lives == (.coverage.eligible_embeds + .coverage.available_links)' \
+                  /tmp/streamnow-hourly-production.json >/dev/null; then
+              jq -c '{run_utc,coverage,player_share,publisher_qualification:(.publisher_qualification | del(.sites_checked))}' \
+                 /tmp/streamnow-hourly-production.json | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 8
+          done
+          if [ -s /tmp/streamnow-hourly-production.json ]; then
+            jq -c --arg expected "$expected" '{expected:$expected,observed:.run_utc}' /tmp/streamnow-hourly-production.json
+          fi
+          echo "::error::The public YouTube guide did not serve the expected hourly playback report."
+          exit 1

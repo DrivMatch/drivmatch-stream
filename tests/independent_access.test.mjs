@@ -404,8 +404,12 @@ test("the account Worker serves only the fixed public YouTube reports",async()=>
       assert.equal((await report.json()).schema,1);
       assert.equal((await worker.fetch(req(route,{method:"POST"}),{})).status,405);
     }
-    assert.deepEqual(fetched,["youtube-hourly-report.json","youtube-live-report.json"].map(
-      name=>"https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/"+name));
+    const hourly = new URL(fetched[0]);
+    assert.equal(hourly.origin + hourly.pathname,
+      "https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/youtube-hourly-report.json");
+    assert.deepEqual(Array.from(hourly.searchParams.keys()),["minute"]);
+    assert.match(hourly.searchParams.get("minute"),/^\d+$/);
+    assert.equal(fetched[1],"https://raw.githubusercontent.com/DrivMatch/drivmatch-stream/main/data/youtube-live-report.json");
   } finally {globalThis.fetch=fetchOriginal;}
 });
 

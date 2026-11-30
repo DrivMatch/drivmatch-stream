@@ -10,11 +10,15 @@ export async function serveYouTubeReport(request, {assets} = {}) {
   if (request.method !== "GET" && request.method !== "HEAD")
     return new Response(null, {status:405, headers:{Allow:"GET, HEAD"}});
 
-  const local = assets && url.pathname === "/stream/youtube-report.json";
+  const hourly = url.pathname === "/stream/youtube-hourly.json";
+  const local = assets && !hourly;
+  // Bound the upstream cache key to one shared URL per minute. GitHub's raw
+  // branch URL can otherwise cache an older snapshot longer than our own TTL.
+  const upstreamURL = source + files[url.pathname] + (hourly ? "?minute=" + Math.floor(Date.now()/60000) : "");
   try {
     const upstream = local
       ? await assets.fetch(new Request(new URL("/" + files[url.pathname], url.origin), {method:request.method}))
-      : await fetch(source + files[url.pathname], {
+      : await fetch(upstreamURL, {
           method:request.method,
           signal:AbortSignal.timeout(5000),
           cf:{cacheEverything:true,cacheTtlByStatus:{"200":60,"404":30,"500-599":0}}
