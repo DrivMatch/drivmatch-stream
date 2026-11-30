@@ -935,7 +935,8 @@ function loadYouTubeEvents(){
    var report=JSON.parse(body),rows=report.api_eligible_curated_lives,now=Date.now();
    var version=Date.parse(report.run_utc);
    if(report.schema!==1||!Array.isArray(rows)||!(version<=now)||
-      !report.editorial||report.editorial.policy_version!==3||report.editorial.parliamentary_rule_revision!==3)return;
+      !report.editorial||report.editorial.policy_version!==3||report.editorial.parliamentary_rule_revision!==3||
+      !report.sports_discovery||report.sports_discovery.policy_revision!==2)return;
    var missing=Array.isArray(report.errors)&&has(report.errors,"YOUTUBE_API_KEY_NOT_CONFIGURED");
    if(hourly||!youtubeHourlyVersion){
     if(youtubeKeyMissing!==missing){

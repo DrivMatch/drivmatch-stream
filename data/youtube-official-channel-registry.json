@@ -4,6 +4,25 @@
   "notes": "Identity only. YouTube source does not prove ongoing live, event rights, paid access, geo availability, playable Samsung embedding or a commercial license. No automatic publication.",
   "channels": [
     {
+      "id": "ph-one-sports",
+      "name": "One Sports",
+      "code": "PH",
+      "genre": "sports",
+      "url": "https://www.youtube.com/channel/UCXDG9ue-emCN8Ad3h7lERqQ",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "identityEvidence": "https://www.onesports.ph/story/6981f355b9af030002b47f28.html"
+    },
+    {
+      "id": "ph-spikers-turf",
+      "name": "Spikers' Turf",
+      "code": "PH",
+      "genre": "sports",
+      "sportModality": "volleyball",
+      "url": "https://www.youtube.com/@spikersturfph",
+      "channelId": "UCeDqPjdpwnc3mnZYpk1SK0A",
+      "identityEvidence": "https://spikersturf.ph/videos"
+    },
+    {
       "id": "br-cazetv",
       "name": "CazéTV — canal oficial",
       "code": "BR",

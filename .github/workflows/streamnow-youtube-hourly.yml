@@ -116,8 +116,8 @@ jobs:
             if curl -fsS --max-time 12 -D /tmp/streamnow-live-headers.txt \
                 "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                 -o /tmp/streamnow-live-production.json &&
-               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v19' /tmp/streamnow-live-headers.txt &&
-               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and has("sports_discovery")) and
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v20' /tmp/streamnow-live-headers.txt &&
+               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and .sports_discovery.policy_revision == 2) and
                  (.publisher_qualification | has("baseline_profiles_examined")) and
                  (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
                    (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \

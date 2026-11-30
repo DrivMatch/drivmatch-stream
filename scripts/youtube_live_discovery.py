@@ -151,6 +151,8 @@ def official_ids():
             ident=channel.get("channelId")
             if isinstance(ident,str) and len(ident)==24 and ident.startswith("UC"):
                 result[ident]={k:channel[k] for k in ("name","code","genre","url","id")}
+                if channel.get("sportModality"):
+                    result[ident]["sport_modality"]=channel["sportModality"]
     except (OSError,ValueError,KeyError,TypeError):
         pass
     return result
@@ -328,6 +330,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         sport_share=40
     sport_attempts=0
     sport_candidate_ids=set()
+    sport_holds=set()
     sport_query=None
     calendar=[]
     quota=int(os.environ.get("STREAMNOW_YOUTUBE_SEARCH_DAILY_QUOTA") or "100")
@@ -599,7 +602,11 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                 verdict=editorial.exclusion_for_language(lang) or verdict
                                 if direct and not country and not legislature_country and verdict=="approved":
                                     parliamentary_leads[key]=channel
-                        records[key]["sport"]=sports.classify(sn,trusted) if verdict=="approved" else {}
+                        sport_format=sports.classify(sn,trusted,ids.get(channel,{}).get("sport_modality")) if verdict=="approved" else {}
+                        if sport_format.get("kind")=="unverified_format" and sport_format.get("claims_event"):
+                            sport_holds.add(vid)
+                            verdict="pending"
+                        records[key]["sport"]=sport_format
                         editor_counts[verdict]=editor_counts.get(verdict,0)+1
                         records[key].update(editorial_status=verdict,editorial_checked_at=now.isoformat())
                         if verdict!="approved":
@@ -610,6 +617,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                     if not live and existing.get(key,{}).get("access_state","").startswith(("LIVE_EMBED","LIVE_CONFIRMED")):
                         ended.append(vid)
                     embeddable=status.get("embeddable") is True
+                    if records[key].get("sport") and temporary_embed_policy(item)!="public_youtube_embed":
+                        embeddable=False
                     region=(item.get("contentDetails") or {}).get("regionRestriction") or {}
                     records[key]["playback_policy"]=playback_policy(item)
                     records[key]["temporary_embed_policy"]=temporary_embed_policy(item)
@@ -854,7 +863,9 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                             any(sites.get(proof["publisher_site"],{}).get("sport")
                                 for proof in previous_qualifications.get(channel,[]))}
     report["sports_discovery"]={
+        "policy_revision":sports.POLICY_REVISION,
         "quota_target_percent":sport_share,"searches_attempted":sport_attempts,
+        "event_claims_held":len(sport_holds),
         "quota_used_today":sport_used,"search_candidates":len(sport_candidate_ids),
         "published_sports_lives":len(sporting),
         "formats":dict(Counter(row["sport"]["kind"] for row in sporting)),

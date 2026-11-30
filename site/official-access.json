@@ -17,6 +17,8 @@
     {"id": "publisher-tvn", "code": "CL", "url": "https://www.tvn.cl/"},
     {"id": "publisher-once", "code": "MX", "url": "https://canalonce.mx/"},
     {"id": "publisher-un", "code": "OTHER", "url": "https://webtv.un.org/"},
+    {"id": "publisher-sport-one-sports", "sport": true, "code": "PH", "url": "https://www.onesports.ph/", "publisherName": "One Sports"},
+    {"id": "publisher-sport-spikers-turf", "sport": true, "code": "PH", "url": "https://spikersturf.ph/schedule/", "publisherName": "Spikers' Turf"},
     {"id": "publisher-sport-nascar", "sport": true, "code": "US", "url": "https://www.nascar.com/", "publisherName": "NASCAR"},
     {"id": "publisher-sport-indycar", "sport": true, "code": "US", "url": "https://www.indycar.com/", "publisherName": "INDYCAR"},
     {"id": "publisher-sport-fifa", "sport": true, "code": "OTHER", "url": "https://www.fifa.com/", "publisherName": "FIFA"},

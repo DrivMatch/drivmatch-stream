@@ -35,10 +35,13 @@ class GlobalSportsTests(unittest.TestCase):
             ("NASCAR race watch-along — no footage","commentary_only"),
             ("Fútbol en vivo sin imágenes","commentary_only"),
             ("Basketball pre-game press conference","program"),
+            ("Basketball full match replay","program"),
             ("NASCAR surprise stream","unverified_format"),
         ):
             with self.subTest(title=title):
                 self.assertEqual(sports.classify({"title":title,"categoryId":"17"})["kind"],expected)
+        self.assertTrue(sports.classify({"title":"Trinity vs Forest Live Basketball","categoryId":"17"})["claims_event"])
+        self.assertEqual(sports.classify({"title":"Criss Cross vs FEU — Full Match","categoryId":"17"},True,"volleyball")["kind"],"event")
         self.assertTrue(sports.SIMULATION.search(editorial.normalized("iRacing official live race")))
         self.assertEqual(editorial.classify({"title":"FIFA gameplay","categoryId":"17"}),"games")
 

@@ -8,6 +8,8 @@ try:
 except ImportError:
     from youtube_live_editorial import normalized
 
+POLICY_REVISION = 2
+
 # Event terms are rotated alongside markets and local live-query vocabulary.
 MARKETS = (
     ("BR","pt","ao vivo partida competição"),("PT","pt","em direto campeonato prova"),
@@ -28,8 +30,10 @@ NO_IMAGES = re.compile(
     r"placar ao vivo|relato radial|ticker|kommentar ohne bild)\b|映像なし|无画面|無畫面|화면 없음")
 PROGRAM = re.compile(
     r"\b(?:pre[ -]?game|post[ -]?game|pre[ -]?jogo|pos[ -]?jogo|press conference|"
-    r"coletiva|rueda de prensa|analysis|analise|sports news|sport talk|talk show|"
+    r"coletiva|rueda de prensa|analysis|analise|sports news|sports? talk|sportstalk|talk show|closing ceremony|jadwal|klasemen|preview|"
     r"podcast|resenha|entrevista|interview|highlights|melhores momentos|resumen)\b|記者会見|기자회견")
+REPLAY = re.compile(r"\b(?:full match replay|watch the replay|match replay|reprise integrale|"
+                    r"retransmissao gravada|melhores momentos da partida)\b")
 EVENT = re.compile(
     r"\b(?:vs\.?|versus|partida|match|race|corrida|grand prix|gran premio|cup|"
     r"semifinal|quarterfinal|final|championship|campeonato|tournament|torneio|qualifying|"
@@ -95,22 +99,24 @@ def query(ordinal, worldwide=False, calendar=None):
     return kind, code, (live_phrase+" "+term)[:140], language, category
 
 
-def classify(snippet, trusted=False):
+def classify(snippet, trusted=False, default_modality=None):
     title = normalized(snippet.get("title"))
     description = normalized(snippet.get("description"))[:4000]
     category = str(snippet.get("categoryId",""))
     modality=next((kind for kind,pattern in SPORT_TERMS if pattern.search(title)),None)
+    modality=modality or default_modality
     if category!="17" and not (modality and (EVENT.search(title) or PROGRAM.search(title)
                                             or NO_IMAGES.search(title))):
         return {}
     if NO_IMAGES.search(title) or NO_IMAGES.search(description[:700]):
         return {"kind":"commentary_only","modality":modality or "other"}
-    if PROGRAM.search(title):
+    if PROGRAM.search(title) or REPLAY.search(title+" "+description[:300]):
         return {"kind":"program","modality":modality or "other"}
     if EVENT.search(title) and (trusted or IMAGES.search(title+" "+description[:700])):
         return {"kind":"event","modality":modality or "other",
                 "images_evidence":"declared" if IMAGES.search(title+" "+description[:700]) else "official_source"}
-    return {"kind":"unverified_format","modality":modality or "other"}
+    return {"kind":"unverified_format","modality":modality or "other",
+            "claims_event":bool(EVENT.search(title))}
 
 
 JSON_LD = re.compile(r'<script\b[^>]*\btype=["\']application/ld\+json["\'][^>]*>(.*?)</script>', re.I|re.S)
