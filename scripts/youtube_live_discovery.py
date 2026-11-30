@@ -273,6 +273,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
     region_metadata=data.get("region_metadata",{}) if hourly else {}
     market_codes=set(hourly_market_codes()) if hourly else set()
     checks=0;errors=[];verified=[];scanned=[];ended=[]
+    decisions={}
     if not os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
     else:
@@ -402,9 +403,23 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
                     sn=item.get("snippet") or {}
                     status=item.get("status") or {}
                     timings=item.get("liveStreamingDetails") or {}
-                    live=(sn.get("liveBroadcastContent")=="live" and sn.get("channelId")==channel
-                          and not timings.get("actualEndTime") and status.get("privacyStatus","public")=="public"
-                          and status.get("uploadStatus","processed")=="processed")
+                    if not item:
+                        outcome="not_returned"
+                    elif sn.get("channelId")!=channel:
+                        outcome="channel_mismatch"
+                    elif timings.get("actualEndTime"):
+                        outcome="ended"
+                    elif status.get("privacyStatus","public")!="public":
+                        outcome="not_public"
+                    elif status.get("uploadStatus") in ("deleted","failed","rejected"):
+                        outcome="unavailable"
+                    elif sn.get("liveBroadcastContent")!="live":
+                        outcome="not_live"
+                    else:
+                        outcome="confirmed"
+                    live=outcome=="confirmed"
+                    if records[key]["source"]=="youtube-data-api" and channel not in ids:
+                        decisions[outcome]=decisions.get(outcome,0)+1
                     if not live and existing.get(key,{}).get("access_state","").startswith(("LIVE_EMBED","LIVE_CONFIRMED")):
                         ended.append(vid)
                     embeddable=status.get("embeddable") is True
@@ -507,6 +522,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None):
             and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"
         })
     live_links=report.get("discovered_live_links",[])
+    report["discovery_decisions"]=decisions
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
         "confirmed_lives":len(reviewed)+len(live_links),
         "eligible_embeds":len(report["api_eligible_curated_lives"]),

@@ -120,7 +120,7 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                 return {"items":[{"id":channel,"snippet":{"country":"ES"}}]}
             return {"items":[{"id":key,"snippet":{"channelId":channel,
                       "liveBroadcastContent":"live","categoryId":"25"},
-                      "status":{"privacyStatus":privacy},
+                      "status":{"privacyStatus":privacy,"uploadStatus":"uploaded"},
                       "liveStreamingDetails":{"actualEndTime":end}}
                     for key,privacy,end in ((VID,"public",None),
                       ("abcdefghi02","private",None),("abcdefghi03","public",NOW.isoformat()))]}
@@ -131,6 +131,7 @@ class YouTubeLiveResearchTests(unittest.TestCase):
                  patch.object(yt,"official_ids",return_value={}):
                 report=yt.run(NOW,fetch,hourly=True,search_mode="release")
         self.assertEqual(report["coverage"]["confirmed_lives"],1)
+        self.assertEqual(report["discovery_decisions"],{"confirmed":1,"not_public":1,"ended":1})
         self.assertEqual(report["coverage"]["returned_candidates"],3)
         self.assertEqual(report["api_calls"],{"search":1,"videos":1,"channels":1})
         self.assertEqual(report["read_quota"]["used"],2)
