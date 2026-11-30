@@ -177,6 +177,29 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         self.assertEqual(recheck["coverage"]["confirmed_lives"],0)
         self.assertEqual(set(recheck["ended_video_ids"]),set(vids[:2]))
 
+    def test_temporary_embed_checks_permission_and_audience_independently(self):
+        public={"embeddable":True,"privacyStatus":"public"}
+        self.assertEqual(yt.temporary_embed_policy({"status":public}), "public_youtube_embed")
+        self.assertEqual(yt.temporary_embed_policy({"status":{**public,"privacyStatus":"unlisted"}}),
+                         "permission_not_confirmed")
+        self.assertEqual(yt.temporary_embed_policy({"status":{**public,"madeForKids":True}}),
+                         "audience_restriction")
+        for details, expected in [
+            ({"regionRestriction":{"blocked":["BR"]}}, "platform_or_territorial_restriction"),
+            ({"contentRating":{"ytRating":"ytAgeRestricted"}}, "audience_restriction"),
+        ]:
+            self.assertEqual(yt.temporary_embed_policy({"status":public,"contentDetails":details}),expected)
+
+    def test_fresh_proactively_qualified_source_enters_watchlist_without_editorial_promotion(self):
+        site="https://station.example/"
+        channel="UCaaaaaaaaaaaaaaaaaaaaaa"
+        profile={channel:{"checked_at":NOW.isoformat(),"name":"Station"}}
+        proof={channel:[{"checked_at":NOW.isoformat(),"publisher_site":site}]}
+        self.assertEqual(yt.research_watchlist(NOW,profile,proof,{site:{}},{}),
+                         {channel:{"name":"Station"}})
+        self.assertFalse(yt.research_watchlist(NOW,profile,proof,{},{}))
+        self.assertFalse(yt.research_watchlist(NOW+dt.timedelta(days=7),profile,proof,{site:{}},{}))
+
     def test_external_audit_separates_platform_restriction_and_review(self):
         ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
         report={"run_utc":NOW.isoformat(),"discovered_live_links":[{"videoId":vid,"channelId":ID} for vid in ids]}
@@ -201,7 +224,7 @@ class YouTubeLiveResearchTests(unittest.TestCase):
     def test_regional_rotation_uses_complete_guide(self):
         self.assertEqual(len(set(yt.hourly_market_codes())), 249)
 
-    def test_hourly_confirms_a_new_channel_without_promoting_it_or_touching_daily_reports(self):
+    def test_hourly_confirms_a_new_channel_temporarily_without_qualifying_it_or_touching_daily_reports(self):
         unknown = "UCaaaaaaaaaaaaaaaaaaaaaa"
         searches = []
         def fetch(endpoint, params):

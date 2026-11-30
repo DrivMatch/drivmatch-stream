@@ -66,3 +66,35 @@ class PublisherQualificationTests(unittest.TestCase):
         different_title = {**profile, "title": "example tv news"}
         unverified, _, _ = publishers.qualify(NOW, {CHANNEL: different_title}, cache, sites)
         self.assertFalse(unverified)
+
+    def test_independent_entity_requires_exact_website_and_api_channel_evidence(self):
+        import json
+        entity = "http://www.wikidata.org/entity/Q1234"
+        directory = Mock(return_value=json.dumps({"results":{"bindings":[{
+            "entity":{"value":entity},"site":{"value":SITE},"channel":{"value":CHANNEL}
+        }]}}).encode())
+        index = publishers.entity_sites(NOW, {}, {CHANNEL}, fetch=directory)
+        reused = publishers.entity_sites(NOW, index, {CHANNEL}, fetch=directory)
+        self.assertEqual(index, reused)
+        directory.assert_called_once()
+        sites = publishers.discovery_sites({}, index["sites"], {})
+        profiles = {CHANNEL:{"handle":"@earlytv","checked_at":NOW.isoformat()}}
+        page = f'<nav><a href="https://www.youtube.com/@earlytv">YouTube</a></nav>'.encode()
+        _, cached, _ = publishers.qualify(NOW, {}, {}, sites, fetch=lambda _: page)
+        self.assertIn(CHANNEL, publishers.prequalification_leads(NOW, cached, sites, {}, {}))
+        results, _, _ = publishers.qualify(NOW, profiles, cached, sites)
+        self.assertEqual(results[CHANNEL][0]["directory_entry"], entity)
+        impostor = {"UC"+"2"*22:profiles[CHANNEL]}
+        rejected, _, _ = publishers.qualify(NOW, impostor, cached, sites)
+        self.assertFalse(rejected)
+
+    def test_directory_rotates_and_prioritizes_previously_discovered_publishers(self):
+        import json
+        candidates = [{"country":"BR","website":SITE,"name":"Test","id":"Test.br"},
+                      {"country":"KE","website":"https://station.example/","name":"Station","id":"Station.ke"}]
+        download = Mock(return_value=json.dumps(candidates).encode())
+        index = publishers.directory_sites(NOW, {}, {CHANNEL:{"candidate_domains":["broadcaster.example"]}},
+                                           {"BR","KE"}, fetch=download)
+        self.assertEqual(set(index["markets"]), {"BR","KE"})
+        self.assertEqual(index["sites"][SITE]["directory_source"],publishers.DIRECTORY_URL)
+        download.assert_called_once()

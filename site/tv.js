@@ -953,7 +953,8 @@ function loadYouTubeEvents(){
     var row=rows[i],checked=Date.parse(row.live_api_checked_at),expires=Date.parse(row.expires_at);
     var started=Date.parse(row.started_utc);
     if(/^UC[A-Za-z0-9_-]{22}$/.test(row.channelId)&&/^[A-Za-z0-9_-]{11}$/.test(row.videoId)&&
-       (row.identity==="CURATED_OFFICIAL"||row.identity==="PUBLISHER_EVIDENCE_VERIFIED"||(row.identity==="YOUTUBE_CHANNEL_UNREVIEWED"&&row.embed_status==="EXTERNAL_ONLY"))&&
+       (row.identity==="CURATED_OFFICIAL"||row.identity==="PUBLISHER_EVIDENCE_VERIFIED"||(row.identity==="YOUTUBE_CHANNEL_UNREVIEWED"&&(row.embed_status==="EXTERNAL_ONLY"||
+         (row.playback_basis==="public_youtube_embed"&&!(row.region_restrictions&&(row.region_restrictions.allowed||row.region_restrictions.blocked))))))&&
        (row.embed_status==="API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"||row.embed_status==="EXTERNAL_ONLY")&&
        checked<=now&&now<expires&&expires-checked<=7200000){
       var rank=started<=checked?started:checked;
@@ -974,6 +975,12 @@ function loadYouTubeEvents(){
     T(D("play-status"),"Transmissão encerrada");
     visibleEl(D("official-open"),false);
     D("player-retry").disabled=true;D("player-fullscreen").disabled=true;
+   }
+   if(selected&&selected.liveId&&videos[selected.liveId]&&videos[selected.liveId].external&&
+      officialFrame&&officialFrame.getAttribute("src")){
+    clearOfficialFrame();visibleEl(D("player-empty"),true);visibleEl(D("official-open"),true);
+    T(D("play-status"),"Disponível no YouTube");
+    D("player-fullscreen").disabled=true;
    }
    updateYouTubeRanking();
   }catch(e){}

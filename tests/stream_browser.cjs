@@ -335,6 +335,12 @@ async function main(){
         name:"Emissora verificada automaticamente",identity:"PUBLISHER_EVIDENCE_VERIFIED",
         code:"BR",genre:"news",started_utc:new Date(now-90000).toISOString()
       });
+      hourlyReport.api_eligible_curated_lives.push({
+        ...hourlyReport.api_eligible_curated_lives[0],
+        channelId:"UCcccccccccccccccccccccc",videoId:"abcdefghi06",
+        name:"Live pública temporária",identity:"YOUTUBE_CHANNEL_UNREVIEWED",
+        playback_basis:"public_youtube_embed",started_utc:new Date(now-120000).toISOString()
+      });
       await page.clock.fastForward(121000);
       await page.waitForFunction(()=>/RTVE Noticias/.test(document.querySelector('#channel-items .channel-btn')?.textContent));
       assert.equal(await page.locator('#official-embed').isVisible(),false);
@@ -346,6 +352,9 @@ async function main(){
       assert.match(await page.locator('#play-status').textContent(),/YouTube · Ao vivo/);
       await page.locator('#channel-items .channel-btn').filter({hasText:'Emissora verificada automaticamente'}).click();
       assert.match(await page.locator('#official-embed').getAttribute('src'),/youtube\.com\/embed\/abcdefghi04/);
+      await page.locator('#channel-items .channel-btn').filter({hasText:'Live pública temporária'}).click();
+      assert.match(await page.locator('#official-embed').getAttribute('src'),/youtube\.com\/embed\/abcdefghi06/);
+      assert.equal(await page.locator('#player-favorite').isDisabled(),true);
       const reportApplied=page.waitForResponse(r=>r.url().endsWith('/stream/youtube-hourly.json'));
       await page.clock.fastForward(121000);
       await reportApplied;

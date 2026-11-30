@@ -251,6 +251,32 @@ def playback_policy(item):
     return "unknown"
 
 
+def temporary_embed_policy(item):
+    status=item.get("status") or {}
+    details=item.get("contentDetails") or {}
+    ratings=details.get("contentRating") or {}
+    if playback_policy(item)=="youtube_restriction":
+        return "platform_or_territorial_restriction"
+    if ratings.get("ytRating")=="ytAgeRestricted" or status.get("madeForKids") is True:
+        return "audience_restriction"
+    if status.get("privacyStatus")!="public" or status.get("embeddable") is not True:
+        return "permission_not_confirmed"
+    return "public_youtube_embed"
+
+
+def research_watchlist(now, profiles, qualifications, sites, ids):
+    fresh = (now.date()-dt.timedelta(days=6)).isoformat()
+    available = sorted(channel for channel, proof in qualifications.items()
+                       if channel not in ids and channel in profiles
+                       and profiles[channel].get("checked_at","")[:10]>=fresh
+                       and any(match["checked_at"][:10]>=fresh and match["publisher_site"] in sites for match in proof))
+    if not available:
+        return {}
+    offset = (int(now.timestamp())//600 * 4) % len(available)
+    batch = (available[offset:] + available[:offset])[:4]
+    return {channel:{"name":profiles[channel].get("name") or channel} for channel in batch}
+
+
 def audit_external_sample(report, fetch):
     source={row["videoId"]:row["channelId"] for row in report.get("discovered_live_links",[])
             if re.fullmatch(r"[A-Za-z0-9_-]{11}",row.get("videoId",""))}
@@ -317,7 +343,23 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
     qualifications={}
     publisher_pages=data.get("publisher_pages",{})
     scanned_publishers=[]
-    sites={}
+    directory=data.get("publisher_directory",{})
+    entities=data.get("publisher_entities",{})
+    attempts=data.get("publisher_profile_attempts",{})
+    qualification_baseline=data.get("qualification_baseline")
+    if hourly and qualification_baseline is None:
+        try:
+            prior=json.loads(output.read_text(encoding="utf-8"))
+            qualification_baseline=sorted({row["channelId"] for row in prior.get("discovered_live_links",[])
+                                           if publishers.CHANNEL.fullmatch(row.get("channelId",""))})
+        except (OSError,ValueError):
+            qualification_baseline=[]
+    editorial_sites=official_publisher_sites() if hourly else {}
+    sites=dict(editorial_sites)
+    prior_pending=set(qualification_baseline or [])
+    profile_checks=set()
+    proactive_checked=[]
+    watch_ids=ids
     previous_qualifications=data.get("publisher_qualifications",{})
     if not os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
@@ -328,6 +370,11 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
             mode = search_mode
             if mode is None:
                 mode = "channel" if utc.minute%20<10 else "global" if utc.minute<20 else "recheck"
+            directory=publishers.directory_sites(now,directory,region_metadata,market_codes)
+            entities=publishers.entity_sites(now,entities,prior_pending)
+            sites=publishers.discovery_sites(directory.get("sites",{}),entities.get("sites",{}),editorial_sites)
+            if mode!="recheck":
+                watch_ids={**ids,**research_watchlist(now,region_metadata,previous_qualifications,sites,ids)}
             searches = []
             if mode=="release" or (mode=="global" and hour%2==0):
                 searches = [("all","OTHER",None,None,None)]
@@ -343,7 +390,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
                 channel = channels[(hour*3+utc.minute//20) % len(channels)]
                 searches = [(ids[channel]["genre"],ids[channel]["code"],None,None,channel)]
             try:
-                uploads,watchlist_responded,upload_errors=recent_uploads(ids,fetch)
+                uploads,watchlist_responded,upload_errors=recent_uploads(watch_ids,fetch)
                 errors.extend(upload_errors)
                 for channel,vid,title,name in uploads:
                     key=channel+":"+vid
@@ -434,7 +481,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
                 records.setdefault(key, dict(record))
                 verified.append((key, vid, channel))
         # Hourly research also confirms that new leads are actually live.
-        # Only vetted publisher identities can be considered for embed.
+        # Video availability and publisher identity are evaluated separately.
         unique=list({vid:(key,channel) for key,vid,channel in verified}.items())
         for offset in range(0,len(unique),50):
             batch=unique[offset:offset+50]
@@ -470,6 +517,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
                     embeddable=status.get("embeddable") is True
                     region=(item.get("contentDetails") or {}).get("regionRestriction") or {}
                     records[key]["playback_policy"]=playback_policy(item)
+                    records[key]["temporary_embed_policy"]=temporary_embed_policy(item)
                     records[key]["region_restrictions"]={side:[code for code in region[side]
                         if isinstance(code,str) and re.fullmatch(r"[A-Z]{2}",code)]
                         for side in ("allowed","blocked") if isinstance(region.get(side),list)}
@@ -491,29 +539,57 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
         day=now.date().toordinal()
         region_metadata={channel:value for channel,value in region_metadata.items()
                          if day-value.get("day",0)<7}
-        sites=official_publisher_sites()
-        trusted_domains={publishers.domain(url) for url in sites}
         current_channels={item["channelId"] for item in records.values()
                           if item.get("last_seen_utc")==now.isoformat()
                           and item.get("access_state")=="LIVE_CONFIRMED_REVIEW_PENDING"}
-        pending=sorted(channel for channel in current_channels
-                       if "title" not in region_metadata.get(channel,{}))
+        pending=sorted(channel for channel in current_channels | prior_pending
+                       if "candidate_domains" not in region_metadata.get(channel,{})
+                       and day-attempts.get(channel,0)>=1)[:150]
+
+        def get_profiles(params, expected):
+            try:
+                data_api=api_json("channels",{"part":"snippet",**params},fetch)
+                for row in data_api.get("items",[]):
+                    channel=row.get("id","")
+                    if not publishers.CHANNEL.fullmatch(channel):
+                        continue
+                    snippet=row.get("snippet") or {}
+                    evidence=publishers.profile_evidence(snippet,{publishers.domain(url) for url in sites})
+                    if channel not in expected and evidence["handle"] not in expected:
+                        continue
+                    code=snippet.get("country")
+                    region_metadata[channel]={"code":code if code in market_codes else "OTHER","day":day,
+                                              "name":str(snippet.get("title",""))[:140],
+                                              "checked_at":now.isoformat(),**evidence}
+                    profile_checks.add(channel)
+            except Exception as exc: errors.append(api_failure("publisher-profile",exc))
+
+        attempts={key:value for key,value in attempts.items() if day-value<7}
         for offset in range(0,len(pending),50):
             batch=pending[offset:offset+50]
-            try:
-                data_api=api_json("channels",{"part":"snippet","id":",".join(batch)},fetch)
-                for row in data_api.get("items",[]):
-                    if row.get("id") in batch:
-                        snippet=row.get("snippet") or {}
-                        code=snippet.get("country")
-                        region_metadata[row["id"]]={"code":code if code in market_codes else "OTHER","day":day,
-                                                    "checked_at":now.isoformat(),
-                                                    **publishers.profile_evidence(snippet,trusted_domains)}
-            except Exception as exc: errors.append(api_failure("country",exc))
-        # Rechecks may reuse evidence but never repeat publisher requests.
-        publisher_fetch=publishers.fetch_publisher if transport is None and search_mode!="recheck" else None
+            attempts.update(dict.fromkeys(batch,day))
+            get_profiles({"id":",".join(batch)},set(batch))
+
+        publisher_fetch=publishers.fetch_publisher if transport is None and mode!="recheck" else None
+        directory=publishers.directory_sites(now,directory,region_metadata,market_codes,
+                                            fetch=publishers.fetch_bytes if publisher_fetch else None)
+        entities=publishers.entity_sites(now,entities,prior_pending | current_channels,
+                                          fetch=publishers.fetch_entity_index if publisher_fetch else None)
+        sites=publishers.discovery_sites(directory.get("sites",{}),entities.get("sites",{}),editorial_sites)
         qualifications,publisher_pages,scanned_publishers=publishers.qualify(
-            now,region_metadata,publisher_pages,sites,fetch=publisher_fetch,active_channels=current_channels)
+            now,region_metadata,publisher_pages,sites,fetch=publisher_fetch,limit=15,
+            active_channels=current_channels | prior_pending)
+        if publisher_fetch:
+            proactive_checked=publishers.prequalification_leads(now,publisher_pages,sites,region_metadata,attempts)
+            attempts.update(dict.fromkeys(proactive_checked,day))
+            channel_ids=[lead for lead in proactive_checked if publishers.CHANNEL.fullmatch(lead)]
+            if channel_ids:
+                get_profiles({"id":",".join(channel_ids)},set(channel_ids))
+            for lead in proactive_checked:
+                if lead.startswith("@"):
+                    get_profiles({"forHandle":lead},{lead})
+            if proactive_checked:
+                qualifications,_,_=publishers.qualify(now,region_metadata,publisher_pages,sites)
     sample_audit = None
     if audit_sample and os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         try:
@@ -551,7 +627,9 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
     if hourly:
         snapshot.update(search_cursors=cursors,search_meter={"day":pacific_day,"used":budget["used"]},
                         api_meter={"day":pacific_day,"used":misc_used},region_metadata=region_metadata,
-                        publisher_pages=publisher_pages,publisher_qualifications=qualifications)
+                        publisher_pages=publisher_pages,publisher_qualifications=qualifications,
+                        publisher_directory=directory,publisher_entities=entities,publisher_profile_attempts=attempts,
+                        qualification_baseline=qualification_baseline)
     state.write_text(json.dumps(snapshot,
                                 indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     report={"schema":1,"ended_video_ids":ended,"api_calls":api_counts,"read_quota":{"day":pacific_day,"used":misc_used,"available":allowance_misc},"run_utc":now.isoformat(),"searches_attempted":checks,
@@ -581,45 +659,67 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None):
         qualified_embeds=0
         qualified_external=0
         report["discovered_live_links"]=[]
-        playback_by_video={item["videoId"]:item.get("playback_policy") for item in records.values()
-                           if item.get("last_seen_utc")==now.isoformat()}
+        permission_by_video={item["videoId"]:item.get("temporary_embed_policy") for item in records.values()
+                             if item.get("last_seen_utc")==now.isoformat()}
+        temporary_embeds=0
         for row in discovered:
             channel=row["channelId"]
             evidence=qualifications.get(channel)
-            if not evidence:
+            row.update(rights_status="UNVERIFIED_TERRITORY_AND_EVENT",provider="youtube",
+                       playback_basis=permission_by_video.get(row["videoId"]))
+            if evidence:
+                row.update(identity="PUBLISHER_EVIDENCE_VERIFIED",publisher_evidence=evidence)
+            else:
                 pending_channels.add(channel)
-                report["discovered_live_links"].append(row)
-                continue
-            row.update(identity="PUBLISHER_EVIDENCE_VERIFIED",publisher_evidence=evidence,
-                       rights_status="UNVERIFIED_TERRITORY_AND_EVENT",provider="youtube")
-            if playback_by_video.get(row["videoId"])=="publisher_review_only":
+            if row["playback_basis"]=="public_youtube_embed":
                 row["embed_status"]="API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED"
                 report["api_eligible_curated_lives"].append(row)
-                qualified_embeds+=1
-            else:
+                qualified_embeds+=bool(evidence)
+                temporary_embeds+=not evidence
+            elif evidence:
                 report["confirmed_external_lives"].append(row)
                 qualified_external+=1
+            else:
+                report["discovered_live_links"].append(row)
         report["confirmed_channels_for_review"]=len(pending_channels)
+        qualified_live=len({row["channelId"] for row in discovered} & qualifications.keys())
+        live_source_total=len(pending_channels)+qualified_live
         report["publisher_qualification"]={
             "sources_qualified":len(qualifications),
+            "live_sources_evaluated":live_source_total,
+            "live_source_qualification_rate":round(qualified_live/live_source_total,4) if live_source_total else None,
             "sources_newly_qualified":len(qualifications.keys()-previous_qualifications.keys()),
-            "qualified_sources_live":len({row["channelId"] for row in discovered} & qualifications.keys()),
+            "qualified_sources_live":qualified_live,
             "embedded_lives":qualified_embeds,
             "external_lives":qualified_external,"pending_sources":len(pending_channels),
             "official_sites_available":len(sites),
-            "sites_checked":scanned_publishers}
+            "independent_directory_sites":len(directory.get("sites",{})),
+            "directory_status":directory.get("status"),
+            "directory_markets":directory.get("markets",[]),
+            "entity_directory_status":entities.get("status"),
+            "entity_directory_sites":len(entities.get("sites",{})),
+            "baseline_sources":len(prior_pending),
+            "baseline_profiles_examined":len(prior_pending & (region_metadata.keys() | attempts.keys())),
+            "baseline_sources_qualified":len(prior_pending & qualifications.keys()),
+            "profiles_refreshed":len(profile_checks),
+            "proactive_profile_leads_checked":len(proactive_checked),
+            "proactive_qualified_sources":len(qualifications.keys()-current_channels),
+            "qualified_sources_monitored":len(watch_ids.keys()-ids.keys()),
+            "temporary_embeds":temporary_embeds,"sites_checked":scanned_publishers}
     live_links=report.get("discovered_live_links",[])
     report["discovery_decisions"]=decisions
     if sample_audit is not None: report["external_sample_audit"]=sample_audit
     if hourly:
-        classes=("youtube_restriction","publisher_review_only","unknown")
+        classes=("platform_or_territorial_restriction","audience_restriction","permission_not_confirmed")
         report["external_playback_policy"]={kind:sum(
-            playback_by_video.get(item["videoId"],"unknown")==kind
+            (item.get("playback_basis") or permission_by_video.get(item["videoId"]))==kind
             for item in live_links+report["confirmed_external_lives"]) for kind in classes}
     embeds=len(report["api_eligible_curated_lives"])
     external=len(report["confirmed_external_lives"])+len(live_links)
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
         "confirmed_lives":embeds+external,"eligible_embeds":embeds,"available_links":external}
+    if hourly:
+        report["player_share"]=round(embeds/(embeds+external),4) if embeds+external else None
     output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     return report
 

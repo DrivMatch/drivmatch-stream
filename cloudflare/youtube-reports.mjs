@@ -24,7 +24,7 @@ export async function serveYouTubeReport(request, {assets} = {}) {
     return new Response(request.method === "HEAD" ? null : upstream.body, {headers:{
       "Content-Type":"application/json",
       "X-Content-Type-Options":"nosniff",
-      "X-StreamNow-YouTube-Guide":"live-events-v14",
+      "X-StreamNow-YouTube-Guide":"live-events-v15",
       "Cache-Control":local ? "no-cache" : "public, max-age=60"
     }});
   } catch {

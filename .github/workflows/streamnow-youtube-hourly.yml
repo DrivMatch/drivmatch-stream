@@ -68,7 +68,7 @@ jobs:
           fi
           {
             echo '### YouTube live monitoring'
-            echo 'Confirmed lives use the official player when identity and playback checks pass. Other lives remain platform links.'
+            echo 'Public and eligible confirmed lives use the official player. Source identity verification is reported independently.'
             echo '~~~json'
             cat data/youtube-hourly-report.json
             echo '~~~'
@@ -102,12 +102,13 @@ jobs:
             if curl -fsS --max-time 12 -D /tmp/streamnow-live-headers.txt \
                 "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                 -o /tmp/streamnow-live-production.json &&
-               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v14' /tmp/streamnow-live-headers.txt &&
-               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v15' /tmp/streamnow-live-headers.txt &&
+               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and has("player_share") and
+                 (.publisher_qualification | has("baseline_profiles_examined")) and
                  (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
                    (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \
                    /tmp/streamnow-live-production.json >/dev/null; then
-              jq -c '{run_utc,coverage,api_calls,read_quota,search_quota,publisher_qualification,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
+              jq -c '{run_utc,coverage,player_share,api_calls,read_quota,search_quota,publisher_qualification,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
                 /tmp/streamnow-live-production.json | tee -a "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
