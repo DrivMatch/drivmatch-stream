@@ -949,7 +949,7 @@ function loadYouTubeEvents(){
    var version=Date.parse(report.run_utc);
    if(report.schema!==1||!Array.isArray(rows)||!(version<=now)||
       !report.editorial||report.editorial.policy_version!==3||report.editorial.parliamentary_rule_revision!==3||
-      !report.sports_discovery||report.sports_discovery.policy_revision!==2)return "incompatible";
+      !report.sports_discovery||(report.sports_discovery.policy_revision!==2&&report.sports_discovery.policy_revision!==3))return "incompatible";
    if(Array.isArray(report.errors)&&has(report.errors,"YOUTUBE_API_KEY_NOT_CONFIGURED"))return "unavailable";
    if(hourly&&now-version>=8400000)return "expired";
    if(version<youtubeReportVersion||(!hourly&&now-youtubeHourlyVersion<1200000))return "older";
