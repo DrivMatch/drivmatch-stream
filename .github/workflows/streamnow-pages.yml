@@ -153,10 +153,12 @@ jobs:
                   "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                   -o /tmp/streamnow-hourly-production.json &&
                grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v22' /tmp/streamnow-hourly-headers.txt &&
-               jq -e --arg expected "$expected" '.run_utc >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and .sports_discovery.policy_revision == 2) and
+               jq -e --arg expected "$expected" --arg youngest "$(date -u -d '20 minutes ago' '+%Y-%m-%dT%H:%M:%S')" '
+                 .run_utc >= $expected and .health.state == "verified" and (.health.last_verified_at[:19] >= $youngest) and
+                 has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and .sports_discovery.policy_revision == 3) and
                  .coverage.confirmed_lives == (.coverage.eligible_embeds + .coverage.available_links)' \
                   /tmp/streamnow-hourly-production.json >/dev/null; then
-              jq -c '{run_utc,coverage,editorial,sports_discovery,player_share,publisher_qualification:(.publisher_qualification | del(.sites_checked))}' \
+              jq -c '{run_utc,health,coverage,editorial,sports_discovery,player_share,publisher_qualification:(.publisher_qualification | del(.sites_checked))}' \
                  /tmp/streamnow-hourly-production.json | tee -a "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
