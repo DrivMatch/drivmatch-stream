@@ -95,7 +95,7 @@ test("the hourly ranking uses the latest public report without a Pages rebuild",
   Date.now=()=>clock;
   globalThis.fetch=async url=>{
     upstream.push(url);
-    return Response.json({schema:1,api_eligible_curated_lives:[]});
+    return Response.json({schema:1,run_utc:new Date(Date.now()).toISOString(),api_eligible_curated_lives:[]});
   };
   try {
     const response=await pages.fetch(request(official,"/stream/youtube-hourly.json"),{});
@@ -108,4 +108,18 @@ test("the hourly ranking uses the latest public report without a Pages rebuild",
     assert.deepEqual(upstream,[base+"?minute=1",base+"?minute=1",base+"?minute=2"]);
     assert.equal((await pages.fetch(request(official,"/stream/youtube-hourly.json",{method:"POST"}),{})).status,405);
   } finally {globalThis.fetch=original; Date.now=originalNow;}
+});
+
+
+test("a stale raw feed can be replaced by a newer canonical GitHub report",async()=>{
+ const original=globalThis.fetch;
+ const now=Date.now(),fresh=new Date(now-60000).toISOString();
+ globalThis.fetch=async url=>Response.json({schema:1,
+   run_utc:url.startsWith("https://api.github.com/")?fresh:new Date(now-3600000).toISOString(),
+   api_eligible_curated_lives:[]});
+ try{
+   const response=await pages.fetch(request(official,"/stream/youtube-hourly.json"),{});
+   assert.equal(response.headers.get("X-StreamNow-YouTube-Source"),"github-contents");
+   assert.equal((await response.json()).run_utc,fresh);
+ }finally{globalThis.fetch=original;}
 });

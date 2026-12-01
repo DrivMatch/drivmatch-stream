@@ -916,8 +916,10 @@ function youtubeEvent(channelId,videoId){
 }
 var youtubeVideos={},youtubeReportVersion=0,youtubeHourlyVersion=0,youtubeRankSignature="";
 var youtubeFeedLoading=false,youtubeFeedState="loading",youtubeFeedValidUntil=0;
+var youtubeRetryTimer,youtubeRetryAttempt=0,youtubeFeedDegraded=false,youtubeManualQueued=false;
 function youtubeStatus(){
- if(Date.now()<youtubeFeedValidUntil)return "Selecione um canal para assistir no player.";
+ if(Date.now()<youtubeFeedValidUntil&&!youtubeFeedDegraded)return "Selecione um canal para assistir no player.";
+ if(youtubeFeedLoading&&youtubeMode)return "Revalidando o catálogo do YouTube…";
  for(var id in youtubeVideos)if(youtubeEvent(null,id))return "Último catálogo disponível · aguardando revalidação.";
  if(youtubeFeedLoading||youtubeFeedState==="loading")return "Consultando transmissões ao vivo do YouTube…";
  if(youtubeFeedState==="incompatible")return "O guia do YouTube está sendo atualizado. Tente Atualizar.";
@@ -938,9 +940,12 @@ function updateYouTubeRanking(){
    if(channel)focusChannelAfterRender(channel,(" "+focus.className+" ").indexOf(" fav-btn ")>=0);
  }
 }
-function loadYouTubeEvents(){
- if(youtubeFeedLoading)return;
+function loadYouTubeEvents(manual){
+ if(manual){clearTimeout(youtubeRetryTimer);youtubeRetryAttempt=0;}
+ if(youtubeFeedLoading){if(manual)youtubeManualQueued=true;return;}
+ clearTimeout(youtubeRetryTimer);
  youtubeFeedLoading=true;
+ if(youtubeMode)noteYouTubeStatus();
  var pending=2, outcomes=[];
  function receive(status,body,hourly){
   if(status!==200)return "unavailable";
@@ -950,13 +955,19 @@ function loadYouTubeEvents(){
    if(report.schema!==1||!Array.isArray(rows)||!(version<=now)||
       !report.editorial||report.editorial.policy_version!==3||report.editorial.parliamentary_rule_revision!==3||
       !report.sports_discovery||(report.sports_discovery.policy_revision!==2&&report.sports_discovery.policy_revision!==3))return "incompatible";
-   if(Array.isArray(report.errors)&&has(report.errors,"YOUTUBE_API_KEY_NOT_CONFIGURED"))return "unavailable";
+   var degraded=report.health&&report.health.state==="degraded";
+   if(!degraded&&Array.isArray(report.errors)&&has(report.errors,"YOUTUBE_API_KEY_NOT_CONFIGURED"))return "unavailable";
    if(hourly&&now-version>=8400000)return "expired";
    if(version<youtubeReportVersion||(!hourly&&now-youtubeHourlyVersion<1200000))return "older";
    if(Array.isArray(report.confirmed_external_lives))rows=rows.concat(report.confirmed_external_lives);
    if(Array.isArray(report.discovered_live_links))rows=rows.concat(report.discovered_live_links);
    var events={},videos={},validUntil=version+(hourly?1200000:7200000);
-   if(now>=validUntil+7200000)return "expired";
+   if(degraded){
+    validUntil=0;
+    if(report.last_known_good)for(var kind in report.last_known_good)
+     if(Array.isArray(report.last_known_good[kind]))rows=rows.concat(report.last_known_good[kind]);
+   }
+   if(!degraded&&now>=validUntil+7200000)return "expired";
    for(var i=0;i<rows.length;i++){
     if(!rows[i]||typeof rows[i]!=="object")continue;
     var row=rows[i],checked=Date.parse(row.live_api_checked_at),expires=Date.parse(row.expires_at);
@@ -974,6 +985,7 @@ function loadYouTubeEvents(){
         name:String(row.name||row.channelId),title:String(row.title||""),genre:String(row.genre||"other"),
         code:/^[A-Z]{2}$/.test(row.code)?(row.code==="GB"?"UK":row.code):"OTHER",
         restricted:!!(row.region_restrictions&&(row.region_restrictions.allowed||row.region_restrictions.blocked))};
+      if(degraded&&expires>now)validUntil=Math.max(expires,validUntil);
       videos[event.id]=event;
       if(!current||current.rank<rank)events[row.channelId]=event;
     }
@@ -981,7 +993,8 @@ function loadYouTubeEvents(){
    youtubeReportVersion=version;
    if(hourly)youtubeHourlyVersion=version;
    youtubeFeedValidUntil=validUntil;
-   youtubeFeedState="ready";
+   youtubeFeedDegraded=degraded;
+   youtubeFeedState=degraded?"expired":"ready";
    youtubeEvents=events;youtubeVideos=videos;
    var held=selected&&selected.liveId&&report.editorial.held_video_ids&&
      Object.prototype.hasOwnProperty.call(report.editorial.held_video_ids,selected.liveId);
@@ -998,15 +1011,23 @@ function loadYouTubeEvents(){
     D("player-fullscreen").disabled=true;
    }
    updateYouTubeRanking();
-   return "ready";
+   return degraded?"degraded":"ready";
   }catch(e){return "incompatible";}
  }
  function complete(status,body,hourly){
   outcomes.push(receive(status,body,hourly));
   if(--pending)return;
   youtubeFeedLoading=false;
+  if(youtubeManualQueued){
+   youtubeManualQueued=false;
+   loadYouTubeEvents(true);
+   return;
+  }
   if(Date.now()>=youtubeFeedValidUntil)
-   youtubeFeedState=has(outcomes,"expired")?"expired":has(outcomes,"incompatible")?"incompatible":"unavailable";
+   youtubeFeedState=(has(outcomes,"expired")||has(outcomes,"degraded"))?"expired":has(outcomes,"incompatible")?"incompatible":"unavailable";
+  if(has(outcomes,"ready"))youtubeRetryAttempt=0;
+  else if(youtubeMode&&Date.now()>=youtubeFeedValidUntil&&youtubeRetryAttempt<3)
+   youtubeRetryTimer=setTimeout(function(){if(youtubeMode&&!document.hidden)loadYouTubeEvents(false);},2000*Math.pow(2,youtubeRetryAttempt++));
   if(youtubeMode){
    noteYouTubeStatus();
    var empty=D("channel-items").querySelector(".loading");
@@ -1015,7 +1036,7 @@ function loadYouTubeEvents(){
    T(D("catalog-status"),youtubeStatus());
   }
  }
- http("/stream/youtube-hourly.json",function(status,body){complete(status,body,true);},8000);
+ http("/stream/youtube-hourly.json"+(manual?"?refresh="+Date.now():""),function(status,body){complete(status,body,true);},8000);
  http("/stream/youtube-report.json",function(status,body){complete(status,body,false);},8000);
 }
 
@@ -1084,7 +1105,7 @@ function officialEmbedUrl(c){
  if(c.liveId&&!youtubeEvent(e.channelId,c.liveId))return "";
  if(youtubeProvider(e)&&/^UC[A-Za-z0-9_-]{22}$/.test(e.channelId||"")){
    var event=youtubeEvent(e.channelId,c.liveId);
-   if(event)return event.external?"":"https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1";
+   if(event)return event.external||Date.now()>=event.expires?"":"https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1";
    return "";
  }
  if(e.provider==="twitch_channel"&&/^[A-Za-z0-9_]{3,25}$/.test(e.channel||"")){
@@ -1414,7 +1435,8 @@ function drawOfficialHome(){
   btn.setAttribute("data-channel-id",c.id);
   btn.appendChild(E("strong","channel-title",c.liveTitle||c.name));
   btn.appendChild(E("span","channel-classification",
-   entry.liveId?"● Ao vivo · "+entry.name+" · YouTube":entry.embed?"YouTube oficial · live conforme programação":"Site oficial · assistir na emissora"));
+   entry.liveId?(youtubeEvent(null,entry.liveId)&&Date.now()<youtubeEvent(null,entry.liveId).expires?
+     "● Ao vivo · ":"Aguardando revalidação · ")+entry.name+" · YouTube":entry.embed?"YouTube oficial · live conforme programação":"Site oficial · assistir na emissora"));
   on(btn,"click",function(){play(c);});
   row.appendChild(btn);
   var starred=isFavorited(c);
@@ -1471,7 +1493,7 @@ function drawCategories(){
   }
 }
 function refresh(){
- if(youtubeMode){loadOfficialDirectory();loadYouTubeEvents();return;}
+ if(youtubeMode){loadOfficialDirectory();loadYouTubeEvents(true);return;}
   if(globalSearchMode){runGlobalSearch();return;}
   closeAllGenres();category="all";cache={};treeErrors={};
   if(source==="lista-2"&&country==="ALL"){

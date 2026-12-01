@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {WATCHED,eligibleRun,shouldRetry,runIncidentKey,missedSchedules,saoPauloParts,shouldRecoverMissing,resumableFullAudit,canCloseRecoveredAuditIncident,githubContentsNeedsBlobFetch,decodeCanonicalGitBlob} from '../scripts/streamnow_ops_policy.mjs';
+import {WATCHED,eligibleRun,shouldRetry,runIncidentKey,missedSchedules,saoPauloParts,shouldRecoverMissing,resumableFullAudit,canCloseRecoveredAuditIncident,githubContentsNeedsBlobFetch,decodeCanonicalGitBlob,isQuietHours,youtubeNeedsIntervention} from '../scripts/streamnow_ops_policy.mjs';
 const run=(override={})=>({
  id:123,name:'Stream Now full-channel health audit',head_branch:'main',
  status:'completed',conclusion:'failure',run_attempt:1,
@@ -89,4 +89,20 @@ test('GitHub Contents API larger than 1MB uses Git blob SHA instead of empty con
  assert.ok(decoded.toString('utf8').startsWith('#EXTM3U'));
  assert.throws(()=>decodeCanonicalGitBlob(contents),/unavailable/);
  assert.throws(()=>decodeCanonicalGitBlob({encoding:'base64',content:'  '}),/empty/);
+});
+
+
+test("operational quiet hours are 22:00–08:00 in São Paulo",()=>{
+ assert.equal(isQuietHours("2026-12-01T00:59:00Z"),false);
+ assert.equal(isQuietHours("2026-12-01T01:00:00Z"),true);
+ assert.equal(isQuietHours("2026-12-01T10:59:00Z"),true);
+ assert.equal(isQuietHours("2026-12-01T11:00:00Z"),false);
+});
+test("only a confirmed stale permission failure requires immediate intervention",()=>{
+ const now="2026-12-01T03:00:00Z";
+ const report={health:{state:"degraded",last_verified_at:"2026-12-01T02:30:00Z",
+   api_breaker:{reason:"keyInvalid"}}};
+ assert.equal(youtubeNeedsIntervention(report,now),true);
+ assert.equal(youtubeNeedsIntervention({...report,health:{...report.health,api_breaker:{reason:"quotaExceeded"}}},now),false);
+ assert.equal(youtubeNeedsIntervention({...report,health:{...report.health,last_verified_at:"2026-12-01T02:55:00Z"}},now),false);
 });

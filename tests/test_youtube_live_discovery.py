@@ -309,6 +309,54 @@ class YouTubeLiveResearchTests(unittest.TestCase):
             yt.editorial.PARLIAMENTARY_KEYWORD))))
         self.assertEqual(report["api_eligible_curated_lives"],[])
 
+    def test_degraded_catalog_retains_live_and_archived_evidence_without_extending_expiry(self):
+        channel="UC"+"a"*22
+        expiry=(NOW+dt.timedelta(minutes=20)).isoformat()
+        row={"videoId":VID,"channelId":channel,"editorial_status":"approved",
+             "live_api_checked_at":NOW.isoformat(),"expires_at":expiry}
+        prior={"run_utc":NOW.isoformat(),"api_eligible_curated_lives":[row]}
+        for reason in ("quotaExceeded","keyInvalid"):
+            from urllib.error import HTTPError
+            import io
+            calls=[]
+            def fetch(endpoint,params):
+                calls.append(endpoint)
+                raise HTTPError("https://www.googleapis.com/youtube/v3/videos",403,"Forbidden",{},
+                    io.BytesIO(json.dumps({"error":{"errors":[{"reason":reason}]}}).encode()))
+            with tempfile.TemporaryDirectory() as directory:
+                state=Path(directory)/"state.json"
+                output=Path(directory)/"report.json"
+                output.write_text(json.dumps(prior))
+                with patch.multiple(yt,HOURLY_STATE=state,HOURLY_REPORT=output), \
+                     patch.dict("os.environ",{"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                     patch.object(yt,"official_ids",return_value={channel:{"name":"TV"}}):
+                    first=yt.run(NOW+dt.timedelta(minutes=1),fetch,hourly=True,search_mode="recheck")
+                    second=yt.run(NOW+dt.timedelta(minutes=25),fetch,hourly=True,search_mode="recheck")
+                self.assertEqual(first["health"]["state"],"degraded")
+                self.assertEqual(first["health"]["api_breaker"]["reason"],reason)
+                self.assertEqual(first["api_eligible_curated_lives"],[row])
+                self.assertEqual(first["health"]["last_verified_at"],NOW.isoformat())
+                self.assertFalse(second["api_calls"])
+                self.assertEqual(second["coverage"]["confirmed_lives"],0)
+                self.assertEqual(second["last_known_good"]["api_eligible_curated_lives"],[row])
+                self.assertEqual(calls,["channels"])
+
+    def test_retry_backoff_counts_all_transient_api_calls(self):
+        calls=[]
+        def fetch(endpoint,params):
+            calls.append(endpoint)
+            if len(calls)<3:
+                raise TimeoutError()
+            return {"items":[]}
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.multiple(yt,HOURLY_STATE=Path(directory)/"state.json",HOURLY_REPORT=Path(directory)/"report.json"), \
+                 patch.dict("os.environ",{"STREAMNOW_YOUTUBE_DATA_API_KEY":"dummy"}), \
+                 patch.object(yt,"official_ids",return_value={"UC"+"a"*22:{"name":"TV"}}), \
+                 patch.object(yt.time,"sleep") as sleeps:
+                report=yt.run(NOW,fetch,hourly=True,search_mode="recheck")
+        self.assertEqual(report["api_calls"],{"channels":3})
+        self.assertEqual([args.args[0] for args in sleeps.call_args_list],[1,2])
+
     def test_external_audit_separates_platform_restriction_and_review(self):
         ids=(VID,"abcdefghi02","abcdefghi03","abcdefghi04")
         report={"run_utc":NOW.isoformat(),"discovered_live_links":[{"videoId":vid,"channelId":ID} for vid in ids]}

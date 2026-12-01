@@ -63,7 +63,7 @@ jobs:
           mkdir -p dist
           cp -a site/. dist/
           cp data/youtube-live-report.json dist/
-          grep -Fq 'youtube-live-events-v21' dist/tv.html
+          grep -Fq 'youtube-live-events-v22' dist/tv.html
           python3 -m pip install --disable-pip-version-check Pillow==11.3.0
           python3 scripts/verify_streamnow_brand.py dist
           npx esbuild cloudflare/streamnow-pages.mjs --bundle --platform=browser --format=esm --outfile=dist/_worker.js
@@ -131,7 +131,7 @@ jobs:
               if [ "$actual" = "$expected" ] &&
                  [ "$(curl -sS --max-time 15 -o /dev/null -w '%{redirect_url}' "$origin/stream/youtube/")" = "$origin/stream/tv/?guide=youtube" ] &&
                  curl -fsS --max-time 15 -D /tmp/streamnow-youtube-headers.txt "$origin/stream/youtube-report.json?verify=$GITHUB_RUN_ID-$attempt" -o /tmp/streamnow-youtube.json &&
-                 grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v21' /tmp/streamnow-youtube-headers.txt &&
+                 grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v22' /tmp/streamnow-youtube-headers.txt &&
                  cmp -s dist/youtube-live-report.json /tmp/streamnow-youtube.json; then
                 count="$(grep -c '^#EXTINF:' /tmp/streamnow-published.m3u8 || true)"
                 printf 'Verified public Stream Now catalog checksum: %s; %s entries.\n' "$actual" "$count" | tee -a "$GITHUB_STEP_SUMMARY"
@@ -152,7 +152,7 @@ jobs:
             if curl -fsS --max-time 12 -D /tmp/streamnow-hourly-headers.txt \
                   "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                   -o /tmp/streamnow-hourly-production.json &&
-               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v21' /tmp/streamnow-hourly-headers.txt &&
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v22' /tmp/streamnow-hourly-headers.txt &&
                jq -e --arg expected "$expected" '.run_utc >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and .sports_discovery.policy_revision == 2) and
                  .coverage.confirmed_lives == (.coverage.eligible_embeds + .coverage.available_links)' \
                   /tmp/streamnow-hourly-production.json >/dev/null; then

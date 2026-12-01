@@ -3,7 +3,7 @@
 // No login, favorites, D1, catalog, or financial data are read or modified.
 import fs from "node:fs";
 import crypto from "node:crypto";
-import {WATCHED, eligibleRun, shouldRetry, runIncidentKey, missedSchedules, saoPauloParts, shouldRecoverMissing, resumableFullAudit, canCloseRecoveredAuditIncident, githubContentsNeedsBlobFetch, decodeCanonicalGitBlob} from "./streamnow_ops_policy.mjs";
+import {WATCHED, eligibleRun, shouldRetry, runIncidentKey, missedSchedules, saoPauloParts, shouldRecoverMissing, resumableFullAudit, canCloseRecoveredAuditIncident, githubContentsNeedsBlobFetch, decodeCanonicalGitBlob, isQuietHours, youtubeNeedsIntervention} from "./streamnow_ops_policy.mjs";
 
 const token=process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 const repo=process.env.GITHUB_REPOSITORY;
@@ -33,6 +33,8 @@ async function artifact(url){
  return Buffer.from(await r.arrayBuffer());
 }
 const now=new Date();
+const quiet=isQuietHours(now);
+const recoveryDispatched=new Set();
 const recent=await api("GET",base+"/actions/runs?per_page=100");
 const runs=(recent.workflow_runs||[]).filter(r=>WATCHED.has(r.name)&&r.head_branch==="main");
 const issues=await api("GET",base+"/issues?state=all&per_page=100");
@@ -41,15 +43,14 @@ const currentAlert=[];
 const summary=[];
 function title(key){return "[Stream Now OPS] "+key;}
 function findIssue(key){return issueList.find(x=>x.title===title(key));}
-async function openIncident(key,text){
+async function openIncident(key,text,critical=false){
  const old=findIssue(key);
- if(old){
-   // A workflow run ID is immutable. After it was resolved with verified proof,
-   // never reopen that same old failure on a later Sentinel heartbeat.
-   if(old.state==="closed" && key.startsWith("run:"))return old.number;
-   if(old.state==="closed")await api("PATCH",base+"/issues/"+old.number,{state:"open"});
-   return old.number;
+ if(!critical){
+   summary.push("Logged without an individual notification: "+key);
+   return old?.state==="open"?old.number:null;
  }
+ if(old)return old.number;  // Stable critical key limits repeat delivery.
+
  // Assigning the repository owner makes standard GitHub notifications possible,
  // provided that account's notification preferences allow delivery.
  const owner=repo.split("/")[0];
@@ -64,10 +65,14 @@ async function openIncident(key,text){
  currentAlert.push(key);
  return created.number;
 }
+async function postComment(number,body){
+ if(number&&!quiet)await api("POST",base+"/issues/"+number+"/comments",{body});
+}
 async function closeIncident(key,body){
+ if(quiet)return;
  const x=findIssue(key);
  if(!x || x.state!=="open")return;
- await api("POST",base+"/issues/"+x.number+"/comments",{body});
+ await postComment(x.number,body);
  await api("PATCH",base+"/issues/"+x.number,{state:"closed"});
 }
 function sameWorkflowSuperseded(r){
@@ -102,27 +107,23 @@ for(const run of recentFailures){
      ]);
      if(resumableFullAudit(run,jobData.jobs,artifactData.artifacts)){
        const marker="[SNOPS_FULL_RESUME:"+run.id+"]";
-       const comments=await api("GET",base+"/issues/"+issueNumber+"/comments?per_page=100");
+       const comments=issueNumber?await api("GET",base+"/issues/"+issueNumber+"/comments?per_page=100"):[];
        if(!comments.some(c=>String(c.body||"").includes(marker))){
          // New workflow code is required: the previous failed commit's
          // rerun-failed-jobs repeats its broken artifact extraction logic.
          await api("POST",base+"/actions/workflows/streamnow-full-channel-health.yml/dispatches",{
            ref:"main",inputs:{resume_run_id:String(run.id)}
          });
-         await api("POST",base+"/issues/"+issueNumber+"/comments",{
-           body:marker+"\\n**Reparação automática iniciada:** recuperando os 24 lotes já concluídos "+ 
-           "na versão atual do código. Nova verificação da publicação obrigatória. "+run.html_url
-         });
+         await postComment(issueNumber,marker+"\\n**Reparação automática iniciada:** recuperando os 24 lotes já concluídos "+
+           "na versão atual do código. Nova verificação da publicação obrigatória. "+run.html_url);
          summary.push("Resume 24 complete shards from full audit: "+run.id);
        }
        // Never start the incompatible old-SHA retry after dispatch or marker.
        continue;
      }
    }catch(e){
-     await api("POST",base+"/issues/"+issueNumber+"/comments",{
-       body:"**Falha na recuperação por artefatos:** "+String(e.message).slice(0,240)+
-         ". Auditoria permanece incompleta; intervenção necessária."
-     });
+     await postComment(issueNumber,"**Falha na recuperação por artefatos:** "+String(e.message).slice(0,240)+
+         ". Auditoria permanece incompleta; intervenção necessária.");
      // Do not fall through to an unsafe old-commit finalizer retry.
      continue;
    }
@@ -130,14 +131,10 @@ for(const run of recentFailures){
  if(shouldRetry(run,sameWorkflowSuperseded(run))){
    try{
      await api("POST",base+"/actions/runs/"+run.id+"/rerun-failed-jobs");
-     await api("POST",base+"/issues/"+issueNumber+"/comments",{
-       body:"Recuperação automática acionada: reexecução dos jobs falhos, **uma única vez**. Acompanhar: "+run.html_url
-     });
+     await postComment(issueNumber,"Recuperação automática acionada: reexecução dos jobs falhos, **uma única vez**. Acompanhar: "+run.html_url);
      summary.push("Retry once: "+run.id);
    }catch(e){
-     await api("POST",base+"/issues/"+issueNumber+"/comments",{
-       body:"**ESCALONAMENTO:** tentativa automática indisponível: "+String(e.message).slice(0,200)+". Necessária intervenção."
-     });
+     await postComment(issueNumber,"**ESCALONAMENTO:** tentativa automática indisponível: "+String(e.message).slice(0,200)+". Necessária intervenção.");
    }
  } else if(Number(run.run_attempt||1)>1){
    summary.push("Human intervention required: "+run.id);
@@ -158,24 +155,26 @@ for(const m of missed){
    "Não houve qualquer alteração nos dados de usuários.");
  // Single recovery dispatch per incident. Never endlessly reschedule a scan.
  if(shouldRecoverMissing(m.type,runs,now)){
-   const comments=await api("GET",base+"/issues/"+number+"/comments?per_page=100");
+   const comments=number?await api("GET",base+"/issues/"+number+"/comments?per_page=100"):[];
    const marker="[SNOPS_AUTO_RECOVERY_"+m.date+"_"+m.type+"]";
    if(!comments.some(c=>String(c.body||"").includes(marker))){
      const isDaily=m.type==="02";
      const workflow=isDaily?"daily-channel-autopilot.yml":"daily-channel-audits.yml";
      const input=isDaily?{ref:"main"}:{ref:"main",inputs:{agent:m.type}};
+     const name=isDaily?"DrivMatch - Autopiloto diario de canais":"Stream Now independent 04h and 06h channel audits";
+     const dispatched=runs.some(run=>run.name===name && run.event==="workflow_dispatch" &&
+       saoPauloParts(run.created_at).date===m.date &&
+       (isDaily||saoPauloParts(run.created_at).hour>=Number(m.type)+1));
+     if(dispatched||recoveryDispatched.has(workflow))continue;
      try{
+       recoveryDispatched.add(workflow);
        await api("POST",base+"/actions/workflows/"+workflow+"/dispatches",input);
-       await api("POST",base+"/issues/"+number+"/comments",{
-         body:marker+"\nExecução de recuperação solicitada automaticamente para "+m.type+"h. "+
-           "Sem exclusão de favoritos; o resultado será verificado no workflow."
-       });
+       await postComment(number,marker+"\nExecução de recuperação solicitada automaticamente para "+m.type+"h. "+
+           "Sem exclusão de favoritos; o resultado será verificado no workflow.");
        summary.push("Missed schedule dispatched once: "+m.type+"h");
      }catch(e){
-       await api("POST",base+"/issues/"+number+"/comments",{
-         body:marker+"\n**INTERVENÇÃO NECESSÁRIA:** não foi possível iniciar recuperação: "+
-           String(e.message).slice(0,240)
-       });
+       await postComment(number,marker+"\n**INTERVENÇÃO NECESSÁRIA:** não foi possível iniciar recuperação: "+
+           String(e.message).slice(0,240));
      }
    }
  }
@@ -241,6 +240,35 @@ if(!deploying){
      "Erro: "+String(e.message).slice(0,250)+"\n"+
      "É uma falha de verificação, não prova de exclusão de canais.");
  }
+}
+try {
+ const contents=await api("GET",base+"/contents/data/youtube-hourly-report.json?ref=main");
+ const report=JSON.parse(decodeCanonicalGitBlob(contents).toString("utf8"));
+ if(youtubeNeedsIntervention(report,now)){
+   await openIncident("youtube-api-permission",
+     "Catálogo do YouTube degradado e verificação vencida. A API informou uma falha de acesso que exige intervenção. "+
+     "Confira o relatório operacional no GitHub Actions.",true);
+ }
+} catch(error) {
+ summary.push("YouTube health read deferred: "+String(error.message).slice(0,120));
+}
+const day=saoPauloParts(now).date;
+const overnightFailures=runs.filter(run=>eligibleRun(run)&&["failure","timed_out","action_required"].includes(run.conclusion)&&
+  Date.now()-Date.parse(run.updated_at)<12*3600*1000);
+const groupedFailures=Object.fromEntries([...new Set(overnightFailures.map(run=>run.name))]
+  .map(name=>[name,overnightFailures.filter(run=>run.name===name).length]));
+if(!quiet && (overnightFailures.length || missed.length || summary.some(s=>/MISMATCH|Logged/.test(s))) &&
+    !findIssue("digest:"+day)){
+ try{
+   await api("POST",base+"/issues",{
+     title:title("digest:"+day),
+     body:"Resumo operacional de "+day+" (America/Sao_Paulo).\n\n"+
+          [...new Set(summary)].map(line=>"- "+line).join("\n")+
+          "\n\nFalhas por pipeline nas últimas 12h: "+JSON.stringify(groupedFailures)+
+          ". Agendamentos atrasados: "+missed.length+
+          ". Os logs do Sentinel contêm as verificações completas."
+   });
+ }catch(error){summary.push("Daily digest deferred: "+String(error.message).slice(0,120));}
 }
 const output=[
  "### Stream Now OPS Sentinel",

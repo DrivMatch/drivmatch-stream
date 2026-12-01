@@ -60,8 +60,7 @@ jobs:
           set -euo pipefail
           if [ -z "$STREAMNOW_YOUTUBE_DATA_API_KEY" ]; then
             echo '::warning::YouTube discovery blocked: STREAMNOW_YOUTUBE_DATA_API_KEY is missing.'
-            echo 'YouTube discovery blocked. Configure STREAMNOW_YOUTUBE_DATA_API_KEY.' >> "$GITHUB_STEP_SUMMARY"
-            exit 1
+            echo 'YouTube discovery blocked. Existing verification will be retained with its original expiry.' >> "$GITHUB_STEP_SUMMARY"
           fi
           case "$EVENT_SCHEDULE" in
             '') mode=${MONITOR_MODE:-release} ;;
@@ -77,9 +76,6 @@ jobs:
             reference=(--qualification-reference /tmp/streamnow-qualification-reference.json)
           fi
           python3 scripts/youtube_live_discovery.py --hourly --search-mode "$mode" "${reference[@]}"
-          if [ "$EVENT_NAME" = "push" ]; then
-            jq -e '.searches_attempted > 0 and .queries[0].country == "OTHER"' data/youtube-hourly-report.json >/dev/null
-          fi
           {
             echo '### YouTube live monitoring'
             echo 'Public and eligible confirmed lives use the official player. Source identity verification is reported independently.'
@@ -87,7 +83,7 @@ jobs:
             cat data/youtube-hourly-report.json
             echo '~~~'
           } >> "$GITHUB_STEP_SUMMARY"
-          python3 -c 'import json; from pathlib import Path; report=json.loads(Path("data/youtube-hourly-report.json").read_text()); assert report["auto_published"] == 0 and any(report[k] > 0 for k in ("searches_attempted","watchlist_responded","detail_batches")), "No successful live checks or invalid research output"'
+          jq -e '.auto_published == 0 and (.health.state == "verified" or .health.state == "degraded")' data/youtube-hourly-report.json >/dev/null
           git add -- data/youtube-hourly-report.json data/youtube-hourly-research.json
           git diff --cached --check
           git diff --cached --name-only | python3 scripts/streamnow_favorites_release_gate.py --mode changed-paths
@@ -97,6 +93,11 @@ jobs:
           git commit -m 'chore(channels): record YouTube live monitoring'
           git pull --rebase origin main
           git push origin HEAD:main
+          if [ "$EVENT_NAME" = "push" ]; then
+            jq -e '.health.state == "verified" and .searches_attempted > 0 and .queries[0].country == "OTHER"' data/youtube-hourly-report.json >/dev/null
+          elif jq -e '.health.state == "degraded"' data/youtube-hourly-report.json >/dev/null; then
+            echo '::warning::YouTube catalog degraded. Retained evidence and retry policy are recorded in the report.'
+          fi
       - name: Probe publisher sites using the daily Autopilot
         if: github.event_name == 'push'
         run: |
@@ -116,13 +117,13 @@ jobs:
             if curl -fsS --max-time 12 -D /tmp/streamnow-live-headers.txt \
                 "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                 -o /tmp/streamnow-live-production.json &&
-               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v21' /tmp/streamnow-live-headers.txt &&
+               grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v22' /tmp/streamnow-live-headers.txt &&
                jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and .sports_discovery.policy_revision == 3) and
                  (.publisher_qualification | has("baseline_profiles_examined")) and
                  (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
                    (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \
                    /tmp/streamnow-live-production.json >/dev/null; then
-              jq -c '{run_utc,coverage,editorial,sports_discovery,player_share,api_calls,read_quota,search_quota,publisher_qualification,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
+              jq -c '{run_utc,health,coverage,editorial,sports_discovery,player_share,api_calls,read_quota,search_quota,publisher_qualification,discovery_decisions,external_sample_audit,external_playback_policy,ended_video_ids}' \
                 /tmp/streamnow-live-production.json | tee -a "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

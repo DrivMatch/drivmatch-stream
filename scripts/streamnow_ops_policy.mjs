@@ -97,3 +97,16 @@ export function decodeCanonicalGitBlob(contents){
   if(!canonical.length)throw Error("Canonical GitHub playlist is empty");
   return canonical;
 }
+
+export function isQuietHours(now) {
+  const {hour}=saoPauloParts(now);
+  return hour>=22 || hour<8;
+}
+
+export function youtubeNeedsIntervention(report, now) {
+  const health=report?.health;
+  const age=health?.last_verified_at?Date.parse(now)-Date.parse(health.last_verified_at):Infinity;
+  return age>=20*60000 && health?.state==="degraded" &&
+    (["keyInvalid","accessNotConfigured","forbidden"].includes(health.api_breaker?.reason) ||
+     Boolean(report.errors?.includes("YOUTUBE_API_KEY_NOT_CONFIGURED")));
+}

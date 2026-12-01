@@ -13,6 +13,7 @@ import json
 import os
 import re
 import time
+import tempfile
 from zoneinfo import ZoneInfo
 from pathlib import Path
 import urllib.error
@@ -216,16 +217,55 @@ def recent_uploads(ids, fetch):
     return candidates, responded, errors
 
 
-def api_failure(stage, exc):
+def error_reason(exc):
     if isinstance(exc, urllib.error.HTTPError):
-        try:
-            reason = json.loads(exc.read(16384))["error"]["errors"][0]["reason"]
-        except (KeyError, IndexError, ValueError, TypeError):
-            reason = None
-        if reason in ("quotaExceeded","dailyLimitExceeded","keyInvalid","accessNotConfigured","rateLimitExceeded","invalidPageToken"):
-            return f"{stage}:{reason}"
-        return f"{stage}:HTTP_{exc.code}"
-    return f"{stage}:{type(exc).__name__}"
+        if not hasattr(exc,"youtube_reason"):
+            try:
+                exc.youtube_reason=json.loads(exc.read(16384))["error"]["errors"][0]["reason"]
+            except (KeyError,IndexError,ValueError,TypeError):
+                exc.youtube_reason=None
+        if exc.youtube_reason in ("quotaExceeded","dailyLimitExceeded","keyInvalid","accessNotConfigured",
+                                    "rateLimitExceeded","invalidPageToken","forbidden"):
+            return exc.youtube_reason
+        return f"HTTP_{exc.code}"
+    return type(exc).__name__
+
+
+def api_failure(stage, exc):
+    return f"{stage}:{error_reason(exc)}"
+
+
+def atomic_json(path, value):
+    fd, name=tempfile.mkstemp(prefix=path.name+".",dir=path.parent)
+    try:
+        with os.fdopen(fd,"w",encoding="utf-8") as stream:
+            json.dump(value,stream,indent=2,ensure_ascii=False)
+            stream.write("\n")
+        os.replace(name,path)
+    finally:
+        if os.path.exists(name):
+            os.unlink(name)
+
+
+CATALOG_LISTS=("api_eligible_curated_lives","confirmed_external_lives","discovered_live_links")
+
+
+def retain_verified_rows(report, prior, decided, degraded, now):
+    """Reuse only undecided rows. Their original verification and expiry stay intact."""
+    if not degraded:
+        return
+    seen={row["videoId"] for key in CATALOG_LISTS for row in report.get(key,[])} | decided
+    known_good={}
+    for key in CATALOG_LISTS:
+        for row in prior.get(key,[])+prior.get("last_known_good",{}).get(key,[]):
+            if row.get("editorial_status")=="approved" and row.get("videoId") not in seen:
+                seen.add(row["videoId"])
+                if row.get("expires_at","")>now.isoformat():
+                    report.setdefault(key,[]).append(row)
+                else:
+                    known_good.setdefault(key,[]).append(row)
+    if known_good:
+        report["last_known_good"]=known_good
 
 
 def search_pages(params, fetch, budget, saved, *, continue_search):
@@ -350,19 +390,60 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     api_counts={}
     transport=fetch
     allowance_misc=9950 if hourly else 50
+    breaker=data.get("api_breaker",{}) if hourly else {}
+    open_circuit=breaker.get("until","")>now.isoformat()
+    transient_streak=0
     def metered(endpoint,params):
-        nonlocal misc_used
-        if endpoint!="search":
-            if misc_used>=allowance_misc:
-                raise RuntimeError("daily-read-quota-exhausted")
-            misc_used+=1
-        api_counts[endpoint]=api_counts.get(endpoint,0)+1
-        return api_json(endpoint,params,transport)
+        nonlocal misc_used, open_circuit, breaker, transient_streak
+        if open_circuit:
+            raise RuntimeError("youtube-circuit-open")
+        for attempt in range(3 if endpoint!="search" else 1):
+            if endpoint!="search":
+                if misc_used>=allowance_misc:
+                    raise RuntimeError("daily-read-quota-exhausted")
+                misc_used+=1
+            api_counts[endpoint]=api_counts.get(endpoint,0)+1
+            try:
+                payload=api_json(endpoint,params,transport)
+                if not isinstance(payload,dict) or not isinstance(payload.get("items"),list):
+                    raise ValueError("Invalid YouTube results")
+                transient_streak=0
+                return payload
+            except Exception as exc:
+                reason=error_reason(exc)
+                if reason in {"quotaExceeded","dailyLimitExceeded","keyInvalid","accessNotConfigured","forbidden"}:
+                    pacific=now.astimezone(ZoneInfo("America/Los_Angeles"))
+                    reset=dt.datetime.combine(pacific.date()+dt.timedelta(days=1),dt.time(),
+                                              tzinfo=pacific.tzinfo).astimezone(dt.timezone.utc)
+                    until=reset if reason in {"quotaExceeded","dailyLimitExceeded"} else now+dt.timedelta(minutes=30)
+                    breaker={"reason":reason,"until":until.isoformat()}
+                    open_circuit=True
+                    raise
+                retryable=(isinstance(exc,TimeoutError) or reason=="rateLimitExceeded" or
+                           isinstance(exc,urllib.error.URLError) and not isinstance(exc,urllib.error.HTTPError) or
+                           isinstance(exc,urllib.error.HTTPError) and exc.code in (429,500,502,503,504))
+                if endpoint!="search" and retryable and attempt<2:
+                    time.sleep(2**attempt)
+                    continue
+                if retryable:
+                    transient_streak+=1
+                    if transient_streak>=2 or reason in ("rateLimitExceeded","HTTP_429"):
+                        breaker={"reason":"transient","until":(now+dt.timedelta(minutes=5)).isoformat()}
+                        open_circuit=True
+                raise
     fetch=metered
     region_metadata=data.get("region_metadata",{}) if hourly else {}
     market_codes=set(hourly_market_codes()) if hourly else set()
     checks=0;errors=[];verified=[];scanned=[];ended=[]
     decisions={}
+    decided=set()
+    valid_video_details=0
+    unique=[]
+    try:
+        prior_catalog=json.loads(output.read_text(encoding="utf-8"))
+    except (ValueError,OSError):
+        prior_catalog={}
+
     editor_counts={}
     cached_exclusions={}
     editorial_removed={}
@@ -394,11 +475,14 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     sites=dict(editorial_sites)
     prior_pending=set(qualification_baseline or [])
     profile_checks=set()
+    current_channels=set()
     proactive_checked=[]
     watch_ids=ids
     previous_qualifications=data.get("publisher_qualifications",{})
     if not os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
         errors.append("YOUTUBE_API_KEY_NOT_CONFIGURED")
+    elif open_circuit:
+        errors.append("YOUTUBE_API_CIRCUIT_OPEN:"+breaker.get("reason","unknown"))
     else:
         if hourly:
             utc = now.astimezone(dt.timezone.utc)
@@ -564,8 +648,13 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                                          "id":",".join(vid for vid,_ in batch)},fetch)
                 detail_batches+=1
                 by_id={v.get("id"):v for v in detail.get("items",[])}
+                if not by_id and batch:
+                    errors.append("videos:EMPTY_RESPONSE")
+                    continue
                 for vid,(key,channel) in batch:
                     item=by_id.get(vid) or {}
+                    decided.add(vid)
+                    valid_video_details+=bool(item)
                     sn=item.get("snippet") or {}
                     status=item.get("status") or {}
                     timings=item.get("liveStreamingDetails") or {}
@@ -649,7 +738,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                     else:
                         records[key]["access_state"]="LIVE_EMBED_API_ELIGIBLE" if (live and embeddable) else "NOT_LIVE_OR_EMBED_RESTRICTED"
             except Exception as exc: errors.append(api_failure("videos",exc))
-    if hourly and os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY"):
+    if hourly and os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") and not open_circuit:
         day=now.date().toordinal()
         region_metadata={channel:value for channel,value in region_metadata.items()
                          if day-value.get("day",0)<7}
@@ -754,9 +843,8 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                         publisher_pages=publisher_pages,publisher_qualifications=qualifications,
                         publisher_directory=directory,publisher_entities=entities,publisher_profile_attempts=attempts,
                         qualification_baseline=qualification_baseline,
-                        qualification_baseline_reference=baseline_reference)
-    state.write_text(json.dumps(snapshot,
-                                indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+                        qualification_baseline_reference=baseline_reference,api_breaker=breaker if open_circuit else {})
+    atomic_json(state,snapshot)
     report={"schema":1,"ended_video_ids":ended,"api_calls":api_counts,"read_quota":{"day":pacific_day,"used":misc_used,"available":allowance_misc},"run_utc":now.isoformat(),"searches_attempted":checks,
             "queries":scanned,"candidates_total":len(records),
             "api_eligible_curated_lives":[item for item in reviewed if item["embed_status"]!="EXTERNAL_ONLY"],
@@ -883,13 +971,28 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
         "sports_sites_checked":sum(bool(sites.get(page["url"],{}).get("sport")) for page in scanned_publishers),
         "active_calendar_signals":len(calendar),
         "eligible_embeds":sum(row["embed_status"]!="EXTERNAL_ONLY" for row in sporting)}
+    catalog_degraded=bool(any(error.startswith(("videos:","YOUTUBE_API_")) for error in errors)
+                          or (errors and not approved_rows))
+    retain_verified_rows(report,prior_catalog,decided|set(editorial_removed),catalog_degraded,now)
+    last_verified_at=(prior_catalog.get("health",{}).get("last_verified_at") or prior_catalog.get("run_utc")
+                      if catalog_degraded else now.isoformat())
+    report["health"]={"state":"degraded" if catalog_degraded else "verified",
+                      "attempted_at":now.isoformat(),"last_verified_at":last_verified_at,
+                      "verified_video_details":valid_video_details}
+    if open_circuit:
+        report["health"]["api_breaker"]=breaker
+    if catalog_degraded:
+        report["health"]["historical_entries"]=sum(len(rows) for rows in report.get("last_known_good",{}).values())
+        report["health"]["retained_entries"]=sum(row.get("live_api_checked_at")!=now.isoformat()
+            for key in CATALOG_LISTS for row in report.get(key,[]))
+    live_links=report.get("discovered_live_links",[])
     embeds=len(report["api_eligible_curated_lives"])
     external=len(report["confirmed_external_lives"])+len(live_links)
     report["coverage"]={"returned_candidates":len(unique) if os.environ.get("STREAMNOW_YOUTUBE_DATA_API_KEY") else 0,
         "confirmed_lives":embeds+external,"eligible_embeds":embeds,"available_links":external}
     if hourly:
         report["player_share"]=round(embeds/(embeds+external),4) if embeds+external else None
-    output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    atomic_json(output,report)
     return report
 
 if __name__=="__main__":

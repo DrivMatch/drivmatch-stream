@@ -304,13 +304,14 @@ async function main(){
       const verifiedAt=Date.parse(snapshot.run_utc);
       await page.clock.install({time:new Date(verifiedAt+25*60000)});
       let report=snapshot;
-      await page.route("**/stream/youtube-hourly.json",route=>route.fulfill({json:report}));
+      await page.route(/\/stream\/youtube-hourly\.json(?:\?|$)/,route=>route.fulfill({json:report}));
       await page.route("**/stream/youtube-report.json",route=>route.fulfill({status:404}));
       await page.route("https://www.youtube.com/embed/**",route=>route.fulfill({body:"Official player fixture"}));
       await page.goto(origin+"/stream/tv/");
       await page.locator("#youtube-shortcut").click();
-      await page.locator("#catalog-status").getByText(/expirou/).waitFor();
-      assert.equal(await page.locator("#channel-items .channel-btn").count(),0);
+      await page.locator("#result-count").getByText(/0 transmissões ao vivo · \d+ aguardando revalidação/).waitFor();
+      await page.locator("#channel-items .channel-btn").first().click();
+      assert.equal(await page.locator("#official-embed").isVisible(),false);
       await page.locator("#guide-tv").click();
       await page.locator("#channel-items .channel-btn").filter({hasText:"TV Brasil"}).waitFor();
       const freshTime=new Date(verifiedAt+25*60000);
@@ -323,16 +324,19 @@ async function main(){
       }
       await page.clock.fastForward(1000);
       await page.locator("#guide-youtube").click();
+      const manual=page.waitForResponse(r=>r.url().includes("/stream/youtube-hourly.json?refresh="));
+      await page.locator("#refresh").click();
+      await manual;
       const expected=report.coverage.confirmed_lives;
       await page.locator("#result-count").getByText(expected+" transmissões ao vivo",{exact:true}).waitFor();
       assert.equal(await page.locator("#channel-items .channel-btn").count(),Math.min(expected,60));
-      const embedded=report.api_eligible_curated_lives.find(row=>row.genre==="sports")||
-                     report.api_eligible_curated_lives[0];
-      assert.ok(embedded,"The production snapshot must include an embeddable row");
-      await page.locator("#search").fill(embedded.title);
-      await page.locator('.channel-btn[data-channel-id="youtube-video:'+embedded.videoId+'"]').click();
-      assert.match(await page.locator("#official-embed").getAttribute("src"),
-                   new RegExp("/embed/"+embedded.videoId+"\\?"));
+      const embedded=report.api_eligible_curated_lives.slice(0,5);
+      assert.ok(embedded.length,"The production snapshot must include embeddable rows");
+      for(const row of embedded){
+        await page.locator("#search").fill(row.title);
+        await page.locator('.channel-btn[data-channel-id="youtube-video:'+row.videoId+'"]').click();
+        assert.ok((await page.locator("#official-embed").getAttribute("src")).includes("/embed/"+row.videoId+"?"));
+      }
       await context.close();
     }
 
@@ -414,6 +418,8 @@ async function main(){
       await page.locator('#channel-items .channel-btn').filter({hasText:'Live pública temporária'}).click();
       assert.match(await page.locator('#official-embed').getAttribute('src'),/youtube\.com\/embed\/abcdefghi06/);
       assert.equal(await page.locator('#player-favorite').isDisabled(),true);
+      hourlyReport.ended_video_ids=["abcdefghi02"];
+      hourlyReport.api_eligible_curated_lives=hourlyReport.api_eligible_curated_lives.filter(row=>row.videoId!=="abcdefghi02");
       const reportApplied=page.waitForResponse(r=>r.url().endsWith('/stream/youtube-hourly.json'));
       await page.clock.fastForward(121000);
       await reportApplied;

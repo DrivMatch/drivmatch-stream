@@ -394,7 +394,7 @@ test("the account Worker serves only the fixed public YouTube reports",async()=>
   const fetched=[];
   globalThis.fetch=async(url)=>{
     fetched.push(url);
-    return Response.json({schema:1,api_eligible_curated_lives:[]});
+    return Response.json({schema:1,run_utc:new Date().toISOString(),api_eligible_curated_lives:[]});
   };
   try {
     for(const suffix of ["hourly","report"]){

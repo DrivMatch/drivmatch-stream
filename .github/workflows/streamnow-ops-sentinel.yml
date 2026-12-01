@@ -62,7 +62,11 @@ jobs:
           fi
           gh api "repos/$GITHUB_REPOSITORY/contents/data/youtube-hourly-report.json?ref=main" \
             --jq .content | base64 -d > /tmp/streamnow-heartbeat.json
-          age="$(python3 -c 'import datetime as d,json; r=json.load(open("/tmp/streamnow-heartbeat.json")); t=d.datetime.fromisoformat(r["run_utc"]); print(int((d.datetime.now(d.timezone.utc)-t).total_seconds()))')"
+          age="$(python3 -c 'import datetime as d,json; r=json.load(open("/tmp/streamnow-heartbeat.json")); h=r.get("health",{}); stamp=h.get("last_verified_at") if h else r.get("run_utc"); print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(stamp)).total_seconds()) if stamp else 999999)')"
+          if python3 -c 'import datetime as d,json; h=json.load(open("/tmp/streamnow-heartbeat.json")).get("health",{}); t=h.get("api_breaker",{}).get("until"); raise SystemExit(not (t and d.datetime.fromisoformat(t)>d.datetime.now(d.timezone.utc)))'; then
+            echo 'YouTube recovery deferred while the API circuit is open.'
+            exit 0
+          fi
           # Refresh with time to spare before the 20 minute editorial expiry.
           if [ "$age" -lt 600 ]; then
             echo "YouTube recovery skipped: monitoring report is fresh (age ${age}s)."
@@ -74,5 +78,7 @@ jobs:
             echo 'YouTube recovery skipped: a dispatch has already been attempted within 10 minutes.'
             exit 0
           fi
-          gh workflow run streamnow-youtube-hourly.yml --ref main -f monitor_mode=recheck
-          echo "YouTube recovery dispatched in recheck mode (age ${age}s, zero searches)."
+          mode=recheck
+          if [ "$age" -ge 7200 ]; then mode=release; fi
+          gh workflow run streamnow-youtube-hourly.yml --ref main -f monitor_mode="$mode"
+          echo "YouTube recovery dispatched in ${mode} mode (age ${age}s)."
