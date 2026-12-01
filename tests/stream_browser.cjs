@@ -310,7 +310,9 @@ async function main(){
       await page.goto(origin+"/stream/tv/");
       await page.locator("#youtube-shortcut").click();
       await page.locator("#result-count").getByText(/0 transmissões ao vivo · \d+ aguardando revalidação/).waitFor();
-      await page.locator("#channel-items .channel-btn").first().click();
+      const stale=page.locator("#channel-items .channel-btn").first();
+      assert.equal(await stale.getAttribute("aria-disabled"),"true");
+      await stale.dispatchEvent("click");
       assert.equal(await page.locator("#official-embed").isVisible(),false);
       await page.locator("#guide-tv").click();
       await page.locator("#channel-items .channel-btn").filter({hasText:"TV Brasil"}).waitFor();
@@ -336,6 +338,33 @@ async function main(){
         await page.locator("#search").fill(row.title);
         await page.locator('.channel-btn[data-channel-id="youtube-video:'+row.videoId+'"]').click();
         assert.ok((await page.locator("#official-embed").getAttribute("src")).includes("/embed/"+row.videoId+"?"));
+      }
+      await context.close();
+    }
+
+    // Cold starts during delayed publication retain only explicitly labeled evidence.
+    {
+      const context=await setup(true);
+      const page=await context.newPage();
+      const published=Date.now()-1000;
+      const row={channelId:"UC7QZIf0dta-XPXsp9Hv4dTw",videoId:"abcdefghi02",title:"Última live verificada",
+        editorial_status:"approved",identity:"CURATED_OFFICIAL",embed_status:"API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+        live_api_checked_at:new Date(published).toISOString(),expires_at:new Date(published+20*60000).toISOString()};
+      await page.route(/\/stream\/youtube-hourly\.json(?:\?|$)/,route=>route.fulfill({json:{
+        schema:1,run_utc:new Date(published).toISOString(),sports_discovery:{policy_revision:3},
+        editorial:{policy_version:3,parliamentary_rule_revision:3},ended_video_ids:["abcdefghi03"],
+        api_eligible_curated_lives:[row,{...row,videoId:"abcdefghi03",title:"Live comprovadamente encerrada"}]
+      }}));
+      await page.route("**/stream/youtube-report.json",route=>route.fulfill({status:503}));
+      await page.clock.install({time:published});
+      for(const minutes of [30,60,180,360]){
+        await page.clock.setSystemTime(published+minutes*60000);
+        await page.goto(origin+"/stream/tv/?guide=youtube");
+        await page.locator(".channel-btn[data-channel-id='youtube-video:abcdefghi02']").waitFor();
+        assert.match(await page.locator("#result-count").textContent(),/0 transmissões ao vivo · 1 aguardando revalidação/);
+        assert.equal(await page.locator(".channel-btn[data-channel-id='youtube-video:abcdefghi02']").getAttribute("aria-disabled"),"true");
+        assert.equal(await page.locator(".channel-btn[data-channel-id='youtube-video:abcdefghi03']").count(),0);
+        assert.equal(await page.locator("#official-embed").isVisible(),false);
       }
       await context.close();
     }
