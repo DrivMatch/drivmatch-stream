@@ -1114,7 +1114,7 @@ test("only public canonical logo permits embedding by email clients",async()=>{
  }
 });
 
-test("YouTube on-demand recovery requires an approved session, same origin and rate limit",async()=>{
+test("YouTube on-demand recovery requires an approved session, same origin and rate limit",async()=>withFakeSupabase(async()=>{
   const {env}=testEnvironment();
   const path="/stream/youtube-refresh";
   const method="POST";
@@ -1127,4 +1127,4 @@ test("YouTube on-demand recovery requires an approved session, same origin and r
   assert.equal((await worker.fetch(req(path,{method,headers:{...refresh,Cookie:session}}),env)).status,429);
   env.STREAM_LOGIN_LIMITER={limit:async()=>({success:true})};
   assert.equal((await worker.fetch(req(path,{method,headers:{...refresh,Cookie:session}}),env)).status,503);
-});
+}));
