@@ -94,7 +94,7 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
           if [ "$EVENT_NAME" = "push" ]; then
-            jq -e '.health.state == "verified" and .searches_attempted > 0 and .queries[0].country == "OTHER"' data/youtube-hourly-report.json >/dev/null
+            jq -e '.health.state == "verified" and .health.verified_video_details > 0' data/youtube-hourly-report.json >/dev/null
           elif jq -e '.health.state == "degraded"' data/youtube-hourly-report.json >/dev/null; then
             echo '::warning::YouTube catalog degraded. Retained evidence and retry policy are recorded in the report.'
           fi
@@ -118,7 +118,7 @@ jobs:
                 "https://streamnow-2o1.pages.dev/stream/youtube-hourly.json?verify=$GITHUB_RUN_ID-$attempt" \
                 -o /tmp/streamnow-live-production.json &&
                grep -Eiq '^x-streamnow-youtube-guide:[[:space:]]*live-events-v22' /tmp/streamnow-live-headers.txt &&
-               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and .sports_discovery.policy_revision == 3) and
+               jq -e --arg expected "$expected" '.schema == 1 and .run_utc >= $expected and .health.state == "verified" and .health.last_verified_at >= $expected and has("player_share") and (.editorial.policy_version == 3 and .editorial.parliamentary_rule_revision == 3 and .sports_discovery.policy_revision == 3) and
                  (.publisher_qualification | has("baseline_profiles_examined")) and
                  (.coverage.confirmed_lives == ((.api_eligible_curated_lives | length) +
                    (.confirmed_external_lives | length) + (.discovered_live_links | length)))' \
