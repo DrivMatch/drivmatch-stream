@@ -1,0 +1,58 @@
+name: Stream Now — Production QA
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Public catalog check or full authenticated QA"
+        type: choice
+        options: [public, authenticated]
+        default: public
+
+permissions:
+  contents: read
+
+concurrency:
+  group: streamnow-production-qa
+  cancel-in-progress: false
+
+jobs:
+  public-check:
+    if: github.ref == 'refs/heads/main' && inputs.mode == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-audit --no-fund playwright@1.58.2
+      - name: Observe the public Cloudflare catalog
+        shell: bash
+        run: |
+          set -o pipefail
+          node tests/streamnow_live_production.cjs --public | tee -a "$GITHUB_STEP_SUMMARY"
+
+  authenticated-check:
+    if: github.ref == 'refs/heads/main' && inputs.mode == 'authenticated'
+    environment: streamnow-production-qa
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - name: Validate playback and revoke the QA session
+        shell: bash
+        env:
+          STREAMNOW_QA_EMAIL: ${{ secrets.STREAMNOW_QA_EMAIL }}
+          STREAMNOW_QA_PASSWORD: ${{ secrets.STREAMNOW_QA_PASSWORD }}
+        run: |
+          set -o pipefail
+          node tests/streamnow_live_production.cjs | tee -a "$GITHUB_STEP_SUMMARY"
