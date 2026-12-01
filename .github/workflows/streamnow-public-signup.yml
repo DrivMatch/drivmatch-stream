@@ -5,6 +5,9 @@ on:
     paths:
       - 'cloudflare/independent-access.mjs'
       - 'cloudflare/youtube-reports.mjs'
+      - 'cloudflare/youtube-catalog.mjs'
+      - 'wrangler.independent.toml.example'
+      - 'tests/streamnow_youtube_catalog.test.mjs'
       - 'site/tv.html'
       - 'site/tv.js'
       - 'site/tv.css'
@@ -22,6 +25,9 @@ on:
     paths:
       - 'cloudflare/independent-access.mjs'
       - 'cloudflare/youtube-reports.mjs'
+      - 'cloudflare/youtube-catalog.mjs'
+      - 'wrangler.independent.toml.example'
+      - 'tests/streamnow_youtube_catalog.test.mjs'
       - 'site/tv.html'
       - 'site/tv.js'
       - 'site/tv.css'
@@ -48,6 +54,7 @@ jobs:
       - name: Verify backend syntax and public registration with account isolation
         run: |
           node --check cloudflare/independent-access.mjs
+          node --test tests/streamnow_youtube_catalog.test.mjs
           python3 -m unittest discover -s tests -p 'test_streamnow_favorites_db_lock.py' -v
           node --check cloudflare/admin-console.mjs
           node --test tests/independent_access.test.mjs tests/streamnow_pages_accounts.test.mjs tests/stripe_tasting.test.mjs tests/streamnow_favorites_data_safety.test.mjs tests/streamnow_universal_favorites_scope.test.mjs tests/streamnow_account_favorites_server_freeze.test.mjs tests/streamnow_multidevice_favorites.test.mjs tests/streamnow_favorites_constitution_v2.test.mjs
@@ -124,10 +131,15 @@ jobs:
             --command "SELECT COUNT(*) AS n FROM sqlite_master WHERE type='trigger' AND name IN ('stream_favorites_emergency_no_delete','stream_favorites_emergency_no_update','stream_favorites_immutable_insert_archive');" > /tmp/favorites-triggers.json
           jq -e '.[0].success == true and .[0].results[0].n == 3' /tmp/favorites-triggers.json >/dev/null || { echo "::error::P0 favorite immutability triggers missing"; exit 1; }
           echo "P0 favorites existing archive and immutable D1 triggers verified." >> "$GITHUB_STEP_SUMMARY"
-      - name: Deploy same shared account Worker without changing secrets
+      - name: Deploy existing Worker with protected YouTube credential
+        env:
+          YOUTUBE_DEPLOY_KEY: ${{ secrets.STREAMNOW_YOUTUBE_DATA_API_KEY }}
         run: |
+          set -euo pipefail
+          test -n "$YOUTUBE_DEPLOY_KEY"
           npx wrangler deploy --keep-vars --config wrangler.independent.toml
-          echo "Existing Stream account Worker updated with public self-signup." >> "$GITHUB_STEP_SUMMARY"
+          printf '%s' "$YOUTUBE_DEPLOY_KEY" | npx wrangler secret put STREAMNOW_YOUTUBE_DATA_API_KEY --config wrangler.independent.toml
+          echo "Existing Worker deployed with a five-minute trigger and a shared nine-minute cooldown." >> "$GITHUB_STEP_SUMMARY"
       - name: Smoke-test live signup on official Pages and Worker
         shell: bash
         run: |
@@ -162,3 +174,24 @@ jobs:
           curl -fsS --retry 5 --max-time 15 \
             https://drivmatch-stream-v2-test.drivmatch.workers.dev/stream/youtube-report.json \
             | jq -e '.schema == 1 and (.api_eligible_curated_lives | type == "array")'
+
+
+      - name: Verify real Cloudflare Cron and persistent catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in {1..36}; do
+            if curl -fsS -D /tmp/streamnow-catalog-headers --max-time 10 \
+                 https://streamnow-2o1.pages.dev/stream/youtube-hourly.json -o /tmp/streamnow-catalog-body &&
+               grep -Eiq '^x-streamnow-youtube-source:[[:space:]]*cloudflare-revalidation' /tmp/streamnow-catalog-headers &&
+               jq -e --arg started "$(date -u -d '20 minutes ago' +%Y-%m-%dT%H:%M:%S)" \
+                 '.health.state == "verified" and .health.last_verified_at[:19] >= $started
+                  and .revalidation.used > 0 and .revalidation.used <= .revalidation.limit' \
+                 /tmp/streamnow-catalog-body >/dev/null; then
+              jq -c '{run_utc,coverage,revalidation}' /tmp/streamnow-catalog-body | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::Cloudflare did not publish a fresh operational catalog in the observed window."
+          exit 1

@@ -5,6 +5,7 @@
  * Production is NOT changed by adding this module.
  */
 import legacy from "./stream-proxy.mjs";
+import {hourlyPath, refreshPath, serveOperationalCatalog, updateCatalog} from "./youtube-catalog.mjs";
 import {serveYouTubeReport} from "./youtube-reports.mjs";
 import {renderAccessConsole} from "./admin-console.mjs";
 import {startTasting,tastingConfig,tastingRecord,tastingStatus} from "./stripe-tasting.mjs";
@@ -592,7 +593,8 @@ async function proxyLegacy(request, env, url) {
 }
 async function handle(request, env) {
   const url = new URL(request.url), path = url.pathname, method = request.method;
-  const youtubeReport = await serveYouTubeReport(request);
+  const youtubeReport = path===hourlyPath && (method==="GET"||method==="HEAD")
+    ? await serveOperationalCatalog(request,env) : await serveYouTubeReport(request);
   if (youtubeReport) return youtubeReport;
   if (Object.hasOwn(PUBLIC_ASSETS,path)) {
     if (method !== "GET" && method !== "HEAD") return plain(405,"Method Not Allowed");
@@ -610,6 +612,16 @@ async function handle(request, env) {
   if (path === "/stream" && (method === "GET" || method === "HEAD"))
     return redirect(url.origin, "/stream/");
   const user = await currentUser(request, env);
+  if (path===refreshPath) {
+    if (method!=="POST") return plain(405,"Method Not Allowed");
+    if (!user) return plain(401,"Autenticação necessária.");
+    if (request.headers.get("Origin")!==url.origin || request.headers.get("X-StreamNow-Refresh")!=="youtube")
+      return plain(403,"Origem inválida.");
+    if (!await limit(request,env,"youtube-refresh")) return plain(429,"Muitas tentativas. Tente mais tarde.");
+    const result=await updateCatalog(env);
+    if (result==="verified" || result==="cooldown") return serveOperationalCatalog(new Request(new URL(hourlyPath,url.origin)),env);
+    return plain(503,"Revalidação temporariamente indisponível.");
+  }
   const requestedAdmin = url.searchParams.get("next") === "admin";
   if (method === "GET" && path === "/stream/login")
     return user ? redirect(url.origin, requestedAdmin && requireAdmin(user) ? "/stream/admin" : "/stream/") :
@@ -1103,6 +1115,10 @@ async function handle(request, env) {
   return proxyLegacy(request,env,url);
 }
 export default {
+  async scheduled(_event,env) {
+    const status=await updateCatalog(env);
+    if (status!=="cooldown") console.log("youtube-catalog",status);
+  },
   async fetch(request, env) {
     try {return await handle(request,env);}
     catch {return plain(503,"Serviço temporariamente indisponível.");}

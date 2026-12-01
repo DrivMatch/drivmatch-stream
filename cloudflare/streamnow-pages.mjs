@@ -1,3 +1,4 @@
+import {hourlyPath} from "./youtube-catalog.mjs";
 import {serveYouTubeReport} from "./youtube-reports.mjs";
 import legacy, {serveCatalog} from "./stream-proxy.mjs";
 import {filterVerifiedFailedStreams} from "./catalog-health.mjs";
@@ -43,6 +44,12 @@ export default {
       if (request.method!=="GET"&&request.method!=="HEAD")
         return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
       return new Response(null,{status:302,headers:{...privateNoStore,Location:"/stream/tv/?guide=youtube"}});
+    }
+    if (url.pathname===hourlyPath && env.STREAM_ACCOUNTS?.fetch) {
+      try {
+        const operational=await env.STREAM_ACCOUNTS.fetch(request);
+        if (operational.ok && operational.headers.get("X-StreamNow-YouTube-Guide")==="live-events-v22") return operational;
+      } catch {}
     }
     const youtubeReport=await serveYouTubeReport(request,{assets:env.ASSETS});
     if(youtubeReport)return youtubeReport;

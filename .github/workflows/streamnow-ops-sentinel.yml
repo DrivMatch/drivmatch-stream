@@ -53,6 +53,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          if curl -fsS --max-time 8 -D /tmp/streamnow-catalog-source \
+                https://streamnow-2o1.pages.dev/stream/youtube-hourly.json -o /tmp/streamnow-cloudflare-live.json &&
+             grep -Eiq '^x-streamnow-youtube-source:[[:space:]]*cloudflare-revalidation' /tmp/streamnow-catalog-source &&
+             jq -e --arg cutoff "$(date -u -d '18 minutes ago' +%Y-%m-%dT%H:%M:%S)" \
+               '.health.state == "verified" and .health.last_verified_at[:19] >= $cutoff and .coverage.confirmed_lives > 0' \
+               /tmp/streamnow-cloudflare-live.json >/dev/null; then
+            echo 'Cloudflare verification is current; GitHub recovery is idle.'
+            exit 0
+          fi
           route="repos/$GITHUB_REPOSITORY/actions/workflows/streamnow-youtube-hourly.yml/runs"
           runs="$(gh api "$route?branch=main&per_page=20")"
           active="$(jq '[.workflow_runs[] | select(.status != "completed")] | length' <<< "$runs")"

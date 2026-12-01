@@ -26,3 +26,6 @@ namespace_id = "13001"
   [ratelimits.simple]
   limit = 8
   period = 60
+
+[triggers]
+crons = ["3-59/5 * * * *"]

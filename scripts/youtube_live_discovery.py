@@ -389,7 +389,7 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
     misc_used=int(misc_meter.get("used",0)) if misc_meter.get("day")==pacific_day else 0
     api_counts={}
     transport=fetch
-    allowance_misc=9950 if hourly else 50
+    allowance_misc=9450 if hourly else 50  # Reserve 500 read units for Cloudflare revalidation.
     breaker=data.get("api_breaker",{}) if hourly else {}
     open_circuit=breaker.get("until","")>now.isoformat()
     transient_streak=0

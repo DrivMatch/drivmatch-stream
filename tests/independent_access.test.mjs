@@ -1113,3 +1113,18 @@ test("only public canonical logo permits embedding by email clients",async()=>{
   assert.equal(response.headers.get("Content-Type"),"image/webp");
  }
 });
+
+test("YouTube on-demand recovery requires an approved session, same origin and rate limit",async()=>{
+  const {env}=testEnvironment();
+  const path="/stream/youtube-refresh";
+  const method="POST";
+  const refresh={"X-StreamNow-Refresh":"youtube"};
+  assert.equal((await worker.fetch(req(path,{method,headers:refresh}),env)).status,401);
+  const session=cookie(await login(users[1].email,users[1].password,env));
+  assert.equal((await worker.fetch(req(path,{method,headers:{Cookie:session}}),env)).status,403);
+  assert.equal((await worker.fetch(req(path,{method,headers:{...refresh,Cookie:session,Origin:"https://other.example"}}),env)).status,403);
+  env.STREAM_LOGIN_LIMITER={limit:async()=>({success:false})};
+  assert.equal((await worker.fetch(req(path,{method,headers:{...refresh,Cookie:session}}),env)).status,429);
+  env.STREAM_LOGIN_LIMITER={limit:async()=>({success:true})};
+  assert.equal((await worker.fetch(req(path,{method,headers:{...refresh,Cookie:session}}),env)).status,503);
+});

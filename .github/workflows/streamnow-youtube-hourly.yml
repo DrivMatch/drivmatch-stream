@@ -2,9 +2,8 @@ name: Stream Now YouTube live monitoring
 
 on:
   schedule:
-    - cron: '7,27,47 * * * *'
+    - cron: '47 * * * *'
     - cron: '17 * * * *'
-    - cron: '37,57 * * * *'
   workflow_dispatch:
     inputs:
       monitor_mode:
@@ -64,7 +63,7 @@ jobs:
           fi
           case "$EVENT_SCHEDULE" in
             '') mode=${MONITOR_MODE:-release} ;;
-            '7,27,47 * * * *') mode=channel ;;
+            '47 * * * *') mode=channel ;;
             '17 * * * *') mode=global ;;
             *) mode=recheck ;;
           esac
