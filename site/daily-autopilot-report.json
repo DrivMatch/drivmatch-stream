@@ -1,7 +1,7 @@
 {
-  "community_candidates_research_only": 12475,
+  "community_candidates_research_only": 12309,
   "curated_candidates": 6870,
-  "date_utc": "2026-12-01",
+  "date_utc": "2026-12-02",
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
   "not_tested_this_run": 5670,
   "open_web_research": {
@@ -49,24 +49,24 @@
     ],
     "note": "Public search results only; approval/provenance pending; not included in playable catalog",
     "pages_attempted": 7,
-    "pages_responded": 4,
+    "pages_responded": 3,
     "pages_unavailable": [
       "reddit-legal-iptv",
       "reddit-public-tv",
-      "youtube-official-live"
+      "youtube-official-live",
+      "youtube-free-movies"
     ],
     "surfaces_reached": [
       "github-new-free-tv",
       "github-official-hls",
-      "youtube-free-movies",
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 77,
+  "published_added": 15,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5104,
-  "published_removed": 86,
-  "published_unchanged": 5027,
+  "published_healthy": 5088,
+  "published_removed": 31,
+  "published_unchanged": 5073,
   "schema": 1,
   "source_counts": {
     "biskyt-open": 2,
@@ -81,21 +81,21 @@
     "freetv-pt": 14,
     "freetv-us": 25,
     "iptv-org-ar": 92,
-    "iptv-org-br": 277,
-    "iptv-org-ca": 230,
+    "iptv-org-br": 264,
+    "iptv-org-ca": 227,
     "iptv-org-cl": 143,
     "iptv-org-co": 65,
-    "iptv-org-de": 253,
-    "iptv-org-es": 247,
+    "iptv-org-de": 237,
+    "iptv-org-es": 238,
     "iptv-org-fr": 196,
-    "iptv-org-in": 751,
-    "iptv-org-it": 275,
+    "iptv-org-in": 753,
+    "iptv-org-it": 267,
     "iptv-org-mx": 113,
-    "iptv-org-pt": 47,
-    "iptv-org-uk": 202,
-    "iptv-org-us": 1344,
+    "iptv-org-pt": 45,
+    "iptv-org-uk": 188,
+    "iptv-org-us": 1338,
     "iptv-org-uy": 9,
-    "iptv-org-world": 7973,
+    "iptv-org-world": 7876,
     "nexonic-all": 4160,
     "nexonic-open": 4107,
     "rw1986-fast-research": 258,
@@ -106,6 +106,6 @@
   "sources_total": 31,
   "state": "COMPLETED",
   "tested": 1200,
-  "tested_failed": 319,
-  "tested_ok": 881
+  "tested_failed": 328,
+  "tested_ok": 872
 }

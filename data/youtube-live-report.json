@@ -2,29 +2,53 @@
   "schema": 1,
   "ended_video_ids": [],
   "api_calls": {
-    "search": 2
+    "search": 2,
+    "videos": 1
   },
   "read_quota": {
     "day": "2026-12-01",
-    "used": 0,
+    "used": 1,
     "available": 50
   },
-  "run_utc": "2026-12-01T23:19:35.492648+00:00",
+  "run_utc": "2026-12-02T03:48:54.998853+00:00",
   "searches_attempted": 2,
   "queries": [
     {
       "genre": "sports",
-      "country": "OTHER",
-      "term": "live official tennis ATP WTA"
+      "country": "US",
+      "term": "NFL live official"
     },
     {
       "genre": "sports",
       "country": "OTHER",
-      "term": "live official basketball NBA FIBA"
+      "term": "live official football soccer federation"
     }
   ],
-  "candidates_total": 17,
-  "api_eligible_curated_lives": [],
+  "candidates_total": 37,
+  "api_eligible_curated_lives": [
+    {
+      "id": "ytlive:C96oohpWBGw",
+      "name": "LiveNOW from FOX",
+      "code": "US",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
+      "videoId": "C96oohpWBGw",
+      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
+      "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
+      "channel_key": "us-livenow-fox-youtube",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-02T03:48:54.998853+00:00",
+      "started_utc": "2026-03-12T22:53:41Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-02T05:48:54.998853+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio"
+    }
+  ],
   "confirmed_external_lives": [],
   "auto_published": 0,
   "errors": [],
@@ -33,8 +57,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 0,
-    "approved": 0,
+    "confirmed_before_filter": 1,
+    "approved": 1,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -51,8 +75,12 @@
     },
     "held_video_ids": {},
     "excluded_languages": {},
-    "languages": {},
-    "categories": {}
+    "languages": {
+      "en": 1
+    },
+    "categories": {
+      "news": 1
+    }
   },
   "sports_discovery": {
     "policy_revision": 3,
@@ -72,14 +100,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-01T23:19:35.492648+00:00",
-    "last_verified_at": "2026-12-01T23:19:35.492648+00:00",
-    "verified_video_details": 0
+    "attempted_at": "2026-12-02T03:48:54.998853+00:00",
+    "last_verified_at": "2026-12-02T03:48:54.998853+00:00",
+    "verified_video_details": 1
   },
   "coverage": {
-    "returned_candidates": 0,
-    "confirmed_lives": 0,
-    "eligible_embeds": 0,
+    "returned_candidates": 1,
+    "confirmed_lives": 1,
+    "eligible_embeds": 1,
     "available_links": 0
   }
 }
