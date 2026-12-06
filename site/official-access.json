@@ -60,6 +60,16 @@
   ],
   "free": [
     {
+      "id": "br-tv-globo-oficial",
+      "name": "TV Globo — ao vivo (Globoplay)",
+      "code": "BR",
+      "genre": "other",
+      "lang": "pt",
+      "url": "https://globoplay.globo.com/tv-globo/ao-vivo/9910452/",
+      "access": "Sinal aberto no Globoplay, conforme região",
+      "notes": "Programação ao vivo no site oficial; pode exigir Conta Globo gratuita e localização. A disponibilidade regional e a reprodução na Samsung não foram verificadas. Acesso externo, sem incorporação ou retransmissão."
+    },
+    {
       "id": "br-cazetv",
       "name": "CazéTV (oficial)",
       "code": "BR",
