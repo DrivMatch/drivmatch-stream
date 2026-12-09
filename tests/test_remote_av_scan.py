@@ -1,0 +1,27 @@
+import sys
+import unittest
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+from remote_av_scan import sample
+
+class AcquisitionTests(unittest.TestCase):
+    def test_master_media_segment(self):
+        payload=bytes([0x47])+bytes(187)
+        calls=[]
+        def getter(url,limit,**kw):
+            calls.append(url)
+            return {
+                "https://example.org/master.m3u8":b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1000\nmedia.m3u8",
+                "https://example.org/media.m3u8":b"#EXTM3U\n#EXTINF:5,\nsegment.ts",
+                "https://example.org/segment.ts":payload*3,
+            }[url]
+        self.assertEqual(sample("https://example.org/master.m3u8",getter,lambda u:u.startswith("https://example.org/")),payload*3)
+        self.assertEqual(len(calls),3)
+    def test_protected_and_unsupported(self):
+        for tag in ("#EXT-X-KEY:METHOD=AES-128", "#EXT-X-MAP:URI=x", "#EXT-X-ENDLIST"):
+            with self.subTest(tag=tag), self.assertRaises(ValueError):
+                sample("https://example.org/a",lambda *a,**k:("#EXTM3U\n"+tag+"\n#EXTINF:5,\nx.ts").encode(),lambda u:True)
+    def test_reject_external_target(self):
+        with self.assertRaises(ValueError):
+            sample("https://example.org/a",lambda *a,**k:b"#EXTM3U\n#EXTINF:5,\nhttp://localhost/x.ts",lambda u:u.startswith("https://example.org/"))
+if __name__=="__main__":unittest.main()
