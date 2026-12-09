@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T11:04:48.972868+00:00",
+  "updated_at": "2026-12-09T18:34:46.097032+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -461,13 +461,13 @@
       "title": "DW News livestream | Headline news from around the world",
       "channelTitle": "DW News",
       "topic": "news",
-      "countryHint": "DE",
+      "countryHint": "QA",
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00",
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-09T11:04:48.972868+00:00",
+      "editorial_checked_at": "2026-12-09T18:34:46.097032+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -486,7 +486,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCupvZG-5ko_eiXAupbDfxWw:GotlA1KKWoo": {
       "videoId": "GotlA1KKWoo",
@@ -498,7 +498,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q:KQhNZQ_Uag8": {
       "videoId": "KQhNZQ_Uag8",
@@ -510,7 +510,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -522,9 +522,9 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00",
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-09T11:04:48.972868+00:00",
+      "editorial_checked_at": "2026-12-09T18:34:46.097032+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -555,7 +555,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCXoAjrdHFa2hEL3Ug8REC1w:gP7872YRFDk": {
       "videoId": "gP7872YRFDk",
@@ -567,7 +567,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UChirEOpgFCupRAk5etXqPaA:DxmDPrfinXY": {
       "videoId": "DxmDPrfinXY",
@@ -579,7 +579,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCQfwfsi5VrQ8yKZ-UWmAEFg:HvZt-nh9sGg": {
       "videoId": "HvZt-nh9sGg",
@@ -591,7 +591,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:gCNeDWCI0vo": {
       "videoId": "gCNeDWCI0vo",
@@ -603,9 +603,9 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00",
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-09T11:04:48.972868+00:00",
+      "editorial_checked_at": "2026-12-09T18:34:46.097032+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -628,7 +628,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCfiwzLy-8yKzIbsmZTzxDgw:FelGGahCbS8": {
       "videoId": "FelGGahCbS8",
@@ -640,7 +640,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UCfiwzLy-8yKzIbsmZTzxDgw:N8xxOD0nT1Y": {
       "videoId": "N8xxOD0nT1Y",
@@ -652,7 +652,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UC0LSnqrwqtMwl2YwfUpO66g:TiPYdMXt_XI": {
       "videoId": "TiPYdMXt_XI",
@@ -676,7 +676,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     },
     "UC1_E8NeF5QHY2dtdLRBCCLA:NQjabLGdP5g": {
       "videoId": "NQjabLGdP5g",
@@ -713,10 +713,34 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-09T02:56:23.622657+00:00"
+    },
+    "UCoMdktPbSTixAyNGwb-UYkQ:53SxFKpbKDE": {
+      "videoId": "53SxFKpbKDE",
+      "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
+      "title": "Watch Sky News live",
+      "channelTitle": "Sky News",
+      "topic": "news",
+      "countryHint": "QA",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+    },
+    "UCgrNz-aDmcr2uuto8_DL2jg:0i7n3r01L2U": {
+      "videoId": "0i7n3r01L2U",
+      "channelId": "UCgrNz-aDmcr2uuto8_DL2jg",
+      "title": "🔴 Watch CGTN LIVE 24/7 #CGTNLIVE",
+      "channelTitle": "CGTN",
+      "topic": "news",
+      "countryHint": "QA",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
     }
   },
   "api_meter": {
     "day": "2026-12-09",
-    "used": 1
+    "used": 2
   }
 }

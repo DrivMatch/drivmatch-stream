@@ -1,13 +1,13 @@
 {
-  "community_candidates_research_only": 12827,
-  "curated_candidates": 8972,
+  "community_candidates_research_only": 12826,
+  "curated_candidates": 8913,
   "date_utc": "2026-12-09",
-  "expansion_exact_url_duplicates": 2500,
-  "expansion_passed": 256,
-  "expansion_tested": 342,
-  "expansion_unique_signals": 1715,
+  "expansion_exact_url_duplicates": 2391,
+  "expansion_passed": 320,
+  "expansion_tested": 409,
+  "expansion_unique_signals": 1797,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7772,
+  "not_tested_this_run": 7713,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -61,18 +61,18 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 513,
+  "published_added": 581,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 2415,
-  "published_removed": 12,
-  "published_unchanged": 1902,
+  "published_healthy": 2935,
+  "published_removed": 61,
+  "published_unchanged": 2354,
   "schema": 1,
   "source_counts": {
     "biskyt-open": 2,
     "biskyt-open-all": 2,
     "broadcastatlas-official": 819,
     "coldopen-publisher": 94,
-    "doubo-public": 3122,
+    "doubo-public": 3095,
     "freecasthub": 98,
     "freetv-br": 6,
     "freetv-main": 1459,
@@ -97,9 +97,9 @@
     "iptv-org-uy": 9,
     "iptv-org-world": 8031,
     "m3uplayerpro-public": 1005,
-    "nanobuo-italy-research": 297,
-    "nexonic-all": 4563,
-    "nexonic-open": 4503,
+    "nanobuo-italy-research": 296,
+    "nexonic-all": 4420,
+    "nexonic-open": 4360,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
@@ -110,9 +110,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 176,
-  "teleonline_spain_passed": 96,
+  "teleonline_spain_passed": 98,
   "teleonline_spain_tested": 176,
   "tested": 1200,
-  "tested_failed": 392,
-  "tested_ok": 808
+  "tested_failed": 379,
+  "tested_ok": 821
 }

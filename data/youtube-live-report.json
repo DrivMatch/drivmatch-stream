@@ -7,10 +7,10 @@
   },
   "read_quota": {
     "day": "2026-12-09",
-    "used": 1,
+    "used": 2,
     "available": 50
   },
-  "run_utc": "2026-12-09T11:04:48.972868+00:00",
+  "run_utc": "2026-12-09T18:34:46.097032+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -24,7 +24,7 @@
       "term": "Al Jazeera English live official"
     }
   ],
-  "candidates_total": 56,
+  "candidates_total": 58,
   "api_eligible_curated_lives": [
     {
       "id": "ytlive:LuKwFajn37U",
@@ -38,10 +38,10 @@
       "channel_key": "world-dw-news-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-09T11:04:48.972868+00:00",
+      "live_api_checked_at": "2026-12-09T18:34:46.097032+00:00",
       "started_utc": "2025-03-31T17:50:08Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-09T13:04:48.972868+00:00",
+      "expires_at": "2026-12-09T20:34:46.097032+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -60,10 +60,10 @@
       "channel_key": "us-bloomberg-tv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-09T11:04:48.972868+00:00",
+      "live_api_checked_at": "2026-12-09T18:34:46.097032+00:00",
       "started_utc": "2026-06-14T10:32:22Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-09T13:04:48.972868+00:00",
+      "expires_at": "2026-12-09T20:34:46.097032+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -82,14 +82,14 @@
       "channel_key": "world-aljazeera-english-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-09T11:04:48.972868+00:00",
+      "live_api_checked_at": "2026-12-09T18:34:46.097032+00:00",
       "started_utc": "2023-03-10T00:37:12Z",
       "region_restrictions": {
         "blocked": [
           "IL"
         ]
       },
-      "expires_at": "2026-12-09T13:04:48.972868+00:00",
+      "expires_at": "2026-12-09T20:34:46.097032+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -148,8 +148,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-09T11:04:48.972868+00:00",
-    "last_verified_at": "2026-12-09T11:04:48.972868+00:00",
+    "attempted_at": "2026-12-09T18:34:46.097032+00:00",
+    "last_verified_at": "2026-12-09T18:34:46.097032+00:00",
     "verified_video_details": 3
   },
   "coverage": {

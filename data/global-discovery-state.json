@@ -132399,6 +132399,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/beboley158/iptv-apps-for-captions-in-canada-2027": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-09",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/beboley158/iptv-apps-for-fire-tv-canada": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-09",
@@ -132573,6 +132579,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/ceduardo958/iptv-org-github-io": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-09",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/craviee/rustiptv": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-01",
@@ -132634,6 +132646,12 @@
       "type": "repository_candidate"
     },
     "https://gitlab.com/kmfoysal06/iptv": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-09",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
+    "https://gitlab.com/monasarkar428/kiraiptv": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-09",
       "state": "REVIEW_REQUIRED",
