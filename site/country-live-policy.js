@@ -2,7 +2,8 @@
 (function(root){
 "use strict";
 function rank(c,lookup,now){
- var e=c.liveId&&lookup(c.liveId);
+ var id=c.priorityLiveId||c.liveId;
+ var e=id&&lookup(id);
  return e&&!e.external&&e.verifiedSource&&now<e.expires&&isFinite(e.rank)&&e.rank>0&&e.rank<=now?e.rank:0;
 }
 function compare(a,b,lookup,now){
@@ -21,10 +22,10 @@ function merge(base,live,lookup,now){
   if(key&&chosen[key]&&!used[key]&&!c.premium){
    var e=chosen[key],m={},p;
    for(p in c)if(Object.prototype.hasOwnProperty.call(c,p))m[p]=c[p];
-   m.liveId=e.liveId;m.liveTitle=e.liveTitle;m.regionRestricted=e.regionRestricted;used[key]=true;
-   if(!c.urls||!c.urls.length){m.embed=e.embed;m.officialUrl=e.officialUrl;}
+   m.priorityLiveId=e.liveId;used[key]=true;
+   if(!c.urls||!c.urls.length){m.liveId=e.liveId;m.liveTitle=e.liveTitle;m.regionRestricted=e.regionRestricted;m.embed=e.embed;m.officialUrl=e.officialUrl;}
    out.push(m);
-  }else if(!key||!used[key]||c.premium)out.push(c);
+  }else out.push(c);
  }
  for(i=0;i<fresh.length;i++){c=fresh[i];key=c.embed.channelId;if(!used[key]){out.push(c);used[key]=true;}}
  return out.sort(function(a,b){return compare(a,b,lookup,now);});
