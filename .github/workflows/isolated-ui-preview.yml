@@ -5,6 +5,7 @@ on:
     paths: [.github/workflows/isolated-ui-preview.yml, cloudflare/isolated-ui-preview.mjs, tests/published-ui-av.cjs, tests/published-youtube-real.cjs, scripts/build_lab_youtube_adapter.py, site/tv.js]
 permissions:
   contents: read
+  actions: read
 jobs:
   preview:
     runs-on: ubuntu-24.04
@@ -18,6 +19,12 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
           ffmpeg -version
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48218466630
+          name: lossless-review-catalog
+          github-token: ${{ github.token }}
+          path: evidence
       - name: Assemble allowlisted fixture assets
         run: |
           mkdir -p ui-dist
@@ -26,7 +33,8 @@ jobs:
           node --check cloudflare/isolated-ui-preview.mjs
           python3 scripts/build_lab_youtube_adapter.py
           node --check ui-dist/lab-youtube-adapter.js
-          test "$(find ui-dist -type f | wc -l)" = 11
+          python3 scripts/build_lab_catalog.py evidence/lossless-review-catalog.json
+          test "$(find ui-dist -type f | wc -l)" = 12
           mkdir -p ui-dist/fixture-media
           ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc2=size=640x360:rate=25 -f lavfi -i sine=frequency=440:sample_rate=48000 -t 24 -c:v libx264 -pix_fmt yuv420p -g 50 -c:a aac -f hls -hls_time 2 -hls_playlist_type vod -hls_segment_filename "ui-dist/fixture-media/segment%d.ts" ui-dist/fixture-media/index.m3u8
           test -s ui-dist/fixture-media/index.m3u8
@@ -52,7 +60,12 @@ jobs:
           node --check /tmp/sn-lab-adapter.js
           curl -fsS "$origin/fixture-media/index.m3u8" -o /tmp/sn-media.m3u8
           grep -Fq "#EXTM3U" /tmp/sn-media.m3u8
-          curl -fsS "$origin/stream/catalog?list=lista-2&country=BR" | grep -F "fixture-media/index.m3u8"
+          curl -fsS "$origin/stream/catalog?list=lista-2&country=BR" -o /tmp/br.m3u8
+          test "$(grep -c "^#EXTINF" /tmp/br.m3u8)" -gt 100
+          curl -fsS "$origin/stream/catalog?list=lista-2&country=ALL" -o /tmp/all.m3u8
+          test "$(grep -c "^#EXTINF" /tmp/all.m3u8)" -gt 4000
+          curl -fsS "$origin/stream/countries" | jq -e '(.countries | length)>50'
+          curl -fsS "$origin/lab-fixture/catalog?country=BR" | grep -F "fixture-media/index.m3u8"
           curl -fsS "$origin/stream/official-access.json" | jq -e '(.free | length)==3 and all(.free[]; .embed==null)'
           curl -fsS "$origin/stream/session" | jq -e '.user_id=="isolated-fixture-only"'
           test "$(curl -sS -o /dev/null -w '%{http_code}' -X POST "$origin/stream/favorites")" = 405
@@ -62,14 +75,12 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright@1.56.1
       - run: npx playwright install --with-deps chrome
-      - name: Verify actual published UI playback
-        run: node tests/published-ui-av.cjs
-      - name: Real YouTube API playback and ended event
-        run: node tests/published-youtube-real.cjs
+      - name: Verify real catalog in published UI
+        run: node tests/published-lab-catalog.cjs
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: published-ui-av-evidence
           path: |
-            published-ui-av.json
-            published-youtube-evidence.json
+            published-lab-catalog.json
