@@ -1,4 +1,5 @@
 name: FFmpeg v2 benchmark
+# Retry after HTTP IncompleteRead isolation; keep identical catalog and sample size.
 on:
   push:
     branches: [feature/unified-country-live-guide]
