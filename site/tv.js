@@ -2034,9 +2034,23 @@ function focusChannelAfterRender(channelId,star){
     focusTV(all[i]);return;
   }
 }
+function zapChannel(delta){
+ var list=visible.filter(function(c){
+  if(c.premium||isHidden(c))return false;
+  if(c.liveId){var event=youtubeEvent(c.embed.channelId,c.liveId);return !!event&&Date.now()<event.expires&&!event.external;}
+  return !!(c.urls&&c.urls.length)||!!officialEmbedUrl(c);
+ });
+ if(!list.length)return false;
+ var at=-1;for(var i=0;i<list.length;i++)if(selected&&list[i].id===selected.id){at=i;break;}
+ var next=at<0?(delta>0?0:list.length-1):(at+delta+list.length)%list.length;
+ if(at===next)return false;
+ play(list[next]);return true;
+}
 function initRemote(){
   on(document,"keydown",function(e){
     var code=e.keyCode||e.which;
+    if(e.target&&/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))return;
+    if(code===427||code===428||e.key==="ChannelUp"||e.key==="ChannelDown"){if(e.preventDefault)e.preventDefault();zapChannel(code===428||e.key==="ChannelDown"?-1:1);return;}
     if(code!==37&&code!==38&&code!==39&&code!==40&&code!==33&&code!==34&&code!==35&&code!==36)return;
     if(e.target&&e.target.tagName==="INPUT")return;
     var current=document.activeElement;

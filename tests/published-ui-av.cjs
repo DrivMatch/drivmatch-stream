@@ -22,6 +22,19 @@ const fs=require("node:fs");
   assert.equal(report.after.visible,true);
   assert.equal(report.after.paused,false);
   assert.equal(await page.locator("#official-embed").isVisible(),false);
+  // Inject a media error only after real decoding; verify alternate manifest request and identity.
+  const firstName=await page.locator("#now-name").textContent();
+  const backupRequest=page.waitForRequest(r=>r.url().includes("/fixture-media/backup.m3u8"),{timeout:25000});
+  await page.evaluate(()=>document.getElementById("video").dispatchEvent(new Event("error")));
+  await backupRequest;
+  await page.waitForFunction(()=>{const v=document.getElementById("video");return v.videoWidth>0&&!v.paused&&v.getVideoPlaybackQuality().totalVideoFrames>30},{},{timeout:25000});
+  assert.equal(await page.locator("#now-name").textContent(),firstName);
+  report.failover="PASS_INJECTED_ERROR";
+  await page.keyboard.press("ChannelUp").catch(()=>page.evaluate(()=>document.dispatchEvent(new KeyboardEvent("keydown",{key:"ChannelUp",bubbles:true}))));
+  await page.waitForFunction(()=>document.getElementById("now-name").textContent.includes("TEST B"),{},{timeout:15000});
+  await page.evaluate(()=>document.dispatchEvent(new KeyboardEvent("keydown",{key:"ChannelDown",bubbles:true})));
+  await page.waitForFunction(name=>document.getElementById("now-name").textContent===name,firstName,{timeout:15000});
+  report.zapping="PASS";
   report.status="PASS";
  }catch(e){report.error=String(e);process.exitCode=1;}finally{fs.writeFileSync("published-ui-av.json",JSON.stringify(report,null,2));console.log(JSON.stringify(report));await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});
