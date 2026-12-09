@@ -1,0 +1,25 @@
+name: FFmpeg v2 benchmark
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: [.github/workflows/av-v2-benchmark.yml]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python3 -m py_compile scripts/remote_av_scan.py scripts/audiovisual_verify.py scripts/daily_channel_autopilot.py
+      - run: python3 -m unittest discover -s tests -p 'test_remote_av_scan.py' -v
+      - run: python3 -m unittest discover -s tests -p 'test_audiovisual_verify.py' -v
+      - run: python3 scripts/remote_av_scan.py --limit 120 --workers 8 --output av-v2-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: av-v2-benchmark
+          path: av-v2-report.json
+          retention-days: 30
