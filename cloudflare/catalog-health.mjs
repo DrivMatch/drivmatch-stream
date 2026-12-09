@@ -33,3 +33,12 @@ export function filterVerifiedFailedStreams(m3u, report) {
   if(hidden>0)out.push("#DM_HEALTH_HIDDEN:"+hidden);
   return out.join("\n");
 }
+
+// An old failure is not permanent evidence against a changing live source.
+// Reports without a trustworthy time retain the previous conservative behavior.
+export function currentCatalogHealth(report,now=Date.now()){
+ if(!report)return null;
+ const finished=Date.parse(report.finished_utc);
+ if(Number.isFinite(finished)&&now-finished>24*60*60*1000)return null;
+ return report;
+}

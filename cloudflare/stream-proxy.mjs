@@ -1,6 +1,6 @@
 import {catalogCountries} from "./catalog-countries.mjs";
 import {countryIndex,mergedCatalog,searchCatalog} from "./catalog-merge.mjs";
-import {filterVerifiedFailedStreams} from "./catalog-health.mjs";
+import {filterVerifiedFailedStreams,currentCatalogHealth} from "./catalog-health.mjs";
 /**
  * Stream Now personal TV — independent password gate, no Zero Trust plan.
  * Password is held in Worker secret STREAM_ACCESS_PASSWORD, never shipped to
@@ -234,11 +234,7 @@ export async function serveCatalog(request,env,pagesHost){
        return json&&json.status==="COMPLETE_HLS"&&json.schema===1?json:null;
      }catch{return null;}
    })();
-   const health=await healthPromise;
-   // The expansion is the immutable Dec 9 LAB recovery inventory. An audit
-   // older than that recovery cannot invalidate its exact recovered signals.
-   if(id==="lista-15"&&health&&Date.parse(health.finished_utc)<Date.parse("2026-12-09T00:00:00Z"))return raw;
-   return filterVerifiedFailedStreams(raw,health);
+   return filterVerifiedFailedStreams(raw,currentCatalogHealth(await healthPromise));
  };
  if(path==="/stream/countries"){
    if(url.searchParams.get("list")!=="lista-2")return plain(400,"Unsupported list");

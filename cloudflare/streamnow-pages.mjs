@@ -1,7 +1,7 @@
 import {hourlyPath} from "./youtube-catalog.mjs";
 import {serveYouTubeReport} from "./youtube-reports.mjs";
 import legacy, {serveCatalog} from "./stream-proxy.mjs";
-import {filterVerifiedFailedStreams} from "./catalog-health.mjs";
+import {filterVerifiedFailedStreams,currentCatalogHealth} from "./catalog-health.mjs";
 
 const officialHost = "streamnow-2o1.pages.dev";
 const previewHost = "contas-compartilhadas.streamnow-2o1.pages.dev";
@@ -101,7 +101,7 @@ export default {
         const health=await healthRes.json();
         if(health?.status!=="COMPLETE_HLS"||health.schema!==1)return response;
         const original=await response.text();
-        const filtered=filterVerifiedFailedStreams(original,health);
+        const filtered=filterVerifiedFailedStreams(original,currentCatalogHealth(health));
         const headers=new Headers(response.headers);
         headers.set("Cache-Control","private, no-store");
         return new Response(request.method==="HEAD"?null:filtered,{status:response.status,headers});
