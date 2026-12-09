@@ -43,6 +43,9 @@ def consolidate(old, new, recovery, av, directories, identities=None):
     for key in recovered:
         row=historical[key]
         entries.setdefault(key,{"id":key,"name":row["name"],"country":row["country"],"url":row["url"],"segment_evidence":"RECOVERY"})
+    for key in av_ok:
+        row=historical[key]
+        entries.setdefault(key,{"id":key,"name":row["name"],"country":row["country"],"url":row["url"],"segment_evidence":"AV_SAMPLE_ONLY"})
     by_url={}
     for key,row in entries.items():
         row["av_sample_verified"]=key in av_ok
@@ -53,7 +56,7 @@ def consolidate(old, new, recovery, av, directories, identities=None):
     return {"schema":1,"status":"REVIEW_ONLY","production_changed":False,
             "historical_signals":len(historical),"isolated_signals":len(current),
             "recovery_approved":len(recovered),"av_sample_approved":len(av_ok),
-            "consolidated_signals":len(by_url),"directory_references":len(research),
+            "consolidated_signals":len(by_url),"consolidated_av_verified":sum(r["av_sample_verified"] for r in by_url.values()),"directory_references":len(research),
             "entries":list(by_url.values()),"broadcaster_groups":groups,"unresolved_identity_groups":sum(g["identity_status"]=="UNRESOLVED" for g in groups),"research":research,
             "limitations":["URL identity is not broadcaster identity","No rights or device certification","No automatic publication"]}
 
