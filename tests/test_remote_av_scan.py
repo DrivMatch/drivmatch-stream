@@ -18,10 +18,15 @@ class AcquisitionTests(unittest.TestCase):
         self.assertEqual(sample("https://example.org/master.m3u8",getter,lambda u:u.startswith("https://example.org/")),payload*3)
         self.assertEqual(len(calls),3)
     def test_protected_and_unsupported(self):
-        for tag in ("#EXT-X-KEY:METHOD=AES-128", "#EXT-X-MAP:URI=x", "#EXT-X-ENDLIST"):
+        for tag in ("#EXT-X-KEY:METHOD=AES-128", "#EXT-X-ENDLIST"):
             with self.subTest(tag=tag), self.assertRaises(ValueError):
                 sample("https://example.org/a",lambda *a,**k:("#EXTM3U\n"+tag+"\n#EXTINF:5,\nx.ts").encode(),lambda u:True)
     def test_reject_external_target(self):
         with self.assertRaises(ValueError):
             sample("https://example.org/a",lambda *a,**k:b"#EXTM3U\n#EXTINF:5,\nhttp://localhost/x.ts",lambda u:u.startswith("https://example.org/"))
+    def test_fragmented_mp4(self):
+        data={"https://example.org/a":b'#EXTM3U\n#EXT-X-MAP:URI="init.mp4"\n#EXTINF:5,\nx.m4s',
+              "https://example.org/init.mp4":b"0000ftypinit",
+              "https://example.org/x.m4s":b"0000moofmedia"}
+        self.assertEqual(sample("https://example.org/a",lambda url,*a,**k:data[url],lambda u:u.startswith("https://example.org/")),b"0000ftypinit0000moofmedia")
 if __name__=="__main__":unittest.main()
