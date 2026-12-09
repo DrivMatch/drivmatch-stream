@@ -5,6 +5,7 @@ on:
     paths: [.github/workflows/isolated-cloudflare-validation.yml, tests/remote-browser-playback.cjs]
 permissions:
   contents: read
+  actions: read
 jobs:
   build:
     runs-on: ubuntu-24.04
@@ -42,6 +43,13 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright@1.56.1 hls.js@1.6.15
       - run: npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48209808187
+          name: av-scale-evidence
+          github-token: ${{ github.token }}
+          path: av-evidence
+      - run: python3 scripts/select_browser_av.py av-evidence/av-scale-report.json
       - run: node tests/remote-browser-playback.cjs
       - uses: actions/upload-artifact@v4
         if: always()
