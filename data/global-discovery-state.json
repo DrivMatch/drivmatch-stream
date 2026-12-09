@@ -132603,6 +132603,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/halko-app/halko-android": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-09",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/he7lam/hotel-scan": {
       "discovered_from": "gitlab",
       "first_seen": "2026-11-28",
