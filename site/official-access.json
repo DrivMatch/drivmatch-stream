@@ -482,7 +482,23 @@
         "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA"
       },
       "access": "Canal oficial no YouTube",
-      "notes": "A reprodução depende da live atual e da permissão de incorporação."
+      "notes": "A reprodução depende da live atual e da permissão de incorporação.",
+      "identityCandidate": {
+        "country": "ES",
+        "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
+        "urls": [
+          "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8"
+        ],
+        "level": "PUBLISHER_DOMAIN",
+        "evidence": "Publisher domain plus historical catalog; exact endpoint and redistribution not confirmed.",
+        "reviewed": false,
+        "activation": "BLOCKED",
+        "source": "identity discovery artifact 16241541396",
+        "publisherReferences": [
+          "https://eltorotv.com/directo-tv",
+          "https://eltorotv.com/donde-ver-el-toro-tv"
+        ]
+      }
     },
     {
       "id": "br-record-esportes",
@@ -1151,7 +1167,11 @@
         "evidence": "Historical catalog label; publisher confirmation pending.",
         "reviewed": false,
         "source": "site/daily-autopilot.m3u8 + site/official-access.json",
-        "activation": "BLOCKED"
+        "activation": "BLOCKED",
+        "publisherReferences": [
+          "https://www.aljazeera.com/video/live/",
+          "https://www.aljazeera.com/features/2010/5/2/watch-al-jazeera-english-live"
+        ]
       }
     },
     {
@@ -1232,7 +1252,11 @@
         "evidence": "Historical catalog label; distributor authorization and feed equivalence pending.",
         "reviewed": false,
         "source": "site/daily-autopilot.m3u8 + site/official-access.json",
-        "activation": "BLOCKED"
+        "activation": "BLOCKED",
+        "publisherReferences": [
+          "https://www.livenowfox.com/where-to-watch",
+          "https://www.livenowfox.com/"
+        ]
       }
     },
     {
@@ -1259,7 +1283,11 @@
         "evidence": "Publisher domain and historical catalog; regional programming equivalence not established.",
         "reviewed": false,
         "source": "site/daily-autopilot.m3u8 + site/official-access.json",
-        "activation": "BLOCKED"
+        "activation": "BLOCKED",
+        "publisherReferences": [
+          "https://bloomberg.com/tv/livestream/",
+          "https://bloomberg.com/tv"
+        ]
       }
     },
     {

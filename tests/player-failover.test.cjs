@@ -29,7 +29,7 @@ test("real catalog candidates remain disabled even if accidentally passed as bin
  const ctx={};vm.createContext(ctx);vm.runInContext(extract("hasVerifiedCrossModeBinding","verifiedCrossModeEvent"),ctx);
  const d=JSON.parse(fs.readFileSync("site/official-access.json","utf8"));
  const candidates=d.free.filter(x=>x.identityCandidate);
- assert.equal(candidates.length,4);
+ assert.equal(candidates.length,5);
  for(const x of candidates){const b=x.identityCandidate;assert.equal(b.activation,"BLOCKED");assert.equal(b.reviewed,false);assert.equal(b.country,x.code);assert.equal(b.youtubeChannelId,x.embed.channelId);assert.equal(ctx.hasVerifiedCrossModeBinding({code:x.code,embed:x.embed,urls:b.urls,identityBinding:{...b,reviewed:true}}),false);}
 });
 
