@@ -22,8 +22,8 @@ jobs:
           path: evidence/autopilot
       - uses: actions/download-artifact@v4
         with:
-          run-id: 48209317147
-          name: av-v2-benchmark
+          run-id: 48209808187
+          name: av-scale-evidence
           github-token: ${{ github.token }}
           path: evidence/av
       - uses: actions/download-artifact@v4
@@ -34,8 +34,8 @@ jobs:
           path: evidence/directories
       - run: |
           printf '{"results":[],"status":"RECOVERY_PENDING"}' > evidence/recovery-pending.json
-          python3 scripts/consolidate_channel_evidence.py site/daily-autopilot.m3u8 evidence/autopilot/daily-autopilot.m3u8 evidence/recovery-pending.json evidence/av/av-v2-report.json evidence/directories/global-discovery-report.json --output consolidated-review.json
-          python3 -c 'import json; from pathlib import Path; p=Path("consolidated-review.json"); d=json.loads(p.read_text()); d["completeness"]="PARTIAL_RECOVERY_AND_SCALE_PENDING"; p.write_text(json.dumps(d,ensure_ascii=False,indent=2))'
+          python3 scripts/consolidate_channel_evidence.py site/daily-autopilot.m3u8 evidence/autopilot/daily-autopilot.m3u8 evidence/recovery-pending.json evidence/av/av-scale-report.json evidence/directories/global-discovery-report.json --output consolidated-review.json
+          python3 -c 'import json; from pathlib import Path; p=Path("consolidated-review.json"); d=json.loads(p.read_text()); d["completeness"]="PARTIAL_RECOVERY_PENDING"; p.write_text(json.dumps(d,ensure_ascii=False,indent=2))'
       - uses: actions/upload-artifact@v4
         with:
           name: partial-unified-catalog
