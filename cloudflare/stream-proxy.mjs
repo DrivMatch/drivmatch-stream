@@ -78,7 +78,7 @@ const baseHeaders={"Cache-Control":"private, no-store",
   "Referrer-Policy":"no-referrer",
   "Permissions-Policy":"camera=(), microphone=(), geolocation=()"};
 const appHeaders={...baseHeaders,
-  "Content-Security-Policy":"default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; "+
+  "Content-Security-Policy":"default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://www.youtube.com https://s.ytimg.com; "+
    "style-src 'self'; connect-src 'self' https:; media-src 'self' https: blob:; "+
    "worker-src blob:; img-src 'self' https: data:; "+
    "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv https://globenow.tv/embed/tv/spain/telemadrid; frame-ancestors 'none'; "+

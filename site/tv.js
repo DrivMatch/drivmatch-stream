@@ -29,6 +29,7 @@ var HIDDEN_STORE="drivmatch-tv-hidden-failed-60s-v1",HIDDEN_TTL=24*60*60*1000;
 var hiddenFailed={},playbackToken=0,playbackTimers=[],playbackConfirmed=false,autoplayBlocked=false;
 var officialFrame=D("official-embed");
 var youtubeAttempted={},youtubeActiveId="",youtubeApiEpoch=0,crossModeUsed=false;
+var youtubePlayer=null,youtubeApiLoading=false,youtubeApiWaiters=[],youtubeEnded=Object.create(null);
 var NEWS=/news|not[ií]cias|jornal|noticiero|journal|nieuws|nachrichten|actualidad|actualit[eé]s|新闻|ニュース|報道/i;
 var SPORTS=/sports?|esport|deport|futebol|football|soccer|calcio|体育|スポーツ/i;
 var PREMIUM=/\b(espn|premiere|combate|sky\s*sports?|bein\s*sports?|tnt\s*sports?|(?:spor\s*tv|sport\s*tv)|dazn|canal\+|fox\s*sports?|ppv|pay.per.view)\b/i;
@@ -953,7 +954,7 @@ function validOfficialUrl(url){return /^https:\/\/[^/@\s]+(?:\/|$)/i.test(String
 var youtubeRecoveryWindow=6*60*60*1000;
 function youtubeEvent(channelId,videoId){
  var event=videoId?youtubeVideos[videoId]:youtubeEvents[channelId];
- return event&&Date.now()<event.expires+youtubeRecoveryWindow?event:null;
+ return event&&!youtubeEnded[event.id]&&Date.now()<event.expires+youtubeRecoveryWindow?event:null;
 }
 var youtubeVideos={},youtubeReportVersion=0,youtubeHourlyVersion=0,youtubeRankSignature="";
 var youtubeFeedLoading=false,youtubeFeedState="loading",youtubeFeedValidUntil=0;
@@ -1039,15 +1040,16 @@ function loadYouTubeEvents(manual){
    youtubeFeedDegraded=degraded;
    youtubeFeedState=degraded?"expired":"ready";
    youtubeEvents=events;youtubeVideos=videos;
-   var held=selected&&selected.liveId&&report.editorial.held_video_ids&&
-     Object.prototype.hasOwnProperty.call(report.editorial.held_video_ids,selected.liveId);
-   if(selected&&selected.liveId&&(held||(Array.isArray(report.ended_video_ids)&&has(report.ended_video_ids,selected.liveId)))){
+   var activeId=youtubeActiveId;
+   var held=activeId&&report.editorial.held_video_ids&&
+     Object.prototype.hasOwnProperty.call(report.editorial.held_video_ids,activeId);
+   if(activeId&&(held||(Array.isArray(report.ended_video_ids)&&has(report.ended_video_ids,activeId)))){
     clearOfficialFrame();visibleEl(D("player-empty"),true);
     T(D("play-status"),held?"Transmissão indisponível no guia":"Transmissão encerrada");
     visibleEl(D("official-open"),false);
     D("player-retry").disabled=true;D("player-fullscreen").disabled=true;
    }
-   if(selected&&selected.liveId&&videos[selected.liveId]&&videos[selected.liveId].external&&
+   if(activeId&&videos[activeId]&&videos[activeId].external&&
       officialFrame&&officialFrame.getAttribute("src")){
     clearOfficialFrame();visibleEl(D("player-empty"),true);visibleEl(D("official-open"),true);
     T(D("play-status"),"Disponível no YouTube");
@@ -1196,26 +1198,52 @@ function recoverYoutubeSignal(){
  if(!candidate)return switchToVerifiedHls(selected);
  startYoutubeSignal(candidate);return true;
 }
+function loadOfficialYoutubeAPI(done){
+ if(window.YT&&typeof window.YT.Player==="function"){done(true);return;}
+ youtubeApiWaiters.push(done);if(youtubeApiLoading)return;
+ youtubeApiLoading=true;
+ function finish(ok){youtubeApiLoading=false;var list=youtubeApiWaiters.splice(0);for(var i=0;i<list.length;i++)list[i](ok);}
+ var previous=window.onYouTubeIframeAPIReady;
+ window.onYouTubeIframeAPIReady=function(){if(typeof previous==="function")try{previous();}catch(e){}finish(!!(window.YT&&window.YT.Player));};
+ var script=document.createElement("script");script.src="https://www.youtube.com/iframe_api";
+ script.onerror=function(){finish(false);};document.head.appendChild(script);
+}
+function resetYoutubeFrame(){
+ if(!officialFrame)return;
+ var old=officialFrame,copy=old.cloneNode(false),parent=old.parentNode;
+ copy.removeAttribute("src");copy.hidden=true;
+ if(youtubePlayer){try{youtubePlayer.destroy();}catch(e){}youtubePlayer=null;}
+ if(old.parentNode)old.parentNode.replaceChild(copy,old);else if(parent)parent.appendChild(copy);
+ officialFrame=copy;
+}
 function startYoutubeSignal(event){
- youtubeAttempted[event.id]=true;youtubeActiveId=event.id;youtubeApiEpoch++;
+ if(!event||!/^[A-Za-z0-9_-]{11}$/.test(event.id)||event.external||Date.now()>=event.expires)return;
+ youtubeAttempted[event.id]=true;youtubeActiveId=event.id;var epoch=++youtubeApiEpoch;
+ resetYoutubeFrame();
  officialFrame.src="https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1&enablejsapi=1&origin="+encodeURIComponent(window.location.origin);
  visibleEl(officialFrame,true);T(D("play-status"),"YouTube · conectando sinal");
-}
-function handleYoutubeMessage(e){
- if(e.origin!=="https://www.youtube.com"||!officialFrame||e.source!==officialFrame.contentWindow||!youtubeActiveId||officialFrame.hidden)return;
- var msg=e.data;try{if(typeof msg==="string")msg=JSON.parse(msg);}catch(err){return;}
- if(!msg||typeof msg!=="object"||String(msg.id||"")!==String(youtubeApiEpoch))return;
- if(msg.event==="onError"||(msg.event==="onStateChange"&&msg.info===0)){
-  if(!recoverYoutubeSignal())T(D("play-status"),"YouTube · sinal indisponível");
- }else if(msg.event==="onStateChange"&&msg.info===1){T(D("play-status"),"● Reproduzindo");visibleEl(D("player-error"),false);}
+ function current(){return epoch===youtubeApiEpoch&&youtubeActiveId===event.id&&!officialFrame.hidden;}
+ function failed(ended){
+  if(!current())return;
+  if(ended){youtubeEnded[event.id]=true;delete youtubeVideos[event.id];updateYouTubeRanking();}
+  if(!recoverYoutubeSignal()){T(D("play-status"),ended?"Transmissão encerrada":"YouTube · sinal indisponível");T(D("player-error"),"Use Abrir no YouTube ou tente outro canal.");visibleEl(D("player-error"),true);}
+ }
+ loadOfficialYoutubeAPI(function(ok){
+  if(!current())return;
+  if(!ok){T(D("play-status"),"YouTube · controle automático indisponível");return;}
+  try{youtubePlayer=new window.YT.Player(officialFrame,{events:{
+   onReady:function(e){if(current())try{e.target.playVideo();}catch(err){}},
+   onStateChange:function(e){if(!current())return;if(e.data===0)failed(true);else if(e.data===1){T(D("play-status"),"● Reproduzindo");visibleEl(D("player-error"),false);}},
+   onError:function(){failed(false);},
+   onAutoplayBlocked:function(){if(current()){T(D("play-status"),"Pressione Play no YouTube");}}
+  }});}catch(e){if(current())T(D("play-status"),"YouTube · controle automático indisponível");}
+ });
 }
 function clearOfficialFrame(){
  youtubeActiveId="";youtubeAttempted={};youtubeApiEpoch++;
  clearTimeout(youtubeExpiryTimer);
  D("player-frame").className="player-frame";
- if(!officialFrame)return;
- officialFrame.removeAttribute("src");
- visibleEl(officialFrame,false);
+ resetYoutubeFrame();
 }
 function attachOfficial(code,items){
  var out=items.slice(0);
@@ -1914,7 +1942,8 @@ function play(c,fromTree){
       var event=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);
       T(D("play-status"),telemadridWidget(c)?"GlobeNow / YouTube · player incorporado":event&&Date.now()<event.expires?"YouTube · Ao vivo verificado":"Player oficial · aguardando revalidação");
       if(event)youtubeExpiryTimer=setTimeout(function expireSelected(){
-        var refreshed=youtubeEvent(c.embed.channelId,c.liveId);
+        if(youtubeActiveId!==event.id)return;
+        var refreshed=youtubeEvent(c.embed.channelId,youtubeActiveId);
         if(refreshed&&refreshed.id===event.id&&Date.now()<refreshed.expires){
           youtubeExpiryTimer=setTimeout(expireSelected,Math.max(1,refreshed.expires-Date.now()));
           return;
@@ -2112,7 +2141,7 @@ function init(){
   on(D("official-open"),"click",function(){
     if(selected&&validOfficialUrl(selected.officialUrl))
       {
-        var event=youtubeProvider(selected.embed)&&youtubeEvent(selected.embed.channelId,selected.liveId);
+        var event=youtubeProvider(selected.embed)&&youtubeEvent(selected.embed.channelId,youtubeActiveId||selected.liveId);
         window.location.href=event?"https://www.youtube.com/watch?v="+event.id:selected.officialUrl;
       }
   });
@@ -2125,23 +2154,6 @@ function init(){
     var target=officialFrame&&!officialFrame.hidden?officialFrame:video;
     var fn=target.requestFullscreen||target.webkitRequestFullscreen||target.webkitRequestFullScreen||target.webkitEnterFullscreen;
     if(fn)try{fn.call(target);}catch(e){}
-  });
-  on(window,"message",handleYoutubeMessage);
-  on(officialFrame,"load",function(){
-   if(!youtubeActiveId||officialFrame.hidden)return;
-   var target=officialFrame.contentWindow;
-   if(!target)return;
-   target.postMessage(JSON.stringify({event:"listening",id:String(youtubeApiEpoch)}),"https://www.youtube.com");
-   ["onError","onStateChange"].forEach(function(name){target.postMessage(JSON.stringify({event:"command",func:"addEventListener",args:[name],id:String(youtubeApiEpoch)}),"https://www.youtube.com");});
-  });
-  on(officialFrame,"error",function(){
-   if(!selected||!youtubeProvider(selected.embed)||officialFrame.hidden)return;
-   if(recoverYoutubeSignal())return;
-   clearOfficialFrame();visibleEl(D("player-empty"),true);
-   T(D("play-status"),"Player do YouTube indisponível");
-   T(D("player-error"),"Use o botão para abrir a transmissão no YouTube.");
-   visibleEl(D("player-error"),true);
-   D("player-fullscreen").disabled=true;
   });
   on(video,"playing",function(){
     completePlayback();

@@ -39,7 +39,7 @@ const PUBLIC_ASSETS = {
 };
 const BRAND_FONT = "@font-face{font-family:Montserrat;src:url(/stream/montserrat-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}";
 const BRAND_IMAGE = "<img class='streamnow-logo' src='/stream/brand.webp' alt='Stream Now' width='270' height='80'>";
-const APP_CSP = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; " +
+const APP_CSP = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://www.youtube.com https://s.ytimg.com; " +
   "style-src 'self'; font-src 'self'; connect-src 'self' https:; media-src 'self' https: blob:; " +
   "worker-src blob:; img-src 'self' https: data:; " +
   "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv https://globenow.tv/embed/tv/spain/telemadrid; " +
