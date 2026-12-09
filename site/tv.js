@@ -1198,15 +1198,27 @@ function recoverYoutubeSignal(){
  if(!candidate)return switchToVerifiedHls(selected);
  startYoutubeSignal(candidate);return true;
 }
+function youtubeTrace(kind,value){
+ if(typeof window.__streamNowLabTrace==="function")try{window.__streamNowLabTrace(kind,value);}catch(e){}
+}
 function loadOfficialYoutubeAPI(done){
- if(window.YT&&typeof window.YT.Player==="function"){done(true);return;}
+ if(window.YT&&typeof window.YT.Player==="function"){youtubeTrace("api_ready_cached",true);done(true);return;}
  youtubeApiWaiters.push(done);if(youtubeApiLoading)return;
- youtubeApiLoading=true;
- function finish(ok){youtubeApiLoading=false;var list=youtubeApiWaiters.splice(0);for(var i=0;i<list.length;i++)list[i](ok);}
+ youtubeApiLoading=true;var finished=false,script,timer;
  var previous=window.onYouTubeIframeAPIReady;
- window.onYouTubeIframeAPIReady=function(){if(typeof previous==="function")try{previous();}catch(e){}finish(!!(window.YT&&window.YT.Player));};
- var script=document.createElement("script");script.src="https://www.youtube.com/iframe_api";
- script.onerror=function(){finish(false);};document.head.appendChild(script);
+ function finish(ok,reason){
+  if(finished)return;finished=true;clearTimeout(timer);youtubeApiLoading=false;
+  if(window.onYouTubeIframeAPIReady===ready)window.onYouTubeIframeAPIReady=previous;
+  if(!ok&&script&&script.parentNode)script.parentNode.removeChild(script);
+  youtubeTrace(reason,ok);var list=youtubeApiWaiters.splice(0);for(var i=0;i<list.length;i++)list[i](ok);
+ }
+ function ready(){if(typeof previous==="function")try{previous();}catch(e){}finish(!!(window.YT&&typeof window.YT.Player==="function"),"api_ready");}
+ window.onYouTubeIframeAPIReady=ready;
+ script=document.createElement("script");script.src="https://www.youtube.com/iframe_api";
+ script.onload=function(){youtubeTrace("api_script_loaded",true);};
+ script.onerror=function(){finish(false,"api_script_error");};
+ timer=setTimeout(function(){finish(false,"api_ready_timeout");},15000);
+ youtubeTrace("api_requested",true);document.head.appendChild(script);
 }
 function resetYoutubeFrame(){
  if(!officialFrame)return;
@@ -1220,8 +1232,9 @@ function startYoutubeSignal(event){
  if(!event||!/^[A-Za-z0-9_-]{11}$/.test(event.id)||event.external||Date.now()>=event.expires)return;
  youtubeAttempted[event.id]=true;youtubeActiveId=event.id;var epoch=++youtubeApiEpoch;
  resetYoutubeFrame();
+ officialFrame.setAttribute("loading","eager");
  officialFrame.src="https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1&enablejsapi=1&origin="+encodeURIComponent(window.location.origin);
- visibleEl(officialFrame,true);T(D("play-status"),"YouTube · conectando sinal");
+ visibleEl(officialFrame,true);youtubeTrace("embed_started",event.id);T(D("play-status"),"YouTube · conectando sinal");
  function current(){return epoch===youtubeApiEpoch&&youtubeActiveId===event.id&&!officialFrame.hidden;}
  function failed(ended){
   if(!current())return;
@@ -1232,11 +1245,11 @@ function startYoutubeSignal(event){
   if(!current())return;
   if(!ok){T(D("play-status"),"YouTube · controle automático indisponível");return;}
   try{youtubePlayer=new window.YT.Player(officialFrame,{events:{
-   onReady:function(e){if(current())try{e.target.playVideo();}catch(err){}},
-   onStateChange:function(e){if(!current())return;if(e.data===0)failed(true);else if(e.data===1){T(D("play-status"),"● Reproduzindo");visibleEl(D("player-error"),false);}},
-   onError:function(){failed(false);},
-   onAutoplayBlocked:function(){if(current()){T(D("play-status"),"Pressione Play no YouTube");}}
-  }});}catch(e){if(current())T(D("play-status"),"YouTube · controle automático indisponível");}
+   onReady:function(e){if(current()){youtubeTrace("player_ready",true);try{e.target.playVideo();}catch(err){youtubeTrace("play_exception",String(err));}}},
+   onStateChange:function(e){if(!current())return;youtubeTrace("player_state",e.data);if(e.data===0)failed(true);else if(e.data===1){T(D("play-status"),"● Reproduzindo");visibleEl(D("player-error"),false);}},
+   onError:function(e){if(current()){youtubeTrace("player_error",e&&e.data);failed(false);}},
+   onAutoplayBlocked:function(){if(current()){youtubeTrace("autoplay_blocked",true);T(D("play-status"),"Pressione Play no YouTube");}}
+  }});}catch(e){if(current()){youtubeTrace("constructor_error",String(e));T(D("play-status"),"YouTube · controle automático indisponível");}}
  });
 }
 function clearOfficialFrame(){
