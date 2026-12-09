@@ -234,7 +234,11 @@ export async function serveCatalog(request,env,pagesHost){
        return json&&json.status==="COMPLETE_HLS"&&json.schema===1?json:null;
      }catch{return null;}
    })();
-   return filterVerifiedFailedStreams(raw,await healthPromise);
+   const health=await healthPromise;
+   // The expansion is the immutable Dec 9 LAB recovery inventory. An audit
+   // older than that recovery cannot invalidate its exact recovered signals.
+   if(id==="lista-15"&&health&&Date.parse(health.finished_utc)<Date.parse("2026-12-09T00:00:00Z"))return raw;
+   return filterVerifiedFailedStreams(raw,health);
  };
  if(path==="/stream/countries"){
    if(url.searchParams.get("list")!=="lista-2")return plain(400,"Unsupported list");

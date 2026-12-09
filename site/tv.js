@@ -1122,7 +1122,7 @@ function youtubeChannels(code,query){
  results.sort(function(a,b){
    var x=languages.indexOf(a.language),y=languages.indexOf(b.language);
    x=x<0?(a.language==="und"?5:4):x;y=y<0?(b.language==="und"?5:4):y;
-   return telemadridPriority(a,b)||(x-y)||(Number(a.external)-Number(b.external))||
+   return youtubeRank(b)-youtubeRank(a)||(x-y)||(Number(a.external)-Number(b.external))||
      (Number(b.sport==="event")-Number(a.sport==="event"))||
      (Number(relevant.indexOf(b.genre)>=0)-Number(relevant.indexOf(a.genre)>=0))||
      (Number(b.verifiedSource)-Number(a.verifiedSource))||
@@ -1131,7 +1131,7 @@ function youtubeChannels(code,query){
  return results;
 }
 function telemadridWidget(c){
- return !!(c&&c.id==="official:es-telemadrid-int-youtube"&&c.embed&&c.embed.channelId===telemadridChannelId);
+ return false;
 }
 function officialEmbedUrl(c){
  if(!c||c.premium||c.urls&&c.urls.length||!c.embed)return "";
@@ -1751,10 +1751,6 @@ function renderChannels(){
   var all=[],i,area=D("channel-items");clear(area);
   if(youtubeMode){
     all=youtubeChannels(null,search);
-    if(!all.some(isTelemadridInternational)){
-      var pinned=telemadridReference(search);
-      if(pinned)all.unshift(pinned);
-    }
     youtubeCategoryControl(area,all);
     if(youtubeCategory!=="all")all=all.filter(function(c){return youtubeCategoryGroup(c)===youtubeCategory;});
     T(D("catalog-title"),"YouTube");

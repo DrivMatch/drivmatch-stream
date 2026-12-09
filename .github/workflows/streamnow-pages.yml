@@ -71,7 +71,7 @@ jobs:
           cp -a site/. dist/
           python3 scripts/build_catalog_expansion.py expansion-evidence/lossless-review-catalog.json dist/catalog-expansion.m3u8
           test "$(grep -c "^#EXTINF:" dist/catalog-expansion.m3u8)" = 5127
-          node --test tests/catalog-expansion.test.mjs
+          node --test tests/catalog-expansion.test.mjs tests/recovered-catalog-policy.test.mjs
           cp data/youtube-live-report.json dist/
           grep -Fq 'youtube-live-events-v22' dist/tv.html
           python3 -m pip install --disable-pip-version-check Pillow==11.3.0
