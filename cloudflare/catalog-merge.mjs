@@ -25,6 +25,8 @@ function codeOf(value){
 function inferCountry(info,source,forced){
  if(forced)return codeOf(forced);
  if(source==="lista-8")return "BR";
+ const explicit=attr(info,"dm-country");
+ if(explicit)return codeOf(explicit);
  const country=attr(info,"tvg-country").split(/[;,\s]/)[0];
  if(country)return codeOf(country);
  const m=/\.([A-Za-z]{2})(?:@|$)/.exec(attr(info,"tvg-id"));
@@ -66,6 +68,7 @@ function workloads(country,urls,originalCountries){
    url:"https://iptv-org.github.io/iptv/countries/"+country.toLowerCase()+".m3u",
    country});
  }
+ if(urls["lista-15"])jobs.push({id:"lista-15",url:urls["lista-15"],country:null});
  return jobs;
 }
 async function sourceData(country,urls,originalCountries,load){

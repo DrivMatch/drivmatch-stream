@@ -1,0 +1,12 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {mergedCatalog,countryIndex,searchCatalog} from "../cloudflare/catalog-merge.mjs";
+const row=(name,c,url)=>'#EXTM3U\n#EXTINF:-1 tvg-country="'+c+'",'+name+'\nhttps://'+url+'/live.m3u8\n';
+const base=row("Original","ES","original.example");
+const extra=row("Telemadrid HD (1080p)","ES","extra.example")+row("TVE Internacional America","ES","tve.example");
+const urls={"lista-1":"base","lista-15":"extra"};
+const load=async u=>{if(u==="base")return base;if(u==="extra")return extra;throw Error("unavailable");};
+test("additive source preserves original and adds both tested names",async()=>{const r=await mergedCatalog("ES",urls,["es"],load);assert.match(r,/Original/);assert.match(r,/Telemadrid HD/);assert.match(r,/TVE Internacional America/);});
+test("search includes new signals",async()=>assert.match(await searchCatalog("Telemadrid",urls,["es"],load),/Telemadrid HD/));
+test("country index includes expansion",async()=>assert.ok((await countryIndex(urls,[],load)).countries.some(c=>c.code==="ES")));
+test("unavailable expansion never removes base",async()=>assert.match(await mergedCatalog("ES",urls,["es"],async u=>{if(u==="base")return base;throw Error("unavailable");}),/Original/));

@@ -207,11 +207,12 @@ export async function serveCatalog(request,env,pagesHost){
  if(!isCatalogPath(path))return plain(404,"Not Found");
  if(request.method!=="GET"&&request.method!=="HEAD")return plain(405,"Method Not Allowed");
  const localPlaylist=new URL("/daily-autopilot.m3u8",url.origin).toString();
- const tvUrls=pagesHost?{...TV_SOURCE_URLS,"lista-12":localPlaylist}:TV_SOURCE_URLS;
+ const expansionPlaylist=new URL("/catalog-expansion.m3u8",url.origin).toString();
+ const tvUrls=pagesHost?{...TV_SOURCE_URLS,"lista-12":localPlaylist,"lista-15":expansionPlaylist}:TV_SOURCE_URLS;
  const loadRawCatalogue=pagesHost?async (address,id)=>{
-   if(address===localPlaylist){
+   if(address===localPlaylist||address===expansionPlaylist){
      if(!env?.ASSETS)throw Error("Local catalogue unavailable");
-     const res=await env.ASSETS.fetch(new Request(new URL("/daily-autopilot.m3u8",url.origin)));
+     const res=await env.ASSETS.fetch(new Request(new URL(address===expansionPlaylist?"/catalog-expansion.m3u8":"/daily-autopilot.m3u8",url.origin)));
      if(!res.ok)throw Error("Local catalogue unavailable");
      const data=await res.text();
      if(data.length>6_000_000)throw Error("Local catalogue too large");

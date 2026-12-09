@@ -30,6 +30,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: streamnow-pages-${{ github.ref == 'refs/heads/main' && 'production' || 'preview' }}
   cancel-in-progress: true
@@ -57,11 +58,20 @@ jobs:
         run: |
           test -n "$CF_TOKEN" || { echo "::error::Cloudflare Pages token missing (requires Account:Cloudflare Pages:Edit)"; exit 1; }
           test -n "$CF_ACCOUNT" || { echo "::error::Cloudflare account ID missing"; exit 1; }
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48218466630
+          name: lossless-review-catalog
+          github-token: ${{ github.token }}
+          path: expansion-evidence
       - name: Build Pages static assets and advanced-mode Worker
         run: |
           npm install --no-save --no-audit --no-fund esbuild@0.25.12
           mkdir -p dist
           cp -a site/. dist/
+          python3 scripts/build_catalog_expansion.py expansion-evidence/lossless-review-catalog.json dist/catalog-expansion.m3u8
+          test "$(grep -c "^#EXTINF:" dist/catalog-expansion.m3u8)" = 5127
+          node --test tests/catalog-expansion.test.mjs
           cp data/youtube-live-report.json dist/
           grep -Fq 'youtube-live-events-v22' dist/tv.html
           python3 -m pip install --disable-pip-version-check Pillow==11.3.0
