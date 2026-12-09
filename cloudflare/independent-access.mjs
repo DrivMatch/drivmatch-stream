@@ -22,6 +22,7 @@ const STATIC_FILES = {
   "/stream/account-favorites.js":"account-favorites.js", "/stream/stream-boot.js":"stream-boot.js", "/stream/stream-tv.js":"stream-tv.js",
   "/stream/tv/":"tv.html", "/stream/tv/index.html":"tv.html",
   "/stream/tv/tv.css":"tv.css", "/stream/tv/tv.js":"tv.js",
+  "/stream/tv/country-live-policy.js":"country-live-policy.js",
   "/stream/listas/":"listas.html", "/stream/listas/index.html":"listas.html",
   "/stream/listas/listas.js":"listas.js", "/stream/listas/listas.css":"listas.css",
   "/stream/listas/sources.json":"playlist-sources.json",

@@ -12,6 +12,7 @@ const tvAssets = {
   "/stream/tv/": ["tv.html","text/html; charset=utf-8"],
   "/stream/tv/index.html": ["tv.html","text/html; charset=utf-8"],
   "/stream/tv/tv.js": ["tv.js","text/javascript; charset=utf-8"],
+  "/stream/tv/country-live-policy.js": ["country-live-policy.js","text/javascript; charset=utf-8"],
   "/stream/tv/tv.css": ["tv.css","text/css; charset=utf-8"],
   "/stream/favorites-safety.js": ["favorites-safety.js","text/javascript; charset=utf-8"],
   "/stream/graphite.css": ["streamnow-graphite.css","text/css; charset=utf-8"],
