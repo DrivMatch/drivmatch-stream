@@ -1181,7 +1181,7 @@ function nextYoutubeSignal(events,channelId,attempted,now){
  var best=null;
  for(var key in events)if(Object.prototype.hasOwnProperty.call(events,key)){
   var e=events[key];
-  if(e.channelId!==channelId||!e.verifiedSource||e.external||e.restricted||now>=e.expires||attempted[e.id])continue;
+  if((typeof youtubeEnded!=="undefined"&&youtubeEnded[e.id])||e.channelId!==channelId||!e.verifiedSource||e.external||e.restricted||now>=e.expires||attempted[e.id])continue;
   if(!best||e.rank>best.rank)best=e;
  }
  return best;

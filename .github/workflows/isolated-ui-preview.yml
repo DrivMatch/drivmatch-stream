@@ -59,8 +59,12 @@ jobs:
       - run: npx playwright install --with-deps chrome
       - name: Verify actual published UI playback
         run: node tests/published-ui-av.cjs
+      - name: Real YouTube API playback and ended event
+        run: node tests/published-youtube-real.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: published-ui-av-evidence
-          path: published-ui-av.json
+          path: |
+            published-ui-av.json
+            published-youtube-evidence.json
