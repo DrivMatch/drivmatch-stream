@@ -1,0 +1,25 @@
+name: Identity candidate discovery
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: [.github/workflows/identity-discovery.yml, scripts/discover_identity_candidates.py, tests/test_discover_identity_candidates.py]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  discovery:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -p 'test_discover_identity_candidates.py' -v
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48211577989
+          name: unified-catalog-all-evidence
+          github-token: ${{ github.token }}
+          path: evidence
+      - run: python3 scripts/discover_identity_candidates.py evidence/consolidated-review.json site/official-access.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: identity-candidates
+          path: identity-candidates.json
