@@ -1,0 +1,27 @@
+name: Lossless catalog materialization
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: [scripts/materialize_review_catalog.py, scripts/test_materialize_review_catalog.py, .github/workflows/lossless-catalog.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p test_materialize_review_catalog.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48211577989
+          name: unified-catalog-all-evidence
+          github-token: ${{ github.token }}
+          path: evidence
+      - run: python3 scripts/materialize_review_catalog.py evidence/consolidated-review.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lossless-review-catalog
+          path: lossless-review-catalog.json

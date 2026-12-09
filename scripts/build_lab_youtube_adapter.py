@@ -1,0 +1,18 @@
+"""Build only a LAB adapter from the exact delivered player functions; no eval in browser."""
+from pathlib import Path
+s=Path("site/tv.js").read_text()
+block=s[s.index("function loadOfficialYoutubeAPI("):s.index("function attachOfficial(")]
+assert "function startYoutubeSignal(" in block
+wrapper=r"""
+var youtubeApiWaiters=[],youtubeApiLoading=false,youtubePlayer=null,youtubeAttempted={},youtubeActiveId="",youtubeApiEpoch=0,youtubeEnded={},youtubeVideos={};
+var officialFrame=document.getElementById("official-embed"),youtubeExpiryTimer;
+function D(id){return document.getElementById(id);}
+function T(el,t){if(el)el.textContent=t;}
+function visibleEl(el,on){if(el)el.hidden=!on;}
+function updateYouTubeRanking(){}
+function recoverYoutubeSignal(){return false;}
+D("player-empty").hidden=true;D("video").hidden=true;
+startYoutubeSignal({id:"M7lc1UVf-VE",expires:Date.now()+120000});
+window.labYT={sample:function(){return {ready:!!youtubePlayer&&typeof youtubePlayer.getCurrentTime==="function",time:youtubePlayer&&youtubePlayer.getCurrentTime?youtubePlayer.getCurrentTime():0,state:youtubePlayer&&youtubePlayer.getPlayerState?youtubePlayer.getPlayerState():null,label:D("play-status").textContent,ended:!!youtubeEnded["M7lc1UVf-VE"]};},seekEnd:function(){youtubePlayer.seekTo(Math.max(0,youtubePlayer.getDuration()-2),true);}};
+"""
+Path("ui-dist/lab-youtube-adapter.js").write_text("(function(){\n"+block+wrapper+"\n})();\n")

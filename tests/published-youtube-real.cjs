@@ -8,23 +8,8 @@ const {chromium}=require("playwright"),fs=require("node:fs"),assert=require("nod
   assert.ok(await page.locator("#lab-warning").isVisible());
   // Execute the exact delivered adapter, with only its UI dependencies wired to original DOM.
   // The official YT.Player, iframe, network and playback are NOT mocked.
-  const result=await page.evaluate(async()=>{
-   const source=await (await fetch("/stream/tv/tv.js")).text();
-   const block=source.slice(source.indexOf("function loadOfficialYoutubeAPI("),source.indexOf("function attachOfficial("));
-   const invoke=new Function(block+`
-    var youtubeApiWaiters=[],youtubeApiLoading=false,youtubePlayer=null,youtubeAttempted={},youtubeActiveId="",youtubeApiEpoch=0,youtubeEnded={},youtubeVideos={};
-    var officialFrame=document.getElementById("official-embed"),youtubeExpiryTimer;
-    function D(id){return document.getElementById(id)}
-    function T(el,t){if(el)el.textContent=t;}
-    function visibleEl(el,on){if(el)el.hidden=!on;}
-    function updateYouTubeRanking(){}
-    function recoverYoutubeSignal(){return false;}
-    D("player-empty").hidden=true;D("video").hidden=true;
-    startYoutubeSignal({id:"M7lc1UVf-VE",expires:Date.now()+120000});
-    return {sample:function(){return {ready:!!youtubePlayer&&typeof youtubePlayer.getCurrentTime==="function",time:youtubePlayer&&youtubePlayer.getCurrentTime?youtubePlayer.getCurrentTime():0,state:youtubePlayer&&youtubePlayer.getPlayerState?youtubePlayer.getPlayerState():null,label:D("play-status").textContent,ended:!!youtubeEnded["M7lc1UVf-VE"]};},seekEnd:function(){youtubePlayer.seekTo(Math.max(0,youtubePlayer.getDuration()-2),true);}};
-   `);window.labYT=invoke();return true;
-  });
-  assert.equal(result,true);
+  await page.addScriptTag({url:"/lab-youtube-adapter.js"});
+  await page.waitForFunction(()=>!!window.labYT,{},{timeout:10000});
   await page.waitForFunction(()=>{try{const s=window.labYT.sample();return s.ready&&s.state===1&&s.time>0;}catch(e){return false;}},{},{timeout:45000});
   report.before=await page.evaluate(()=>window.labYT.sample());
   await page.waitForTimeout(3500);

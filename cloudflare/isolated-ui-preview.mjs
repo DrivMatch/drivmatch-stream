@@ -1,6 +1,6 @@
 // Isolated UI fixture. Never uses production service bindings or user data.
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{"Content-Type":"application/json","Cache-Control":"no-store"}});
-const assets={"/stream/tv/":"tv.html","/stream/tv/tv.js":"tv.js","/stream/tv/country-live-policy.js":"country-live-policy.js","/stream/tv/tv.css":"tv.css","/stream/favorites-safety.js":"favorites-safety.js","/stream/streamnow-i18n.js":"streamnow-i18n.js","/stream/graphite.css":"streamnow-graphite.css","/stream/brand.webp":"streamnow-brand.webp","/stream/icon.webp":"streamnow-icon.webp"};
+const assets={"/lab-youtube-adapter.js":"lab-youtube-adapter.js","/stream/tv/":"tv.html","/stream/tv/tv.js":"tv.js","/stream/tv/country-live-policy.js":"country-live-policy.js","/stream/tv/tv.css":"tv.css","/stream/favorites-safety.js":"favorites-safety.js","/stream/streamnow-i18n.js":"streamnow-i18n.js","/stream/graphite.css":"streamnow-graphite.css","/stream/brand.webp":"streamnow-brand.webp","/stream/icon.webp":"streamnow-icon.webp"};
 export default {async fetch(request,env){
  const u=new URL(request.url),p=u.pathname;
  if(!["GET","HEAD"].includes(request.method))return json({error:"READ_ONLY_FIXTURE"},405);

@@ -2,7 +2,7 @@ name: Isolated Stream Now UI deployment
 on:
   push:
     branches: [feature/unified-country-live-guide]
-    paths: [.github/workflows/isolated-ui-preview.yml, cloudflare/isolated-ui-preview.mjs, tests/published-ui-av.cjs, site/tv.js]
+    paths: [.github/workflows/isolated-ui-preview.yml, cloudflare/isolated-ui-preview.mjs, tests/published-ui-av.cjs, tests/published-youtube-real.cjs, scripts/build_lab_youtube_adapter.py, site/tv.js]
 permissions:
   contents: read
 jobs:
@@ -24,7 +24,9 @@ jobs:
           for file in tv.html tv.js country-live-policy.js tv.css favorites-safety.js streamnow-i18n.js streamnow-graphite.css streamnow-brand.webp streamnow-icon.webp; do cp "site/$file" ui-dist/; done
           cp cloudflare/isolated-ui-preview.mjs ui-dist/_worker.js
           node --check cloudflare/isolated-ui-preview.mjs
-          test "$(find ui-dist -type f | wc -l)" = 10
+          python3 scripts/build_lab_youtube_adapter.py
+          node --check ui-dist/lab-youtube-adapter.js
+          test "$(find ui-dist -type f | wc -l)" = 11
           mkdir -p ui-dist/fixture-media
           ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc2=size=640x360:rate=25 -f lavfi -i sine=frequency=440:sample_rate=48000 -t 24 -c:v libx264 -pix_fmt yuv420p -g 50 -c:a aac -f hls -hls_time 2 -hls_playlist_type vod -hls_segment_filename "ui-dist/fixture-media/segment%d.ts" ui-dist/fixture-media/index.m3u8
           test -s ui-dist/fixture-media/index.m3u8
@@ -45,6 +47,9 @@ jobs:
           curl -fsS --retry 8 --retry-all-errors --retry-delay 3 "$origin/health" | jq -e '.realAccounts==false and .scope=="isolated-ui-fixture"'
           curl -fsSL "$origin/stream/tv/" -o /tmp/sn-tv.html
           grep -Fq 'official-embed' /tmp/sn-tv.html
+          grep -Fq 'LAB — AMBIENTE DE TESTES' /tmp/sn-tv.html
+          curl -fsS "$origin/lab-youtube-adapter.js" -o /tmp/sn-lab-adapter.js
+          node --check /tmp/sn-lab-adapter.js
           curl -fsS "$origin/fixture-media/index.m3u8" -o /tmp/sn-media.m3u8
           grep -Fq "#EXTM3U" /tmp/sn-media.m3u8
           curl -fsS "$origin/stream/catalog?list=lista-2&country=BR" | grep -F "fixture-media/index.m3u8"
