@@ -1142,7 +1142,7 @@ function youtubeChannels(code,query){
  }
  for(var id in youtubeVideos){
   var event=youtubeEvent(null,id);
-  if(!event)continue;
+  if(!event||Date.now()>=event.expires)continue;
   entry=known[event.channelId];
   var market=entry?entry.code:event.code,genre=(event.genre==="all"||event.genre==="other")?(entry?entry.genre:"other"):event.genre;
   var name=entry?entry.name:event.name;
@@ -1161,19 +1161,20 @@ function youtubeChannels(code,query){
  results.sort(function(a,b){
    var x=languages.indexOf(a.language),y=languages.indexOf(b.language);
    x=x<0?(a.language==="und"?5:4):x;y=y<0?(b.language==="und"?5:4):y;
-   return telemadridPriority(a,b)||(x-y)||(Number(a.external)-Number(b.external))||
+   return youtubeRank(b)-youtubeRank(a)||(Number(a.external)-Number(b.external))||(x-y)||
      (Number(b.sport==="event")-Number(a.sport==="event"))||
      (Number(relevant.indexOf(b.genre)>=0)-Number(relevant.indexOf(a.genre)>=0))||
      (Number(b.verifiedSource)-Number(a.verifiedSource))||
      youtubeRank(b)-youtubeRank(a)||(a.id<b.id?-1:a.id>b.id?1:0);
  });
- return results;
+ var seen=Object.create(null);
+ return results.filter(function(c){var k=c.code+"|"+c.embed.channelId;if(seen[k])return false;seen[k]=true;return true;});
 }
 function telemadridWidget(c){
  return !!(c&&c.id==="official:es-telemadrid-int-youtube"&&c.embed&&c.embed.channelId===telemadridChannelId);
 }
 function officialEmbedUrl(c){
- if(!c||c.premium||c.urls&&c.urls.length||!c.embed)return "";
+ if(!c||c.premium||(c.urls&&c.urls.length&&!hasVerifiedCrossModeBinding(c))||!c.embed)return "";
  // Explicitly offered third-party widget; it preserves YouTube controls and restrictions.
  // An available iframe is not proof that a live is playing.
  if(telemadridWidget(c))return "https://globenow.tv/embed/tv/spain/telemadrid?utm_source=embed&utm_medium=iframe";
@@ -1242,7 +1243,9 @@ function attachOfficial(code,items){
   var match=lower(x.matchName||x.name),existing=null;
   for(var j=0;j<out.length;j++){
    var clean=lower(out[j].originalName||out[j].name).replace(/\s*[ⓈⒼⓎ]|\s*\(\d+p\)/g,"");
-   if(clean===match){existing=out[j];break;}
+   var binding=x.identityBinding;
+   if(binding&&binding.reviewed===true&&binding.country===code&&x.embed&&binding.youtubeChannelId===x.embed.channelId&&binding.evidence&&Array.isArray(binding.urls)&&out[j].urls&&out[j].urls.length&&out[j].urls.every(function(u){return binding.urls.indexOf(u)>=0;})){existing=out[j];break;}
+   if(!binding&&clean===match){existing=out[j];break;}
   }
   if(existing){
    if(!existing.officialUrl){existing.officialUrl=x.url;
@@ -1918,7 +1921,7 @@ function play(c,fromTree){
   crossModeUsed=false;clearPlaybackWatch();clearOfficialFrame();recordVisit(c);
   visibleEl(D("official-open"),!!c.officialUrl&&(!c.liveId||!!youtubeEvent(null,c.liveId)));
   T(D("official-open"),c.discovered?"Assistir no YouTube":c.premium?"Abrir plataforma oficial":"Abrir no site/app oficial");
-  if(c.officialUrl&&(!c.urls||!c.urls.length)&&!c.premium){
+  if(c.officialUrl&&(!c.urls||!c.urls.length||(c.liveId&&hasVerifiedCrossModeBinding(c)))&&!c.premium){
     try{video.pause();video.removeAttribute("src");video.load();}catch(e){}
     selected=c;T(D("now-name"),c.liveTitle||c.name);
     T(D("now-meta"),countryName(c.code)+" · "+(c.officialAccess||"Site oficial"));
