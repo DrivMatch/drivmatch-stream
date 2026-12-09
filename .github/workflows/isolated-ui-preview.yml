@@ -1,0 +1,38 @@
+name: Isolated Stream Now UI deployment
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: [.github/workflows/isolated-ui-preview.yml, cloudflare/isolated-ui-preview.mjs]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble allowlisted fixture assets
+        run: |
+          mkdir -p ui-dist
+          for file in tv.html tv.js country-live-policy.js tv.css favorites-safety.js streamnow-i18n.js streamnow-graphite.css streamnow-brand.webp streamnow-icon.webp; do cp "site/$file" ui-dist/; done
+          cp cloudflare/isolated-ui-preview.mjs ui-dist/_worker.js
+          node --check cloudflare/isolated-ui-preview.mjs
+          test "$(find ui-dist -type f | wc -l)" = 10
+      - name: Deploy isolated preview
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          test "$GITHUB_REF" = refs/heads/feature/unified-country-live-guide
+          npx --yes wrangler@4 pages deploy ui-dist --project-name streamnow --branch sn-ui-fixture --commit-hash "$GITHUB_SHA"
+      - name: Verify published interface and isolation
+        run: |
+          set -euo pipefail
+          origin=https://sn-ui-fixture.streamnow-2o1.pages.dev
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 3 "$origin/health" | jq -e '.realAccounts==false and .scope=="isolated-ui-fixture"'
+          curl -fsS "$origin/stream/tv/" | grep -F 'official-embed'
+          curl -fsS "$origin/stream/session" | jq -e '.user_id=="isolated-fixture-only"'
+          test "$(curl -sS -o /dev/null -w '%{http_code}' -X POST "$origin/stream/favorites")" = 405
+          test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/daily-autopilot.m3u8")" = 404
