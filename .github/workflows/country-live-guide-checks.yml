@@ -1,0 +1,21 @@
+name: Country live guide checks
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+permissions:
+  contents: read
+jobs:
+  country-guide:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/country-live-policy.test.cjs
+      - run: node --check site/tv.js
+      - run: node --check site/country-live-policy.js
+      - run: node --check cloudflare/streamnow-pages.mjs
+      - run: node --check cloudflare/independent-access.mjs
+      - run: node --check cloudflare/stream-proxy.mjs
+      - run: node --test tests/stream_worker.test.mjs
