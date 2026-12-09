@@ -15,8 +15,10 @@ def decode(path, kind, timeout=20):
     if not p.is_file():
         raise ValueError("not a regular file")
     selector = "0:v:0" if kind == "video" else "0:a:0"
+    fmt = {".ts": "mpegts", ".mp4": "mov"}.get(p.suffix.lower())
+    if not fmt: raise ValueError("unsupported local container")
     cmd = ["ffmpeg", "-nostdin", "-hide_banner", "-v", "error", "-xerror",
-           "-protocol_whitelist", "file,pipe", "-f", "mpegts", "-i", str(p),
+           "-protocol_whitelist", "file,pipe", "-f", fmt, "-i", str(p),
            "-map", selector, "-t", "3", "-c:v" if kind == "video" else "-c:a",
            "rawvideo" if kind == "video" else "pcm_s16le",
            "-f", "framehash", "pipe:1"]
@@ -30,7 +32,7 @@ def decode(path, kind, timeout=20):
 
 def verify(path):
     return {"video": decode(path, "video"), "audio": decode(path, "audio"),
-            "scope": "MPEGTS_SAMPLE_DECODE_ONLY_NOT_DEVICE_OR_LIVE_VERIFICATION"}
+            "scope": "LOCAL_SAMPLE_DECODE_ONLY_NOT_DEVICE_OR_LIVE_VERIFICATION"}
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
