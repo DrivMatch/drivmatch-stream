@@ -48,5 +48,16 @@ test("Telemadrid has distinct official sources and a prioritized YouTube entry",
  const js=read("site/tv.js");
  assert.ok(js.includes("return telemadridPriority(a,b)||"));
  assert.ok(js.includes("if(pinned)all.unshift(pinned)"));
- assert.ok(js.includes("c.pinnedReference||c.urls"));
+ assert.ok(js.includes("if(c.pinnedReference)return"));
+});
+
+
+test("Telemadrid reference opens the published GlobeNow iframe without claiming verified live",()=>{
+ const js=read("site/tv.js");
+ assert.match(js,/if\(telemadridWidget\(c\)\)return "https:\/\/globenow\.tv\/embed\/tv\/spain\/telemadrid\?/);
+ assert.match(js,/c\.id==="official:es-telemadrid-int-youtube"/);
+ for(const path of ["cloudflare/stream-proxy.mjs","cloudflare/streamnow-pages.mjs","cloudflare/independent-access.mjs"]){
+  assert.ok(read(path).includes("https://globenow.tv/embed/tv/spain/telemadrid;"));
+ }
+ assert.match(js,/GlobeNow \/ YouTube · player incorporado/);
 });

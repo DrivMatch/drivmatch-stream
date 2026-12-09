@@ -41,7 +41,7 @@ const BRAND_IMAGE = "<img class='streamnow-logo' src='/stream/brand.webp' alt='S
 const APP_CSP = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; " +
   "style-src 'self'; font-src 'self'; connect-src 'self' https:; media-src 'self' https: blob:; " +
   "worker-src blob:; img-src 'self' https: data:; " +
-  "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv; " +
+  "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv https://globenow.tv/embed/tv/spain/telemadrid; " +
   "frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
 
 const TE = new TextEncoder();

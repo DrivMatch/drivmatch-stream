@@ -1130,8 +1130,15 @@ function youtubeChannels(code,query){
  });
  return results;
 }
+function telemadridWidget(c){
+ return !!(c&&c.id==="official:es-telemadrid-int-youtube"&&c.embed&&c.embed.channelId===telemadridChannelId);
+}
 function officialEmbedUrl(c){
- if(!c||c.premium||c.pinnedReference||c.urls&&c.urls.length||!c.embed)return "";
+ if(!c||c.premium||c.urls&&c.urls.length||!c.embed)return "";
+ // Explicitly offered third-party widget; it preserves YouTube controls and restrictions.
+ // An available iframe is not proof that a live is playing.
+ if(telemadridWidget(c))return "https://globenow.tv/embed/tv/spain/telemadrid?utm_source=embed&utm_medium=iframe";
+ if(c.pinnedReference)return "";
  var e=c.embed;
  if(c.liveId&&!youtubeEvent(e.channelId,c.liveId))return "";
  if(youtubeProvider(e)&&/^UC[A-Za-z0-9_-]{22}$/.test(e.channelId||"")){
@@ -1847,11 +1854,12 @@ function play(c,fromTree){
     var url=officialEmbedUrl(c),framed=!!url&&!!officialFrame;
     if(framed){
       if(youtubeProvider(c.embed))D("player-frame").className="player-frame youtube-frame";
+      if(telemadridWidget(c))T(D("now-meta"),"Espanha · Player GlobeNow / YouTube · transmissão sujeita a disponibilidade");
       officialFrame.src=url;
       officialFrame.title="Player oficial · "+c.name;
       visibleEl(officialFrame,true);
       var event=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);
-      T(D("play-status"),event&&Date.now()<event.expires?"YouTube · Ao vivo verificado":"Player oficial · aguardando revalidação");
+      T(D("play-status"),telemadridWidget(c)?"GlobeNow / YouTube · player incorporado":event&&Date.now()<event.expires?"YouTube · Ao vivo verificado":"Player oficial · aguardando revalidação");
       if(event)youtubeExpiryTimer=setTimeout(function expireSelected(){
         var refreshed=youtubeEvent(c.embed.channelId,c.liveId);
         if(refreshed&&refreshed.id===event.id&&Date.now()<refreshed.expires){
@@ -1871,7 +1879,8 @@ function play(c,fromTree){
         "não há player incorporável verificado para esta fonte.");
     }
     visibleEl(D("player-empty"),!framed);visibleEl(video,false);
-    visibleEl(D("player-error"),!framed||(!event&&!youtubeMode));
+    if(telemadridWidget(c)&&framed)T(D("player-error"),"Fonte alternativa incorporada. Pressione Play dentro do player, se necessário. A disponibilidade do vídeo ao vivo depende da emissora.");
+    visibleEl(D("player-error"),!framed||telemadridWidget(c)||(!event&&!youtubeMode));
     D("player-retry").disabled=!framed;D("player-fullscreen").disabled=!framed;
     updateFavButton();renderChannels();drawCountries();
     if(fromTree)focusTreeChannel(c.code,c.id);else focusChannelAfterRender(c.id,false);

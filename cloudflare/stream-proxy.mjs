@@ -80,7 +80,7 @@ const appHeaders={...baseHeaders,
   "Content-Security-Policy":"default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; "+
    "style-src 'self'; connect-src 'self' https:; media-src 'self' https: blob:; "+
    "worker-src blob:; img-src 'self' https: data:; "+
-   "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv; frame-ancestors 'none'; "+
+   "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv https://globenow.tv/embed/tv/spain/telemadrid; frame-ancestors 'none'; "+
    "base-uri 'none'; form-action 'self'"};
 function plain(status,msg){return new Response(msg,{status,
   headers:{...baseHeaders,"Content-Type":"text/plain; charset=utf-8"}});}

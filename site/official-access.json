@@ -382,7 +382,7 @@
       "lang": "es",
       "url": "https://www.youtube.com/channel/UCv2BcgqxHSrl2QQfIkjR5Eg/live",
       "access": "YouTube oficial — transmissão internacional",
-      "notes": "Identidade oficial; vídeos candidatos serão verificados por API antes de reprodução incorporada. Não dependem de abrir o site manualmente.",
+      "notes": "Player alternativo de incorporação publicado pelo GlobeNow, que utiliza YouTube. Disponibilidade da live e reprodução não garantidas.",
       "embed": {
         "provider": "youtube_live_channel",
         "channelId": "UCv2BcgqxHSrl2QQfIkjR5Eg"
@@ -391,7 +391,8 @@
         "UcAfvsNRiPY",
         "l4GT6-tRz4A"
       ],
-      "publisherSite": "https://www.telemadrid.es/emision-en-directo-telemadrid-int/"
+      "publisherSite": "https://www.telemadrid.es/emision-en-directo-telemadrid-int/",
+      "alternativeEmbedSource": "https://globenow.tv/tv/spain/telemadrid"
     },
     {
       "id": "es-telemadrid-direct",

@@ -17,7 +17,7 @@ const tvAssets = {
   "/stream/graphite.css": ["streamnow-graphite.css","text/css; charset=utf-8"],
   "/stream/streamnow-i18n.js": ["streamnow-i18n.js","text/javascript; charset=utf-8"]
 };
-const tvCsp = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https:; media-src 'self' https: blob:; worker-src blob:; img-src 'self' https: data:; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
+const tvCsp = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https:; media-src 'self' https: blob:; worker-src blob:; img-src 'self' https: data:; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv https://globenow.tv/embed/tv/spain/telemadrid; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
 async function currentTvAsset(request,env,url,file) {
   const sessionURL=new URL("/stream/session",url.origin);
   const session=await env.STREAM_ACCOUNTS.fetch(new Request(sessionURL,{headers:request.headers,method:"GET"}));
