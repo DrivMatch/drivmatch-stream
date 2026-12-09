@@ -1222,20 +1222,25 @@ function loadOfficialYoutubeAPI(done){
 }
 function resetYoutubeFrame(){
  if(!officialFrame)return;
- var old=officialFrame,copy=old.cloneNode(false),parent=old.parentNode;
- copy.removeAttribute("src");copy.hidden=true;
+ var old=officialFrame,parent=old.parentNode||D("player-frame");
+ // Road TV lifecycle: destroy prior player, mount a fresh root, let YT create its iframe.
  if(youtubePlayer){try{youtubePlayer.destroy();}catch(e){}youtubePlayer=null;}
+ var copy=document.createElement("iframe");
+ copy.id="official-embed";copy.title="Player oficial da transmissão";
+ copy.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+ copy.setAttribute("allow","autoplay; encrypted-media; fullscreen; picture-in-picture");
+ copy.setAttribute("allowfullscreen","");copy.hidden=true;
  if(old.parentNode)old.parentNode.replaceChild(copy,old);else if(parent)parent.appendChild(copy);
  officialFrame=copy;
 }
 function startYoutubeSignal(event){
- if(!event||!/^[A-Za-z0-9_-]{11}$/.test(event.id)||event.external||Date.now()>=event.expires)return;
+ if(!event||!/^[A-Za-z0-9_-]{11}$/.test(event.id)||event.external||Date.now()>=event.expires)return false;
  youtubeAttempted[event.id]=true;youtubeActiveId=event.id;var epoch=++youtubeApiEpoch;
  resetYoutubeFrame();
- officialFrame.setAttribute("loading","eager");
- officialFrame.src="https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1&enablejsapi=1&origin="+encodeURIComponent(window.location.origin);
- visibleEl(officialFrame,true);youtubeTrace("embed_started",event.id);T(D("play-status"),"YouTube · conectando sinal");
- function current(){return epoch===youtubeApiEpoch&&youtubeActiveId===event.id&&!officialFrame.hidden;}
+ var old=officialFrame,root=document.createElement("div");
+ root.id="official-embed";old.parentNode.replaceChild(root,old);officialFrame=root;
+ visibleEl(root,true);youtubeTrace("embed_started",event.id);T(D("play-status"),"YouTube · conectando sinal");
+ function current(){return epoch===youtubeApiEpoch&&youtubeActiveId===event.id;}
  function failed(ended){
   if(!current())return;
   if(ended){youtubeEnded[event.id]=true;delete youtubeVideos[event.id];updateYouTubeRanking();}
@@ -1244,13 +1249,21 @@ function startYoutubeSignal(event){
  loadOfficialYoutubeAPI(function(ok){
   if(!current())return;
   if(!ok){T(D("play-status"),"YouTube · controle automático indisponível");return;}
-  try{youtubePlayer=new window.YT.Player(officialFrame,{events:{
-   onReady:function(e){if(current()){youtubeTrace("player_ready",true);try{e.target.playVideo();}catch(err){youtubeTrace("play_exception",String(err));}}},
-   onStateChange:function(e){if(!current())return;youtubeTrace("player_state",e.data);if(e.data===0)failed(true);else if(e.data===1){T(D("play-status"),"● Reproduzindo");visibleEl(D("player-error"),false);}},
-   onError:function(e){if(current()){youtubeTrace("player_error",e&&e.data);failed(false);}},
-   onAutoplayBlocked:function(){if(current()){youtubeTrace("autoplay_blocked",true);T(D("play-status"),"Pressione Play no YouTube");}}
-  }});}catch(e){if(current()){youtubeTrace("constructor_error",String(e));T(D("play-status"),"YouTube · controle automático indisponível");}}
+  try{
+   // Exact Road TV construction pattern, without its cross-broadcaster rotation.
+   youtubePlayer=new window.YT.Player(root,{host:"https://www.youtube.com",width:"100%",height:"100%",videoId:event.id,
+    playerVars:{autoplay:1,mute:1,playsinline:1,controls:1,rel:0,origin:window.location.origin},
+    events:{
+     onReady:function(e){if(!current())return;youtubeTrace("player_ready",true);
+      try{officialFrame=e.target.getIframe();officialFrame.id="official-embed";e.target.mute();e.target.playVideo();}catch(err){youtubeTrace("play_exception",String(err));}},
+     onStateChange:function(e){if(!current())return;youtubeTrace("player_state",e.data);if(e.data===0)failed(true);else if(e.data===1){T(D("play-status"),"● Reproduzindo");visibleEl(D("player-error"),false);}},
+     onError:function(e){if(current()){youtubeTrace("player_error",e&&e.data);failed(false);}},
+     onAutoplayBlocked:function(){if(current()){youtubeTrace("autoplay_blocked",true);T(D("play-status"),"Pressione Play no YouTube");}}
+    }});
+   if(youtubePlayer.getIframe){officialFrame=youtubePlayer.getIframe();officialFrame.id="official-embed";}
+  }catch(e){if(current()){youtubeTrace("constructor_error",String(e));T(D("play-status"),"YouTube · controle automático indisponível");}}
  });
+ return true;
 }
 function clearOfficialFrame(){
  youtubeActiveId="";youtubeAttempted={};youtubeApiEpoch++;
@@ -1947,9 +1960,8 @@ function play(c,fromTree){
     if(framed){
       if(youtubeProvider(c.embed))D("player-frame").className="player-frame youtube-frame";
       if(telemadridWidget(c))T(D("now-meta"),"Espanha · Player GlobeNow / YouTube · transmissão sujeita a disponibilidade");
-      officialFrame.src=url;
       var initialEvent=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);
-      if(initialEvent&&!telemadridWidget(c)&&!initialEvent.external&&Date.now()<initialEvent.expires)startYoutubeSignal(initialEvent);
+      if(initialEvent&&!telemadridWidget(c)&&!initialEvent.external&&Date.now()<initialEvent.expires)startYoutubeSignal(initialEvent);else officialFrame.src=url;
       officialFrame.title="Player oficial · "+c.name;
       visibleEl(officialFrame,true);
       var event=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);

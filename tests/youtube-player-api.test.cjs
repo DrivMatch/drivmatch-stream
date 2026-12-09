@@ -1,8 +1,8 @@
 const {test}=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs"),vm=require("node:vm");
 const s=fs.readFileSync("site/tv.js","utf8");
 test("YT.Player lifecycle rejects stale callbacks and handles ended and autoplay",()=>{
- const callbacks=[],labels=[],ended={},videos={},frame={hidden:false,setAttribute(){}},now=Date.now();
- const ctx={window:{location:{origin:"https://example.test"},YT:{Player:function(el,opts){callbacks.push(opts.events);}}},youtubePlayer:null,youtubeAttempted:{},youtubeActiveId:"",youtubeApiEpoch:0,youtubeEnded:ended,youtubeVideos:videos,officialFrame:frame,resetYoutubeFrame:()=>{},visibleEl:(el,on)=>{el.hidden=!on},D:()=>({}),T:(el,v)=>labels.push(v),updateYouTubeRanking:()=>{},recoverYoutubeSignal:()=>false};
+ const callbacks=[],labels=[],ended={},videos={},frame={hidden:false,setAttribute(){},parentNode:{replaceChild(){}}},now=Date.now();
+ const ctx={document:{createElement:()=>({parentNode:{replaceChild(){}}})},window:{location:{origin:"https://example.test"},YT:{Player:function(el,opts){assert.equal(opts.playerVars.mute,1);assert.equal(opts.playerVars.autoplay,1);assert.equal(opts.host,"https://www.youtube.com");assert.equal(opts.videoId.length,11);callbacks.push(opts.events);}}},youtubePlayer:null,youtubeAttempted:{},youtubeActiveId:"",youtubeApiEpoch:0,youtubeEnded:ended,youtubeVideos:videos,officialFrame:frame,resetYoutubeFrame:()=>{},visibleEl:(el,on)=>{el.hidden=!on},D:()=>({}),T:(el,v)=>labels.push(v),updateYouTubeRanking:()=>{},recoverYoutubeSignal:()=>false};
  vm.createContext(ctx);
  vm.runInContext(s.slice(s.indexOf("function youtubeTrace("),s.indexOf("function resetYoutubeFrame("))+s.slice(s.indexOf("function startYoutubeSignal("),s.indexOf("function clearOfficialFrame(")),ctx);
  const a={id:"abcdefghijk",expires:now+60000},b={id:"lmnopqrstuv",expires:now+60000};
