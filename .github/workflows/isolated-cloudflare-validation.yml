@@ -1,4 +1,4 @@
-name: Isolated Cloudflare build and remote playback
+name: Isolated Cloudflare build and remote AV playback
 on:
   push:
     branches: [feature/unified-country-live-guide]
