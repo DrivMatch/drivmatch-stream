@@ -4,6 +4,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import json
+import http.client
 import re
 import tempfile
 import time
@@ -57,7 +58,7 @@ def check(row, sampler=sample, decoder=verify):
             ok=evidence["video"]["decoded"] and evidence["audio"]["decoded"]
             attempts.append({"offset":offset, "status":"DECODED_AV" if ok else "PARTIAL_OR_UNVERIFIED",**evidence})
             if ok: break
-        except (OSError,ValueError,TimeoutError) as e:
+        except (OSError,ValueError,TimeoutError,http.client.HTTPException) as e:
             attempts.append({"offset":offset,"status":"INCONCLUSIVE","reason":type(e).__name__})
     best=next((a for a in attempts if a["status"]=="DECODED_AV"),None)
     if best is None: best=next((a for a in attempts if a["status"]=="PARTIAL_OR_UNVERIFIED"),attempts[-1])
