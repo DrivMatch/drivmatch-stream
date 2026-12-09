@@ -1,0 +1,10 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const policy=require('../site/country-live-policy.js');
+const now=10000;
+const events={old:{rank:1000,expires:11000,verifiedSource:true},new:{rank:2000,expires:12000,verifiedSource:true},stale:{rank:3000,expires:9000,verifiedSource:true},external:{rank:4000,expires:12000,verifiedSource:true,external:true},unknown:{rank:5000,expires:12000,verifiedSource:false}};
+const lookup=id=>events[id];
+const live=(id,channelId)=>({id,name:id,liveId:id,embed:{channelId}});
+test('newest eligible live leads country guide',()=>assert.deepEqual(policy.merge([{id:'tv',name:'Telemadrid'}],[live('old','a'),live('new','b'),live('stale','c'),live('external','d'),live('unknown','e')],lookup,now).map(c=>c.id),['new','old','tv']));
+test('stable official identity retained across live events',()=>{const base={id:'tv',name:'Telemadrid',embed:{channelId:'a'},urls:[]};const out=policy.merge([base],[live('old','a'),live('new','a')],lookup,now);assert.equal(out.length,1);assert.equal(out[0].id,'tv');assert.equal(out[0].liveId,'new');assert.equal(base.liveId,undefined);});
+test('expired live loses promotion without removing base station',()=>{const base={id:'tv',name:'Telemadrid',embed:{channelId:'a'},urls:[]};assert.deepEqual(policy.merge([base],[live('stale','a')],lookup,now),[base]);});
