@@ -21,9 +21,10 @@ function merge(base,live,lookup,now){
   if(key&&chosen[key]&&!used[key]&&!c.premium){
    var e=chosen[key],m={},p;
    for(p in c)if(Object.prototype.hasOwnProperty.call(c,p))m[p]=c[p];
-   if(!c.urls||!c.urls.length){m.embed=e.embed;m.liveId=e.liveId;m.liveTitle=e.liveTitle;m.officialUrl=e.officialUrl;m.regionRestricted=e.regionRestricted;used[key]=true;}
+   m.liveId=e.liveId;m.liveTitle=e.liveTitle;m.regionRestricted=e.regionRestricted;used[key]=true;
+   if(!c.urls||!c.urls.length){m.embed=e.embed;m.officialUrl=e.officialUrl;}
    out.push(m);
-  }else out.push(c);
+  }else if(!key||!used[key]||c.premium)out.push(c);
  }
  for(i=0;i<fresh.length;i++){c=fresh[i];key=c.embed.channelId;if(!used[key]){out.push(c);used[key]=true;}}
  return out.sort(function(a,b){return compare(a,b,lookup,now);});
