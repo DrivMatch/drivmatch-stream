@@ -119,6 +119,25 @@ class AutopilotTests(unittest.TestCase):
                                 min(250, len(selected) // 2))
         self.assertGreaterEqual(sum(x["id"].startswith("failed-") for x in selected), 1)
 
+    def test_spanish_teleonline_priority_preserves_global_budget(self):
+        now = dt.datetime(2026, 12, 8, tzinfo=dt.timezone.utc)
+        candidates = {str(i): {"id": str(i), "name": "Telemadrid" if i == 0 else str(i),
+                               "country": "ES" if i < 10 else "BR", "genre": "other"}
+                      for i in range(30)}
+        with mock.patch.object(autopilot, "MAX_CHECKS", 12):
+            selected = autopilot.select_for_check(candidates, {}, now, set(map(str, range(10))))
+        self.assertEqual(len(selected), 12)
+        self.assertEqual(selected[0]["id"], "0")
+        self.assertEqual(len({x["id"] for x in selected}), 12)
+        self.assertTrue(any(x["country"] == "BR" for x in selected))
+        self.assertTrue(all(x["country"] == "ES" for x in selected[:4]))
+
+    def test_teleonline_spanish_group_fills_missing_country(self):
+        feed = ("teleonline-official", "https://teleonline.github.io/listas/tv.m3u8", "", "", True)
+        rows = autopilot.parse_playlist('#EXTM3U\n#EXTINF:-1 group-title="🇪🇸 España",Telemadrid\n'
+                                      'https://stream.example.org/live.m3u8\n', feed)
+        self.assertEqual(rows[0]["country"], "ES")
+
     def test_balanced_verification_includes_small_international_markets(self):
         pool = ([{"id":f"br-{i}", "country":"BR"} for i in range(250)] +
                 [{"id":f"ru-{i}", "country":"RU"} for i in range(5)] +

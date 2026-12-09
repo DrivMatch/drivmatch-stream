@@ -225,6 +225,8 @@ def parse_playlist(raw: str, source: tuple) -> list[dict]:
         if not re.search(r"\.m3u8(?:[?#]|$)", line, re.I):
             continue
         code = country_of(header, forced)
+        if sid == "teleonline-official" and code == "OTHER" and "España" in attr(header, "group-title"):
+            code = "ES"
         genre = genre_of(header, name, group)
         lang = language_of(header)
         fingerprint = hashlib.sha256((code + "|" + normalized(name) + "|" + line).encode()).hexdigest()[:24]
@@ -390,7 +392,7 @@ def geographically_balanced(items: list[dict], limit: int) -> list[dict]:
             if not groups[key]: del groups[key]
     return result
 
-def select_for_check(candidates: dict, previous: dict, now: dt.datetime) -> list[dict]:
+def select_for_check(candidates: dict, previous: dict, now: dt.datetime, priority_ids=()) -> list[dict]:
     """Daily quotas stop repeated failures starving new discoveries forever."""
     day = now.strftime("%Y%m%d")
     randomizer = random.Random(int(day))
@@ -398,7 +400,18 @@ def select_for_check(candidates: dict, previous: dict, now: dt.datetime) -> list
     randomizer.shuffle(items)
     cutoff = (now - dt.timedelta(days=3)).strftime("%Y-%m-%d")
     buckets = {"new": [], "stale": [], "failed": [], "recent": []}
+    priority_ids = set(priority_ids)
+    # Founder-requested Spanish Teleonline subset. Bound the reservation so the
+    # remaining worldwide discovery and revalidation continue within the same budget.
+    preferred = [item for item in items if item["id"] in priority_ids]
+    preferred.sort(key=lambda item: (not bool(re.search(r"telemadrid", item.get("name", ""), re.I)),
+                                     previous.get(item["id"], {}).get("checked", "")))
+    result = preferred[:MAX_CHECKS // 3]
+    selected = {item["id"] for item in result}
+    remaining_budget = MAX_CHECKS - len(result)
     for item in items:
+        if item["id"] in selected:
+            continue
         old = previous.get(item["id"])
         if not old or old.get("status", "unverified") == "unverified":
             buckets["new"].append(item)
@@ -410,11 +423,9 @@ def select_for_check(candidates: dict, previous: dict, now: dt.datetime) -> list
             buckets["recent"].append(item)
     # Never consume every slot rechecking streams known to have failed.
     # Reserve capacity for new public broadcasters and healthy recertification.
-    quotas = {"new": (MAX_CHECKS * 50) // 100,
-              "stale": (MAX_CHECKS * 30) // 100,
-              "failed": (MAX_CHECKS * 20) // 100}
-    result = []
-    selected = set()
+    quotas = {"new": (remaining_budget * 50) // 100,
+              "stale": (remaining_budget * 30) // 100,
+              "failed": (remaining_budget * 20) // 100}
     for name in ("new", "stale", "failed"):
         pool = geographically_balanced(buckets[name], quotas[name])
         for item in pool:
@@ -460,6 +471,7 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
     previous = prev.get("channels", {}) if isinstance(prev.get("channels"), dict) else {}
     discovered: dict[str, dict] = {}
     scans, errors, researched = {}, {}, 0
+    spanish_priority_ids = set()
     sources = configured_sources()
     for source in sources:
         sid, url, _, _, allowed = source
@@ -471,13 +483,15 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
                 if allowed:
                     # Favor metadata from first trusted source; do not overwrite.
                     discovered.setdefault(row["id"], row)
+                    if sid == "teleonline-official" and row["country"] == "ES":
+                        spanish_priority_ids.add(row["id"])
                 else:
                     researched += 1
         except (OSError, ValueError, urllib.error.URLError, TimeoutError) as exc:
             errors[sid] = type(exc).__name__
     if not scans:
         raise RuntimeError("All source feeds failed; do not update the published channel list")
-    chosen = select_for_check(discovered, previous, now)
+    chosen = select_for_check(discovered, previous, now, spanish_priority_ids)
     checks = {}
     with cf.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         futures = [pool.submit(probe, item) for item in chosen]
@@ -533,6 +547,9 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
               "source_counts": scans, "source_errors": errors,
               "community_candidates_research_only": researched,
               "open_web_research": research,
+              "teleonline_spain_candidates": len(spanish_priority_ids),
+              "teleonline_spain_tested": sum(key in checks for key in spanish_priority_ids),
+              "teleonline_spain_passed": sum(checks.get(key, False) for key in spanish_priority_ids),
               "curated_candidates": len(discovered), "tested": len(checks),
               "tested_ok": len(checks) - failures, "tested_failed": failures,
               "not_tested_this_run": max(0, len(discovered) - len(checks)),

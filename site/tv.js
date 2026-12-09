@@ -1075,6 +1075,25 @@ function openYouTube(){
 function youtubeProvider(embed){
  return embed&&(embed.provider==="youtube_live_channel"||embed.provider==="youtube_verified_video");
 }
+var telemadridChannelId="UCv2BcgqxHSrl2QQfIkjR5Eg";
+function isTelemadridInternational(c){
+ return !!(c&&c.embed&&c.embed.channelId===telemadridChannelId&&
+   (c.pinnedReference||/telemadrid\s*(?:int\b|internacional)/i.test(c.liveTitle||"")));
+}
+function telemadridPriority(a,b){
+ return Number(isTelemadridInternational(b))-Number(isTelemadridInternational(a));
+}
+function telemadridReference(query){
+ for(var i=0;i<officialFree.length;i++){
+  var x=officialFree[i];
+  if(x.id!=="es-telemadrid-int-youtube"||!validOfficialUrl(x.url))continue;
+  if(query&&lower(x.name+" Espanha España Spain").indexOf(query)<0)return null;
+  return {id:"official:"+x.id,source:"official",name:x.name,code:"ES",
+   genre:x.genre||"other",urls:[],officialUrl:x.url,officialAccess:x.access,
+   officialNotes:x.notes,embed:x.embed,pinnedReference:true,lang:"es"};
+ }
+ return null;
+}
 function youtubeChannels(code,query){
  var results=[],known={},i,entry;
  for(i=0;i<officialFree.length;i++){
@@ -1087,6 +1106,7 @@ function youtubeChannels(code,query){
   entry=known[event.channelId];
   var market=entry?entry.code:event.code,genre=(event.genre==="all"||event.genre==="other")?(entry?entry.genre:"other"):event.genre;
   var name=entry?entry.name:event.name;
+  if(event.channelId===telemadridChannelId&&!/telemadrid\s*(?:int\b|internacional)/i.test(event.title||""))name="Telemadrid — YouTube";
   if(code&&market!==code)continue;
   if(query&&lower(name+" "+event.title+" "+countryName(market)+" "+youtubeGenreName(genre)).indexOf(query)<0)continue;
   results.push({id:"youtube-video:"+id,source:entry?"official":"youtube",name:name,code:market,
@@ -1101,7 +1121,7 @@ function youtubeChannels(code,query){
  results.sort(function(a,b){
    var x=languages.indexOf(a.language),y=languages.indexOf(b.language);
    x=x<0?(a.language==="und"?5:4):x;y=y<0?(b.language==="und"?5:4):y;
-   return (x-y)||(Number(a.external)-Number(b.external))||
+   return telemadridPriority(a,b)||(x-y)||(Number(a.external)-Number(b.external))||
      (Number(b.sport==="event")-Number(a.sport==="event"))||
      (Number(relevant.indexOf(b.genre)>=0)-Number(relevant.indexOf(a.genre)>=0))||
      (Number(b.verifiedSource)-Number(a.verifiedSource))||
@@ -1110,7 +1130,7 @@ function youtubeChannels(code,query){
  return results;
 }
 function officialEmbedUrl(c){
- if(!c||c.premium||c.urls&&c.urls.length||!c.embed)return "";
+ if(!c||c.premium||c.pinnedReference||c.urls&&c.urls.length||!c.embed)return "";
  var e=c.embed;
  if(c.liveId&&!youtubeEvent(e.channelId,c.liveId))return "";
  if(youtubeProvider(e)&&/^UC[A-Za-z0-9_-]{22}$/.test(e.channelId||"")){
@@ -1723,6 +1743,10 @@ function renderChannels(){
   var all=[],i,area=D("channel-items");clear(area);
   if(youtubeMode){
     all=youtubeChannels(null,search);
+    if(!all.some(isTelemadridInternational)){
+      var pinned=telemadridReference(search);
+      if(pinned)all.unshift(pinned);
+    }
     youtubeCategoryControl(area,all);
     if(youtubeCategory!=="all")all=all.filter(function(c){return youtubeCategoryGroup(c)===youtubeCategory;});
     T(D("catalog-title"),"YouTube");
@@ -1760,7 +1784,7 @@ function renderChannels(){
   if(youtubeMode){
     var liveCount=0;
     for(i=0;i<all.length;i++)if(youtubeEvent(null,all[i].liveId)&&Date.now()<youtubeEvent(null,all[i].liveId).expires)liveCount++;
-    T(D("result-count"),liveCount+" transmissões ao vivo"+(all.length>liveCount?" · "+(all.length-liveCount)+" aguardando revalidação":""));
+    T(D("result-count"),liveCount+" transmissões ao vivo"+(all.length>liveCount?" · "+(all.length-liveCount)+" sem live verificada":""));
   }
   else if(globalSearchMode){
     var codes={},countries=0;
@@ -1783,7 +1807,7 @@ function renderChannels(){
     var sportLabel={event:"Evento esportivo",commentary_only:"Acompanhamento sem imagens",
                     program:"Programa esportivo",unverified_format:"Formato esportivo sem confirmação"};
     btn.appendChild(E("span","channel-classification",classificationName(c)+(sportLabel[c.sport]?" · "+sportLabel[c.sport]:"")+(c.liveId?" · "+c.name+(c.regionRestricted?" · Restrições territoriais":""):"")+(youtubeMode?
-      " · "+youtubeGenreName(c.genre)+" · "+(youtubeEvent(c.embed.channelId,c.liveId)&&Date.now()<youtubeEvent(c.embed.channelId,c.liveId).expires?"Ao vivo verificado":"Aguardando revalidação"):"")));
+      " · "+youtubeGenreName(c.genre)+" · "+(c.pinnedReference?"Canal oficial · live não confirmada":youtubeEvent(c.embed.channelId,c.liveId)&&Date.now()<youtubeEvent(c.embed.channelId,c.liveId).expires?"Ao vivo verificado":"Aguardando revalidação"):"")));
     var from="";
     if((source==="lista-2"||globalSearchMode)&&c.origins&&c.origins.length){
       from="Origem: "+c.origins.map(function(x){return x.replace(/^lista-/,"Lista ");}).join(", ");

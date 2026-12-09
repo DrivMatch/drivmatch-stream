@@ -35,3 +35,18 @@ test("favorites and personal storage are not erased during official-channel cata
  assert.doesNotMatch(tv,/localStorage\.removeItem\(STORE\)/);
  assert.match(tv,/accountRequest\("POST",\{operation:"add",key:k\}/);
 });
+
+test("Telemadrid has distinct official sources and a prioritized YouTube entry",()=>{
+ const data=JSON.parse(read("site/official-access.json"));
+ const live=data.free.find(x=>x.id==="es-telemadrid-int-youtube");
+ const direct=data.free.find(x=>x.id==="es-telemadrid-direct");
+ assert.equal(live.embed.channelId,"UCv2BcgqxHSrl2QQfIkjR5Eg");
+ assert.equal(live.code,"ES");
+ assert.equal(direct.code,"ES");
+ assert.equal(direct.url,"https://www.telemadrid.es/emision-en-directo/");
+ assert.equal(direct.embed,undefined);
+ const js=read("site/tv.js");
+ assert.ok(js.includes("return telemadridPriority(a,b)||"));
+ assert.ok(js.includes("if(pinned)all.unshift(pinned)"));
+ assert.ok(js.includes("c.pinnedReference||c.urls"));
+});

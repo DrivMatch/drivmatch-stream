@@ -60,6 +60,30 @@
   ],
   "free": [
     {
+      "id": "es-telemadrid-int-youtube",
+      "name": "Telemadrid Internacional — YouTube",
+      "code": "ES",
+      "genre": "other",
+      "lang": "es",
+      "url": "https://www.youtube.com/channel/UCv2BcgqxHSrl2QQfIkjR5Eg/live",
+      "access": "YouTube oficial — transmissão internacional",
+      "notes": "Live e incorporação sujeitas à verificação pela API, programação e região. Sem confirmação, manter link oficial sem alegar reprodução.",
+      "embed": {
+        "provider": "youtube_live_channel",
+        "channelId": "UCv2BcgqxHSrl2QQfIkjR5Eg"
+      }
+    },
+    {
+      "id": "es-telemadrid-direct",
+      "name": "Telemadrid — site oficial",
+      "code": "ES",
+      "genre": "other",
+      "lang": "es",
+      "url": "https://www.telemadrid.es/emision-en-directo/",
+      "access": "Emissão ao vivo no site oficial",
+      "notes": "Programação ao vivo no site da emissora; acesso externo. Reprodução na Samsung e disponibilidade regional não confirmadas."
+    },
+    {
       "id": "br-tv-globo-oficial",
       "name": "TV Globo — ao vivo (Globoplay)",
       "code": "BR",
