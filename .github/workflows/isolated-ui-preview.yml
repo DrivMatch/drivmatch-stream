@@ -29,6 +29,8 @@ jobs:
           ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc2=size=640x360:rate=25 -f lavfi -i sine=frequency=440:sample_rate=48000 -t 24 -c:v libx264 -pix_fmt yuv420p -g 50 -c:a aac -f hls -hls_time 2 -hls_playlist_type vod -hls_segment_filename "ui-dist/fixture-media/segment%d.ts" ui-dist/fixture-media/index.m3u8
           test -s ui-dist/fixture-media/index.m3u8
           cp ui-dist/fixture-media/index.m3u8 ui-dist/fixture-media/backup.m3u8
+      - name: Check neutral live guide policy
+        run: node --test tests/no-special-live-priority.test.mjs
       - name: Deploy isolated preview
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
@@ -46,6 +48,7 @@ jobs:
           curl -fsS "$origin/fixture-media/index.m3u8" -o /tmp/sn-media.m3u8
           grep -Fq "#EXTM3U" /tmp/sn-media.m3u8
           curl -fsS "$origin/stream/catalog?list=lista-2&country=BR" | grep -F "fixture-media/index.m3u8"
+          curl -fsS "$origin/stream/official-access.json" | jq -e '(.free | length)==3 and all(.free[]; .embed==null)'
           curl -fsS "$origin/stream/session" | jq -e '.user_id=="isolated-fixture-only"'
           test "$(curl -sS -o /dev/null -w '%{http_code}' -X POST "$origin/stream/favorites")" = 405
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/daily-autopilot.m3u8")" = 404
