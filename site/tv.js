@@ -245,7 +245,7 @@ function completePlayback(){
 function hasVerifiedCrossModeBinding(c){
  if(!c||c.premium||!c.identityBinding||!c.embed)return false;
  var b=c.identityBinding;
- if(b.reviewed!==true||b.country!==c.code||b.youtubeChannelId!==c.embed.channelId||!b.evidence||!Array.isArray(b.urls)||!Array.isArray(c.urls)||!c.urls.length)return false;
+ if(b.level!=="PUBLISHER_CONFIRMED"||b.activation!=="APPROVED"||b.reviewed!==true||b.country!==c.code||b.youtubeChannelId!==c.embed.channelId||!b.evidence||!Array.isArray(b.urls)||!Array.isArray(c.urls)||!c.urls.length)return false;
  for(var i=0;i<c.urls.length;i++)if(b.urls.indexOf(c.urls[i])<0)return false;
  return true;
 }
@@ -1244,7 +1244,7 @@ function attachOfficial(code,items){
   for(var j=0;j<out.length;j++){
    var clean=lower(out[j].originalName||out[j].name).replace(/\s*[ⓈⒼⓎ]|\s*\(\d+p\)/g,"");
    var binding=x.identityBinding;
-   if(binding&&binding.reviewed===true&&binding.country===code&&x.embed&&binding.youtubeChannelId===x.embed.channelId&&binding.evidence&&Array.isArray(binding.urls)&&out[j].urls&&out[j].urls.length&&out[j].urls.every(function(u){return binding.urls.indexOf(u)>=0;})){existing=out[j];break;}
+   if(binding&&binding.level==="PUBLISHER_CONFIRMED"&&binding.activation==="APPROVED"&&binding.reviewed===true&&binding.country===code&&x.embed&&binding.youtubeChannelId===x.embed.channelId&&binding.evidence&&Array.isArray(binding.urls)&&out[j].urls&&out[j].urls.length&&out[j].urls.every(function(u){return binding.urls.indexOf(u)>=0;})){existing=out[j];break;}
    if(!binding&&clean===match){existing=out[j];break;}
   }
   if(existing){

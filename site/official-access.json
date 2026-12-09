@@ -1140,6 +1140,18 @@
       "embed": {
         "provider": "youtube_live_channel",
         "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg"
+      },
+      "identityCandidate": {
+        "country": "QA",
+        "youtubeChannelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+        "urls": [
+          "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+        ],
+        "level": "CATALOG_CANDIDATE",
+        "evidence": "Historical catalog label; publisher confirmation pending.",
+        "reviewed": false,
+        "source": "site/daily-autopilot.m3u8 + site/official-access.json",
+        "activation": "BLOCKED"
       }
     },
     {
@@ -1182,6 +1194,18 @@
       "embed": {
         "provider": "youtube_live_channel",
         "channelId": "UCvdwhh_fDyWccR42-rReZLw"
+      },
+      "identityCandidate": {
+        "country": "BR",
+        "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
+        "urls": [
+          "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8"
+        ],
+        "level": "CATALOG_CANDIDATE",
+        "evidence": "Historical catalog label; CDN ownership not established.",
+        "reviewed": false,
+        "source": "site/daily-autopilot.m3u8 + site/official-access.json",
+        "activation": "BLOCKED"
       }
     },
     {
@@ -1197,7 +1221,19 @@
         "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg"
       },
       "access": "Canal oficial no YouTube",
-      "notes": "O site da emissora aponta para o canal. Cada live depende da verificação atual e da permissão de incorporação do YouTube."
+      "notes": "O site da emissora aponta para o canal. Cada live depende da verificação atual e da permissão de incorporação do YouTube.",
+      "identityCandidate": {
+        "country": "US",
+        "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
+        "urls": [
+          "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8"
+        ],
+        "level": "CATALOG_CANDIDATE",
+        "evidence": "Historical catalog label; distributor authorization and feed equivalence pending.",
+        "reviewed": false,
+        "source": "site/daily-autopilot.m3u8 + site/official-access.json",
+        "activation": "BLOCKED"
+      }
     },
     {
       "id": "us-bloomberg-tv-live",
@@ -1211,6 +1247,19 @@
       "embed": {
         "provider": "youtube_live_channel",
         "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg"
+      },
+      "identityCandidate": {
+        "country": "US",
+        "youtubeChannelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
+        "urls": [
+          "https://bloomberg.com/media-manifest/streams/us.m3u8",
+          "https://www.bloomberg.com/media-manifest/streams/us.m3u8"
+        ],
+        "level": "PUBLISHER_DOMAIN",
+        "evidence": "Publisher domain and historical catalog; regional programming equivalence not established.",
+        "reviewed": false,
+        "source": "site/daily-autopilot.m3u8 + site/official-access.json",
+        "activation": "BLOCKED"
       }
     },
     {
