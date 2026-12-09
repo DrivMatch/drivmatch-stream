@@ -12,7 +12,7 @@ var desktopMode=!samsungTV; // Browsers, including Android, need HLS.js; Samsung
 if(mobileMode)document.documentElement.className+=" dm-mobile-guide";
 else if(desktopMode)document.documentElement.className+=" dm-desktop-compact";
 var desktopHls=null,desktopHlsLoading=false,desktopHlsWaiters=[];
-var desktopSourceGeneration=0,desktopFailureReason="";
+var desktopSourceGeneration=0,desktopFailureReason="",activeSignalIndex=0,failoverPending=false;
 var COUNTRY=[["ALL","Todos os países"],["BR","Brasil"],["US","Estados Unidos"],["PT","Portugal"],
  ["ES","Espanha"],["AR","Argentina"],["JP","Japão"],["CN","China"],["UK","Reino Unido"],
  ["BE","Bélgica"],["IT","Itália"],["FR","França"],["DE","Alemanha"],["QA","Catar"],["OTHER","Outros / não identificados"]];
@@ -204,7 +204,9 @@ function startDesktopHls(c,url,token,generation,playNative){
     if(isCurrentDesktop(c,token,generation))playNative();
    });
    player.on(Hls.Events.ERROR,function(event,data){
-    if(!isCurrentDesktop(c,token,generation)||!data||!data.fatal)return;
+    if(!data||!data.fatal||token!==playbackToken||generation!==desktopSourceGeneration||!selected||selected.id!==c.id)return;
+    if(playbackConfirmed){recoverActiveSignal();return;}
+    if(!isCurrentDesktop(c,token,generation))return;
     var detail=String(data.details||"");
     var kind=String(data.type||"");
     var msg=/manifestParsing|manifestIncompatible/i.test(detail)?
@@ -226,7 +228,7 @@ function startDesktopHls(c,url,token,generation,playNative){
 function clearPlaybackWatch(){
  if(desktopMode){desktopSourceGeneration++;destroyDesktopHls();desktopFailureReason="";}
  for(var i=0;i<playbackTimers.length;i++)clearTimeout(playbackTimers[i]);
- playbackTimers=[];playbackToken++;playbackConfirmed=false;autoplayBlocked=false;
+ playbackTimers=[];playbackToken++;playbackConfirmed=false;autoplayBlocked=false;failoverPending=false;activeSignalIndex=0;
 }
 function completePlayback(){
  if(!selected||playbackConfirmed||selected.premium)return;
@@ -239,13 +241,27 @@ function completePlayback(){
    renderChannels();drawCountries();drawQuickLists();
  }
 }
-function startPlaybackWatch(c){
- var token=playbackToken,urls=c.urls||[],n=Math.min(6,urls.length),budget=Math.max(60000,n*20000);
+function recoverActiveSignal(){
+ if(!selected||selected.premium||video.hidden||!playbackConfirmed||autoplayBlocked||failoverPending)return;
+ var c=selected,next=activeSignalIndex+1;
+ if(next>=Math.min(6,(c.urls||[]).length)){
+  T(D("play-status"),"Sinal interrompido");T(D("player-error"),"Sem outro sinal disponível para este canal. Pressione Recarregar.");visibleEl(D("player-error"),true);return;
+ }
+ failoverPending=true;
+ var token=playbackToken;
+ playbackTimers.push(setTimeout(function(){
+  if(token!==playbackToken||!selected||selected.id!==c.id)return;
+  clearPlaybackWatch();startPlaybackWatch(c,next);
+ },500));
+}
+function startPlaybackWatch(c,startIndex){
+ var token=playbackToken,urls=c.urls||[],n=Math.min(6,urls.length),first=startIndex||0,budget=Math.max(60000,(n-first)*20000);
  if(!n)return;
  function tryUrl(idx){
   if(token!==playbackToken||playbackConfirmed||autoplayBlocked||
      !selected||selected.id!==c.id)return;
   T(D("play-status"),idx?"Tentando sinal alternativo…":"Conectando…");
+  activeSignalIndex=idx;
   var generation=++desktopSourceGeneration;
   function playVideo(){
    if(desktopMode&&!isCurrentDesktop(c,token,generation))return;
@@ -299,9 +315,9 @@ function startPlaybackWatch(c){
   }
  }
  // Preserve the 20-second attempt interval; allow up to six distinct signals.
- tryUrl(0);
- for(var i=1;i<n;i++)(function(index){
-   playbackTimers.push(setTimeout(function(){tryUrl(index);},index*20000));
+ tryUrl(first);
+ for(var i=first+1;i<n;i++)(function(index){
+   playbackTimers.push(setTimeout(function(){tryUrl(index);},(index-first)*20000));
  }(i));
  playbackTimers.push(setTimeout(function(){
   if(token!==playbackToken||playbackConfirmed||autoplayBlocked||
@@ -2070,13 +2086,15 @@ function init(){
     visibleEl(D("player-error"),false);
   });
   on(video,"error",function(){
-    if(!selected||selected.premium||video.hidden||playbackConfirmed)return;
+    if(!selected||selected.premium||video.hidden)return;
+    if(playbackConfirmed){recoverActiveSignal();return;}
     if(desktopMode&&desktopFailureReason)return;
     T(D("play-status"),"Verificando sinal…");
     T(D("player-error"),"Sinal ainda sem reprodução. "+
       "O Stream verificará até seis sinais disponíveis (até 120 segundos).");
     visibleEl(D("player-error"),true);
   });
+  on(video,"ended",function(){if(playbackConfirmed)recoverActiveSignal();});
   // When Samsung denies automatic play, the sixty-second watch starts only
   // after the viewer actually presses Play.
   on(video,"play",function(){
