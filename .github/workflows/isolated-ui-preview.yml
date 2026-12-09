@@ -20,6 +20,9 @@ jobs:
           cp cloudflare/isolated-ui-preview.mjs ui-dist/_worker.js
           node --check cloudflare/isolated-ui-preview.mjs
           test "$(find ui-dist -type f | wc -l)" = 10
+          mkdir -p ui-dist/fixture-media
+          ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc2=size=640x360:rate=25 -f lavfi -i sine=frequency=440:sample_rate=48000 -t 24 -c:v libx264 -pix_fmt yuv420p -g 50 -c:a aac -f hls -hls_time 2 -hls_playlist_type vod -hls_segment_filename "ui-dist/fixture-media/segment%d.ts" ui-dist/fixture-media/index.m3u8
+          test -s ui-dist/fixture-media/index.m3u8
       - name: Deploy isolated preview
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
@@ -32,7 +35,11 @@ jobs:
           set -euo pipefail
           origin=https://sn-ui-fixture.streamnow-2o1.pages.dev
           curl -fsS --retry 8 --retry-all-errors --retry-delay 3 "$origin/health" | jq -e '.realAccounts==false and .scope=="isolated-ui-fixture"'
-          curl -fsS "$origin/stream/tv/" | grep -F 'official-embed'
+          curl -fsSL "$origin/stream/tv/" -o /tmp/sn-tv.html
+          grep -Fq 'official-embed' /tmp/sn-tv.html
+          curl -fsS "$origin/fixture-media/index.m3u8" -o /tmp/sn-media.m3u8
+          grep -Fq "#EXTM3U" /tmp/sn-media.m3u8
+          curl -fsS "$origin/stream/catalog?list=lista-2&country=BR" | grep -F "fixture-media/index.m3u8"
           curl -fsS "$origin/stream/session" | jq -e '.user_id=="isolated-fixture-only"'
           test "$(curl -sS -o /dev/null -w '%{http_code}' -X POST "$origin/stream/favorites")" = 405
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/daily-autopilot.m3u8")" = 404
