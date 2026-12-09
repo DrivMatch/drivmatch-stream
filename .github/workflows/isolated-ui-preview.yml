@@ -25,16 +25,28 @@ jobs:
           name: lossless-review-catalog
           github-token: ${{ github.token }}
           path: evidence
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: original
+          persist-credentials: false
+      - name: Snapshot original public catalog inputs
+        run: |
+          mkdir -p original-input
+          cp original/site/daily-autopilot.m3u8 original/site/official-access.json original-input/
+          cp original/data/youtube-hourly-report.json original/data/youtube-live-report.json original-input/
+          git -C original rev-parse HEAD
       - name: Assemble allowlisted fixture assets
         run: |
           mkdir -p ui-dist
           for file in tv.html tv.js country-live-policy.js tv.css favorites-safety.js streamnow-i18n.js streamnow-graphite.css streamnow-brand.webp streamnow-icon.webp; do cp "site/$file" ui-dist/; done
-          cp cloudflare/isolated-ui-preview.mjs ui-dist/_worker.js
+          npx --yes esbuild@0.25.12 cloudflare/isolated-ui-preview.mjs --bundle --format=esm --platform=browser --outfile=ui-dist/_worker.js
+          cp original-input/* ui-dist/
           node --check cloudflare/isolated-ui-preview.mjs
           python3 scripts/build_lab_youtube_adapter.py
           node --check ui-dist/lab-youtube-adapter.js
           python3 scripts/build_lab_catalog.py evidence/lossless-review-catalog.json
-          test "$(find ui-dist -type f | wc -l)" = 12
+          test "$(find ui-dist -type f | wc -l)" = 16
           mkdir -p ui-dist/fixture-media
           ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc2=size=640x360:rate=25 -f lavfi -i sine=frequency=440:sample_rate=48000 -t 24 -c:v libx264 -pix_fmt yuv420p -g 50 -c:a aac -f hls -hls_time 2 -hls_playlist_type vod -hls_segment_filename "ui-dist/fixture-media/segment%d.ts" ui-dist/fixture-media/index.m3u8
           test -s ui-dist/fixture-media/index.m3u8
@@ -66,10 +78,14 @@ jobs:
           test "$(grep -c "^#EXTINF" /tmp/all.m3u8)" -gt 4000
           curl -fsS "$origin/stream/countries" | jq -e '(.countries | length)>50'
           curl -fsS "$origin/lab-fixture/catalog?country=BR" | grep -F "fixture-media/index.m3u8"
-          curl -fsS "$origin/stream/official-access.json" | jq -e '(.free | length)==3 and all(.free[]; .embed==null)'
+          curl -fsS "$origin/stream/official-access.json" | jq -e '(.free | length)>=80'
           curl -fsS "$origin/stream/session" | jq -e '.user_id=="isolated-fixture-only"'
           test "$(curl -sS -o /dev/null -w '%{http_code}' -X POST "$origin/stream/favorites")" = 405
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/daily-autopilot.m3u8")" = 404
+          curl -fsS "$origin/stream/youtube-hourly.json" | jq -e '.schema==1 and (.api_eligible_curated_lives|type=="array")'
+          curl -fsS -D /tmp/br-headers "$origin/stream/catalog?list=lista-2&country=BR" -o /tmp/br-merged.m3u8
+          grep -qi "^x-lab-original-loaded: true" /tmp/br-headers
+          printf "BR merged signals: "; grep -c "^#EXTINF" /tmp/br-merged.m3u8
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
