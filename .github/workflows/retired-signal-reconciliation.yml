@@ -1,0 +1,31 @@
+name: Retired signal reconciliation
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: [.github/workflows/retired-signal-reconciliation.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48205872106
+          name: isolated-autopilot-evidence
+          github-token: ${{ github.token }}
+          path: recovered-evidence
+      - run: |
+          python3 -m py_compile scripts/revalidate_retired_signals.py
+          python3 -m unittest discover -s tests -p 'test_revalidate_retired_signals.py' -v
+          python3 scripts/revalidate_retired_signals.py site/daily-autopilot.m3u8 recovered-evidence/daily-autopilot.m3u8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: retired-signal-evidence
+          path: retired-signal-report.json
+          retention-days: 30
