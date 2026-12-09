@@ -1,0 +1,51 @@
+name: Isolated mass channel scan
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: [.github/workflows/isolated-channel-scan.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: isolated-country-guide-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Existing discovery and media probe regression tests
+        run: |
+          python3 -m unittest discover -s tests -p 'test_daily_channel_autopilot.py' -v
+          python3 -m unittest discover -s tests -p 'test_global_channel_discovery.py' -v
+      - name: Run existing 1200-probe autopilot without publishing
+        env:
+          DM_DAILY_MAX_CHECKS: '1200'
+          DM_DAILY_WORKERS: '32'
+        run: python3 scripts/daily_channel_autopilot.py
+      - name: Validate fresh report
+        run: |
+          python3 - <<'PY'
+          import json,datetime
+          from pathlib import Path
+          d=json.loads(Path('site/daily-autopilot-report.json').read_text())
+          assert d['date_utc']==datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+          assert d['tested']>0 and d['sources_responded']>0
+          print(json.dumps(d,ensure_ascii=False,indent=2))
+          PY
+      - name: Store scan evidence privately
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isolated-autopilot-evidence
+          path: |
+            site/daily-autopilot-report.json
+            site/daily-autopilot-state.json
+            site/daily-autopilot.m3u8
+          retention-days: 30
