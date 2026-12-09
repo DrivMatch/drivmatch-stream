@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "scope": "review only; no bypass, no catalog deletion, no rights grant",
+  "sourceRuns": [
+    48215852323,
+    48215852118
+  ],
+  "records": [
+    {
+      "id": "6c990b8bed862ba477b3c25f",
+      "name": "AlbKanale Music TV",
+      "country": "AL",
+      "status": "CORS_BLOCKED_RIGHTS_REVIEW",
+      "references": [
+        "https://ama.gov.al/ama-warns-citizens-albkanale-is-no-longer-operational-do-not-make-any-further-payments-through-this-application/?lang=en",
+        "https://albportal.net/"
+      ],
+      "notes": "Regulator warning concerns AlbKanale app; equivalence to music feed not established. No alternative approved."
+    },
+    {
+      "id": "fd3604ea038a01402a105039",
+      "name": "RTRS PLUS",
+      "country": "BA",
+      "status": "CORS_BLOCKED_EXTERNAL_ONLY",
+      "references": [
+        "https://plus.rtrs.tv/",
+        "https://www.rtrs.tv/program/uzivo.php?c=4"
+      ]
+    },
+    {
+      "id": "0242bec931ec6c13f70843bf",
+      "name": "CBC TV8",
+      "country": "BB",
+      "status": "CORS_BLOCKED_EXTERNAL_GUIDE_ONLY",
+      "references": [
+        "https://www.cbc.bb/tv8-guide/"
+      ]
+    },
+    {
+      "id": "667921b4211facb7fd003486",
+      "name": "Ajman TV",
+      "country": "AE",
+      "status": "INTERMITTENT_AV_EXTERNAL_OPTION",
+      "references": [
+        "https://www.ajmantv.com/"
+      ]
+    }
+  ]
+}

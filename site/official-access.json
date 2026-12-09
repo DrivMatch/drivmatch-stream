@@ -1371,6 +1371,36 @@
       "access": "OPTO SIC — pode exigir assinatura, conta e disponibilidade territorial",
       "notes": "Acesso oficial externo; programação linear não confirmada no Brasil. Não é sinal gratuito garantido.",
       "publisherSite": "https://sicnoticias.pt/agora"
+    },
+    {
+      "id": "ba-rtrs-plus-official",
+      "name": "RTRS PLUS",
+      "code": "BA",
+      "genre": "other",
+      "lang": "sr",
+      "url": "https://plus.rtrs.tv/",
+      "access": "Site oficial externo",
+      "notes": "Internet broadcast subject to publisher rights restrictions; no HLS embedding approved."
+    },
+    {
+      "id": "bb-cbc-tv8-official",
+      "name": "CBC TV8",
+      "code": "BB",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://www.cbc.bb/tv8-guide/",
+      "access": "Programação oficial externa",
+      "notes": "Official schedule only; continuous online live stream not confirmed."
+    },
+    {
+      "id": "ae-ajman-tv-official",
+      "name": "Ajman TV",
+      "code": "AE",
+      "genre": "other",
+      "lang": "ar",
+      "url": "https://www.ajmantv.com/",
+      "access": "Site oficial externo",
+      "notes": "Official publisher site; direct HLS intermittently decoded in browser, no binding or live guarantee."
     }
   ],
   "paid": [
