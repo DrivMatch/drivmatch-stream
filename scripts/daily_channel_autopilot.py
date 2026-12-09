@@ -106,6 +106,9 @@ SOURCES = (
     # Doubo Public Channel Directory, CC BY 4.0 on selection/index data, not video.
     ("doubo-public", "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u", "", "", True),
     ("m3uplayerpro-public", "https://m3uplayerpro.com/free-streams/all/playlist.m3u", "", "", True),
+    ("openiptvitaly-public", "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/main/OpenIPTVItaly.m3u", "", "", True),
+    ("sfiorini-italy-research", "https://raw.githubusercontent.com/sfiorini/IPTV-Italy/main/iptvitaly.m3u", "", "", False),
+    ("nanobuo-italy-research", "https://raw.githubusercontent.com/Nanobuo/iptv-italia/main/lista_italia.m3u", "", "", False),
 )
 
 # These source IDs are part of the published technical guide and are already
@@ -226,11 +229,13 @@ def parse_playlist(raw: str, source: tuple) -> list[dict]:
         name = header.rsplit(",", 1)[-1].strip()[:120]
         if not name or PAID.search(name) or not safe_url(line, False):
             continue
-        if sid in ("doubo-public", "m3uplayerpro-public") and re.search(r"\[(?:geo.blocked|blocked)\]", name, re.I):
+        if sid in ("doubo-public", "m3uplayerpro-public", "openiptvitaly-public") and re.search(r"\[(?:geo.blocked|blocked)\]", name, re.I):
             continue
         if not re.search(r"\.m3u8(?:[?#]|$)", line, re.I):
             continue
         code = country_of(header, forced)
+        if sid == "openiptvitaly-public" and code == "OTHER":
+            code = "IT"
         if sid == "teleonline-official" and code == "OTHER" and "España" in attr(header, "group-title"):
             code = "ES"
         genre = genre_of(header, name, group)
@@ -451,7 +456,8 @@ def as_extinf(item: dict) -> str:
     display = clean(item.get("display_name_pt") or item["name"])
     aliases = clean(" | ".join(item.get("aliases", [])[:4]))
     upstream = {"doubo-public": "Doubo Public Channel Directory",
-                "m3uplayerpro-public": "M3UPlayer Pro"}.get(item.get("source"), "")
+                "m3uplayerpro-public": "M3UPlayer Pro",
+                "openiptvitaly-public": "OpenIPTVItaly"}.get(item.get("source"), "")
     upstream_attr = ' dm-upstream="' + clean(upstream) + '"' if upstream else ""
     return ('#EXTINF:-1 tvg-country="' + item["country"] +
             '" tvg-language="' + item.get("language", "") +
@@ -495,7 +501,7 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
                 if allowed:
                     # Favor metadata from first trusted source; do not overwrite.
                     signature = (row["country"], row["url"])
-                    if sid in ("doubo-public", "m3uplayerpro-public"):
+                    if sid in ("doubo-public", "m3uplayerpro-public", "openiptvitaly-public"):
                         if signature in seen_urls:
                             expansion_duplicates += 1
                             continue

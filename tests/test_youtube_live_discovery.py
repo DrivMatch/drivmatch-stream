@@ -16,6 +16,12 @@ class YouTubeLiveResearchTests(unittest.TestCase):
         settings=patch.dict("os.environ",{"STREAMNOW_YOUTUBE_SPORTS_SHARE":"0"})
         settings.start()
         self.addCleanup(settings.stop)
+        # Unit tests must not accidentally seed from the checked-in daily report.
+        isolated = tempfile.TemporaryDirectory()
+        self.addCleanup(isolated.cleanup)
+        daily = patch.object(yt, "STATE", Path(isolated.name)/"daily-state.json")
+        daily.start()
+        self.addCleanup(daily.stop)
     def test_every_domain_rotation_and_essential_brands(self):
         strings=" ".join(q[2] for q in yt.QUERIES).lower()
         for term in ("cnn","bloomberg","cazétv","ge tv","times brasil",

@@ -143,7 +143,8 @@ def official_ids():
         if embed.get("provider") in ("youtube_live_channel", "youtube_verified_video") and isinstance(ident,str) and len(ident)==24 and ident.startswith("UC"):
             result[ident]={"name":entry["name"],"code":entry.get("code","OTHER"),
                            "genre":entry.get("genre","other"),"url":entry["url"],"id":entry["id"],
-                           "language":entry.get("lang")}
+                           "language":entry.get("lang"),
+                           "live_video_candidates":entry.get("liveVideoCandidates",[])}
     # Independently reviewed identities do not automatically enter the user's
     # public TV guide. This separate registry only authorizes API examination.
     try:
@@ -608,6 +609,21 @@ def run(now=None,fetch=None,*,hourly=False,search_mode=None,audit_sample=None,re
                     cursors.pop(cursor_key,None)
                 errors.append(api_failure("search",exc))
         if hourly:
+            # Explicit publisher video leads only become live after videos.list checks.
+            # These are candidates, not a bypass of permission, territory or expiry.
+            for channel, publisher in ids.items():
+                for vid in publisher.get("live_video_candidates", [])[:4]:
+                    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid or ""):
+                        continue
+                    key=channel+":"+vid
+                    if existing.get(key, {}).get("access_state") == "NOT_LIVE":
+                        continue
+                    records.setdefault(key, {"videoId":vid,"channelId":channel,
+                        "title":"","channelTitle":publisher["name"],"topic":publisher["genre"],
+                        "countryHint":publisher["code"],"source":"publisher-live-lead",
+                        "identity":"CURATED_OFFICIAL","access_state":"LIVE_SEARCH_CANDIDATE",
+                        "last_seen_utc":now.isoformat()})
+                    verified.append((key,vid,channel))
             # Recheck known live videos even when this hour's regional searches
             # do not return them. Seed from the daily scan as well.
             recent = dict(existing)

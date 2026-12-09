@@ -350,6 +350,27 @@
       "url": "https://getskywall.app/tv/spain/",
       "publisherName": "Skywall Espanha — descoberta YouTube",
       "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "research-directory-playlist-iptv-france",
+      "code": "FR",
+      "url": "https://playlist-iptv.fr/playlists",
+      "publisherName": "Playlist IPTV France",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "research-directory-tvatlas",
+      "code": "ALL",
+      "url": "https://tvatlas.app/",
+      "publisherName": "TVAtlas",
+      "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP"
+    },
+    {
+      "id": "research-directory-iptv-search",
+      "code": "ALL",
+      "url": "https://iptv-search.com/",
+      "publisherName": "IPTV Search",
+      "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP"
     }
   ],
   "free": [
@@ -361,11 +382,16 @@
       "lang": "es",
       "url": "https://www.youtube.com/channel/UCv2BcgqxHSrl2QQfIkjR5Eg/live",
       "access": "YouTube oficial — transmissão internacional",
-      "notes": "Live e incorporação sujeitas à verificação pela API, programação e região. Sem confirmação, manter link oficial sem alegar reprodução.",
+      "notes": "Identidade oficial; vídeos candidatos serão verificados por API antes de reprodução incorporada. Não dependem de abrir o site manualmente.",
       "embed": {
         "provider": "youtube_live_channel",
         "channelId": "UCv2BcgqxHSrl2QQfIkjR5Eg"
-      }
+      },
+      "liveVideoCandidates": [
+        "UcAfvsNRiPY",
+        "l4GT6-tRz4A"
+      ],
+      "publisherSite": "https://www.telemadrid.es/emision-en-directo-telemadrid-int/"
     },
     {
       "id": "es-telemadrid-direct",
@@ -2348,6 +2374,55 @@
       "url": "https://tvgarden.world/",
       "code": "ALL",
       "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP"
+    },
+    {
+      "id": "directory-openiptvitaly",
+      "name": "OpenIPTVItaly",
+      "url": "https://github.com/xN1ckuz/OpenIPTVItaly",
+      "code": "IT",
+      "feed": "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/main/OpenIPTVItaly.m3u",
+      "status": "HLS_AUTOPILOT_VERIFICATION_REQUIRED"
+    },
+    {
+      "id": "directory-sfiorini-italy",
+      "name": "IPTV Italy",
+      "url": "https://github.com/sfiorini/IPTV-Italy",
+      "code": "IT",
+      "feed": "https://raw.githubusercontent.com/sfiorini/IPTV-Italy/main/iptvitaly.m3u",
+      "status": "RESEARCH_ONLY_PROVENANCE_REVIEW"
+    },
+    {
+      "id": "directory-nanobuo-italy",
+      "name": "Nanobuo IPTV",
+      "url": "https://nanobuo.github.io/iptv-italia/",
+      "code": "IT",
+      "feed": "https://raw.githubusercontent.com/Nanobuo/iptv-italia/main/lista_italia.m3u",
+      "status": "RESEARCH_ONLY_MIXED_ORIGINS",
+      "notes": "20 listas regionais. O README declara algumas retransmissões e restrições geográficas; não importar indiscriminadamente."
+    },
+    {
+      "id": "directory-playlist-iptv-france",
+      "name": "Playlist IPTV France",
+      "url": "https://playlist-iptv.fr/playlists",
+      "code": "FR",
+      "status": "RESEARCH_ONLY",
+      "notes": "Diretório inclui listas IPTV-org já cadastradas, rádio, frequências terrestres, VOD e sites de emissoras."
+    },
+    {
+      "id": "directory-tvatlas",
+      "name": "TVAtlas",
+      "url": "https://tvatlas.app/",
+      "code": "ALL",
+      "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP",
+      "notes": "Agrega IPTV-org e Famelack."
+    },
+    {
+      "id": "directory-iptv-search",
+      "name": "IPTV Search",
+      "url": "https://iptv-search.com/",
+      "code": "ALL",
+      "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP",
+      "notes": "Diretório declara IPTV-org entre suas fontes; feed independente não confirmado."
     }
   ]
 }
