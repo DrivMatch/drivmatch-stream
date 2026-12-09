@@ -242,12 +242,15 @@ function completePlayback(){
    renderChannels();drawCountries();drawQuickLists();
  }
 }
-function verifiedCrossModeEvent(c,events,now){
- if(!c||c.premium||!c.identityBinding||!c.embed)return null;
+function hasVerifiedCrossModeBinding(c){
+ if(!c||c.premium||!c.identityBinding||!c.embed)return false;
  var b=c.identityBinding;
- if(b.reviewed!==true||b.country!==c.code||b.youtubeChannelId!==c.embed.channelId||!b.evidence||!b.urls||!c.urls||!c.urls.length)return null;
- for(var i=0;i<c.urls.length;i++)if(b.urls.indexOf(c.urls[i])<0)return null;
- return nextYoutubeSignal(events,b.youtubeChannelId,{},now);
+ if(b.reviewed!==true||b.country!==c.code||b.youtubeChannelId!==c.embed.channelId||!b.evidence||!Array.isArray(b.urls)||!Array.isArray(c.urls)||!c.urls.length)return false;
+ for(var i=0;i<c.urls.length;i++)if(b.urls.indexOf(c.urls[i])<0)return false;
+ return true;
+}
+function verifiedCrossModeEvent(c,events,now){
+ return hasVerifiedCrossModeBinding(c)?nextYoutubeSignal(events,c.embed.channelId,{},now):null;
 }
 function switchToVerifiedYoutube(c){
  if(crossModeUsed||!selected||selected.id!==c.id)return false;
@@ -1199,10 +1202,16 @@ function nextYoutubeSignal(events,channelId,attempted,now){
  }
  return best;
 }
+function switchToVerifiedHls(c){
+ if(crossModeUsed||!selected||selected.id!==c.id||!hasVerifiedCrossModeBinding(c))return false;
+ crossModeUsed=true;clearOfficialFrame();clearPlaybackWatch();
+ visibleEl(D("player-empty"),false);visibleEl(video,true);visibleEl(D("player-error"),false);
+ startPlaybackWatch(c,0);return true;
+}
 function recoverYoutubeSignal(){
  if(!selected||!youtubeProvider(selected.embed)||!youtubeActiveId||officialFrame.hidden)return false;
  var candidate=nextYoutubeSignal(youtubeVideos,selected.embed.channelId,youtubeAttempted,Date.now());
- if(!candidate)return false;
+ if(!candidate)return switchToVerifiedHls(selected);
  startYoutubeSignal(candidate);return true;
 }
 function startYoutubeSignal(event){

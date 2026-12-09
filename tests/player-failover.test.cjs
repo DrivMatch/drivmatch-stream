@@ -10,8 +10,17 @@ test("YouTube alternative strictly same verified broadcaster and fresh",()=>{
 });
 test("HLS failover keeps selection and ignores duplicate or stale callback",()=>{
  let scheduled=[],starts=[];
- const ctx={selected:{id:"a",urls:["one","two"]},video:{hidden:false},playbackConfirmed:true,autoplayBlocked:false,failoverPending:false,activeSignalIndex:0,playbackToken:1,playbackTimers:[],setTimeout:f=>{scheduled.push(f);return 1},clearPlaybackWatch:()=>{},startPlaybackWatch:(c,i)=>starts.push([c.id,i]),T:()=>{},D:()=>({}),visibleEl:()=>{}};
+ const ctx={selected:{id:"a",urls:["one","two"]},video:{hidden:false},playbackConfirmed:true,autoplayBlocked:false,failoverPending:false,activeSignalIndex:0,playbackToken:1,playbackTimers:[],switchToVerifiedYoutube:()=>false,setTimeout:f=>{scheduled.push(f);return 1},clearPlaybackWatch:()=>{},startPlaybackWatch:(c,i)=>starts.push([c.id,i]),T:()=>{},D:()=>({}),visibleEl:()=>{}};
  vm.createContext(ctx);vm.runInContext(extract("recoverActiveSignal","startPlaybackWatch"),ctx);
  ctx.recoverActiveSignal();ctx.recoverActiveSignal();assert.equal(scheduled.length,1);scheduled[0]();assert.deepEqual(starts,[["a",1]]);
  ctx.failoverPending=false;ctx.recoverActiveSignal();ctx.playbackToken++;scheduled[1]();assert.equal(starts.length,1);
+});
+
+test("cross-mode identity requires exact reviewed URLs and country",()=>{
+ const ctx={};vm.createContext(ctx);vm.runInContext(extract("hasVerifiedCrossModeBinding","verifiedCrossModeEvent"),ctx);
+ const c={code:"BR",urls:["https://publisher.example/live.m3u8"],embed:{channelId:"UC1"},identityBinding:{reviewed:true,country:"BR",youtubeChannelId:"UC1",evidence:"publisher reference",urls:["https://publisher.example/live.m3u8"]}};
+ assert.equal(ctx.hasVerifiedCrossModeBinding(c),true);
+ assert.equal(ctx.hasVerifiedCrossModeBinding({...c,urls:["https://other.example/live.m3u8"]}),false);
+ assert.equal(ctx.hasVerifiedCrossModeBinding({...c,identityBinding:{...c.identityBinding,reviewed:false}}),false);
+ assert.equal(ctx.hasVerifiedCrossModeBinding({...c,code:"ES"}),false);
 });
