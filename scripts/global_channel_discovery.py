@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import datetime as dt
 import hashlib
+from html.parser import HTMLParser
 import ipaddress
 import json
 import os
@@ -328,6 +329,39 @@ def probe_official_publishers(now, fetcher=fetch_bytes, sources=None):
     return verified_pages
 
 
+class DirectoryReferences(HTMLParser):
+    def __init__(self, base):
+        super().__init__(convert_charrefs=True)
+        self.base=base
+        self.href=None
+        self.parts=[]
+        self.records={}
+    def handle_starttag(self, tag, attrs):
+        if tag=="a":
+            self.href=dict(attrs).get("href")
+            self.parts=[]
+    def handle_data(self, data):
+        if self.href: self.parts.append(data)
+    def handle_endtag(self, tag):
+        if tag!="a" or not self.href: return
+        href=self.href
+        self.href=None
+        name=" ".join(" ".join(self.parts).split())[:120]
+        url=urllib.parse.urljoin(self.base,href)
+        p=urllib.parse.urlsplit(url)
+        if not name or not safe_url(url): return
+        if p.hostname!=urllib.parse.urlsplit(self.base).hostname: return
+        if not re.search(r"/(?:canal|canais|tv|channel|ao-vivo)/[^/]+",p.path,re.I): return
+        if re.search(r"[.](?:m3u8|mp4|ts)$",p.path,re.I): return
+        clean=urllib.parse.urlunsplit((p.scheme,p.netloc,p.path,"",""))
+        if len(self.records)<500:
+            self.records.setdefault(clean,{"name":name,"url":clean,"state":"REVIEW_REQUIRED_NOT_PLAYABLE"})
+
+def extract_directory_references(page,base):
+    parser=DirectoryReferences(base)
+    parser.feed(page.decode("utf-8","replace"))
+    return list(parser.records.values())
+
 def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
     now = now or dt.datetime.now(dt.timezone.utc)
     day = now.date().toordinal()
@@ -403,7 +437,12 @@ def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
             if not page: raise ValueError("empty directory")
             sources[url] = {"type": "directory_candidate", "last_checked": date,
                             "state": "RESEARCH_ONLY"}
-            directory_pages.append({"id": label, "status": "REACHABLE"})
+            references=extract_directory_references(page,url)
+            for ref in references:
+                if ref["url"] not in sources and len(sources)<10000:
+                    sources[ref["url"]]={"type":"directory_channel_reference","name":ref["name"],
+                                         "discovered_from":url,"first_seen":date,"state":ref["state"]}
+            directory_pages.append({"id": label, "status": "REACHABLE","references":references})
         except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
             directory_pages.append({"id": label, "status": type(exc).__name__})
     verified_pages = probe_official_publishers(now,fetcher,sources)
