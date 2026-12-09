@@ -1,4 +1,5 @@
 import sys
+import http.client
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
@@ -33,7 +34,7 @@ class AcquisitionTests(unittest.TestCase):
         calls=[]
         def sampler(url,offset=0):
             calls.append(offset)
-            if offset==0: raise OSError("temporary")
+            if offset==0: raise http.client.IncompleteRead(b"partial")
             return bytes([0x47])+bytes(375)
         def decoder(path):
             return {"video":{"decoded":True},"audio":{"decoded":True}}
