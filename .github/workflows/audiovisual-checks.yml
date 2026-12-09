@@ -1,0 +1,14 @@
+name: Audiovisual decoder checks
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: ['scripts/audiovisual_verify.py','tests/test_audiovisual_verify.py','.github/workflows/audiovisual-checks.yml']
+permissions:
+  contents: read
+jobs:
+  decode:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python3 -m unittest discover -s tests -p 'test_audiovisual_verify.py' -v
