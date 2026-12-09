@@ -1,0 +1,41 @@
+name: Remote audiovisual and international discovery
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: ['.github/workflows/remote-av-scan.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  av:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python3 -m unittest discover -s tests -p 'test_audiovisual_verify.py' -v
+      - run: python3 -m unittest discover -s tests -p 'test_remote_av_scan.py' -v
+      - run: python3 scripts/remote_av_scan.py --limit 120 --workers 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: remote-av-evidence
+          path: remote-av-report.json
+          retention-days: 30
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p 'test_global_channel_discovery.py' -v
+      - run: python3 scripts/global_channel_discovery.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: international-research-evidence
+          path: |
+            data/global-discovery-report.json
+            data/global-discovery-state.json
+          retention-days: 30
