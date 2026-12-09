@@ -1,0 +1,17 @@
+const {test}=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs"),vm=require("node:vm");
+const source=fs.readFileSync("site/tv.js","utf8");
+function extract(name,next){return source.slice(source.indexOf("function "+name+"("),source.indexOf("function "+next+"("));}
+test("YouTube alternative strictly same verified broadcaster and fresh",()=>{
+ const ctx={};vm.createContext(ctx);vm.runInContext(extract("nextYoutubeSignal","recoverYoutubeSignal"),ctx);
+ const e=(id,channelId,rank,extra={})=>({id,channelId,rank,expires:100,verifiedSource:true,...extra});
+ const events={a:e("a","UC1",1),b:e("b","UC1",2),c:e("c","UC2",20),d:e("d","UC1",30,{external:true}),f:e("f","UC1",40,{expires:10})};
+ assert.equal(ctx.nextYoutubeSignal(events,"UC1",{b:true},50).id,"a");
+ assert.equal(ctx.nextYoutubeSignal(events,"UC1",{a:true,b:true},50),null);
+});
+test("HLS failover keeps selection and ignores duplicate or stale callback",()=>{
+ let scheduled=[],starts=[];
+ const ctx={selected:{id:"a",urls:["one","two"]},video:{hidden:false},playbackConfirmed:true,autoplayBlocked:false,failoverPending:false,activeSignalIndex:0,playbackToken:1,playbackTimers:[],setTimeout:f=>{scheduled.push(f);return 1},clearPlaybackWatch:()=>{},startPlaybackWatch:(c,i)=>starts.push([c.id,i]),T:()=>{},D:()=>({}),visibleEl:()=>{}};
+ vm.createContext(ctx);vm.runInContext(extract("recoverActiveSignal","startPlaybackWatch"),ctx);
+ ctx.recoverActiveSignal();ctx.recoverActiveSignal();assert.equal(scheduled.length,1);scheduled[0]();assert.deepEqual(starts,[["a",1]]);
+ ctx.failoverPending=false;ctx.recoverActiveSignal();ctx.playbackToken++;scheduled[1]();assert.equal(starts.length,1);
+});

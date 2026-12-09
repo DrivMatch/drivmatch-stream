@@ -28,6 +28,7 @@ var HISTORY_STORE="drivmatch-tv-recent-25-v1",FAV_META_STORE="drivmatch-tv-favor
 var HIDDEN_STORE="drivmatch-tv-hidden-failed-60s-v1",HIDDEN_TTL=24*60*60*1000;
 var hiddenFailed={},playbackToken=0,playbackTimers=[],playbackConfirmed=false,autoplayBlocked=false;
 var officialFrame=D("official-embed");
+var youtubeAttempted={},youtubeActiveId="",youtubeApiEpoch=0;
 var NEWS=/news|not[ií]cias|jornal|noticiero|journal|nieuws|nachrichten|actualidad|actualit[eé]s|新闻|ニュース|報道/i;
 var SPORTS=/sports?|esport|deport|futebol|football|soccer|calcio|体育|スポーツ/i;
 var PREMIUM=/\b(espn|premiere|combate|sky\s*sports?|bein\s*sports?|tnt\s*sports?|(?:spor\s*tv|sport\s*tv)|dazn|canal\+|fox\s*sports?|ppv|pay.per.view)\b/i;
@@ -1170,7 +1171,36 @@ function officialEmbedUrl(c){
  }
  return "";
 }
+function nextYoutubeSignal(events,channelId,attempted,now){
+ var best=null;
+ for(var key in events)if(Object.prototype.hasOwnProperty.call(events,key)){
+  var e=events[key];
+  if(e.channelId!==channelId||!e.verifiedSource||e.external||e.restricted||now>=e.expires||attempted[e.id])continue;
+  if(!best||e.rank>best.rank)best=e;
+ }
+ return best;
+}
+function recoverYoutubeSignal(){
+ if(!selected||!youtubeProvider(selected.embed)||!youtubeActiveId||officialFrame.hidden)return false;
+ var candidate=nextYoutubeSignal(youtubeVideos,selected.embed.channelId,youtubeAttempted,Date.now());
+ if(!candidate)return false;
+ startYoutubeSignal(candidate);return true;
+}
+function startYoutubeSignal(event){
+ youtubeAttempted[event.id]=true;youtubeActiveId=event.id;youtubeApiEpoch++;
+ officialFrame.src="https://www.youtube.com/embed/"+event.id+"?autoplay=1&playsinline=1&enablejsapi=1&origin="+encodeURIComponent(window.location.origin);
+ visibleEl(officialFrame,true);T(D("play-status"),"YouTube · conectando sinal");
+}
+function handleYoutubeMessage(e){
+ if(e.origin!=="https://www.youtube.com"||!officialFrame||e.source!==officialFrame.contentWindow||!youtubeActiveId||officialFrame.hidden)return;
+ var msg=e.data;try{if(typeof msg==="string")msg=JSON.parse(msg);}catch(err){return;}
+ if(!msg||typeof msg!=="object"||String(msg.id||"")!==String(youtubeApiEpoch))return;
+ if(msg.event==="onError"||(msg.event==="onStateChange"&&msg.info===0)){
+  if(!recoverYoutubeSignal())T(D("play-status"),"YouTube · sinal indisponível");
+ }else if(msg.event==="onStateChange"&&msg.info===1){T(D("play-status"),"● Reproduzindo");visibleEl(D("player-error"),false);}
+}
 function clearOfficialFrame(){
+ youtubeActiveId="";youtubeAttempted={};youtubeApiEpoch++;
  clearTimeout(youtubeExpiryTimer);
  D("player-frame").className="player-frame";
  if(!officialFrame)return;
@@ -1868,6 +1898,8 @@ function play(c,fromTree){
       if(youtubeProvider(c.embed))D("player-frame").className="player-frame youtube-frame";
       if(telemadridWidget(c))T(D("now-meta"),"Espanha · Player GlobeNow / YouTube · transmissão sujeita a disponibilidade");
       officialFrame.src=url;
+      var initialEvent=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);
+      if(initialEvent&&!telemadridWidget(c)&&!initialEvent.external&&Date.now()<initialEvent.expires)startYoutubeSignal(initialEvent);
       officialFrame.title="Player oficial · "+c.name;
       visibleEl(officialFrame,true);
       var event=youtubeProvider(c.embed)&&youtubeEvent(c.embed.channelId,c.liveId);
@@ -2071,8 +2103,17 @@ function init(){
     var fn=target.requestFullscreen||target.webkitRequestFullscreen||target.webkitRequestFullScreen||target.webkitEnterFullscreen;
     if(fn)try{fn.call(target);}catch(e){}
   });
+  on(window,"message",handleYoutubeMessage);
+  on(officialFrame,"load",function(){
+   if(!youtubeActiveId||officialFrame.hidden)return;
+   var target=officialFrame.contentWindow;
+   if(!target)return;
+   target.postMessage(JSON.stringify({event:"listening",id:String(youtubeApiEpoch)}),"https://www.youtube.com");
+   ["onError","onStateChange"].forEach(function(name){target.postMessage(JSON.stringify({event:"command",func:"addEventListener",args:[name],id:String(youtubeApiEpoch)}),"https://www.youtube.com");});
+  });
   on(officialFrame,"error",function(){
    if(!selected||!youtubeProvider(selected.embed)||officialFrame.hidden)return;
+   if(recoverYoutubeSignal())return;
    clearOfficialFrame();visibleEl(D("player-empty"),true);
    T(D("play-status"),"Player do YouTube indisponível");
    T(D("player-error"),"Use o botão para abrir a transmissão no YouTube.");
