@@ -1,0 +1,42 @@
+name: Isolated Cloudflare diagnostic deployment
+on:
+  push:
+    branches: [feature/unified-country-live-guide]
+    paths: [.github/workflows/cloudflare-diagnostic-preview.yml, cloudflare/diagnostic-preview.mjs]
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build isolated diagnostic only
+        run: |
+          mkdir -p diagnostic-dist
+          cp cloudflare/diagnostic-preview.mjs diagnostic-dist/_worker.js
+          printf 'Stream Now isolated diagnostic\n' > diagnostic-dist/index.html
+          node --check cloudflare/diagnostic-preview.mjs
+          test "$(find diagnostic-dist -type f | wc -l)" = 2
+      - name: Deploy diagnostic preview only
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/feature/unified-country-live-guide
+          test -n "$CLOUDFLARE_API_TOKEN"
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          npx --yes wrangler@4 pages deploy diagnostic-dist --project-name streamnow --branch streamnow-isolated-diagnostics --commit-hash "$GITHUB_SHA"
+      - name: Verify published diagnostic and deny account routes
+        run: |
+          set -euo pipefail
+          origin=https://streamnow-isolated-diagnostics.streamnow-2o1.pages.dev
+          curl -fsS --retry 5 --retry-delay 3 "$origin/health" | jq -e '.status=="ok" and .accounts==false and .production==false'
+          test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/stream/session")" = 404
+          test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/stream/favorites")" = 404
