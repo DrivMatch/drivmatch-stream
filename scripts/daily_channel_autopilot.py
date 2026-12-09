@@ -175,7 +175,7 @@ def fetch_bytes(url: str, limit: int, deadline: float | None = None, segment: bo
         raise TimeoutError("probe exceeded 60 seconds")
     request = urllib.request.Request(url, headers={
         "User-Agent": UA, "Accept": "*/*",
-        **({"Range": f"bytes=0-{min(limit, 131072)-1}"} if segment else {}),
+        **({"Range": f"bytes=0-{min(limit, 8_000_000)-1}"} if segment else {}),
     })
     with OPENER.open(request, timeout=seconds) as response:
         if int(response.status) not in (200, 206):
