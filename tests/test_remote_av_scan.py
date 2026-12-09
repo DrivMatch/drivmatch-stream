@@ -2,7 +2,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from remote_av_scan import sample
+from remote_av_scan import sample, check
 
 class AcquisitionTests(unittest.TestCase):
     def test_master_media_segment(self):
@@ -29,4 +29,16 @@ class AcquisitionTests(unittest.TestCase):
               "https://example.org/init.mp4":b"0000ftypinit",
               "https://example.org/x.m4s":b"0000moofmedia"}
         self.assertEqual(sample("https://example.org/a",lambda url,*a,**k:data[url],lambda u:u.startswith("https://example.org/")),b"0000ftypinit0000moofmedia")
+    def test_retry_until_decoded(self):
+        calls=[]
+        def sampler(url,offset=0):
+            calls.append(offset)
+            if offset==0: raise OSError("temporary")
+            return bytes([0x47])+bytes(375)
+        def decoder(path):
+            return {"video":{"decoded":True},"audio":{"decoded":True}}
+        r=check({"id":"test","name":"Test","country":"BR","url":"https://example.org/a"},sampler,decoder)
+        self.assertEqual(r["status"],"DECODED_AV")
+        self.assertEqual(calls,[0,1])
+        self.assertEqual(len(r["attempts"]),2)
 if __name__=="__main__":unittest.main()
