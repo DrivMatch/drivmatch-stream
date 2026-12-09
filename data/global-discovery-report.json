@@ -1,104 +1,108 @@
 {
   "auto_promoted_to_player": 0,
-  "channels_examined": 556,
-  "countries_scanned": 7,
+  "channels_examined": 247,
+  "countries_scanned": 8,
   "country_scans": [
     {
-      "country": "JM",
-      "entries": 7,
+      "country": "GT",
+      "entries": 19,
       "region": "north_central_america_caribbean"
     },
     {
-      "country": "CL",
-      "entries": 145,
+      "country": "PY",
+      "entries": 34,
       "region": "south_america"
     },
     {
-      "country": "DE",
-      "entries": 241,
+      "country": "CH",
+      "entries": 107,
       "region": "western_europe"
     },
     {
-      "country": "PL",
-      "entries": 73,
+      "country": "LT",
+      "entries": 11,
       "region": "eastern_europe_caucasus"
     },
     {
-      "country": "MA",
-      "entries": 10,
+      "country": "ZA",
+      "entries": 23,
       "region": "africa_middle_east"
     },
     {
-      "country": "MY",
-      "entries": 4,
+      "country": "KR",
+      "entries": 44,
       "region": "asia"
     },
     {
-      "country": "AU",
-      "entries": 76,
+      "country": "PG",
+      "entries": 1,
       "region": "oceania"
+    },
+    {
+      "country": "TM",
+      "entries": 8,
+      "region": "additional_world_country"
     }
   ],
-  "date_utc": "2026-12-02",
+  "date_utc": "2026-12-09",
   "errors": {
-    "additional_world_country:TC": "HTTPError",
     "codeberg": "HTTPError",
-    "github:education": "HTTPError",
-    "github:kids": "HTTPError",
-    "github:movies": "HTTPError",
-    "github:music": "HTTPError",
+    "github:business": "HTTPError",
+    "github:events": "HTTPError",
+    "github:faith": "HTTPError",
+    "github:general": "HTTPError",
+    "github:travel": "HTTPError",
     "youtube": "ValueError"
   },
   "multilingual_searches": [
     {
       "found": 0,
-      "provider": "github:it",
+      "provider": "github:he",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:hi",
+      "provider": "github:nl",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:ko",
+      "provider": "github:el",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:tr",
+      "provider": "github:ro",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:th",
+      "provider": "github:ur",
       "status": "OK"
     },
     {
       "found": 0,
-      "provider": "github:news",
+      "provider": "github:science",
       "status": "OK"
     },
     {
-      "found": 0,
-      "provider": "github:sports",
-      "status": "OK"
-    },
-    {
-      "provider": "github:movies",
+      "provider": "github:travel",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:kids",
+      "provider": "github:general",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:music",
+      "provider": "github:faith",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:education",
+      "provider": "github:business",
+      "status": "UNAVAILABLE"
+    },
+    {
+      "provider": "github:events",
       "status": "UNAVAILABLE"
     },
     {
@@ -125,112 +129,90 @@
       "status": "OK"
     }
   ],
-  "new_research_channel_records": 473,
-  "new_research_sources": 0,
-  "new_stream_alternatives_in_research": 0,
+  "new_research_channel_records": 14,
+  "new_research_sources": 12,
+  "new_stream_alternatives_in_research": 3,
   "note": "Research-only registry. No newly discovered URLs or repository links are automatically promoted into the playable catalog.",
   "official_publisher_pages": [
     {
-      "country": "PT",
-      "id": "pt-rtp1",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "PT",
-      "id": "pt-rtp2",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "PT",
-      "id": "pt-rtp3",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "PT",
-      "id": "pt-tvi",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "PT",
-      "id": "pt-cnnportugal",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "PT",
-      "id": "pt-dazn-freemium",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "US",
-      "id": "us-foxweather",
+      "country": "MX",
+      "id": "publisher-once",
       "publisher_live_links": [
-        "https://www.foxweather.com/live"
+        "https://canalonce.mx/en-vivo"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "OTHER",
+      "id": "publisher-un",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "PH",
+      "id": "publisher-sport-one-sports",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "PH",
+      "id": "publisher-sport-spikers-turf",
+      "publisher_live_links": [
+        "https://spikersturf.ph/live"
       ],
       "status": "REACHABLE"
     },
     {
       "country": "US",
-      "id": "us-cbsnews",
-      "publisher_live_links": [
-        "https://www.cbsnews.com/baltimore/live/",
-        "https://www.cbsnews.com/boston/live/",
-        "https://www.cbsnews.com/chicago/live/",
-        "https://www.cbsnews.com/colorado/live/",
-        "https://www.cbsnews.com/detroit/live/",
-        "https://www.cbsnews.com/live/",
-        "https://www.cbsnews.com/live/48-hours",
-        "https://www.cbsnews.com/live/48-hours/",
-        "https://www.cbsnews.com/live/60-minutes",
-        "https://www.cbsnews.com/live/60-minutes/",
-        "https://www.cbsnews.com/live/car-chase",
-        "https://www.cbsnews.com/live/cbs-sports-hq",
-        "https://www.cbsnews.com/live/inside-edition",
-        "https://www.cbsnews.com/live/mixible",
-        "https://www.cbsnews.com/losangeles/live/",
-        "https://www.cbsnews.com/miami/live/",
-        "https://www.cbsnews.com/minnesota/live/",
-        "https://www.cbsnews.com/newyork/live/",
-        "https://www.cbsnews.com/philadelphia/live/",
-        "https://www.cbsnews.com/pittsburgh/live/"
-      ],
-      "status": "REACHABLE"
+      "id": "publisher-sport-nascar",
+      "status": "HTTPError"
     },
     {
       "country": "US",
-      "id": "us-abcnews",
-      "publisher_live_links": [
-        "https://abcnews.go.com/Live"
-      ],
+      "id": "publisher-sport-indycar",
+      "publisher_live_links": [],
       "status": "REACHABLE"
     },
     {
-      "country": "US",
-      "id": "us-nbcnews",
+      "country": "OTHER",
+      "id": "publisher-sport-fifa",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "OTHER",
+      "id": "publisher-sport-caf",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "OTHER",
+      "id": "publisher-sport-conmebol",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "OTHER",
+      "id": "publisher-sport-afc",
       "publisher_live_links": [],
       "status": "REACHABLE"
     }
   ],
   "region_count": 7,
   "regions_selected": {
-    "additional_world_country": "TC",
-    "africa_middle_east": "MA",
-    "asia": "MY",
-    "eastern_europe_caucasus": "PL",
-    "north_central_america_caribbean": "JM",
-    "oceania": "AU",
-    "south_america": "CL",
-    "western_europe": "DE"
+    "additional_world_country": "TM",
+    "africa_middle_east": "ZA",
+    "asia": "KR",
+    "eastern_europe_caucasus": "LT",
+    "north_central_america_caribbean": "GT",
+    "oceania": "PG",
+    "south_america": "PY",
+    "western_europe": "CH"
   },
   "scheduled_local": "02:00 America/Sao_Paulo",
   "schema": 1,
-  "started_at_utc": "2026-12-02T04:01:01.014807+00:00",
+  "started_at_utc": "2026-12-09T03:10:04.324730+00:00",
   "state": "PARTIAL",
-  "total_research_channels": 5279,
-  "total_sources_recorded": 136
+  "total_research_channels": 5293,
+  "total_sources_recorded": 158
 }
