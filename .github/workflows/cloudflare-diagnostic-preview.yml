@@ -36,7 +36,7 @@ jobs:
       - name: Verify published diagnostic and deny account routes
         run: |
           set -euo pipefail
-          origin=https://streamnow-isolated-diagnostics.streamnow-2o1.pages.dev
+          origin=https://sn-av-diagnostic.streamnow-2o1.pages.dev
           curl -fsS --retry 8 --retry-all-errors --retry-delay 3 "$origin/health" | jq -e '.status=="ok" and .accounts==false and .production==false'
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/stream/session")" = 404
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/stream/favorites")" = 404
