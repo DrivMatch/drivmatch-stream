@@ -36,7 +36,7 @@ test("favorites and personal storage are not erased during official-channel cata
  assert.match(tv,/accountRequest\("POST",\{operation:"add",key:k\}/);
 });
 
-test("Telemadrid has distinct official sources and a prioritized YouTube entry",()=>{
+test("Telemadrid preserves distinct official anchors without special live priority",()=>{
  const data=JSON.parse(read("site/official-access.json"));
  const live=data.free.find(x=>x.id==="es-telemadrid-int-youtube");
  const direct=data.free.find(x=>x.id==="es-telemadrid-direct");
@@ -46,18 +46,14 @@ test("Telemadrid has distinct official sources and a prioritized YouTube entry",
  assert.equal(direct.url,"https://www.telemadrid.es/emision-en-directo/");
  assert.equal(direct.embed,undefined);
  const js=read("site/tv.js");
- assert.ok(js.includes("return telemadridPriority(a,b)||"));
- assert.ok(js.includes("if(pinned)all.unshift(pinned)"));
- assert.ok(js.includes("if(c.pinnedReference)return"));
+ assert.match(js,/return youtubeRank\(b\)-youtubeRank\(a\)\|\|/);
+ assert.doesNotMatch(js,/all\.unshift\(pinned\)/);
+ assert.match(js,/if\(c\.pinnedReference\)return/);
 });
-
-
-test("Telemadrid reference opens the published GlobeNow iframe without claiming verified live",()=>{
+test("failed GlobeNow widget cannot take precedence over native TV or verified YouTube",()=>{
  const js=read("site/tv.js");
- assert.match(js,/if\(telemadridWidget\(c\)\)return "https:\/\/globenow\.tv\/embed\/tv\/spain\/telemadrid\?/);
- assert.match(js,/c\.id==="official:es-telemadrid-int-youtube"/);
- for(const path of ["cloudflare/stream-proxy.mjs","cloudflare/streamnow-pages.mjs","cloudflare/independent-access.mjs"]){
-  assert.ok(read(path).includes("https://globenow.tv/embed/tv/spain/telemadrid;"));
- }
- assert.match(js,/GlobeNow \/ YouTube · player incorporado/);
+ assert.match(js,/function telemadridWidget\(c\)\{\s*return false;\s*\}/);
+ assert.match(js,/if\(!c\|\|c\.premium\|\|c\.urls&&c\.urls\.length\|\|!c\.embed\)return ""/);
+ assert.match(js,/if\(c\.liveId&&!youtubeEvent\(e\.channelId,c\.liveId\)\)return ""/);
+ assert.match(js,/event\.external\|\|Date\.now\(\)>=event\.expires/);
 });
