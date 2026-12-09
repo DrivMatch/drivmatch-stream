@@ -32,11 +32,11 @@ jobs:
           test "$GITHUB_REF" = refs/heads/feature/unified-country-live-guide
           test -n "$CLOUDFLARE_API_TOKEN"
           test -n "$CLOUDFLARE_ACCOUNT_ID"
-          npx --yes wrangler@4 pages deploy diagnostic-dist --project-name streamnow --branch streamnow-isolated-diagnostics --commit-hash "$GITHUB_SHA"
+          npx --yes wrangler@4 pages deploy diagnostic-dist --project-name streamnow --branch sn-av-diagnostic --commit-hash "$GITHUB_SHA"
       - name: Verify published diagnostic and deny account routes
         run: |
           set -euo pipefail
           origin=https://streamnow-isolated-diagnostics.streamnow-2o1.pages.dev
-          curl -fsS --retry 5 --retry-delay 3 "$origin/health" | jq -e '.status=="ok" and .accounts==false and .production==false'
+          curl -fsS --retry 8 --retry-all-errors --retry-delay 3 "$origin/health" | jq -e '.status=="ok" and .accounts==false and .production==false'
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/stream/session")" = 404
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$origin/stream/favorites")" = 404

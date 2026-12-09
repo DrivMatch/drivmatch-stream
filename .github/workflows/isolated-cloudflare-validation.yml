@@ -42,7 +42,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright@1.56.1 hls.js@1.6.15
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chrome
       - uses: actions/download-artifact@v4
         with:
           run-id: 48209808187

@@ -8,9 +8,13 @@ const fs=require("node:fs"),http=require("node:http");
   res.setHeader("Content-Type","text/html");res.end('<video muted autoplay playsinline></video><script src="/hls.js"></script>');
  });
  await new Promise(r=>server.listen(0,"127.0.0.1",r));
- let browser;const results=[];
+ let browser;const results=[];let capabilities=null;
  try{
-  browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
+  browser=await chromium.launch({channel:"chrome",headless:true,args:["--no-sandbox"]});
+  const probe=await browser.newPage();
+  capabilities=await probe.evaluate(()=>({ua:navigator.userAgent,h264:MediaSource.isTypeSupported('video/mp4; codecs="avc1.42E01E"'),aac:MediaSource.isTypeSupported('audio/mp4; codecs="mp4a.40.2"')}));
+  await probe.close();console.log("CODEC_PREFLIGHT",JSON.stringify(capabilities));
+  if(!capabilities.h264||!capabilities.aac)throw Error("Chrome codec preflight failed");
   for(const row of selected){
    const page=await browser.newPage();
    try{
@@ -28,7 +32,7 @@ const fs=require("node:fs"),http=require("node:http");
    }catch(e){results.push({country:row.country,status:"BROWSER_ERROR"});}finally{await page.close();}
   }
  }finally{if(browser)await browser.close();await new Promise(r=>server.close(r));}
- const report={tested:results.length,decoded_video:results.filter(x=>["AV_DECODED","VIDEO_ONLY_OR_AUDIO_UNVERIFIED"].includes(x.status)).length,decoded_av:results.filter(x=>x.status==="AV_DECODED").length,scope:"remote video frames and Chromium decoded audio byte counter; muted output; no audibility, rights or Samsung certification",results};
+ const report={capabilities,tested:results.length,decoded_video:results.filter(x=>["AV_DECODED","VIDEO_ONLY_OR_AUDIO_UNVERIFIED"].includes(x.status)).length,decoded_av:results.filter(x=>x.status==="AV_DECODED").length,scope:"remote video frames and Chromium decoded audio byte counter; muted output; no audibility, rights or Samsung certification",results};
  fs.writeFileSync("remote-browser-report.json",JSON.stringify(report,null,2));console.log(JSON.stringify(report));
  if(!report.tested||!report.decoded_av)process.exitCode=1;
 })().catch(e=>{console.error(e);process.exitCode=1});
