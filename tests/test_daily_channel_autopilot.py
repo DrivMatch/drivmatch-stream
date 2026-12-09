@@ -188,6 +188,30 @@ class AutopilotTests(unittest.TestCase):
         self.assertIn('dm-aliases="Россия 24 | Rossiya 24"', value)
         self.assertIn(",Rossiya 24 — Notícias da Rússia", value)
 
+    def test_expansion_excludes_exact_urls_but_preserves_distinct_alternatives(self):
+        existing = ("source", "https://source.example.org/old.m3u8", "", "", True)
+        expansion = ("doubo-public", "https://source.example.org/new.m3u8", "", "", True)
+        base = '#EXTM3U\n#EXTINF:-1 tvg-country="PT",Canal Público\nhttps://stream.example.org/a.m3u8\n'
+        extra = ('#EXTM3U\n#EXTINF:-1 tvg-country="PT",Canal Publico HD\nhttps://stream.example.org/a.m3u8\n'
+                 '#EXTINF:-1 tvg-country="PT",Canal Público\nhttps://stream.example.org/b.m3u8\n'
+                 '#EXTINF:-1 tvg-country="PT",Canal Público [Geo-blocked]\nhttps://stream.example.org/c.m3u8\n')
+        with tempfile.TemporaryDirectory() as td:
+            p = pathlib.Path(td)
+            with mock.patch.multiple(autopilot, STATE=p/"state.json", OUTPUT=p/"out.m3u8",
+                                     REPORT=p/"report.json", SOURCES=(existing, expansion), EXTERNAL_FEEDS={}), \
+                 mock.patch.object(autopilot, "research_pages", return_value={}):
+                report = autopilot.run(dt.datetime(2026,12,8,tzinfo=dt.timezone.utc),
+                    fetch=lambda url, cap: (base if url == existing[1] else extra).encode(),
+                    probe=lambda item: (item["id"], True))
+                out = (p/"out.m3u8").read_text()
+        self.assertEqual(report["expansion_exact_url_duplicates"], 1)
+        self.assertEqual(report["expansion_unique_signals"], 1)
+        self.assertEqual(report["expansion_passed"], 1)
+        self.assertEqual(out.count("https://stream.example.org/a.m3u8"), 1)
+        self.assertIn("https://stream.example.org/b.m3u8", out)
+        self.assertNotIn("https://stream.example.org/c.m3u8", out)
+        self.assertIn('dm-upstream="Doubo Public Channel Directory"', out)
+
     def test_daily_sampler_records_name_profile_without_claiming_official_name(self):
         profile = autopilot.describe_channel("Россия 24", "RU")
         self.assertEqual(profile["original_name"], "Россия 24")

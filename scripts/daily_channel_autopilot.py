@@ -41,7 +41,7 @@ MAX_WORKERS = min(48, max(1, int(os.getenv("DM_DAILY_WORKERS", "32"))))
 VALID_DAYS = 8
 MAX_LIVE = 15000  # Never truncate currently verified healthy channels after full audit.
 PROBE_SECONDS = 60
-CATALOG_LIMIT = 5_000_000
+CATALOG_LIMIT = 8_000_000
 UA = "StreamNow-Public-TV-Health/1.0 (+https://streamnow.pages.dev/)"
 SENSITIVE = re.compile(r"(?:^|[&?])(?:token|sig|signature|key|auth|secret|session|jwt|hdnts|expires|expiry|policy|apikey|access_token)=", re.I)
 PAID = re.compile(
@@ -102,6 +102,10 @@ SOURCES = (
     ("iptv-org-uy", "https://iptv-org.github.io/iptv/countries/uy.m3u", "UY", "", False),
     ("iptv-org-world", "https://iptv-org.github.io/iptv/index.m3u", "", "", False),
     ("iptv-org-in", "https://iptv-org.github.io/iptv/countries/in.m3u", "IN", "", False),
+    # Public directory feeds: independent manifest/segment checks remain mandatory.
+    # Doubo Public Channel Directory, CC BY 4.0 on selection/index data, not video.
+    ("doubo-public", "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u", "", "", True),
+    ("m3uplayerpro-public", "https://m3uplayerpro.com/free-streams/all/playlist.m3u", "", "", True),
 )
 
 # These source IDs are part of the published technical guide and are already
@@ -221,6 +225,8 @@ def parse_playlist(raw: str, source: tuple) -> list[dict]:
         header, info = info, ""
         name = header.rsplit(",", 1)[-1].strip()[:120]
         if not name or PAID.search(name) or not safe_url(line, False):
+            continue
+        if sid in ("doubo-public", "m3uplayerpro-public") and re.search(r"\[(?:geo.blocked|blocked)\]", name, re.I):
             continue
         if not re.search(r"\.m3u8(?:[?#]|$)", line, re.I):
             continue
@@ -444,13 +450,16 @@ def as_extinf(item: dict) -> str:
     original = clean(item.get("original_name", item["name"]))
     display = clean(item.get("display_name_pt") or item["name"])
     aliases = clean(" | ".join(item.get("aliases", [])[:4]))
+    upstream = {"doubo-public": "Doubo Public Channel Directory",
+                "m3uplayerpro-public": "M3UPlayer Pro"}.get(item.get("source"), "")
+    upstream_attr = ' dm-upstream="' + clean(upstream) + '"' if upstream else ""
     return ('#EXTINF:-1 tvg-country="' + item["country"] +
             '" tvg-language="' + item.get("language", "") +
             '" group-title="' + clean(item["genre"]) +
             '" dm-source="lista-12" dm-auto-checked="' + clean(item["checked"]) +
             '" dm-original-name="' + original +
-            '" dm-aliases="' + aliases +
-            '",' + display)
+            '" dm-aliases="' + aliases + '"' + upstream_attr +
+            ',' + display)
 
 def published_channel_signatures(playlist_text: str) -> set[tuple[str, str]]:
     """Exact published entries. An updated URL is counted as one exit and one entry.
@@ -472,6 +481,9 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
     discovered: dict[str, dict] = {}
     scans, errors, researched = {}, {}, 0
     spanish_priority_ids = set()
+    expansion_ids = set()
+    expansion_duplicates = 0
+    seen_urls = set()
     sources = configured_sources()
     for source in sources:
         sid, url, _, _, allowed = source
@@ -482,7 +494,14 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
             for row in rows:
                 if allowed:
                     # Favor metadata from first trusted source; do not overwrite.
+                    signature = (row["country"], row["url"])
+                    if sid in ("doubo-public", "m3uplayerpro-public"):
+                        if signature in seen_urls:
+                            expansion_duplicates += 1
+                            continue
+                        expansion_ids.add(row["id"])
                     discovered.setdefault(row["id"], row)
+                    seen_urls.add(signature)
                     if sid == "teleonline-official" and row["country"] == "ES":
                         spanish_priority_ids.add(row["id"])
                 else:
@@ -547,6 +566,10 @@ def run(now: dt.datetime | None = None, fetch=fetch_bytes, probe=check_channel) 
               "source_counts": scans, "source_errors": errors,
               "community_candidates_research_only": researched,
               "open_web_research": research,
+              "expansion_unique_signals": len(expansion_ids),
+              "expansion_exact_url_duplicates": expansion_duplicates,
+              "expansion_tested": sum(key in checks for key in expansion_ids),
+              "expansion_passed": sum(checks.get(key, False) for key in expansion_ids),
               "teleonline_spain_candidates": len(spanish_priority_ids),
               "teleonline_spain_tested": sum(key in checks for key in spanish_priority_ids),
               "teleonline_spain_passed": sum(checks.get(key, False) for key in spanish_priority_ids),

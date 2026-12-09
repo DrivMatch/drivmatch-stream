@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import stream from "../cloudflare/stream-proxy.mjs";
-import {searchCatalog} from "../cloudflare/catalog-merge.mjs";
+import {searchCatalog,mergedCatalog} from "../cloudflare/catalog-merge.mjs";
 const origin="https://drivmatch.com/stream/", preview="https://drivmatch-stream-proxy.drivmatch.workers.dev/stream/";
 const password="test-passphrase-only-dont-use-in-production-123";
 const env={STREAM_ACCESS_PASSWORD:password};
@@ -375,4 +375,18 @@ test("official channel metadata is owner-authenticated and static, not a free vi
   assert.match(res.headers.get("Content-Type"),/application\/json/);
   assert.deepEqual(seen,["https://drivmatch.github.io/drivmatch-stream/official-access.json"]);
  }finally{globalThis.fetch=old;}
+});
+
+
+test("country and search catalogs retain six distinct alternatives, not repeated identical URLs",async()=>{
+ const urls={"lista-12":"https://catalog.example.org/verified.m3u"};
+ const rows=[];
+ for(let i=0;i<8;i++)rows.push('#EXTINF:-1 tvg-country="PT",Canal Publico','https://stream.example.org/'+i+'.m3u8');
+ rows.splice(2,0,rows[0],rows[1]);
+ const load=async url=>url===urls["lista-12"]?"#EXTM3U\n"+rows.join("\n"):"#EXTM3U\n";
+ for(const output of [await mergedCatalog("PT",urls,[],load),await searchCatalog("Canal Publico",urls,[],load)]){
+  const signals=output.split("\n").filter(x=>x.startsWith("https://stream.example.org/"));
+  assert.equal(signals.length,6);
+  assert.equal(new Set(signals).size,6);
+ }
 });

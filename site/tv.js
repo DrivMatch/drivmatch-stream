@@ -133,7 +133,7 @@ function hideFailed(c){
  hiddenFailed[hiddenKey(c)]=new Date().getTime();
  saveHidden();updateHiddenRestore();
  T(D("play-status"),"Ocultado após 60 s");
- T(D("player-error"),"Este canal não iniciou a reprodução em 60 segundos. "+
+ T(D("player-error"),"Este canal não iniciou a reprodução após testar as fontes disponíveis. "+
    "Foi ocultado apenas nesta TV por 24 horas. Você pode restaurá-lo pelo botão no guia. "+
    "A lista original e os favoritos foram preservados.");
  visibleEl(D("player-error"),true);
@@ -240,7 +240,7 @@ function completePlayback(){
  }
 }
 function startPlaybackWatch(c){
- var token=playbackToken,urls=c.urls||[],n=Math.min(3,urls.length);
+ var token=playbackToken,urls=c.urls||[],n=Math.min(6,urls.length),budget=Math.max(60000,n*20000);
  if(!n)return;
  function tryUrl(idx){
   if(token!==playbackToken||playbackConfirmed||autoplayBlocked||
@@ -267,14 +267,14 @@ function startPlaybackWatch(c){
        desktopError("A reprodução não iniciou neste navegador. "+
         "Pode haver bloqueio de fonte, formato ou codec incompatível.");
      }else{
-       T(D("player-error"),"Aguardando o sinal (até 60 segundos)…");
+       T(D("player-error"),"Aguardando o sinal…");
        visibleEl(D("player-error"),true);
      }
     });
    }catch(e){
     if(desktopMode)desktopError("Erro ao iniciar a reprodução neste navegador.");
     else{
-     T(D("player-error"),"Sinal ainda não disponível; verificando alternativas até 60 segundos.");
+     T(D("player-error"),"Sinal ainda não disponível; verificando alternativas.");
      visibleEl(D("player-error"),true);
     }
    }
@@ -293,28 +293,29 @@ function startPlaybackWatch(c){
   }catch(e){
    if(desktopMode)desktopError("Não foi possível preparar o sinal neste navegador.");
    else{
-    T(D("player-error"),"Sinal ainda não disponível; verificando alternativas até 60 segundos.");
+    T(D("player-error"),"Sinal ainda não disponível; verificando alternativas.");
     visibleEl(D("player-error"),true);
    }
   }
  }
- // Try up to 3 alternatives within one 60-second startup budget.
+ // Preserve the 20-second attempt interval; allow up to six distinct signals.
  tryUrl(0);
- if(n>=2)playbackTimers.push(setTimeout(function(){tryUrl(1);},20000));
- if(n>=3)playbackTimers.push(setTimeout(function(){tryUrl(2);},40000));
+ for(var i=1;i<n;i++)(function(index){
+   playbackTimers.push(setTimeout(function(){tryUrl(index);},index*20000));
+ }(i));
  playbackTimers.push(setTimeout(function(){
   if(token!==playbackToken||playbackConfirmed||autoplayBlocked||
      !selected||selected.id!==c.id)return;
   if(desktopMode){
    T(D("play-status"),mobileMode?"Sem reprodução neste celular":"Sem reprodução neste desktop");
    T(D("player-error"),desktopFailureReason||
-     "Não houve reprodução após 60 segundos. Pode haver bloqueio CORS, região, "+
+     "Não houve reprodução após testar as alternativas. Pode haver bloqueio CORS, região, "+
      "codec incompatível ou indisponibilidade na origem. Nenhum canal foi ocultado.");
    visibleEl(D("player-error"),true);
    return;
   }
   hideFailed(c);
- },60000));
+ },budget));
 }
 
 /* Recovery is user-initiated and additive. Never clear previous browser keys,
@@ -1264,7 +1265,7 @@ function parse(raw,forcedCode,forcedSource){
     var genre=channelGenre(name,group,origin);
     var premium=PREMIUM.test(name),k=code+"|"+lower(name),orig=dedupe[k];
     if(orig){
-      if(!orig.premium&&orig.urls.length<3&&!has(orig.urls,ln))orig.urls.push(ln);
+      if(!orig.premium&&orig.urls.length<6&&!has(orig.urls,ln))orig.urls.push(ln);
       if(!has(orig.origins,origin))orig.origins.push(origin);
       continue;
     }
@@ -2068,7 +2069,7 @@ function init(){
     if(desktopMode&&desktopFailureReason)return;
     T(D("play-status"),"Verificando sinal…");
     T(D("player-error"),"Sinal ainda sem reprodução. "+
-      "O Stream verificará as alternativas disponíveis por até 60 segundos.");
+      "O Stream verificará até seis sinais disponíveis (até 120 segundos).");
     visibleEl(D("player-error"),true);
   });
   // When Samsung denies automatic play, the sixty-second watch starts only

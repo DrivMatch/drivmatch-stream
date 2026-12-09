@@ -4,6 +4,7 @@
  */
 const MAX_BYTES=8300000;
 const MAX_ITEMS=14000;
+const MAX_ALTERNATIVES=6;
 const MERGE_IDS=["lista-1","lista-3","lista-4","lista-5","lista-6","lista-7","lista-8","lista-9","lista-10","lista-11","lista-12","lista-13","lista-14"];
 const GROUP_HINTS={
  BR:/\b(?:brasil|brazil)\b/i,US:/\b(?:united states|estados unidos|usa)\b/i,
@@ -101,7 +102,7 @@ export async function mergedCatalog(country,urls,originalCountries,load){
    const key=row.code+"|"+row.name.normalize("NFD").replace(/[\u0300-\u036f]/g,"")
      .toLowerCase().trim();
    const existing=seen.get(key);
-   if(existing&&(existing.urls.has(row.url)||existing.count>=3))continue;
+   if(existing&&(existing.urls.has(row.url)||existing.count>=MAX_ALTERNATIVES))continue;
    const amount=row.meta.length+row.url.length+2;
    if(rows.length>=MAX_ITEMS||bytes+amount>MAX_BYTES){truncated=true;continue;}
    rows.push(row);bytes+=amount;
@@ -142,7 +143,7 @@ export async function searchCatalog(query,urls,originalCountries,load){
     item={name:row.name,code:row.code,rows:[],urls:new Set()};
     groups.set(key,item);
    }
-   if(item.rows.length<3&&!item.urls.has(row.url)){
+   if(item.rows.length<MAX_ALTERNATIVES&&!item.urls.has(row.url)){
     item.urls.add(row.url);item.rows.push(row);
    }
   }

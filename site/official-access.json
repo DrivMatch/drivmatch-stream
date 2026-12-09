@@ -2316,5 +2316,38 @@
       "reference": "https://www.fox.com/espn",
       "status": "LISTED_CHANNEL_NOT_FREE_STREAM"
     }
+  ],
+  "directoryResearch": [
+    {
+      "id": "directory-doubo",
+      "name": "Doubo Public Channel Directory",
+      "url": "https://doubo.tv/en/playlists/",
+      "code": "ALL",
+      "feed": "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u",
+      "status": "HLS_AUTOPILOT_VERIFICATION_REQUIRED",
+      "credit": "Doubo Public Channel Directory (CC BY 4.0 index data)"
+    },
+    {
+      "id": "directory-m3uplayerpro",
+      "name": "M3UPlayer Pro",
+      "url": "https://m3uplayerpro.com/free-streams",
+      "code": "ALL",
+      "feed": "https://m3uplayerpro.com/free-streams/all/playlist.m3u",
+      "status": "HLS_AUTOPILOT_VERIFICATION_REQUIRED"
+    },
+    {
+      "id": "directory-famelack",
+      "name": "Famelack",
+      "url": "https://github.com/famelack/famelack-data",
+      "code": "ALL",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "directory-tv-garden",
+      "name": "TV Garden",
+      "url": "https://tvgarden.world/",
+      "code": "ALL",
+      "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP"
+    }
   ]
 }
