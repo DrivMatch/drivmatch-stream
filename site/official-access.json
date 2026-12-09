@@ -4,59 +4,353 @@
   "status": "OFFICIAL_CHANNEL_REFERENCE_NOT_PLAYBACK_VERIFIED",
   "notes": "Os canais individuais adicionais representam a programação/rede identificada em fontes oficiais ou diretórios setoriais, não transmissões gratuitas. Nenhuma URL de vídeo paga é fornecida. A existência de um canal no catálogo não comprova que este possa ser reproduzido pela Samsung. Incluídas referências adicionais de canais oficiais YouTube e FAST: links para descobertas/embeds experimentais não comprovam live ativa ou direito a reprodução fora dos players oficiais. Novos canais de notícia/esporte foram listados por identidade oficial pública; embed só usa player do YouTube com sua atribuição, sem re-streaming ou remoção de marcas. A presença de um link não garante evento ao vivo ou direito de retransmissão. Catálogo de canais oficiais: reprodução apenas pelo YouTube/player da emissora quando disponibilizado; link oficial caso contrário. Lista não equivale a lives confirmadas.",
   "publisherResearch": [
-    {"id": "publisher-seneweb", "code": "SN", "url": "https://www.seneweb.com/", "publisherName": "Seneweb TV"},
-    {"id": "publisher-kbs", "code": "KR", "url": "https://news.kbs.co.kr/"},
-    {"id": "publisher-nhk", "code": "JP", "url": "https://www3.nhk.or.jp/nhkworld/"},
-    {"id": "publisher-cna", "code": "SG", "url": "https://www.channelnewsasia.com/"},
-    {"id": "publisher-aljazeera", "code": "QA", "url": "https://www.aljazeera.com/"},
-    {"id": "publisher-sabc", "code": "ZA", "url": "https://www.sabcnews.com/sabcnews/", "publisherName": "SABC News"},
-    {"id": "publisher-cbc", "code": "CA", "url": "https://www.cbc.ca/news"},
-    {"id": "publisher-abc-australia", "code": "AU", "url": "https://www.abc.net.au/news"},
-    {"id": "publisher-rnz", "code": "NZ", "url": "https://www.rnz.co.nz/"},
-    {"id": "publisher-ecuavisa", "code": "EC", "url": "https://www.ecuavisa.com/"},
-    {"id": "publisher-tvn", "code": "CL", "url": "https://www.tvn.cl/"},
-    {"id": "publisher-once", "code": "MX", "url": "https://canalonce.mx/"},
-    {"id": "publisher-un", "code": "OTHER", "url": "https://webtv.un.org/"},
-    {"id": "publisher-sport-one-sports", "sport": true, "code": "PH", "url": "https://www.onesports.ph/", "publisherName": "One Sports"},
-    {"id": "publisher-sport-spikers-turf", "sport": true, "code": "PH", "url": "https://spikersturf.ph/schedule/", "publisherName": "Spikers' Turf"},
-    {"id": "publisher-sport-nascar", "sport": true, "code": "US", "url": "https://www.nascar.com/", "publisherName": "NASCAR"},
-    {"id": "publisher-sport-indycar", "sport": true, "code": "US", "url": "https://www.indycar.com/", "publisherName": "INDYCAR"},
-    {"id": "publisher-sport-fifa", "sport": true, "code": "OTHER", "url": "https://www.fifa.com/", "publisherName": "FIFA"},
-    {"id": "publisher-sport-caf", "sport": true, "code": "OTHER", "url": "https://www.cafonline.com/", "publisherName": "CAF TV"},
-    {"id": "publisher-sport-conmebol", "sport": true, "code": "OTHER", "url": "https://www.conmebol.com/", "publisherName": "CONMEBOL"},
-    {"id": "publisher-sport-afc", "sport": true, "code": "OTHER", "url": "https://www.the-afc.com/", "publisherName": "AFC Asian Cup"},
-    {"id": "publisher-sport-uci", "sport": true, "code": "OTHER", "url": "https://www.uci.org/", "publisherName": "UCI"},
-    {"id": "publisher-sport-ijf", "sport": true, "code": "OTHER", "url": "https://www.ijf.org/", "publisherName": "Judo"},
-    {"id": "publisher-sport-world-aquatics", "sport": true, "code": "OTHER", "url": "https://www.worldaquatics.com/", "publisherName": "World Aquatics"},
-    {"id": "publisher-sport-wtt", "sport": true, "code": "SG", "url": "https://www.worldtabletennis.com/", "publisherName": "World Table Tennis"},
-    {"id": "publisher-sport-ittf", "sport": true, "code": "OTHER", "url": "https://www.ittf.com/", "publisherName": "Table Tennis"},
-    {"id": "publisher-sport-thefa", "sport": true, "code": "GB", "url": "https://www.thefa.com/", "publisherName": "England Football"},
-    {"id": "publisher-sport-cbf", "sport": true, "code": "BR", "url": "https://www.cbf.com.br/", "publisherName": "CBF"},
-    {"id": "publisher-sport-fisu", "sport": true, "code": "OTHER", "url": "https://www.fisu.net/", "publisherName": "FISU"},
-    {"id": "publisher-sport-fei", "sport": true, "code": "OTHER", "url": "https://www.fei.org/", "publisherName": "FEI"},
-    {"id": "publisher-sport-paralympics", "sport": true, "code": "OTHER", "url": "https://www.paralympic.org/", "publisherName": "Paralympic Games"},
-    {"id": "publisher-sport-isurf", "sport": true, "code": "OTHER", "url": "https://isasurf.org/", "publisherName": "International Surfing Association"},
-    {"id": "publisher-sport-sydneyfc", "sport": true, "code": "AU", "url": "https://sydneyfc.com/", "publisherName": "Sydney FC"},
-    {"id": "publisher-sport-jleague", "sport": true, "code": "JP", "url": "https://www.jleague.co/", "publisherName": "J.LEAGUE International"},
-    {"id": "publisher-sport-world-gymnastics", "sport": true, "code": "OTHER", "url": "https://www.gymnastics.sport/", "publisherName": "World Gymnastics"},
-    {"id": "publisher-world-rugby", "sport": true, "code": "OTHER", "url": "https://www.world.rugby/"},
-    {"id": "publisher-world-athletics", "sport": true, "code": "OTHER", "url": "https://worldathletics.org/"},
-    {"id": "publisher-fiba", "sport": true, "code": "OTHER", "url": "https://www.fiba.basketball/"},
-    {"id": "publisher-volleyball-world", "sport": true, "code": "OTHER", "url": "https://en.volleyballworld.com/"},
-    {"id": "publisher-nasa", "code": "US", "url": "https://www.nasa.gov/"},
-    {"id": "publisher-arte", "code": "FR", "url": "https://www.arte.tv/fr/"},
-    {"id": "publisher-cultura", "code": "BR", "url": "https://tvcultura.com.br/"},
-    {"id": "publisher-olympics", "sport": true, "code": "OTHER", "url": "https://www.olympics.com/"},
-    {"id": "publisher-dw", "code": "DE", "url": "https://www.dw.com/"},
-    {"id": "publisher-euronews", "code": "FR", "url": "https://www.euronews.com/"},
-    {"id": "publisher-teleradio-moldova", "code": "MD", "url": "https://trm.md/"},
-    {"id": "publisher-kwazulu", "code": "ZA", "url": "https://www.enca.com/"},
-    {"id": "publisher-timesnow", "code": "IN", "url": "https://www.timesnownews.com/"},
-    {"id": "publisher-metro", "code": "ID", "url": "https://www.metrotvnews.com/"},
-    {"id": "publisher-pbs", "code": "US", "url": "https://www.pbs.org/newshour/"},
-    {"id": "publisher-telesur", "code": "VE", "url": "https://www.telesurtv.net/"},
-    {"id": "publisher-ntv", "code": "KE", "url": "https://ntvkenya.co.ke/"},
-    {"id": "publisher-dakar", "code": "SN", "url": "https://www.rts.sn/"}
+    {
+      "id": "publisher-seneweb",
+      "code": "SN",
+      "url": "https://www.seneweb.com/",
+      "publisherName": "Seneweb TV"
+    },
+    {
+      "id": "publisher-kbs",
+      "code": "KR",
+      "url": "https://news.kbs.co.kr/"
+    },
+    {
+      "id": "publisher-nhk",
+      "code": "JP",
+      "url": "https://www3.nhk.or.jp/nhkworld/"
+    },
+    {
+      "id": "publisher-cna",
+      "code": "SG",
+      "url": "https://www.channelnewsasia.com/"
+    },
+    {
+      "id": "publisher-aljazeera",
+      "code": "QA",
+      "url": "https://www.aljazeera.com/"
+    },
+    {
+      "id": "publisher-sabc",
+      "code": "ZA",
+      "url": "https://www.sabcnews.com/sabcnews/",
+      "publisherName": "SABC News"
+    },
+    {
+      "id": "publisher-cbc",
+      "code": "CA",
+      "url": "https://www.cbc.ca/news"
+    },
+    {
+      "id": "publisher-abc-australia",
+      "code": "AU",
+      "url": "https://www.abc.net.au/news"
+    },
+    {
+      "id": "publisher-rnz",
+      "code": "NZ",
+      "url": "https://www.rnz.co.nz/"
+    },
+    {
+      "id": "publisher-ecuavisa",
+      "code": "EC",
+      "url": "https://www.ecuavisa.com/"
+    },
+    {
+      "id": "publisher-tvn",
+      "code": "CL",
+      "url": "https://www.tvn.cl/"
+    },
+    {
+      "id": "publisher-once",
+      "code": "MX",
+      "url": "https://canalonce.mx/"
+    },
+    {
+      "id": "publisher-un",
+      "code": "OTHER",
+      "url": "https://webtv.un.org/"
+    },
+    {
+      "id": "publisher-sport-one-sports",
+      "sport": true,
+      "code": "PH",
+      "url": "https://www.onesports.ph/",
+      "publisherName": "One Sports"
+    },
+    {
+      "id": "publisher-sport-spikers-turf",
+      "sport": true,
+      "code": "PH",
+      "url": "https://spikersturf.ph/schedule/",
+      "publisherName": "Spikers' Turf"
+    },
+    {
+      "id": "publisher-sport-nascar",
+      "sport": true,
+      "code": "US",
+      "url": "https://www.nascar.com/",
+      "publisherName": "NASCAR"
+    },
+    {
+      "id": "publisher-sport-indycar",
+      "sport": true,
+      "code": "US",
+      "url": "https://www.indycar.com/",
+      "publisherName": "INDYCAR"
+    },
+    {
+      "id": "publisher-sport-fifa",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.fifa.com/",
+      "publisherName": "FIFA"
+    },
+    {
+      "id": "publisher-sport-caf",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.cafonline.com/",
+      "publisherName": "CAF TV"
+    },
+    {
+      "id": "publisher-sport-conmebol",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.conmebol.com/",
+      "publisherName": "CONMEBOL"
+    },
+    {
+      "id": "publisher-sport-afc",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.the-afc.com/",
+      "publisherName": "AFC Asian Cup"
+    },
+    {
+      "id": "publisher-sport-uci",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.uci.org/",
+      "publisherName": "UCI"
+    },
+    {
+      "id": "publisher-sport-ijf",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.ijf.org/",
+      "publisherName": "Judo"
+    },
+    {
+      "id": "publisher-sport-world-aquatics",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.worldaquatics.com/",
+      "publisherName": "World Aquatics"
+    },
+    {
+      "id": "publisher-sport-wtt",
+      "sport": true,
+      "code": "SG",
+      "url": "https://www.worldtabletennis.com/",
+      "publisherName": "World Table Tennis"
+    },
+    {
+      "id": "publisher-sport-ittf",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.ittf.com/",
+      "publisherName": "Table Tennis"
+    },
+    {
+      "id": "publisher-sport-thefa",
+      "sport": true,
+      "code": "GB",
+      "url": "https://www.thefa.com/",
+      "publisherName": "England Football"
+    },
+    {
+      "id": "publisher-sport-cbf",
+      "sport": true,
+      "code": "BR",
+      "url": "https://www.cbf.com.br/",
+      "publisherName": "CBF"
+    },
+    {
+      "id": "publisher-sport-fisu",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.fisu.net/",
+      "publisherName": "FISU"
+    },
+    {
+      "id": "publisher-sport-fei",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.fei.org/",
+      "publisherName": "FEI"
+    },
+    {
+      "id": "publisher-sport-paralympics",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.paralympic.org/",
+      "publisherName": "Paralympic Games"
+    },
+    {
+      "id": "publisher-sport-isurf",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://isasurf.org/",
+      "publisherName": "International Surfing Association"
+    },
+    {
+      "id": "publisher-sport-sydneyfc",
+      "sport": true,
+      "code": "AU",
+      "url": "https://sydneyfc.com/",
+      "publisherName": "Sydney FC"
+    },
+    {
+      "id": "publisher-sport-jleague",
+      "sport": true,
+      "code": "JP",
+      "url": "https://www.jleague.co/",
+      "publisherName": "J.LEAGUE International"
+    },
+    {
+      "id": "publisher-sport-world-gymnastics",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.gymnastics.sport/",
+      "publisherName": "World Gymnastics"
+    },
+    {
+      "id": "publisher-world-rugby",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.world.rugby/"
+    },
+    {
+      "id": "publisher-world-athletics",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://worldathletics.org/"
+    },
+    {
+      "id": "publisher-fiba",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.fiba.basketball/"
+    },
+    {
+      "id": "publisher-volleyball-world",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://en.volleyballworld.com/"
+    },
+    {
+      "id": "publisher-nasa",
+      "code": "US",
+      "url": "https://www.nasa.gov/"
+    },
+    {
+      "id": "publisher-arte",
+      "code": "FR",
+      "url": "https://www.arte.tv/fr/"
+    },
+    {
+      "id": "publisher-cultura",
+      "code": "BR",
+      "url": "https://tvcultura.com.br/"
+    },
+    {
+      "id": "publisher-olympics",
+      "sport": true,
+      "code": "OTHER",
+      "url": "https://www.olympics.com/"
+    },
+    {
+      "id": "publisher-dw",
+      "code": "DE",
+      "url": "https://www.dw.com/"
+    },
+    {
+      "id": "publisher-euronews",
+      "code": "FR",
+      "url": "https://www.euronews.com/"
+    },
+    {
+      "id": "publisher-teleradio-moldova",
+      "code": "MD",
+      "url": "https://trm.md/"
+    },
+    {
+      "id": "publisher-kwazulu",
+      "code": "ZA",
+      "url": "https://www.enca.com/"
+    },
+    {
+      "id": "publisher-timesnow",
+      "code": "IN",
+      "url": "https://www.timesnownews.com/"
+    },
+    {
+      "id": "publisher-metro",
+      "code": "ID",
+      "url": "https://www.metrotvnews.com/"
+    },
+    {
+      "id": "publisher-pbs",
+      "code": "US",
+      "url": "https://www.pbs.org/newshour/"
+    },
+    {
+      "id": "publisher-telesur",
+      "code": "VE",
+      "url": "https://www.telesurtv.net/"
+    },
+    {
+      "id": "publisher-ntv",
+      "code": "KE",
+      "url": "https://ntvkenya.co.ke/"
+    },
+    {
+      "id": "publisher-dakar",
+      "code": "SN",
+      "url": "https://www.rts.sn/"
+    },
+    {
+      "id": "research-tdtchannels-es",
+      "code": "ES",
+      "url": "https://www.tdtchannels.com/listas/",
+      "publisherName": "TDTChannels — diretório",
+      "status": "RESEARCH_ONLY_NONCOMMERCIAL_TERMS",
+      "playlistReference": "https://www.tdtchannels.com/lists/tv.m3u8",
+      "terms": "https://www.tdtchannels.com/aviso-legal/"
+    },
+    {
+      "id": "research-ghnp5-portugal-tv",
+      "code": "PT",
+      "url": "https://ghnp5.github.io/portugal-tv/",
+      "publisherName": "Diretório de Streams Oficiais de Portugal",
+      "status": "RESEARCH_ONLY",
+      "directoryReference": "https://github.com/ghnp5/portugal-tv/blob/main/livetv.json"
+    },
+    {
+      "id": "research-skywall-pt",
+      "code": "PT",
+      "url": "https://getskywall.app/tv/portugal/",
+      "publisherName": "Skywall Portugal — descoberta YouTube",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "research-skywall-es",
+      "code": "ES",
+      "url": "https://getskywall.app/tv/spain/",
+      "publisherName": "Skywall Espanha — descoberta YouTube",
+      "status": "RESEARCH_ONLY"
+    }
   ],
   "free": [
     {
@@ -399,9 +693,10 @@
       "code": "PT",
       "genre": "news",
       "lang": "pt",
-      "url": "https://www.rtp.pt/play/direto",
+      "url": "https://www.rtp.pt/play/direto/rtp3",
       "access": "Notícias em direto no serviço RTP",
-      "notes": "Disponibilidade geográfica e navegador não confirmados"
+      "notes": "Disponibilidade geográfica e navegador não confirmados",
+      "matchName": "RTP Notícias"
     },
     {
       "id": "pt-rtp-memoria",
@@ -409,7 +704,7 @@
       "code": "PT",
       "genre": "movies",
       "lang": "pt",
-      "url": "https://www.rtp.pt/play/direto",
+      "url": "https://www.rtp.pt/play/direto/rtpmemoria",
       "access": "Programação clássica, incluindo filmes e séries",
       "notes": "Disponibilidade geográfica e navegador não confirmados"
     },
@@ -419,7 +714,7 @@
       "code": "PT",
       "genre": "other",
       "lang": "pt",
-      "url": "https://www.rtp.pt/play/direto",
+      "url": "https://www.rtp.pt/play/direto/rtpacores",
       "access": "Canal regional oficial RTP",
       "notes": "Disponibilidade geográfica e navegador não confirmados"
     },
@@ -429,7 +724,7 @@
       "code": "PT",
       "genre": "other",
       "lang": "pt",
-      "url": "https://www.rtp.pt/play/direto",
+      "url": "https://www.rtp.pt/play/direto/rtpmadeira",
       "access": "Canal regional oficial RTP",
       "notes": "Disponibilidade geográfica e navegador não confirmados"
     },
@@ -439,9 +734,10 @@
       "code": "PT",
       "genre": "other",
       "lang": "pt",
-      "url": "https://www.rtp.pt/play/direto",
+      "url": "https://www.rtp.pt/play/direto/rtpmundo",
       "access": "Canal internacional RTP",
-      "notes": "Disponibilidade geográfica e navegador não confirmados"
+      "notes": "Disponibilidade geográfica e navegador não confirmados",
+      "matchName": "RTP Mundo"
     },
     {
       "id": "pt-tvi",
@@ -449,9 +745,10 @@
       "code": "PT",
       "genre": "other",
       "lang": "pt",
-      "url": "https://tviplayer.iol.pt/",
+      "url": "https://tviplayer.iol.pt/direto/tvi",
       "access": "Site TVI Player; disponibilidade regional",
-      "notes": "Disponibilidade geográfica e navegador não confirmados"
+      "notes": "Disponibilidade geográfica e navegador não confirmados",
+      "matchName": "TVI"
     },
     {
       "id": "pt-cnnportugal",
@@ -459,9 +756,10 @@
       "code": "PT",
       "genre": "news",
       "lang": "pt",
-      "url": "https://cnnportugal.iol.pt/",
+      "url": "https://tviplayer.iol.pt/direto/cnn",
       "access": "Transmissões abertas variam por região",
-      "notes": "Disponibilidade geográfica e navegador não confirmados"
+      "notes": "Disponibilidade geográfica e navegador não confirmados",
+      "matchName": "CNN Portugal"
     },
     {
       "id": "pt-euronews",
@@ -897,6 +1195,78 @@
       "url": "https://timesbrasil.com.br/videos/times-brasil-ao-vivo/",
       "access": "Transmissão ao vivo publicada pela própria emissora",
       "notes": "Canal com grade ao vivo; consultar player oficial da emissora. Incorporação não confirmada."
+    },
+    {
+      "id": "pt-cmtv",
+      "name": "CMTV",
+      "code": "PT",
+      "genre": "news",
+      "lang": "pt",
+      "matchName": "CMTV",
+      "url": "https://www.youtube.com/@cmtv/live",
+      "access": "Canal oficial YouTube — diretos quando disponíveis",
+      "notes": "Não equivale a emissão linear 24 horas. A live e a incorporação dependem da validação API e do território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCpiCOeyRdCLh8vKXYQZjOeA"
+      }
+    },
+    {
+      "id": "pt-now-canal",
+      "name": "NOW Canal",
+      "code": "PT",
+      "genre": "news",
+      "lang": "pt",
+      "matchName": "NOW Canal",
+      "url": "https://www.youtube.com/@now_canal_oficial/live",
+      "access": "Canal oficial YouTube — diretos quando disponíveis",
+      "notes": "Não equivale a emissão linear 24 horas. A live e a incorporação dependem da validação API e do território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCsEC-wMKyvx5EIxKHsG0q3g"
+      }
+    },
+    {
+      "id": "pt-observador",
+      "name": "Observador",
+      "code": "PT",
+      "genre": "news",
+      "lang": "pt",
+      "matchName": "Observador",
+      "url": "https://www.youtube.com/@ObservadorPt/live",
+      "access": "Canal oficial YouTube — diretos quando disponíveis",
+      "notes": "Não equivale a emissão linear 24 horas. A live e a incorporação dependem da validação API e do território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UC35F6ktZodINwjQZjuwLcjg"
+      }
+    },
+    {
+      "id": "pt-renascenca",
+      "name": "Renascença",
+      "code": "PT",
+      "genre": "news",
+      "lang": "pt",
+      "matchName": "Renascença",
+      "url": "https://www.youtube.com/@renascencavmais/live",
+      "access": "Canal oficial YouTube — diretos quando disponíveis",
+      "notes": "Não equivale a emissão linear 24 horas. A live e a incorporação dependem da validação API e do território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCrF8Ok_NkhCqrDnxcjN5ehw"
+      }
+    },
+    {
+      "id": "pt-sic-noticias",
+      "name": "SIC Notícias",
+      "matchName": "SIC Notícias",
+      "code": "PT",
+      "genre": "news",
+      "lang": "pt",
+      "url": "https://opto.sic.pt/",
+      "access": "OPTO SIC — pode exigir assinatura, conta e disponibilidade territorial",
+      "notes": "Acesso oficial externo; programação linear não confirmada no Brasil. Não é sinal gratuito garantido.",
+      "publisherSite": "https://sicnoticias.pt/agora"
     }
   ],
   "paid": [

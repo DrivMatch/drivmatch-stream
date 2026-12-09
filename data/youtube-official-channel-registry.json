@@ -130,6 +130,42 @@
       "url": "https://www.youtube.com/@Olympics",
       "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
       "identityEvidence": "https://www.youtube.com/channel/UCTl3QQTvqHFjurroKxexy2Q"
+    },
+    {
+      "id": "pt-sic-noticias",
+      "name": "SIC Notícias",
+      "code": "PT",
+      "genre": "news",
+      "url": "https://www.youtube.com/channel/UCimBp0frQrASSsIFERs8vsw",
+      "channelId": "UCimBp0frQrASSsIFERs8vsw",
+      "identityEvidence": "https://sicnoticias.pt/"
+    },
+    {
+      "id": "pt-rtp3",
+      "name": "RTP Notícias",
+      "code": "PT",
+      "genre": "news",
+      "url": "https://www.youtube.com/channel/UCIM-wfyv9hg2oEiA81mQc2A",
+      "channelId": "UCIM-wfyv9hg2oEiA81mQc2A",
+      "identityEvidence": "https://getskywall.app/tv/portugal/rtp/"
+    },
+    {
+      "id": "pt-rtp-official-programs",
+      "name": "RTP — programas oficiais",
+      "code": "PT",
+      "genre": "other",
+      "url": "https://www.youtube.com/channel/UCWPpeeDOykyH5ducPITCDPw",
+      "channelId": "UCWPpeeDOykyH5ducPITCDPw",
+      "identityEvidence": "https://www.youtube.com/@rtp"
+    },
+    {
+      "id": "pt-euronews",
+      "name": "Euronews português",
+      "code": "PT",
+      "genre": "news",
+      "url": "https://www.youtube.com/channel/UCUmEPYxmnyQDeRUcFkslmQw",
+      "channelId": "UCUmEPYxmnyQDeRUcFkslmQw",
+      "identityEvidence": "https://getskywall.app/tv/portugal/euronewspt/"
     }
   ]
 }
