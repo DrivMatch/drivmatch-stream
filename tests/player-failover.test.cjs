@@ -32,3 +32,21 @@ test("real catalog candidates remain disabled even if accidentally passed as bin
  assert.equal(candidates.length,4);
  for(const x of candidates){const b=x.identityCandidate;assert.equal(b.activation,"BLOCKED");assert.equal(b.reviewed,false);assert.equal(b.country,x.code);assert.equal(b.youtubeChannelId,x.embed.channelId);assert.equal(ctx.hasVerifiedCrossModeBinding({code:x.code,embed:x.embed,urls:b.urls,identityBinding:{...b,reviewed:true}}),false);}
 });
+
+test("integrated cross-mode transition preserves selected channel and prevents a second transition",()=>{
+ const c={id:"one",code:"US",urls:["https://publisher.example/live.m3u8"],embed:{channelId:"UC1"},identityBinding:{level:"PUBLISHER_CONFIRMED",activation:"APPROVED",reviewed:true,country:"US",youtubeChannelId:"UC1",evidence:"fixture",urls:["https://publisher.example/live.m3u8"]}};
+ const e={id:"live",channelId:"UC1",verifiedSource:true,expires:Date.now()+60000,rank:1};
+ const calls=[],elements={},video={pause(){},removeAttribute(){},load(){}};
+ const ctx={selected:c,crossModeUsed:false,youtubeVideos:{live:e},video,D:id=>elements[id]||(elements[id]={}),visibleEl:(el,on)=>{el.hidden=!on},clearPlaybackWatch:()=>calls.push("clear-hls"),clearOfficialFrame:()=>calls.push("clear-youtube"),startYoutubeSignal:x=>calls.push(x.id),startPlaybackWatch:(x,i)=>calls.push(x.id+":"+i)};
+ vm.createContext(ctx);
+ vm.runInContext(extract("hasVerifiedCrossModeBinding","recoverActiveSignal"),ctx);
+ vm.runInContext(extract("nextYoutubeSignal","recoverYoutubeSignal"),ctx);
+ assert.equal(ctx.switchToVerifiedYoutube(c),true);
+ assert.equal(ctx.selected,c);
+ assert.equal(ctx.switchToVerifiedHls(c),false);
+ ctx.crossModeUsed=false;
+ assert.equal(ctx.switchToVerifiedHls(c),true);
+ assert.equal(ctx.selected,c);
+ assert.equal(ctx.switchToVerifiedYoutube(c),false);
+ assert.deepEqual(calls,["clear-hls","clear-youtube","live","clear-youtube","clear-hls","one:0"]);
+});
