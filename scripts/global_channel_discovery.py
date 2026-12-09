@@ -393,6 +393,19 @@ def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
         except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
             errors[provider] = type(exc).__name__
             queries.append({"provider": provider, "status": "UNAVAILABLE"})
+    directory_pages = []
+    for label, url in (
+        ("mixvale", "https://www.mixvale.com.br/tv/ao-vivo/"),
+        ("ketv", "https://www.ketv.com.br/canais"),
+    ):
+        try:
+            page = fetcher(url, 1_500_000)
+            if not page: raise ValueError("empty directory")
+            sources[url] = {"type": "directory_candidate", "last_checked": date,
+                            "state": "RESEARCH_ONLY"}
+            directory_pages.append({"id": label, "status": "REACHABLE"})
+        except (OSError, ValueError, TimeoutError, urllib.error.URLError) as exc:
+            directory_pages.append({"id": label, "status": type(exc).__name__})
     verified_pages = probe_official_publishers(now,fetcher,sources)
     report = {
         "schema": 1, "state": "COMPLETED" if not errors else "PARTIAL",
@@ -403,7 +416,7 @@ def run(now: dt.datetime | None = None, fetcher=fetch_bytes) -> dict:
         "channels_examined": examined, "new_research_channel_records": new_records,
         "new_stream_alternatives_in_research": new_alternatives,
         "total_research_channels": len(channels), "total_sources_recorded": len(sources),
-        "official_publisher_pages": verified_pages, "new_research_sources": new_sources, "multilingual_searches": queries,
+        "directory_research_pages": directory_pages, "official_publisher_pages": verified_pages, "new_research_sources": new_sources, "multilingual_searches": queries,
         "errors": errors, "auto_promoted_to_player": 0,
         "note": "Research-only registry. No newly discovered URLs or repository links are automatically promoted into the playable catalog."
     }
