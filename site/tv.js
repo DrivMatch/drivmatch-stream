@@ -1326,20 +1326,16 @@ function hasCountry(code){
   return false;
 }
 
+function countryLiveLookup(id){return youtubeEvent(null,id);}
+function compareCountryChannels(a,b){return window.StreamNowCountryLive.compare(a,b,countryLiveLookup,Date.now());}
 function countryCatalog(items,code){
- var filtered=(items||[]).filter(function(c){
-  return !youtubeProvider(c.embed)||c.liveId||(c.urls&&c.urls.length);
- });
- return filtered.concat(youtubeChannels(code));
+ return window.StreamNowCountryLive.merge(items||[],youtubeChannels(code),countryLiveLookup,Date.now());
 }
 function treeKey(code,genre){return code+":"+genre;}
 function treeGroups(code,genre){
  var src=countryCatalog(cache["lista-2:"+code],code),items=[];
  for(var i=0;i<src.length;i++)if(genreFits(src[i],genre)&&!isHidden(src[i]))items.push(src[i]);
- items.sort(function(a,b){
-  var x=lower(a.originalName||a.name),y=lower(b.originalName||b.name);
-  return x<y?-1:x>y?1:0;
- });
+ items.sort(compareCountryChannels);
  return items;
 }
 function switchMobilePane(name){
@@ -1781,7 +1777,7 @@ function renderChannels(){
   }else{
     var countryRows=source==="lista-2"?countryCatalog(channels,country):channels;
     for(i=0;i<countryRows.length;i++)if(fits(countryRows[i]))all.push(countryRows[i]);
-    all.sort(function(a,b){var x=lower(a.originalName||a.name),y=lower(b.originalName||b.name);return x<y?-1:x>y?1:0;});
+    all.sort(compareCountryChannels);
   }
   visible=all;
   var videos=0,external=0;
@@ -1810,8 +1806,8 @@ function renderChannels(){
     var btn=E("button","channel-btn");btn.type="button";
     var staleEvent=c.liveId&&youtubeEvent(null,c.liveId);
     if(staleEvent&&Date.now()>=staleEvent.expires)btn.setAttribute("aria-disabled","true");
-    var extra=(!youtubeMode&&c.officialUrl&&(!c.urls||!c.urls.length)?" ↗":"");
-    btn.appendChild(E("strong","channel-title",(c.liveTitle||c.name)+extra));
+    var extra=(!youtubeMode&&c.officialUrl&&(!c.urls||!c.urls.length)&&!officialEmbedUrl(c)?" ↗":"");
+    btn.appendChild(E("strong","channel-title",(youtubeMode?(c.liveTitle||c.name):c.name)+extra));
     var sportLabel={event:"Evento esportivo",commentary_only:"Acompanhamento sem imagens",
                     program:"Programa esportivo",unverified_format:"Formato esportivo sem confirmação"};
     btn.appendChild(E("span","channel-classification",classificationName(c)+(sportLabel[c.sport]?" · "+sportLabel[c.sport]:"")+(c.liveId?" · "+c.name+(c.regionRestricted?" · Restrições territoriais":""):"")+(youtubeMode?
