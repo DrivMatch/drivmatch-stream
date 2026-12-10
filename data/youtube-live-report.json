@@ -7,94 +7,46 @@
   },
   "read_quota": {
     "day": "2026-12-09",
-    "used": 2,
+    "used": 3,
     "available": 50
   },
-  "run_utc": "2026-12-09T18:34:46.097032+00:00",
+  "run_utc": "2026-12-10T07:10:07.910710+00:00",
   "searches_attempted": 2,
   "queries": [
     {
       "genre": "news",
-      "country": "DE",
-      "term": "DW News live official"
+      "country": "JP",
+      "term": "NHK World live official"
     },
     {
       "genre": "news",
-      "country": "QA",
-      "term": "Al Jazeera English live official"
+      "country": "BR",
+      "term": "Record News ao vivo oficial"
     }
   ],
-  "candidates_total": 58,
+  "candidates_total": 75,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:LuKwFajn37U",
-      "name": "DW News — internacional (YouTube oficial)",
-      "code": "DE",
+      "id": "ytlive:XuZAl-ZPEcA",
+      "name": "Euronews português",
+      "code": "PT",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=LuKwFajn37U",
-      "videoId": "LuKwFajn37U",
-      "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
-      "title": "DW News livestream | Headline news from around the world",
-      "channel_key": "world-dw-news-youtube",
+      "url": "https://www.youtube.com/watch?v=XuZAl-ZPEcA",
+      "videoId": "XuZAl-ZPEcA",
+      "channelId": "UCUmEPYxmnyQDeRUcFkslmQw",
+      "title": "Euronews em direto",
+      "channel_key": "pt-euronews",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-09T18:34:46.097032+00:00",
-      "started_utc": "2025-03-31T17:50:08Z",
+      "live_api_checked_at": "2026-12-10T07:10:07.910710+00:00",
+      "started_utc": "2024-01-19T17:23:14Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-09T20:34:46.097032+00:00",
+      "expires_at": "2026-12-10T09:10:07.910710+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:QB5BNdBFujE",
-      "name": "Bloomberg Television — canal oficial",
-      "code": "US",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
-      "videoId": "QB5BNdBFujE",
-      "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "title": "Bloomberg Business News Live",
-      "channel_key": "us-bloomberg-tv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-09T18:34:46.097032+00:00",
-      "started_utc": "2026-06-14T10:32:22Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-09T20:34:46.097032+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:gCNeDWCI0vo",
-      "name": "Al Jazeera English — ao vivo oficial",
-      "code": "QA",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo",
-      "videoId": "gCNeDWCI0vo",
-      "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "title": "🔴 Al Jazeera English | Live",
-      "channel_key": "world-aljazeera-english-youtube",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-09T18:34:46.097032+00:00",
-      "started_utc": "2023-03-10T00:37:12Z",
-      "region_restrictions": {
-        "blocked": [
-          "IL"
-        ]
-      },
-      "expires_at": "2026-12-09T20:34:46.097032+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
+      "language": "pt-PT",
+      "language_basis": "portuguese_and_title"
     }
   ],
   "confirmed_external_lives": [],
@@ -105,8 +57,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 3,
-    "approved": 3,
+    "confirmed_before_filter": 1,
+    "approved": 1,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -124,10 +76,10 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "en": 3
+      "pt-PT": 1
     },
     "categories": {
-      "news": 3
+      "news": 1
     }
   },
   "sports_discovery": {
@@ -148,14 +100,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-09T18:34:46.097032+00:00",
-    "last_verified_at": "2026-12-09T18:34:46.097032+00:00",
-    "verified_video_details": 3
+    "attempted_at": "2026-12-10T07:10:07.910710+00:00",
+    "last_verified_at": "2026-12-10T07:10:07.910710+00:00",
+    "verified_video_details": 1
   },
   "coverage": {
-    "returned_candidates": 3,
-    "confirmed_lives": 3,
-    "eligible_embeds": 3,
+    "returned_candidates": 1,
+    "confirmed_lives": 1,
+    "eligible_embeds": 1,
     "available_links": 0
   }
 }

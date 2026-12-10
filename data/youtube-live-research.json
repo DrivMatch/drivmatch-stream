@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T18:34:46.097032+00:00",
+  "updated_at": "2026-12-10T07:10:07.910710+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -163,12 +163,12 @@
       "channelId": "UCcTiBX8js_djhSSlmJRI99A",
       "title": "DZRHTV Livestream | Watch Live, Breaking News, Public Affairs, Live Updates",
       "channelTitle": "DZRH News Television",
-      "topic": "sports",
-      "countryHint": "OTHER",
+      "topic": "news",
+      "countryHint": "JP",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-01T23:19:35.492648+00:00"
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
     },
     "UCavPXO6_Z2cVjT9OVguwXmg:iCZCgxu_O0Y": {
       "videoId": "iCZCgxu_O0Y",
@@ -506,11 +506,11 @@
       "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
       "channelTitle": "ABC News",
       "topic": "news",
-      "countryHint": "DE",
+      "countryHint": "JP",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -551,11 +551,11 @@
       "title": "LIVE: Watch TRT World",
       "channelTitle": "TRT World",
       "topic": "news",
-      "countryHint": "DE",
+      "countryHint": "JP",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
     },
     "UCXoAjrdHFa2hEL3Ug8REC1w:gP7872YRFDk": {
       "videoId": "gP7872YRFDk",
@@ -737,10 +737,223 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+    },
+    "UCSPEjw8F2nQDtmUKPFNF7_A:IimtbuqYIE8": {
+      "videoId": "IimtbuqYIE8",
+      "channelId": "UCSPEjw8F2nQDtmUKPFNF7_A",
+      "title": "LIVE: NHK WORLD-JAPAN News",
+      "channelTitle": "NHK WORLD-JAPAN",
+      "topic": "news",
+      "countryHint": "JP",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCuTAXTexrhetbOe3zgskJBQ:t9kwjZBLI-A": {
+      "videoId": "t9kwjZBLI-A",
+      "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
+      "title": "【24H NEWS LIVE】 最新ニュース ライブ配信中 ──24H LATEST NEWS LIVE NOW from JAPAN, Tokyo, NIPPON TV（日テレNEWS LIVE）",
+      "channelTitle": "日テレNEWS",
+      "topic": "news",
+      "countryHint": "JP",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UC6AG81pAkf6Lbi_1VC5NmPA:Anr15FA9OCI": {
+      "videoId": "Anr15FA9OCI",
+      "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
+      "title": "【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG",
+      "channelTitle": "TBS NEWS DIG Powered by JNN",
+      "topic": "news",
+      "countryHint": "JP",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCGCZAYq5Xxojl_tSXcVJhiQ:coYw-eVU0Ks": {
+      "videoId": "coYw-eVU0Ks",
+      "channelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
+      "title": "【ライブ】日本の最新ニュースを24時間ライブ配信｜テレ朝NEWS24（Japan News LIVE）",
+      "channelTitle": "ANNnewsCH",
+      "topic": "news",
+      "countryHint": "JP",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCUVWoy_rGPdZeUp7jjRHOaQ:6cSqfcag4tM": {
+      "videoId": "6cSqfcag4tM",
+      "channelId": "UCUVWoy_rGPdZeUp7jjRHOaQ",
+      "title": "【地震ライブ 公式】日本全国 緊急地震速報ライブ The Real-time Earthquake Alert Channel for Japan (Tokyo) since 2012",
+      "channelTitle": "株式会社ティーファイブプロジェクト",
+      "topic": "news",
+      "countryHint": "JP",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCfW0Xddxb-_EEsGKJzJFQYQ:HXGANE2pRrA": {
+      "videoId": "HXGANE2pRrA",
+      "channelId": "UCfW0Xddxb-_EEsGKJzJFQYQ",
+      "title": "【最速】地震速報ライブ【自動読み上げ】＜緊急地震速報・地震情報・津波情報・雨雲レーダー＞",
+      "channelTitle": "JDQ-地震情報",
+      "topic": "news",
+      "countryHint": "JP",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCmC_c4yFCCrPFRijE3c4Esw:haFjd0713ZQ": {
+      "videoId": "haFjd0713ZQ",
+      "channelId": "UCmC_c4yFCCrPFRijE3c4Esw",
+      "title": "【QVCライブ】テレビショッピング 24時間365日放送中！",
+      "channelTitle": "QVC Japan 【公式】",
+      "topic": "news",
+      "countryHint": "JP",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCR3TOnFWDeAlT-Ho6LueDmg:VwWqQhXR1hY": {
+      "videoId": "VwWqQhXR1hY",
+      "channelId": "UCR3TOnFWDeAlT-Ho6LueDmg",
+      "title": "SBT ao vivo",
+      "channelTitle": "SBT",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCP391YRAjSOdM_bwievgaZA:eTz4XgOQaAE": {
+      "videoId": "eTz4XgOQaAE",
+      "channelId": "UCP391YRAjSOdM_bwievgaZA",
+      "title": "Jovem Pan News Av. Paulista | AO VIVO",
+      "channelTitle": "Jovem Pan News",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCUmEPYxmnyQDeRUcFkslmQw:XuZAl-ZPEcA": {
+      "videoId": "XuZAl-ZPEcA",
+      "channelId": "UCUmEPYxmnyQDeRUcFkslmQw",
+      "title": "Euronews em direto",
+      "channelTitle": "Euronews em Português",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "LIVE_EMBED_API_ELIGIBLE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00",
+      "language": "pt-PT",
+      "language_basis": "portuguese_and_title",
+      "sport": {},
+      "editorial_status": "approved",
+      "editorial_checked_at": "2026-12-10T07:10:07.910710+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2024-01-19T17:23:14Z"
+    },
+    "UCubxEhRi56_V4_eTzzcFwkA:cAPD4i7mBNc": {
+      "videoId": "cAPD4i7mBNc",
+      "channelId": "UCubxEhRi56_V4_eTzzcFwkA",
+      "title": "🔴 REDE BRASIL DE COMUNICAÇÃO | TV AO VIVO 24 HORAS | IEADPE OFICIAL",
+      "channelTitle": "REDE BRASIL OFICIAL",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCfYrK5JU5EznsnK3wQE7iIg:4CAmwaFJo6k": {
+      "videoId": "4CAmwaFJo6k",
+      "channelId": "UCfYrK5JU5EznsnK3wQE7iIg",
+      "title": "TV Aparecida - AO VIVO",
+      "channelTitle": "TV Aparecida",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UC_OaSsAydgSIjUtjYn9qLog:l2_O7pDT0Fg": {
+      "videoId": "l2_O7pDT0Fg",
+      "channelId": "UC_OaSsAydgSIjUtjYn9qLog",
+      "title": "🔴 TV Novo Tempo - AO VIVO 24 HORAS",
+      "channelTitle": "Rede Novo Tempo de Comunicação",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCkkqXUQYUT0pC8RjZpfTZCQ:VNrOmdfuCXU": {
+      "videoId": "VNrOmdfuCXU",
+      "channelId": "UCkkqXUQYUT0pC8RjZpfTZCQ",
+      "title": "Rádio TUPI - AO VIVO",
+      "channelTitle": "Rádio Tupi",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UC6NVDkuzY2exMOVFw4i9oHw:zcWXboTnous": {
+      "videoId": "zcWXboTnous",
+      "channelId": "UC6NVDkuzY2exMOVFw4i9oHw",
+      "title": "🔴 AMÉRICA TV INTERNACIONAL EN VIVO 📺",
+      "channelTitle": "América TV",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCzwTW6vgC7RcmxssUrGZnwA:zcwfIzEBi9E": {
+      "videoId": "zcwfIzEBi9E",
+      "channelId": "UCzwTW6vgC7RcmxssUrGZnwA",
+      "title": "🏙️ Live do centro da cidade de Chapecó - SC - câmera ao vivo #chapeco #chapecoaovivo",
+      "channelTitle": "Portal Chapecó",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+    },
+    "UCz46p3cffUXUSGUtcnw_Ouw:-TPDdyXedgg": {
+      "videoId": "-TPDdyXedgg",
+      "channelId": "UCz46p3cffUXUSGUtcnw_Ouw",
+      "title": "EN DIRECTO TVG 🔴📺 Televisión de Galicia 24/7",
+      "channelTitle": "Televisión de Galicia",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
     }
   },
   "api_meter": {
     "day": "2026-12-09",
-    "used": 2
+    "used": 3
   }
 }
