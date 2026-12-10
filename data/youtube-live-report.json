@@ -6,11 +6,11 @@
     "videos": 1
   },
   "read_quota": {
-    "day": "2026-12-09",
-    "used": 3,
+    "day": "2026-12-10",
+    "used": 1,
     "available": 50
   },
-  "run_utc": "2026-12-10T07:10:07.910710+00:00",
+  "run_utc": "2026-12-10T20:25:55.992958+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -24,7 +24,7 @@
       "term": "Record News ao vivo oficial"
     }
   ],
-  "candidates_total": 75,
+  "candidates_total": 78,
   "api_eligible_curated_lives": [
     {
       "id": "ytlive:XuZAl-ZPEcA",
@@ -38,10 +38,10 @@
       "channel_key": "pt-euronews",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-10T07:10:07.910710+00:00",
+      "live_api_checked_at": "2026-12-10T20:25:55.992958+00:00",
       "started_utc": "2024-01-19T17:23:14Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-10T09:10:07.910710+00:00",
+      "expires_at": "2026-12-10T22:25:55.992958+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -100,8 +100,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-10T07:10:07.910710+00:00",
-    "last_verified_at": "2026-12-10T07:10:07.910710+00:00",
+    "attempted_at": "2026-12-10T20:25:55.992958+00:00",
+    "last_verified_at": "2026-12-10T20:25:55.992958+00:00",
     "verified_video_details": 1
   },
   "coverage": {
