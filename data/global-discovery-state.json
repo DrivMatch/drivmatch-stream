@@ -132942,6 +132942,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/DYLANVIDEOS26/mis-listas-iptv": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-11",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/Monoloshka/iptv": {
       "discovered_from": "gitlab",
       "first_seen": "2026-11-27",

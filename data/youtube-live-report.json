@@ -2,15 +2,14 @@
   "schema": 1,
   "ended_video_ids": [],
   "api_calls": {
-    "search": 2,
-    "videos": 1
+    "search": 2
   },
   "read_quota": {
-    "day": "2026-12-10",
-    "used": 2,
+    "day": "2026-12-11",
+    "used": 0,
     "available": 50
   },
-  "run_utc": "2026-12-11T07:54:08.040689+00:00",
+  "run_utc": "2026-12-11T21:33:52.257196+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -24,31 +23,8 @@
       "term": "Band Jornalismo ao vivo oficial"
     }
   ],
-  "candidates_total": 91,
-  "api_eligible_curated_lives": [
-    {
-      "id": "ytlive:XuZAl-ZPEcA",
-      "name": "Euronews português",
-      "code": "PT",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=XuZAl-ZPEcA",
-      "videoId": "XuZAl-ZPEcA",
-      "channelId": "UCUmEPYxmnyQDeRUcFkslmQw",
-      "title": "Euronews em direto",
-      "channel_key": "pt-euronews",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-11T07:54:08.040689+00:00",
-      "started_utc": "2024-01-19T17:23:14Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-11T09:54:08.040689+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-PT",
-      "language_basis": "portuguese_and_title"
-    }
-  ],
+  "candidates_total": 96,
+  "api_eligible_curated_lives": [],
   "confirmed_external_lives": [],
   "auto_published": 0,
   "errors": [],
@@ -57,8 +33,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 1,
-    "approved": 1,
+    "confirmed_before_filter": 0,
+    "approved": 0,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -75,12 +51,8 @@
     },
     "held_video_ids": {},
     "excluded_languages": {},
-    "languages": {
-      "pt-PT": 1
-    },
-    "categories": {
-      "news": 1
-    }
+    "languages": {},
+    "categories": {}
   },
   "sports_discovery": {
     "policy_revision": 3,
@@ -100,14 +72,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-11T07:54:08.040689+00:00",
-    "last_verified_at": "2026-12-11T07:54:08.040689+00:00",
-    "verified_video_details": 1
+    "attempted_at": "2026-12-11T21:33:52.257196+00:00",
+    "last_verified_at": "2026-12-11T21:33:52.257196+00:00",
+    "verified_video_details": 0
   },
   "coverage": {
-    "returned_candidates": 1,
-    "confirmed_lives": 1,
-    "eligible_embeds": 1,
+    "returned_candidates": 0,
+    "confirmed_lives": 0,
+    "eligible_embeds": 0,
     "available_links": 0
   }
 }
