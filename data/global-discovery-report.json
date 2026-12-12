@@ -1,108 +1,104 @@
 {
   "auto_promoted_to_player": 0,
-  "channels_examined": 363,
-  "countries_scanned": 8,
+  "channels_examined": 1019,
+  "countries_scanned": 7,
   "country_scans": [
     {
-      "country": "JM",
-      "entries": 7,
+      "country": "US",
+      "entries": 550,
       "region": "north_central_america_caribbean"
     },
     {
-      "country": "AR",
-      "entries": 92,
+      "country": "CL",
+      "entries": 147,
       "region": "south_america"
     },
     {
-      "country": "FR",
-      "entries": 198,
+      "country": "DE",
+      "entries": 241,
       "region": "western_europe"
     },
     {
-      "country": "GE",
-      "entries": 11,
+      "country": "AM",
+      "entries": 3,
       "region": "eastern_europe_caucasus"
     },
     {
-      "country": "KE",
-      "entries": 8,
+      "country": "EG",
+      "entries": 16,
       "region": "africa_middle_east"
     },
     {
-      "country": "PH",
-      "entries": 14,
+      "country": "TH",
+      "entries": 61,
       "region": "asia"
     },
     {
-      "country": "NZ",
-      "entries": 26,
+      "country": "FJ",
+      "entries": 1,
       "region": "oceania"
-    },
-    {
-      "country": "TT",
-      "entries": 7,
-      "region": "additional_world_country"
     }
   ],
-  "date_utc": "2026-12-11",
+  "date_utc": "2026-12-12",
   "errors": {
+    "additional_world_country:TV": "HTTPError",
     "codeberg": "HTTPError",
-    "github:ar": "ValueError",
-    "github:business": "ValueError",
-    "github:de": "ValueError",
-    "github:events": "ValueError",
-    "github:faith": "ValueError",
-    "github:fr": "ValueError",
-    "github:general": "ValueError",
-    "github:id": "ValueError",
-    "github:science": "ValueError",
-    "github:travel": "ValueError",
-    "github:uk": "ValueError",
+    "github:education": "ValueError",
+    "github:en": "ValueError",
+    "github:hi": "ValueError",
+    "github:it": "ValueError",
+    "github:kids": "ValueError",
+    "github:ko": "ValueError",
+    "github:movies": "ValueError",
+    "github:music": "ValueError",
+    "github:news": "ValueError",
+    "github:pt": "ValueError",
+    "github:sports": "ValueError",
     "youtube": "ValueError"
   },
   "multilingual_searches": [
     {
-      "provider": "github:id",
+      "provider": "github:pt",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:ar",
+      "provider": "github:en",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:uk",
+      "provider": "github:it",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:fr",
+      "provider": "github:hi",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:de",
+      "provider": "github:ko",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:science",
+      "provider": "github:news",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:travel",
+      "provider": "github:sports",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:general",
+      "provider": "github:movies",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:faith",
+      "provider": "github:kids",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:business",
+      "provider": "github:music",
       "status": "UNAVAILABLE"
     },
     {
-      "provider": "github:events",
+      "provider": "github:education",
       "status": "UNAVAILABLE"
     },
     {
@@ -129,88 +125,94 @@
       "status": "OK"
     }
   ],
-  "new_research_channel_records": 0,
-  "new_research_sources": 1,
-  "new_stream_alternatives_in_research": 0,
+  "new_research_channel_records": 28,
+  "new_research_sources": 0,
+  "new_stream_alternatives_in_research": 27,
   "note": "Research-only registry. No newly discovered URLs or repository links are automatically promoted into the playable catalog.",
   "official_publisher_pages": [
     {
-      "country": "OTHER",
-      "id": "publisher-sport-isurf",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "AU",
-      "id": "publisher-sport-sydneyfc",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "JP",
-      "id": "publisher-sport-jleague",
+      "country": "BR",
+      "id": "publisher-cultura",
       "publisher_live_links": [],
       "status": "REACHABLE"
     },
     {
       "country": "OTHER",
-      "id": "publisher-sport-world-gymnastics",
+      "id": "publisher-olympics",
+      "status": "TimeoutError"
+    },
+    {
+      "country": "DE",
+      "id": "publisher-dw",
       "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "OTHER",
-      "id": "publisher-world-rugby",
-      "status": "ValueError"
-    },
-    {
-      "country": "OTHER",
-      "id": "publisher-world-athletics",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "OTHER",
-      "id": "publisher-fiba",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "OTHER",
-      "id": "publisher-volleyball-world",
-      "publisher_live_links": [],
-      "status": "REACHABLE"
-    },
-    {
-      "country": "US",
-      "id": "publisher-nasa",
-      "publisher_live_links": [
-        "https://www.nasa.gov/live"
-      ],
       "status": "REACHABLE"
     },
     {
       "country": "FR",
-      "id": "publisher-arte",
+      "id": "publisher-euronews",
+      "publisher_live_links": [
+        "https://www.euronews.com/live"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "MD",
+      "id": "publisher-teleradio-moldova",
+      "publisher_live_links": [
+        "https://trm.md/ro/live-stream"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "ZA",
+      "id": "publisher-kwazulu",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "IN",
+      "id": "publisher-timesnow",
+      "publisher_live_links": [],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "ID",
+      "id": "publisher-metro",
+      "publisher_live_links": [
+        "https://www.metrotvnews.com/live"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "US",
+      "id": "publisher-pbs",
+      "publisher_live_links": [
+        "https://www.pbs.org/newshour/live"
+      ],
+      "status": "REACHABLE"
+    },
+    {
+      "country": "VE",
+      "id": "publisher-telesur",
       "publisher_live_links": [],
       "status": "REACHABLE"
     }
   ],
   "region_count": 7,
   "regions_selected": {
-    "additional_world_country": "TT",
-    "africa_middle_east": "KE",
-    "asia": "PH",
-    "eastern_europe_caucasus": "GE",
-    "north_central_america_caribbean": "JM",
-    "oceania": "NZ",
-    "south_america": "AR",
-    "western_europe": "FR"
+    "additional_world_country": "TV",
+    "africa_middle_east": "EG",
+    "asia": "TH",
+    "eastern_europe_caucasus": "AM",
+    "north_central_america_caribbean": "US",
+    "oceania": "FJ",
+    "south_america": "CL",
+    "western_europe": "DE"
   },
   "scheduled_local": "02:00 America/Sao_Paulo",
   "schema": 1,
-  "started_at_utc": "2026-12-11T21:46:42.805741+00:00",
+  "started_at_utc": "2026-12-12T08:42:31.997058+00:00",
   "state": "PARTIAL",
-  "total_research_channels": 5315,
-  "total_sources_recorded": 185
+  "total_research_channels": 5343,
+  "total_sources_recorded": 192
 }

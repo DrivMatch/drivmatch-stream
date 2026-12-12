@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T21:33:52.257196+00:00",
+  "updated_at": "2026-12-12T08:30:00.479040+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -832,7 +832,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UCP391YRAjSOdM_bwievgaZA:eTz4XgOQaAE": {
       "videoId": "eTz4XgOQaAE",
@@ -844,7 +844,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UCUmEPYxmnyQDeRUcFkslmQw:XuZAl-ZPEcA": {
       "videoId": "XuZAl-ZPEcA",
@@ -856,9 +856,9 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-11T07:54:08.040689+00:00",
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-11T07:54:08.040689+00:00",
+      "editorial_checked_at": "2026-12-12T08:30:00.479040+00:00",
       "language": "pt-PT",
       "language_basis": "portuguese_and_title",
       "sport": {},
@@ -901,7 +901,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UCkkqXUQYUT0pC8RjZpfTZCQ:VNrOmdfuCXU": {
       "videoId": "VNrOmdfuCXU",
@@ -968,12 +968,12 @@
       "channelId": "UCRC3upGcj_decdPi7JXT7Bg",
       "title": "RÁDIO GAÚCHA AO VIVO 24 HORAS 🔴",
       "channelTitle": "Gaúcha",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T07:54:08.040689+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -997,7 +997,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UCDqQY7P_5eVPR1JctquwpPQ:6NocD2RQQOw": {
       "videoId": "6NocD2RQQOw",
@@ -1009,7 +1009,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T07:54:08.040689+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UCVrKQMmA2ew9LFzeIDaOFgw:xycae87nLUU": {
       "videoId": "xycae87nLUU",
@@ -1033,7 +1033,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UC7pYTpHuYsmaSiNnr-HfTfw:kPAL45DqaAM": {
       "videoId": "kPAL45DqaAM",
@@ -1093,7 +1093,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UCwQ6N3gJGWFG8bXgaxkedIw:Nr9muBR6v9Y": {
       "videoId": "Nr9muBR6v9Y",
@@ -1105,7 +1105,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UC4gPNusMDwx2Xm-YI35AkCA:wIeQDAyIYbo": {
       "videoId": "wIeQDAyIYbo",
@@ -1153,7 +1153,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     },
     "UC-kzuB1mP2LnmaXMPniKeyg:e75aNjHw0tg": {
       "videoId": "e75aNjHw0tg",
@@ -1202,10 +1202,34 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+    },
+    "UCYiM773ssvNMaBHvaWWeIoQ:GFm66VANnig": {
+      "videoId": "GFm66VANnig",
+      "channelId": "UCYiM773ssvNMaBHvaWWeIoQ",
+      "title": "COALIZÃO NACIONAL POR IMPEACHMENT EMERGENCIAL DE MORAES APÓS GRAVES DENÚNCIAS DE MENDONÇA",
+      "channelTitle": "Folha Política",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
+    },
+    "UC5Je4rUZmXy5IyRHio401wg:Os8pQ7DEfqQ": {
+      "videoId": "Os8pQ7DEfqQ",
+      "channelId": "UC5Je4rUZmXy5IyRHio401wg",
+      "title": "AO VIVO 🔴 Relógio 🇧🇷 Horário de Brasília Agora / Que Horas São no Brasil",
+      "channelTitle": "My Candy Lab",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-11",
-    "used": 0
+    "day": "2026-12-12",
+    "used": 1
   }
 }
