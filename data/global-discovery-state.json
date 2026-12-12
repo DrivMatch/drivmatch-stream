@@ -133726,6 +133726,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/beboley158/iptv-for-slow-app-startup-usa": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-12",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/beboley158/iptv-programme-discovery-canada": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-09",
