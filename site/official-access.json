@@ -377,6 +377,13 @@
       "code": "OTHER",
       "url": "https://watch.esa.int/",
       "publisherName": "ESA Web TV"
+    },
+    {
+      "id": "publisher-kexp-video",
+      "code": "US",
+      "url": "https://www.kexp.org/watch/",
+      "publisherName": "KEXP — concertos e sessões musicais",
+      "status": "RESEARCH_ONLY"
     }
   ],
   "free": [
@@ -1330,6 +1337,56 @@
       "url": "https://watch.esa.int/",
       "access": "Eventos ao vivo conforme agenda oficial",
       "notes": "Referência oficial consultada em 13/12/2026; não garante evento ativo. Acesso externo."
+    },
+    {
+      "id": "jp-nhk-world-youtube",
+      "name": "NHK WORLD-JAPAN — notícias e cultura",
+      "code": "JP",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.youtube.com/channel/UCSPEjw8F2nQDtmUKPFNF7_A/live",
+      "access": "Canal oficial YouTube — live quando confirmada",
+      "notes": "Identidade e indicação pública de live consultadas em 13/12/2026; status ao vivo e incorporação dependem da API atual e do território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCSPEjw8F2nQDtmUKPFNF7_A"
+      },
+      "publisherSite": "https://www3.nhk.or.jp/nhkworld/"
+    },
+    {
+      "id": "world-fide-chess-youtube",
+      "name": "FIDE chess — torneios e comentários oficiais",
+      "code": "OTHER",
+      "genre": "sports",
+      "lang": "en",
+      "url": "https://www.youtube.com/@FIDE_chess/live",
+      "access": "Canal oficial YouTube — eventos conforme agenda",
+      "notes": "Identidade confirmada pelo site da FIDE; não há evento ativo confirmado nesta rodada. Incorporação condicionada à API e território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UC9B47GnzCRFHTT1BIBWvStQ"
+      },
+      "publisherSite": "https://www.fide.com/world-%D1%81lass-commentary-meets-cutting-edge-technology-at-the-salesforce-fide-world-championship-match-2026/"
+    },
+    {
+      "id": "ke-ntv-direct",
+      "name": "NTV Kenya — programação ao vivo",
+      "code": "KE",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://ntvkenya.co.ke/live/",
+      "access": "Página oficial de transmissões, conforme programação",
+      "notes": "Página oficial consultada em 13/12/2026; acesso externo, sem confirmação de reprodução, live atual ou território."
+    },
+    {
+      "id": "cz-ceska-televize-direct",
+      "name": "Česká televize — canais ao vivo",
+      "code": "CZ",
+      "genre": "other",
+      "lang": "cs",
+      "url": "https://www.ceskatelevize.cz/zive/",
+      "access": "Grade oficial de canais públicos, esportes e cultura",
+      "notes": "Página oficial com programação de 13/12/2026; acesso externo, reprodução e restrições territoriais não verificadas."
     }
   ],
   "paid": [
