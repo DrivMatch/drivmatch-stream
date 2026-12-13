@@ -371,6 +371,12 @@
       "url": "https://iptv-search.com/",
       "publisherName": "IPTV Search",
       "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP"
+    },
+    {
+      "id": "publisher-esa-web-tv",
+      "code": "OTHER",
+      "url": "https://watch.esa.int/",
+      "publisherName": "ESA Web TV"
     }
   ],
   "free": [
@@ -1294,6 +1300,36 @@
       "access": "OPTO SIC — pode exigir assinatura, conta e disponibilidade territorial",
       "notes": "Acesso oficial externo; programação linear não confirmada no Brasil. Não é sinal gratuito garantido.",
       "publisherSite": "https://sicnoticias.pt/agora"
+    },
+    {
+      "id": "br-band-portal-live",
+      "name": "Band — programação ao vivo",
+      "code": "BR",
+      "genre": "other",
+      "lang": "pt",
+      "url": "https://www.band.com.br/ao-vivo",
+      "access": "Player oficial da emissora, conforme programação",
+      "notes": "Referência oficial consultada em 13/12/2026; acesso externo, reprodução e disponibilidade regional não testadas."
+    },
+    {
+      "id": "sg-cna-live",
+      "name": "CNA — notícias ao vivo 24/7",
+      "code": "SG",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.channelnewsasia.com/watch",
+      "access": "Transmissão anunciada 24/7 pelo portal oficial",
+      "notes": "Referência oficial consultada em 13/12/2026; acesso externo, sem confirmação independente de reprodução."
+    },
+    {
+      "id": "world-esa-web-tv",
+      "name": "ESA Web TV — ciência e eventos espaciais",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://watch.esa.int/",
+      "access": "Eventos ao vivo conforme agenda oficial",
+      "notes": "Referência oficial consultada em 13/12/2026; não garante evento ativo. Acesso externo."
     }
   ],
   "paid": [
