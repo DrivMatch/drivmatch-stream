@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T20:17:04.846147+00:00",
+  "updated_at": "2026-12-13T09:40:55.477058+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -839,12 +839,12 @@
       "channelId": "UCP391YRAjSOdM_bwievgaZA",
       "title": "Jovem Pan News Av. Paulista | AO VIVO",
       "channelTitle": "Jovem Pan News",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
     },
     "UCUmEPYxmnyQDeRUcFkslmQw:XuZAl-ZPEcA": {
       "videoId": "XuZAl-ZPEcA",
@@ -973,7 +973,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T08:30:00.479040+00:00"
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -992,12 +992,12 @@
       "channelId": "UCsW4QSB1USsu9ouuFUWe4Iw",
       "title": "TV Justiça - Ao vivo",
       "channelTitle": "STF",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
     },
     "UCDqQY7P_5eVPR1JctquwpPQ:6NocD2RQQOw": {
       "videoId": "6NocD2RQQOw",
@@ -1100,12 +1100,12 @@
       "channelId": "UCwQ6N3gJGWFG8bXgaxkedIw",
       "title": "TV Gazeta | AO VIVO | 11/12/2026",
       "channelTitle": "TV Gazeta",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
     },
     "UC4gPNusMDwx2Xm-YI35AkCA:wIeQDAyIYbo": {
       "videoId": "wIeQDAyIYbo",
@@ -1238,10 +1238,118 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+    },
+    "UCWUMfihZ6FyLh70Q88JGAZQ:DZLqbk1IKH0": {
+      "videoId": "DZLqbk1IKH0",
+      "channelId": "UCWUMfihZ6FyLh70Q88JGAZQ",
+      "title": "🔴 AO VIVO | Relógio / Que Horas São Agora? / Horário de Brasília em Tempo Real (Segundos)",
+      "channelTitle": "My Style Time ",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UC3ACLDxuy75577-GDItIgNA:_pfB2fqmt8Q": {
+      "videoId": "_pfB2fqmt8Q",
+      "channelId": "UC3ACLDxuy75577-GDItIgNA",
+      "title": "🕒💧LIVE HORA CERTA 24/7 RELÓGIO AO VIVO  UTC-3 (HORÁRIO DE BRASÍLIA) HORA OFICIAL DE BRASÍLIA Ao Vivo",
+      "channelTitle": "Canal Sr. Vaquinha",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UCCCYITqdw8VetYsKZks97bw:UTcMIsu_caw": {
+      "videoId": "UTcMIsu_caw",
+      "channelId": "UCCCYITqdw8VetYsKZks97bw",
+      "title": "Goiânia AO VIVO | Tempo e temperatura · Câmera da cidade",
+      "channelTitle": "Goiânia ao Vivo",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UCEEFEe66QI4ZQgONV-OETgg:BxFszmyUrXE": {
+      "videoId": "BxFszmyUrXE",
+      "channelId": "UCEEFEe66QI4ZQgONV-OETgg",
+      "title": "LIVE: Kylian Mbappe, Jude Bellingham, Konate and Yan Diomandé Lead Real Madrid Training | APT Sports",
+      "channelTitle": "APT Sports",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
+      "videoId": "Wl5vf4OdMq4",
+      "channelId": "UC_qA79Gx_jXWV1cmQCvZkqQ",
+      "title": "🔴 HORA CERTA AO VIVO 24/7 🕒 Horário de Brasília e Fusos do Brasil | Som de Chuva 🌧️",
+      "channelTitle": "Payal Khan",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UCumLnAQDlMZ_CVbuGNwkgBg:_4XT92o4LyI": {
+      "videoId": "_4XT92o4LyI",
+      "channelId": "UCumLnAQDlMZ_CVbuGNwkgBg",
+      "title": "TV PAI ETERNO AO VIVO 24H",
+      "channelTitle": "Pai Eterno",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UCAjxSIXZsBVZIjKOu_7F0lw:TrO5TqxN2r8": {
+      "videoId": "TrO5TqxN2r8",
+      "channelId": "UCAjxSIXZsBVZIjKOu_7F0lw",
+      "title": "LIVE Hora Certa 24/7 | RELÓGIO ao Vivo UTC-3 - Horário de Brasília AO VIVO 🔴",
+      "channelTitle": "Sam Peixoto Gamer",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UC0qlZ5jxxueKNzUERcrllNw:UuXg3pdNtU0": {
+      "videoId": "UuXg3pdNtU0",
+      "channelId": "UC0qlZ5jxxueKNzUERcrllNw",
+      "title": "TV Justiça - Ao vivo",
+      "channelTitle": "Rádio e TV Justiça",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+    },
+    "UCL7Te6rdTcfsdlbeUDJzUhw:_yTLFMH9CPM": {
+      "videoId": "_yTLFMH9CPM",
+      "channelId": "UCL7Te6rdTcfsdlbeUDJzUhw",
+      "title": "🕒🌧️LIVE Hora Certa 24/7 | RELÓGIO ao Vivo UTC-3 – Horário de Brasília AO VIVO",
+      "channelTitle": "Hora Certa 24H",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-12",
-    "used": 2
+    "day": "2026-12-13",
+    "used": 0
   }
 }
