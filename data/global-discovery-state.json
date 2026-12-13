@@ -135697,6 +135697,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/beboley158/iptv-lip-sync-usa-2027": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-13",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/beboley158/iptv-programme-discovery-canada": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-09",
@@ -135862,6 +135868,12 @@
     "https://gitlab.com/boo231285/iptv-for-ethernet-setups-usa": {
       "discovered_from": "gitlab",
       "first_seen": "2026-11-26",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
+    "https://gitlab.com/boo231285/iptv-for-mobile-hotspots-uk-2027": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-13",
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T09:40:55.477058+00:00",
+  "updated_at": "2026-12-13T19:37:51.519887+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -844,7 +844,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UCUmEPYxmnyQDeRUcFkslmQw:XuZAl-ZPEcA": {
       "videoId": "XuZAl-ZPEcA",
@@ -973,7 +973,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -997,7 +997,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UCDqQY7P_5eVPR1JctquwpPQ:6NocD2RQQOw": {
       "videoId": "6NocD2RQQOw",
@@ -1105,7 +1105,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UC4gPNusMDwx2Xm-YI35AkCA:wIeQDAyIYbo": {
       "videoId": "wIeQDAyIYbo",
@@ -1249,7 +1249,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UC3ACLDxuy75577-GDItIgNA:_pfB2fqmt8Q": {
       "videoId": "_pfB2fqmt8Q",
@@ -1261,7 +1261,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UCCCYITqdw8VetYsKZks97bw:UTcMIsu_caw": {
       "videoId": "UTcMIsu_caw",
@@ -1273,7 +1273,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UCEEFEe66QI4ZQgONV-OETgg:BxFszmyUrXE": {
       "videoId": "BxFszmyUrXE",
@@ -1285,7 +1285,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
       "videoId": "Wl5vf4OdMq4",
@@ -1297,7 +1297,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UCumLnAQDlMZ_CVbuGNwkgBg:_4XT92o4LyI": {
       "videoId": "_4XT92o4LyI",
@@ -1309,7 +1309,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     },
     "UCAjxSIXZsBVZIjKOu_7F0lw:TrO5TqxN2r8": {
       "videoId": "TrO5TqxN2r8",
@@ -1345,7 +1345,91 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCHzjl4w6zwI7JgKnBdAqgnQ:jm9LDaZymP0": {
+      "videoId": "jm9LDaZymP0",
+      "channelId": "UCHzjl4w6zwI7JgKnBdAqgnQ",
+      "title": "AGORA É OFICIAL! FLAMENGO FECHA CONTRATAÇÃO DE YURI ALBERTO! ACABOU DE ACERTAR! NOVO CAMISA 9! E+",
+      "channelTitle": "Central FLA",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCYvINPByAdCcpA0sWrF3I_w:4kHIIA_Dp3Y": {
+      "videoId": "4kHIIA_Dp3Y",
+      "channelId": "UCYvINPByAdCcpA0sWrF3I_w",
+      "title": "ALFREDO LEUCO en LE DOY MI PALABRA | EN VIVO POR RADIO MITRE",
+      "channelTitle": "Radio Mitre",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCIbM7_vOcqn4ApWtQlKrOSA:iArPvE1pJb8": {
+      "videoId": "iArPvE1pJb8",
+      "channelId": "UCIbM7_vOcqn4ApWtQlKrOSA",
+      "title": "🔥 O MELHOR DO PAGODE DE PRAIA • Ao Vivo Pra Curtir O Fim de Semana",
+      "channelTitle": "Leleco",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCL64gn1KZ1C-u87BGQv3b6w:qfgIrpcyheg": {
+      "videoId": "qfgIrpcyheg",
+      "channelId": "UCL64gn1KZ1C-u87BGQv3b6w",
+      "title": "Pelo Amor de Deus, Jorge &amp; Mateus - O Melhor do Sertanejo",
+      "channelTitle": "Jorge & Mateus Oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCKBqC8iTI2eIehmxrtVxV4A:mZEvJhGGgRE": {
+      "videoId": "mZEvJhGGgRE",
+      "channelId": "UCKBqC8iTI2eIehmxrtVxV4A",
+      "title": "Estrela da Saúde x Corinthians | Sub-15 | Super Copa Chute Inicial Aracati | Clube Estrela da Saúde",
+      "channelTitle": "BABY@TV VÁRZEA SP AO VIVO",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCQwLF9ytLGhLDAKiqUR0nmw:TljyrOMbcjI": {
+      "videoId": "TljyrOMbcjI",
+      "channelId": "UCQwLF9ytLGhLDAKiqUR0nmw",
+      "title": "Nathália Braga - Transmissão ao Vivo 24h | Louvores &amp; Adoração",
+      "channelTitle": "Nathália Braga",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCFgk2Q2mVO1BklRQhSv6p0w:rZtTUCxpPuI": {
+      "videoId": "rZtTUCxpPuI",
+      "channelId": "UCFgk2Q2mVO1BklRQhSv6p0w",
+      "title": "C5N EN VIVO | Toda la información en un solo lugar | Seguí la transmisión las 24 horas",
+      "channelTitle": "C5N",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
     }
   },
   "api_meter": {

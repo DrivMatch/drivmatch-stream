@@ -9,7 +9,7 @@
     "used": 0,
     "available": 50
   },
-  "run_utc": "2026-12-13T09:40:55.477058+00:00",
+  "run_utc": "2026-12-13T19:37:51.519887+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -23,7 +23,7 @@
       "term": "Palmeiras TV ao vivo oficial"
     }
   ],
-  "candidates_total": 108,
+  "candidates_total": 115,
   "api_eligible_curated_lives": [],
   "confirmed_external_lives": [],
   "auto_published": 0,
@@ -72,8 +72,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-13T09:40:55.477058+00:00",
-    "last_verified_at": "2026-12-13T09:40:55.477058+00:00",
+    "attempted_at": "2026-12-13T19:37:51.519887+00:00",
+    "last_verified_at": "2026-12-13T19:37:51.519887+00:00",
     "verified_video_details": 0
   },
   "coverage": {
