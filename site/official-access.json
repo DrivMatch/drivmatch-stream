@@ -1457,6 +1457,26 @@
       "url": "https://www.earthcam.com/usa/newyork/timessquare/",
       "access": "Câmera pública no portal oficial",
       "notes": "Acesso externo. Referência consultada em 13/12/2026; reprodução e atualidade do sinal não testadas."
+    },
+    {
+      "id": "us-nasa-live",
+      "name": "NASA Live — ciência e missões espaciais",
+      "code": "US",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://www.nasa.gov/live/",
+      "access": "Agenda e acesso oficial externo",
+      "notes": "Consultado em 13/12/2026: sem eventos ao vivo agendados; não classificar como live ativa."
+    },
+    {
+      "id": "world-un-webtv",
+      "name": "UN Web TV — eventos internacionais",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://webtv.un.org/en",
+      "access": "Player oficial externo, programação ao vivo e gravada",
+      "notes": "Portal anuncia programação 24 horas em 13/12/2026; reprodução independente não testada. Não classificar conteúdo gravado como evento ao vivo."
     }
   ],
   "paid": [
