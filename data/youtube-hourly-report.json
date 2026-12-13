@@ -1,48 +1,99 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "uM-AfV2moLI",
-    "MmbOdhpu-gE"
+    "KsEpi_OfBfo",
+    "yd7xy-62Szg"
   ],
   "api_calls": {
-    "channels": 5,
+    "channels": 4,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-13",
-    "used": 87,
+    "used": 129,
     "available": 9450
   },
-  "run_utc": "2026-12-13T13:55:07.482526+00:00",
+  "run_utc": "2026-12-13T19:02:11.740052+00:00",
   "searches_attempted": 1,
   "queries": [
     {
       "genre": "sports",
-      "country": "SG",
-      "term": null,
-      "channelId": "UC9ckyA_A3MfXUa0ttxMoIZw"
+      "country": "PT",
+      "term": "desporto",
+      "language": "pt",
+      "dedicated_sports": true,
+      "modality": "broad"
     }
   ],
-  "candidates_total": 3764,
+  "candidates_total": 3882,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:DSkb-p7Rz0w",
+      "id": "ytlive:ZV5r3f71ZGI",
+      "name": "Observador",
+      "code": "PT",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=ZV5r3f71ZGI",
+      "videoId": "ZV5r3f71ZGI",
+      "channelId": "UC35F6ktZodINwjQZjuwLcjg",
+      "title": "Demência e Alzheimer: os primeiros sinais, como reduzir o risco e como cuidar",
+      "channel_key": "pt-observador",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T19:00:08Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-PT",
+      "language_basis": "portuguese_and_country"
+    },
+    {
+      "id": "ytlive:EMPulXQlwx8",
+      "name": "Canal GOAT — lives oficiais",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=EMPulXQlwx8",
+      "videoId": "EMPulXQlwx8",
+      "channelId": "UC_oToDrJ6uca7d1dFVBmLtg",
+      "title": "CAVALARIA 2 DE JULHO X LOCOMOTIVA F.A | BRASIL BOWL 2026 | SUPERLIGA FUTEBOL AMERICANO",
+      "channel_key": "br-goat",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T16:17:06Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "portuguese_and_country",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "football",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:xI7yQl6PhoI",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=DSkb-p7Rz0w",
-      "videoId": "DSkb-p7Rz0w",
+      "url": "https://www.youtube.com/watch?v=xI7yQl6PhoI",
+      "videoId": "xI7yQl6PhoI",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: LULA EMBARCA PARA OS EUA E PARTICIPA G20 - CNN AGORA MANHÃ",
+      "title": "AO VIVO: CNN SINAIS VITAIS - DR. KALIL ENTREVISTA: POSTURA | 13/12/2026",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-13T13:55:07.482526+00:00",
-      "started_utc": "2026-12-13T12:19:13Z",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T18:41:55Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-13T14:15:07.482526+00:00",
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -50,56 +101,25 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:gEAvFH2ZlJk",
+      "id": "ytlive:1WackpmWVlU",
       "name": "CazéTV — canal oficial",
       "code": "BR",
       "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=gEAvFH2ZlJk",
-      "videoId": "gEAvFH2ZlJk",
+      "url": "https://www.youtube.com/watch?v=1WackpmWVlU",
+      "videoId": "1WackpmWVlU",
       "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
-      "title": "AO VIVO: ROCA BATALLA X VILLANUEVA | FINAL DO ATP CHALLENGER RIO 2026",
+      "title": "AO VIVO: REAL MADRID X OSASUNA | LALIGA 26/27 | 16ª RODADA",
       "channel_key": "br-cazetv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-13T13:55:07.482526+00:00",
-      "started_utc": "2026-12-13T13:50:06Z",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T19:00:32Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-13T14:15:07.482526+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "event",
-        "modality": "other",
-        "images_evidence": "official_source"
-      }
-    },
-    {
-      "id": "ytlive:WPgZntlHgcg",
-      "name": "CazéTV — canal oficial",
-      "code": "BR",
-      "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=WPgZntlHgcg",
-      "videoId": "WPgZntlHgcg",
-      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
-      "title": "AO VIVO (SOM AMBIENTE): FC LORIENT X LILLE | LIGUE 1 26/27 | 14ª RODADA",
-      "channel_key": "br-cazetv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-13T13:55:07.482526+00:00",
-      "started_utc": "2026-12-13T13:45:07Z",
-      "region_restrictions": {
-        "allowed": [
-          "BR"
-        ]
-      },
-      "expires_at": "2026-12-13T14:15:07.482526+00:00",
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -112,25 +132,25 @@
       }
     },
     {
-      "id": "ytlive:0jrOQPmZ78o",
+      "id": "ytlive:fKDdOkmJ5GM",
       "name": "CazéTV — canal oficial",
       "code": "BR",
       "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=0jrOQPmZ78o",
-      "videoId": "0jrOQPmZ78o",
+      "url": "https://www.youtube.com/watch?v=fKDdOkmJ5GM",
+      "videoId": "fKDdOkmJ5GM",
       "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
-      "title": "AO VIVO: ARSENAL X BOURNEMOUTH | PREMIER LEAGUE 26/27 | 15ª RODADA",
+      "title": "AO VIVO: WERDER BREMEN X BAYER LEVERKUSEN | BUNDESLIGA 26/27 | 13ª RODADA",
       "channel_key": "br-cazetv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-13T13:55:07.482526+00:00",
-      "started_utc": "2026-12-13T13:00:08Z",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T18:00:24Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-13T14:15:07.482526+00:00",
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -143,164 +163,101 @@
       }
     },
     {
-      "id": "ytlive:yd7xy-62Szg",
+      "id": "ytlive:tvCx35QhU3g",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=tvCx35QhU3g",
+      "videoId": "tvCx35QhU3g",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO: REAL SOCIEDAD X GETAFE | LALIGA 26/27 | 16ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T17:15:24Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:OMY42XlCOTA",
+      "name": "One Sports",
+      "code": "PH",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=OMY42XlCOTA",
+      "videoId": "OMY42XlCOTA",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "title": "UP vs FEU | EXTENDED GAME HIGHLIGHTS | UAAP SEASON 89 MEN'S BASKETBALL",
+      "channel_key": "ph-one-sports",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T19:00:07Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "program",
+        "modality": "basketball"
+      }
+    },
+    {
+      "id": "ytlive:ielGgsP9_OA",
       "name": "ge tv (oficial)",
       "code": "BR",
       "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=yd7xy-62Szg",
-      "videoId": "yd7xy-62Szg",
+      "url": "https://www.youtube.com/watch?v=ielGgsP9_OA",
+      "videoId": "ielGgsP9_OA",
       "channelId": "UCgCKagVhzGnZcuP9bSMgMCg",
-      "title": "TÊNIS AO VIVO: FINAL | UTS 2026 | ge tv",
+      "title": "AO VIVO: SESI BAURU X OSASCO | DISPUTA DE 3° LUGAR DO MUNDIAL DE CLUBES DE VÔLEI FEMININO | ge tv",
       "channel_key": "br-getv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-13T13:55:07.482526+00:00",
-      "started_utc": "2026-12-13T12:25:16Z",
+      "live_api_checked_at": "2026-12-13T19:02:11.740052+00:00",
+      "started_utc": "2026-12-13T18:45:02Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-13T14:15:07.482526+00:00",
+      "expires_at": "2026-12-13T19:22:11.740052+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio",
       "sport": {
-        "kind": "event",
-        "modality": "tennis",
-        "images_evidence": "declared"
-      }
-    },
-    {
-      "id": "ytlive:gvKws24bQtw",
-      "name": "Bloomberg Television — canal oficial",
-      "code": "US",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=gvKws24bQtw",
-      "videoId": "gvKws24bQtw",
-      "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "title": "G20 Summit Begins in Miami; Netanyahu Vows to Fight On |  Bloomberg This Weekend: Dec 13, 2026",
-      "channel_key": "us-bloomberg-tv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-13T13:55:07.482526+00:00",
-      "started_utc": "2026-12-13T11:59:54Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-13T14:15:07.482526+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    }
-  ],
-  "confirmed_external_lives": [
-    {
-      "id": "ytlive:KsEpi_OfBfo",
-      "name": "World Table Tennis",
-      "code": "SG",
-      "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=KsEpi_OfBfo",
-      "videoId": "KsEpi_OfBfo",
-      "channelId": "UC9ckyA_A3MfXUa0ttxMoIZw",
-      "title": "LIVE! | Day 5 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Finals",
-      "channel_key": "world-wtt",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-13T13:55:07.482526+00:00",
-      "started_utc": "2026-12-13T11:56:11Z",
-      "region_restrictions": {
-        "blocked": [
-          "AD",
-          "AE",
-          "AR",
-          "AT",
-          "BH",
-          "BL",
-          "BN",
-          "BR",
-          "CH",
-          "CN",
-          "DE",
-          "DJ",
-          "DK",
-          "DZ",
-          "EG",
-          "ER",
-          "ET",
-          "FR",
-          "GF",
-          "GP",
-          "HK",
-          "ID",
-          "IQ",
-          "JO",
-          "JP",
-          "KH",
-          "KM",
-          "KR",
-          "KW",
-          "LA",
-          "LB",
-          "LY",
-          "MA",
-          "MC",
-          "MF",
-          "MM",
-          "MN",
-          "MO",
-          "MQ",
-          "MR",
-          "MU",
-          "MY",
-          "NC",
-          "OM",
-          "PF",
-          "PH",
-          "PM",
-          "PS",
-          "QA",
-          "RE",
-          "RO",
-          "SA",
-          "SD",
-          "SE",
-          "SG",
-          "SO",
-          "SS",
-          "SY",
-          "TH",
-          "TL",
-          "TN",
-          "TW",
-          "UA",
-          "VN",
-          "WF",
-          "YE",
-          "YT"
-        ]
-      },
-      "expires_at": "2026-12-13T14:15:07.482526+00:00",
-      "embed_status": "EXTERNAL_ONLY",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
         "kind": "unverified_format",
-        "modality": "table_tennis",
+        "modality": "volleyball",
         "claims_event": false
       }
     }
   ],
+  "confirmed_external_lives": [],
   "auto_published": 0,
   "errors": [],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-13",
-    "used": 2,
+    "used": 3,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -311,7 +268,7 @@
     "sources_qualified": 14,
     "live_sources_evaluated": 0,
     "live_source_qualification_rate": null,
-    "sources_newly_qualified": 2,
+    "sources_newly_qualified": 0,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
@@ -348,114 +305,114 @@
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
     "profiles_refreshed": 3,
-    "proactive_profile_leads_checked": 4,
+    "proactive_profile_leads_checked": 3,
     "proactive_qualified_sources": 14,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.fisu.net/",
-        "country": "OTHER",
+        "url": "https://www.onesports.ph/",
+        "country": "PH",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.fei.org/",
-        "country": "OTHER",
+        "url": "https://spikersturf.ph/schedule/",
+        "country": "PH",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nascar.com/",
+        "country": "US",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.paralympic.org/",
-        "country": "OTHER",
+        "url": "https://bas-tv.md/",
+        "country": "MD",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://rthn.me/",
+        "country": "ME",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.ignet.lt/",
-        "country": "LT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://today.rtl.lu/",
-        "country": "LU",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.apart-tv.lu/",
-        "country": "LU",
+        "url": "https://rtnk.me/",
+        "country": "ME",
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://tv9pakalni.lv/",
-        "country": "LV",
-        "status": "REACHABLE",
-        "identity_links": 2
-      },
-      {
-        "url": "https://www.cetri.lv/",
-        "country": "LV",
+        "url": "https://tv.kolo.mg/",
+        "country": "MG",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.lpc.ly/",
-        "country": "LY",
+        "url": "https://www.canalplus.com/",
+        "country": "MG",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://nasatv.com.mk/",
+        "country": "MK",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://pollogu.mk/",
+        "country": "MK",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://m7tv.ml/",
+        "country": "ML",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://www.rtvlebda.com/",
-        "country": "LY",
+        "url": "https://meietv.eglisemeiemali.org/",
+        "country": "ML",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://ebc.edu.kh/",
+        "country": "KH",
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://2m.ma/",
-        "country": "MA",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://arryadia.snrt.ma/",
-        "country": "MA",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://monacoinfo.com/",
-        "country": "MC",
+        "url": "https://ortc.km/",
+        "country": "KM",
         "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 1
       },
       {
-        "url": "https://superyacht.tv/",
-        "country": "MC",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://axialtv.md/",
-        "country": "MD",
-        "status": "REACHABLE",
+        "url": "https://www.comorestelecom.km/",
+        "country": "KM",
+        "status": "SSLCertVerificationError",
         "identity_links": 0
       }
     ]
   },
   "discovery_decisions": {},
   "external_playback_policy": {
-    "platform_or_territorial_restriction": 1,
+    "platform_or_territorial_restriction": 0,
     "audience_restriction": 0,
     "permission_not_confirmed": 0
   },
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 7,
-    "approved": 7,
+    "confirmed_before_filter": 8,
+    "approved": 8,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -473,51 +430,53 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "pt-BR": 5,
-      "en": 2
+      "pt-PT": 1,
+      "pt-BR": 6,
+      "en": 1
     },
     "categories": {
       "news": 2,
-      "sports": 5
+      "sports": 6
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
+    "searches_attempted": 1,
     "event_claims_held": 0,
-    "quota_used_today": 1,
+    "quota_used_today": 2,
     "search_candidates": 0,
-    "published_sports_lives": 5,
+    "published_sports_lives": 6,
     "formats": {
-      "event": 2,
-      "unverified_format": 3
+      "unverified_format": 5,
+      "program": 1
     },
     "modalities": {
+      "football": 1,
       "other": 3,
-      "tennis": 1,
-      "table_tennis": 1
+      "basketball": 1,
+      "volleyball": 1
     },
     "countries": {
-      "BR": 4,
-      "SG": 1
+      "BR": 5,
+      "PH": 1
     },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 4
+    "eligible_embeds": 6
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-13T13:55:07.482526+00:00",
-    "last_verified_at": "2026-12-13T13:55:07.482526+00:00",
+    "attempted_at": "2026-12-13T19:02:11.740052+00:00",
+    "last_verified_at": "2026-12-13T19:02:11.740052+00:00",
     "verified_video_details": 257
   },
   "coverage": {
     "returned_candidates": 258,
-    "confirmed_lives": 7,
-    "eligible_embeds": 6,
-    "available_links": 1
+    "confirmed_lives": 8,
+    "eligible_embeds": 8,
+    "available_links": 0
   },
-  "player_share": 0.8571
+  "player_share": 1.0
 }
