@@ -1408,6 +1408,31 @@
       "access": "Canal oficial indicado pelo portal DD News; transmissão conforme disponibilidade",
       "notes": "Referência externa consultada em 13/12/2026. Sem confirmação atual de live ou incorporação.",
       "publisherSite": "https://ddnews.gov.in/en/about-us/"
+    },
+    {
+      "id": "ca-cbc-news-youtube",
+      "name": "CBC News — canal oficial",
+      "code": "CA",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.youtube.com/channel/UCuFFtHWoLl5fauMMD5Ww2jA/live",
+      "access": "YouTube oficial — transmissão conforme disponibilidade",
+      "notes": "Canal verificado consultado em 13/12/2026; status ao vivo e incorporação dependem de verificação atual.",
+      "publisherSite": "https://www.cbc.ca/news",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCuFFtHWoLl5fauMMD5Ww2jA"
+      }
+    },
+    {
+      "id": "au-abc-news-iview",
+      "name": "ABC News Australia — transmissão oficial",
+      "code": "AU",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://iview.abc.net.au/channel/news",
+      "access": "Player oficial gratuito, conforme disponibilidade",
+      "notes": "Portal oficial consultado em 13/12/2026; reprodução não testada. Acesso externo."
     }
   ],
   "paid": [
