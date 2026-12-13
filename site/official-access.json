@@ -1387,6 +1387,27 @@
       "url": "https://www.ceskatelevize.cz/zive/",
       "access": "Grade oficial de canais públicos, esportes e cultura",
       "notes": "Página oficial com programação de 13/12/2026; acesso externo, reprodução e restrições territoriais não verificadas."
+    },
+    {
+      "id": "at-vienna-opera-play",
+      "name": "Vienna State Opera — Staatsoper Play",
+      "code": "AT",
+      "genre": "other",
+      "lang": "de",
+      "url": "https://www.wiener-staatsoper.at/en/streaming/",
+      "access": "Ópera e concertos gratuitos conforme agenda; cadastro gratuito pode ser necessário",
+      "notes": "Portal oficial consultado em 13/12/2026. Acesso externo; evento ativo e reprodução não confirmados."
+    },
+    {
+      "id": "in-dd-news-youtube",
+      "name": "DD News — canal público oficial",
+      "code": "IN",
+      "genre": "news",
+      "lang": "hi",
+      "url": "https://www.youtube.com/DDNewsOfficial/live",
+      "access": "Canal oficial indicado pelo portal DD News; transmissão conforme disponibilidade",
+      "notes": "Referência externa consultada em 13/12/2026. Sem confirmação atual de live ou incorporação.",
+      "publisherSite": "https://ddnews.gov.in/en/about-us/"
     }
   ],
   "paid": [
