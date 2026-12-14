@@ -1,50 +1,47 @@
 {
   "schema": 1,
-  "ended_video_ids": [
-    "93DcvIEHcfI",
-    "1WackpmWVlU",
-    "FPqi9mfTqYw",
-    "Pw7bA88rDNI"
-  ],
+  "ended_video_ids": [],
   "api_calls": {
-    "channels": 3,
+    "channels": 6,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
-    "day": "2026-12-13",
-    "used": 211,
+    "day": "2026-12-14",
+    "used": 44,
     "available": 9450
   },
-  "run_utc": "2026-12-14T05:20:43.477687+00:00",
+  "run_utc": "2026-12-14T17:23:10.997324+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "news",
-      "country": "PT",
-      "term": null,
-      "channelId": "UCrF8Ok_NkhCqrDnxcjN5ehw"
+      "genre": "sports",
+      "country": "GB",
+      "term": "sport",
+      "language": "en",
+      "dedicated_sports": true,
+      "modality": "broad"
     }
   ],
-  "candidates_total": 4041,
+  "candidates_total": 4184,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:7if_fzPvlIY",
+      "id": "ytlive:ROXkB5t0h94",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=7if_fzPvlIY",
-      "videoId": "7if_fzPvlIY",
+      "url": "https://www.youtube.com/watch?v=ROXkB5t0h94",
+      "videoId": "ROXkB5t0h94",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN MADRUGADA - 14/12/2026",
+      "title": "AO VIVO: LULA DISCURSA NA CÚPULA DO G20 NOS EUA | BASTIDORES CNN",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-14T05:20:43.477687+00:00",
-      "started_utc": "2026-12-14T02:06:11Z",
+      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
+      "started_utc": "2026-12-14T14:50:56Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-14T05:40:43.477687+00:00",
+      "expires_at": "2026-12-14T17:43:10.997324+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -52,35 +49,134 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:hDPSw78QvF8",
+      "id": "ytlive:uCuwQ6UJgUA",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=hDPSw78QvF8",
-      "videoId": "hDPSw78QvF8",
+      "url": "https://www.youtube.com/watch?v=uCuwQ6UJgUA",
+      "videoId": "uCuwQ6UJgUA",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "SBT NOTÍCIAS | 14/12/2026",
+      "title": "🔴 AO VIVO: CENTRAL DE NOTÍCIAS, com Amanda Klein | 14/12/2026",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-14T05:20:43.477687+00:00",
-      "started_utc": "2026-12-14T05:13:02Z",
+      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
+      "started_utc": "2026-12-14T16:19:07Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-14T05:40:43.477687+00:00",
+      "expires_at": "2026-12-14T17:43:10.997324+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:TlcSqDCTPwk",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=TlcSqDCTPwk",
+      "videoId": "TlcSqDCTPwk",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "REPRISE: PALMEIRAS X MAMELODI SUNDOWNS | MUNDIAL DE CLUBES FIFA | QUARTAS DE FINAL",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
+      "started_utc": "2026-12-14T15:09:38Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-14T17:43:10.997324+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "event",
+        "modality": "other",
+        "images_evidence": "official_source"
+      }
+    },
+    {
+      "id": "ytlive:oypGTm3_-0g",
+      "name": "Seneweb TV",
+      "title": "Relax Time : SATHIES vs SITEU, Diop 2 et Modou Lo : Ibrahima Faye de Lutte TV invité !",
+      "code": "SN",
+      "genre": "news",
+      "videoId": "oypGTm3_-0g",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
+      "started_utc": "2026-12-14T17:09:06Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-14T17:43:10.997324+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "publisher_evidence": [
+        {
+          "publisher_site": "https://www.seneweb.com/",
+          "publisher_domain": "seneweb.com",
+          "youtube_url": "https://www.youtube.com/@SenewebTV",
+          "channel_id": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+          "checked_at": "2026-12-09T17:25:16.106133+00:00",
+          "profile_checked_at": "2026-12-09T17:25:16.106133+00:00",
+          "criteria": "official_site_identity_link_and_channel_site_match_v1",
+          "distribution_rights": "UNVERIFIED"
+        }
+      ],
+      "editorial_status": "approved",
+      "language": "fr",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:AX74sqSslrw",
+      "name": "Seneweb TV",
+      "title": "Cheikh Bara, Libre! Révélations Sur L'acte De Sonko Et Cie Qui A Tout Basculé...",
+      "code": "SN",
+      "genre": "news",
+      "videoId": "AX74sqSslrw",
+      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
+      "started_utc": "2026-12-14T17:06:53Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-14T17:43:10.997324+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "publisher_evidence": [
+        {
+          "publisher_site": "https://www.seneweb.com/",
+          "publisher_domain": "seneweb.com",
+          "youtube_url": "https://www.youtube.com/@SenewebTV",
+          "channel_id": "UCUotxi5bHZo2hVxyn6Ss6RQ",
+          "checked_at": "2026-12-09T17:25:16.106133+00:00",
+          "profile_checked_at": "2026-12-09T17:25:16.106133+00:00",
+          "criteria": "official_site_identity_link_and_channel_site_match_v1",
+          "distribution_rights": "UNVERIFIED"
+        }
+      ],
+      "editorial_status": "approved",
+      "language": "fr",
+      "language_basis": "audio"
     }
   ],
   "confirmed_external_lives": [],
   "auto_published": 0,
-  "errors": [],
+  "errors": [
+    "publisher-profile:ValueError"
+  ],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
-    "day": "2026-12-13",
-    "used": 5,
+    "day": "2026-12-14",
+    "used": 1,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -88,12 +184,12 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 14,
-    "live_sources_evaluated": 0,
-    "live_source_qualification_rate": null,
-    "sources_newly_qualified": 0,
-    "qualified_sources_live": 0,
-    "embedded_lives": 0,
+    "sources_qualified": 16,
+    "live_sources_evaluated": 1,
+    "live_source_qualification_rate": 1.0,
+    "sources_newly_qualified": 2,
+    "qualified_sources_live": 1,
+    "embedded_lives": 2,
     "external_lives": 0,
     "pending_sources": 0,
     "official_sites_available": 378,
@@ -127,107 +223,105 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 2,
-    "proactive_profile_leads_checked": 2,
-    "proactive_qualified_sources": 14,
+    "profiles_refreshed": 4,
+    "proactive_profile_leads_checked": 5,
+    "proactive_qualified_sources": 15,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.conmebol.com/",
+        "url": "https://isasurf.org/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.the-afc.com/",
-        "country": "OTHER",
+        "url": "https://sydneyfc.com/",
+        "country": "AU",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.uci.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sabcnews.com/sabcnews/",
-        "country": "ZA",
-        "status": "SSLCertVerificationError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://aninews.in/",
-        "country": null,
+        "url": "https://www.jleague.co/",
+        "country": "JP",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://saipantv.com/",
-        "country": "MP",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.kspn2.com/",
-        "country": "MP",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://zitata.tv/",
-        "country": "MQ",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://fusiontv.fr/",
-        "country": "MQ",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tvm.mr/",
-        "country": "MR",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.masef.gov.mr/",
-        "country": "MR",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.gov.ms/",
-        "country": "MS",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.itv.com.mt/",
-        "country": "MT",
-        "status": "gaierror",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.melita.com/",
-        "country": "MT",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://mauritiusassembly.govmu.org/",
+        "url": "https://mbcradio.tv/",
         "country": "MU",
         "status": "TimeoutError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://maldivestv.mv/",
+        "country": "MV",
+        "status": "TimeoutError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://mendhuru.tv/",
+        "country": "MV",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://mbc.mw/",
+        "country": "MW",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://times.mw/",
+        "country": "MW",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.telehit.com/",
+        "country": "MX",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.telemax.com.mx/",
+        "country": "MX",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.cjwowshop.com.my/",
+        "country": "MY",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.golfchannel.com/",
+        "country": "MY",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://zambezia24.com/",
+        "country": "MZ",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://canal258.co.mz/",
+        "country": "MZ",
+        "status": "TimeoutError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nbc.na/",
+        "country": "NA",
+        "status": "REACHABLE",
         "identity_links": 0
       }
     ]
   },
-  "discovery_decisions": {
-    "ended": 1
-  },
+  "discovery_decisions": {},
   "external_playback_policy": {
     "platform_or_territorial_restriction": 0,
     "audience_restriction": 0,
@@ -236,8 +330,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 2,
-    "approved": 2,
+    "confirmed_before_filter": 5,
+    "approved": 5,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -255,38 +349,46 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "pt-BR": 2
+      "pt-BR": 3,
+      "fr": 2
     },
     "categories": {
-      "news": 2
+      "news": 4,
+      "sports": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
+    "searches_attempted": 1,
     "event_claims_held": 0,
-    "quota_used_today": 2,
+    "quota_used_today": 1,
     "search_candidates": 0,
-    "published_sports_lives": 0,
-    "formats": {},
-    "modalities": {},
-    "countries": {},
+    "published_sports_lives": 1,
+    "formats": {
+      "event": 1
+    },
+    "modalities": {
+      "other": 1
+    },
+    "countries": {
+      "BR": 1
+    },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 0
+    "eligible_embeds": 1
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-14T05:20:43.477687+00:00",
-    "last_verified_at": "2026-12-14T05:20:43.477687+00:00",
+    "attempted_at": "2026-12-14T17:23:10.997324+00:00",
+    "last_verified_at": "2026-12-14T17:23:10.997324+00:00",
     "verified_video_details": 257
   },
   "coverage": {
     "returned_candidates": 258,
-    "confirmed_lives": 2,
-    "eligible_embeds": 2,
+    "confirmed_lives": 5,
+    "eligible_embeds": 5,
     "available_links": 0
   },
   "player_share": 1.0
