@@ -136870,6 +136870,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/DYLANVIDEOS/mis-listas-iptv": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-14",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/DYLANVIDEOS26/mis-listas-iptv": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-11",
@@ -136915,6 +136921,12 @@
     "https://gitlab.com/beboley158/iptv-for-slow-app-startup-usa": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-12",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
+    "https://gitlab.com/beboley158/iptv-for-tv-soundbars-usa-2027": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-14",
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },

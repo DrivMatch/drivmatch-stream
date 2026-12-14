@@ -1,13 +1,13 @@
 {
-  "community_candidates_research_only": 12784,
-  "curated_candidates": 8820,
+  "community_candidates_research_only": 12783,
+  "curated_candidates": 8813,
   "date_utc": "2026-12-14",
-  "expansion_exact_url_duplicates": 2389,
-  "expansion_passed": 195,
-  "expansion_tested": 236,
-  "expansion_unique_signals": 1813,
+  "expansion_exact_url_duplicates": 2424,
+  "expansion_passed": 217,
+  "expansion_tested": 269,
+  "expansion_unique_signals": 1818,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7620,
+  "not_tested_this_run": 7613,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -66,18 +66,16 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 65,
+  "published_added": 92,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 4989,
-  "published_removed": 21,
-  "published_unchanged": 4924,
+  "published_healthy": 5022,
+  "published_removed": 59,
+  "published_unchanged": 4930,
   "schema": 1,
   "source_counts": {
-    "biskyt-open": 2,
-    "biskyt-open-all": 2,
-    "broadcastatlas-official": 844,
+    "broadcastatlas-official": 843,
     "coldopen-publisher": 94,
-    "doubo-public": 3067,
+    "doubo-public": 3107,
     "freecasthub": 98,
     "freetv-br": 6,
     "freetv-main": 1459,
@@ -102,22 +100,25 @@
     "iptv-org-uy": 9,
     "iptv-org-world": 7981,
     "m3uplayerpro-public": 1047,
-    "nanobuo-italy-research": 297,
-    "nexonic-all": 4296,
-    "nexonic-open": 4205,
+    "nanobuo-italy-research": 296,
+    "nexonic-all": 4289,
+    "nexonic-open": 4200,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
     "teleonline-official": 470
   },
-  "source_errors": {},
-  "sources_responded": 36,
+  "source_errors": {
+    "biskyt-open": "HTTPError",
+    "biskyt-open-all": "HTTPError"
+  },
+  "sources_responded": 34,
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 98,
+  "teleonline_spain_passed": 97,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 339,
-  "tested_ok": 861
+  "tested_failed": 356,
+  "tested_ok": 844
 }
