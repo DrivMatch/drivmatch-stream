@@ -1537,6 +1537,16 @@
       "url": "https://www.chess.com/pt-BR/watch",
       "access": "Portal oficial de transmissões e agenda",
       "notes": "Consultado em 13/12/2026; pode incluir streams de terceiros e exigir conta. Acesso externo; nenhuma live individual confirmada."
+    },
+    {
+      "id": "fr-tv5monde-europe-live",
+      "name": "TV5MONDE Europe — programação francófona",
+      "code": "FR",
+      "genre": "other",
+      "lang": "fr",
+      "url": "https://europe.tv5monde.com/en/live",
+      "access": "Player oficial externo — programação regional",
+      "notes": "Grade oficial consultada em 14/12/2026; reprodução e disponibilidade territorial não verificadas. Não confirma live ativa."
     }
   ],
   "paid": [
