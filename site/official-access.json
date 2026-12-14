@@ -1477,6 +1477,26 @@
       "url": "https://webtv.un.org/en",
       "access": "Player oficial externo, programação ao vivo e gravada",
       "notes": "Portal anuncia programação 24 horas em 13/12/2026; reprodução independente não testada. Não classificar conteúdo gravado como evento ao vivo."
+    },
+    {
+      "id": "kr-arirang-news-youtube",
+      "name": "Arirang News — notícias e cultura coreana",
+      "code": "KR",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.youtube.com/channel/UCzznO4xSV8BKnUBPyswtCUw",
+      "access": "Canal oficial YouTube — transmissões conforme programação",
+      "notes": "Canal verificado consultado em 13/12/2026; nenhuma live atual confirmada. Acesso externo."
+    },
+    {
+      "id": "world-explore-nature-cams",
+      "name": "Explore.org — câmeras de natureza",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://explore.org/livecams/currently-live",
+      "access": "Portal oficial de câmeras públicas de natureza",
+      "notes": "Portal consultado em 13/12/2026; lista de lives anunciada pelo provedor, reprodução individual não testada. Acesso externo."
     }
   ],
   "paid": [
