@@ -1497,6 +1497,26 @@
       "url": "https://explore.org/livecams/currently-live",
       "access": "Portal oficial de câmeras públicas de natureza",
       "notes": "Portal consultado em 13/12/2026; lista de lives anunciada pelo provedor, reprodução individual não testada. Acesso externo."
+    },
+    {
+      "id": "va-vatican-news-pt-external",
+      "name": "Vatican News — português",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "pt",
+      "url": "https://www.youtube.com/@VaticanNewsPT",
+      "access": "Link externo ao canal oficial",
+      "notes": "Canal indicava duas lives na consulta de 13/12/2026. Sem status persistente de live; sem embed ou retransmissão devido às restrições expressas do titular."
+    },
+    {
+      "id": "mc-tvmonaco-official",
+      "name": "TVMonaco — programação e eventos",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "fr",
+      "url": "https://videos.tvmonaco.com/",
+      "access": "Portal oficial, conforme programação e território",
+      "notes": "Referência oficial consultada em 13/12/2026; reprodução atual não confirmada. Acesso externo."
     }
   ],
   "paid": [
