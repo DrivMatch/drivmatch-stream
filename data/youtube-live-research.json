@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T19:37:51.519887+00:00",
+  "updated_at": "2026-12-14T09:36:13.852294+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -827,12 +827,12 @@
       "channelId": "UCR3TOnFWDeAlT-Ho6LueDmg",
       "title": "SBT ao vivo",
       "channelTitle": "SBT",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCP391YRAjSOdM_bwievgaZA:eTz4XgOQaAE": {
       "videoId": "eTz4XgOQaAE",
@@ -844,7 +844,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCUmEPYxmnyQDeRUcFkslmQw:XuZAl-ZPEcA": {
       "videoId": "XuZAl-ZPEcA",
@@ -872,36 +872,36 @@
       "channelId": "UCubxEhRi56_V4_eTzzcFwkA",
       "title": "🔴 REDE BRASIL DE COMUNICAÇÃO | TV AO VIVO 24 HORAS | IEADPE OFICIAL",
       "channelTitle": "REDE BRASIL OFICIAL",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-10T20:25:55.992958+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCfYrK5JU5EznsnK3wQE7iIg:4CAmwaFJo6k": {
       "videoId": "4CAmwaFJo6k",
       "channelId": "UCfYrK5JU5EznsnK3wQE7iIg",
       "title": "TV Aparecida - AO VIVO",
       "channelTitle": "TV Aparecida",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-10T20:25:55.992958+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UC_OaSsAydgSIjUtjYn9qLog:l2_O7pDT0Fg": {
       "videoId": "l2_O7pDT0Fg",
       "channelId": "UC_OaSsAydgSIjUtjYn9qLog",
       "title": "🔴 TV Novo Tempo - AO VIVO 24 HORAS",
       "channelTitle": "Rede Novo Tempo de Comunicação",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCkkqXUQYUT0pC8RjZpfTZCQ:VNrOmdfuCXU": {
       "videoId": "VNrOmdfuCXU",
@@ -973,7 +973,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -997,7 +997,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCDqQY7P_5eVPR1JctquwpPQ:6NocD2RQQOw": {
       "videoId": "6NocD2RQQOw",
@@ -1225,7 +1225,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UC9T0ZAarQHL4cJGFzORVsFg:-_k-MSajfu4": {
       "videoId": "-_k-MSajfu4",
@@ -1261,7 +1261,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCCCYITqdw8VetYsKZks97bw:UTcMIsu_caw": {
       "videoId": "UTcMIsu_caw",
@@ -1285,7 +1285,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
       "videoId": "Wl5vf4OdMq4",
@@ -1309,7 +1309,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCAjxSIXZsBVZIjKOu_7F0lw:TrO5TqxN2r8": {
       "videoId": "TrO5TqxN2r8",
@@ -1333,7 +1333,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T09:40:55.477058+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCL7Te6rdTcfsdlbeUDJzUhw:_yTLFMH9CPM": {
       "videoId": "_yTLFMH9CPM",
@@ -1345,7 +1345,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCHzjl4w6zwI7JgKnBdAqgnQ:jm9LDaZymP0": {
       "videoId": "jm9LDaZymP0",
@@ -1357,7 +1357,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     },
     "UCYvINPByAdCcpA0sWrF3I_w:4kHIIA_Dp3Y": {
       "videoId": "4kHIIA_Dp3Y",
@@ -1430,10 +1430,58 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+    },
+    "UCTszm6wt7uLhkiPmvThkbAA:2shCTkopYJg": {
+      "videoId": "2shCTkopYJg",
+      "channelId": "UCTszm6wt7uLhkiPmvThkbAA",
+      "title": "AMOR DE ALUGUEL AO VIVO 24H | Novela Turca Dublada | Noverama TV",
+      "channelTitle": "Noverama TV",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
+    },
+    "UCHhtdcqzwyPYY0qBlEPh0QQ:fWYWcFH4w_I": {
+      "videoId": "fWYWcFH4w_I",
+      "channelId": "UCHhtdcqzwyPYY0qBlEPh0QQ",
+      "title": "​🔴 Santos AO VIVO EM 4K | Gonzaga e Canal 2 — Clima Tempo e Mar Agora - Olhar 013",
+      "channelTitle": "Olhar 013",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
+    },
+    "UC-5CVLXN0tBhGsqv-DMcHuw:fGYrAZAdHBU": {
+      "videoId": "fGYrAZAdHBU",
+      "channelId": "UC-5CVLXN0tBhGsqv-DMcHuw",
+      "title": "Porto ao Vivo - Entrada no Canal do Porto de Santos",
+      "channelTitle": "Praticagem de São Paulo - Canal Oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
+    },
+    "UC-5CVLXN0tBhGsqv-DMcHuw:hUg4ZLxczi0": {
+      "videoId": "hUg4ZLxczi0",
+      "channelId": "UC-5CVLXN0tBhGsqv-DMcHuw",
+      "title": "Porto ao Vivo - Vista Panorâmica (4K)",
+      "channelTitle": "Praticagem de São Paulo - Canal Oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-14T09:36:13.852294+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "used": 0
   }
 }
