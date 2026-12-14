@@ -2,169 +2,172 @@
   "schema": 1,
   "ended_video_ids": [],
   "api_calls": {
-    "channels": 6,
+    "channels": 4,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-14",
-    "used": 44,
+    "used": 86,
     "available": 9450
   },
-  "run_utc": "2026-12-14T17:23:10.997324+00:00",
+  "run_utc": "2026-12-14T23:31:52.948052+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "GB",
-      "term": "sport",
-      "language": "en",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "genre": "news",
+      "country": "DE",
+      "term": null,
+      "channelId": "UCknLrEdhRCp1aegoMqRaCZg"
     }
   ],
-  "candidates_total": 4184,
+  "candidates_total": 4293,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:ROXkB5t0h94",
-      "name": "CNN Brasil — canal oficial",
-      "code": "BR",
+      "id": "ytlive:LuKwFajn37U",
+      "name": "DW News — internacional (YouTube oficial)",
+      "code": "DE",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=ROXkB5t0h94",
-      "videoId": "ROXkB5t0h94",
-      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: LULA DISCURSA NA CÚPULA DO G20 NOS EUA | BASTIDORES CNN",
-      "channel_key": "br-cnn",
+      "url": "https://www.youtube.com/watch?v=LuKwFajn37U",
+      "videoId": "LuKwFajn37U",
+      "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
+      "title": "DW News livestream | Headline news from around the world",
+      "channel_key": "world-dw-news-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
-      "started_utc": "2026-12-14T14:50:56Z",
+      "live_api_checked_at": "2026-12-14T23:31:52.948052+00:00",
+      "started_utc": "2025-03-31T17:50:08Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-14T17:43:10.997324+00:00",
+      "expires_at": "2026-12-14T23:51:52.948052+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "pt-BR",
+      "language": "en",
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:uCuwQ6UJgUA",
-      "name": "SBT News — ao vivo oficial",
-      "code": "BR",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=uCuwQ6UJgUA",
-      "videoId": "uCuwQ6UJgUA",
-      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴 AO VIVO: CENTRAL DE NOTÍCIAS, com Amanda Klein | 14/12/2026",
-      "channel_key": "br-sbtnews-youtube",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
-      "started_utc": "2026-12-14T16:19:07Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-14T17:43:10.997324+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:TlcSqDCTPwk",
-      "name": "CazéTV — canal oficial",
+      "id": "ytlive:19DYl3OPrOY",
+      "name": "Xsports Brasil — lives oficiais",
       "code": "BR",
       "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=TlcSqDCTPwk",
-      "videoId": "TlcSqDCTPwk",
-      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
-      "title": "REPRISE: PALMEIRAS X MAMELODI SUNDOWNS | MUNDIAL DE CLUBES FIFA | QUARTAS DE FINAL",
-      "channel_key": "br-cazetv",
+      "url": "https://www.youtube.com/watch?v=19DYl3OPrOY",
+      "videoId": "19DYl3OPrOY",
+      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
+      "title": "AO VIVO: PALMEIRAS ELIMINADO E MERCADO DA BOLA | RODADA XSPORTS",
+      "channel_key": "br-xsports",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
-      "started_utc": "2026-12-14T15:09:38Z",
+      "live_api_checked_at": "2026-12-14T23:31:52.948052+00:00",
+      "started_utc": "2026-12-14T23:03:30Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-14T17:43:10.997324+00:00",
+      "expires_at": "2026-12-14T23:51:52.948052+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio",
       "sport": {
-        "kind": "event",
+        "kind": "unverified_format",
         "modality": "other",
-        "images_evidence": "official_source"
+        "claims_event": false
       }
     },
     {
-      "id": "ytlive:oypGTm3_-0g",
-      "name": "Seneweb TV",
-      "title": "Relax Time : SATHIES vs SITEU, Diop 2 et Modou Lo : Ibrahima Faye de Lutte TV invité !",
-      "code": "SN",
+      "id": "ytlive:psPOLcFwb6o",
+      "name": "CNN Brasil — canal oficial",
+      "code": "BR",
       "genre": "news",
-      "videoId": "oypGTm3_-0g",
-      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
-      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
-      "started_utc": "2026-12-14T17:09:06Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-14T17:43:10.997324+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "url": "https://www.youtube.com/watch?v=psPOLcFwb6o",
+      "videoId": "psPOLcFwb6o",
+      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
+      "title": "AO VIVO: TRUMP FALA SOBRE GUERRAS E COMÉRCIO EM 1º DIA DE G20 | CNN PRIME TIME",
+      "channel_key": "br-cnn",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "publisher_evidence": [
-        {
-          "publisher_site": "https://www.seneweb.com/",
-          "publisher_domain": "seneweb.com",
-          "youtube_url": "https://www.youtube.com/@SenewebTV",
-          "channel_id": "UCUotxi5bHZo2hVxyn6Ss6RQ",
-          "checked_at": "2026-12-09T17:25:16.106133+00:00",
-          "profile_checked_at": "2026-12-09T17:25:16.106133+00:00",
-          "criteria": "official_site_identity_link_and_channel_site_match_v1",
-          "distribution_rights": "UNVERIFIED"
-        }
-      ],
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-14T23:31:52.948052+00:00",
+      "started_utc": "2026-12-14T22:51:26Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-14T23:51:52.948052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "fr",
+      "language": "en",
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:AX74sqSslrw",
-      "name": "Seneweb TV",
-      "title": "Cheikh Bara, Libre! Révélations Sur L'acte De Sonko Et Cie Qui A Tout Basculé...",
-      "code": "SN",
-      "genre": "news",
-      "videoId": "AX74sqSslrw",
-      "channelId": "UCUotxi5bHZo2hVxyn6Ss6RQ",
-      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-14T17:23:10.997324+00:00",
-      "started_utc": "2026-12-14T17:06:53Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-14T17:43:10.997324+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "id": "ytlive:D-cNtb3Qptk",
+      "name": "ge tv (oficial)",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=D-cNtb3Qptk",
+      "videoId": "D-cNtb3Qptk",
+      "channelId": "UCgCKagVhzGnZcuP9bSMgMCg",
+      "title": "AO VIVO: O PALMEIRAS NÃO TEM MUNDIAL... + MERCADO DA BOLA | Panela Sportv",
+      "channel_key": "br-getv",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "publisher_evidence": [
-        {
-          "publisher_site": "https://www.seneweb.com/",
-          "publisher_domain": "seneweb.com",
-          "youtube_url": "https://www.youtube.com/@SenewebTV",
-          "channel_id": "UCUotxi5bHZo2hVxyn6Ss6RQ",
-          "checked_at": "2026-12-09T17:25:16.106133+00:00",
-          "profile_checked_at": "2026-12-09T17:25:16.106133+00:00",
-          "criteria": "official_site_identity_link_and_channel_site_match_v1",
-          "distribution_rights": "UNVERIFIED"
-        }
-      ],
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-14T23:31:52.948052+00:00",
+      "started_utc": "2026-12-14T23:12:38Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-14T23:51:52.948052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "fr",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:EtxbftJnkzQ",
+      "name": "SBT News — ao vivo oficial",
+      "code": "BR",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=EtxbftJnkzQ",
+      "videoId": "EtxbftJnkzQ",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "🔴 AO VIVO: NEWS NOITE, com Leandro Magalhães | 14/12/2026",
+      "channel_key": "br-sbtnews-youtube",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-14T23:31:52.948052+00:00",
+      "started_utc": "2026-12-14T23:24:02Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-14T23:51:52.948052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:l1fctCkcP1c",
+      "name": "SBT News — ao vivo oficial",
+      "code": "BR",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=l1fctCkcP1c",
+      "videoId": "l1fctCkcP1c",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "🔴 AO VIVO | JORNAL DO SBT NEWS | 14/12/2026",
+      "channel_key": "br-sbtnews-youtube",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-14T23:31:52.948052+00:00",
+      "started_utc": "2026-12-14T21:18:00Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-14T23:51:52.948052+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
       "language_basis": "audio"
     }
   ],
@@ -176,7 +179,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-14",
-    "used": 1,
+    "used": 2,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -184,12 +187,12 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 16,
-    "live_sources_evaluated": 1,
-    "live_source_qualification_rate": 1.0,
-    "sources_newly_qualified": 2,
-    "qualified_sources_live": 1,
-    "embedded_lives": 2,
+    "sources_qualified": 17,
+    "live_sources_evaluated": 0,
+    "live_source_qualification_rate": null,
+    "sources_newly_qualified": 1,
+    "qualified_sources_live": 0,
+    "embedded_lives": 0,
     "external_lives": 0,
     "pending_sources": 0,
     "official_sites_available": 378,
@@ -223,101 +226,101 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 4,
-    "proactive_profile_leads_checked": 5,
-    "proactive_qualified_sources": 15,
+    "profiles_refreshed": 2,
+    "proactive_profile_leads_checked": 3,
+    "proactive_qualified_sources": 17,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://isasurf.org/",
+        "url": "https://www.gymnastics.sport/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://sydneyfc.com/",
-        "country": "AU",
+        "url": "https://www.world.rugby/",
+        "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.jleague.co/",
-        "country": "JP",
+        "url": "https://worldathletics.org/",
+        "country": "OTHER",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://mbcradio.tv/",
-        "country": "MU",
-        "status": "TimeoutError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://maldivestv.mv/",
-        "country": "MV",
-        "status": "TimeoutError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://mendhuru.tv/",
-        "country": "MV",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://mbc.mw/",
-        "country": "MW",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://times.mw/",
-        "country": "MW",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.telehit.com/",
-        "country": "MX",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.telemax.com.mx/",
-        "country": "MX",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.cjwowshop.com.my/",
-        "country": "MY",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.golfchannel.com/",
-        "country": "MY",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://zambezia24.com/",
-        "country": "MZ",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://canal258.co.mz/",
-        "country": "MZ",
-        "status": "TimeoutError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.nbc.na/",
+        "url": "https://www.oneafrica.tv/",
         "country": "NA",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.caledonia.nc/",
+        "country": "NC",
+        "status": "TimeoutError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.canalplus-caledonie.com/",
+        "country": "NC",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://taltv.rtn.ne/",
+        "country": "NE",
         "status": "REACHABLE",
         "identity_links": 0
+      },
+      {
+        "url": "https://www.labarinfo.com/",
+        "country": "NE",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://lagostelevision.com/",
+        "country": "NG",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://libertytvradio.com/",
+        "country": "NG",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tvonenicaragua.com/",
+        "country": "NI",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://twlamarktelevisiva.com/",
+        "country": "NI",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.omroepbrabant.nl/",
+        "country": "NL",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.omroepcentraal.nl/",
+        "country": "NL",
+        "status": "ConnectionRefusedError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nevistvonline.com/",
+        "country": "KN",
+        "status": "REACHABLE",
+        "identity_links": 1
       }
     ]
   },
@@ -330,8 +333,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 5,
-    "approved": 5,
+    "confirmed_before_filter": 6,
+    "approved": 6,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -349,46 +352,46 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "pt-BR": 3,
-      "fr": 2
+      "en": 2,
+      "pt-BR": 4
     },
     "categories": {
       "news": 4,
-      "sports": 1
+      "sports": 2
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 1,
     "search_candidates": 0,
-    "published_sports_lives": 1,
+    "published_sports_lives": 2,
     "formats": {
-      "event": 1
+      "unverified_format": 2
     },
     "modalities": {
-      "other": 1
+      "other": 2
     },
     "countries": {
-      "BR": 1
+      "BR": 2
     },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 1
+    "eligible_embeds": 2
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-14T17:23:10.997324+00:00",
-    "last_verified_at": "2026-12-14T17:23:10.997324+00:00",
-    "verified_video_details": 257
+    "attempted_at": "2026-12-14T23:31:52.948052+00:00",
+    "last_verified_at": "2026-12-14T23:31:52.948052+00:00",
+    "verified_video_details": 258
   },
   "coverage": {
-    "returned_candidates": 258,
-    "confirmed_lives": 5,
-    "eligible_embeds": 5,
+    "returned_candidates": 259,
+    "confirmed_lives": 6,
+    "eligible_embeds": 6,
     "available_links": 0
   },
   "player_share": 1.0
