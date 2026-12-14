@@ -1517,6 +1517,26 @@
       "url": "https://videos.tvmonaco.com/",
       "access": "Portal oficial, conforme programação e território",
       "notes": "Referência oficial consultada em 13/12/2026; reprodução atual não confirmada. Acesso externo."
+    },
+    {
+      "id": "cn-cgtn-live-events",
+      "name": "CGTN — eventos e notícias",
+      "code": "CN",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.cgtn.com/live",
+      "access": "Portal oficial de eventos; inclui gravações",
+      "notes": "Consultado em 13/12/2026; eventos exibidos como replay nesta consulta. Acesso externo, sem confirmação de live ou reprodução."
+    },
+    {
+      "id": "world-chesscom-watch",
+      "name": "Chess.com — eventos e ChessTV",
+      "code": "OTHER",
+      "genre": "sports",
+      "lang": "pt",
+      "url": "https://www.chess.com/pt-BR/watch",
+      "access": "Portal oficial de transmissões e agenda",
+      "notes": "Consultado em 13/12/2026; pode incluir streams de terceiros e exigir conta. Acesso externo; nenhuma live individual confirmada."
     }
   ],
   "paid": [
