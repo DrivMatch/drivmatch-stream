@@ -3,8 +3,8 @@
   "curated_candidates": 8813,
   "date_utc": "2026-12-15",
   "expansion_exact_url_duplicates": 2424,
-  "expansion_passed": 198,
-  "expansion_tested": 246,
+  "expansion_passed": 194,
+  "expansion_tested": 245,
   "expansion_unique_signals": 1818,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
   "not_tested_this_run": 7613,
@@ -66,11 +66,11 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 52,
+  "published_added": 56,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5053,
-  "published_removed": 21,
-  "published_unchanged": 5001,
+  "published_healthy": 5091,
+  "published_removed": 18,
+  "published_unchanged": 5035,
   "schema": 1,
   "source_counts": {
     "broadcastatlas-official": 843,
@@ -116,9 +116,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 97,
+  "teleonline_spain_passed": 98,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 339,
-  "tested_ok": 861
+  "tested_failed": 343,
+  "tested_ok": 857
 }
