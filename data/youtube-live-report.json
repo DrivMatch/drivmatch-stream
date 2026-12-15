@@ -9,7 +9,7 @@
     "used": 0,
     "available": 50
   },
-  "run_utc": "2026-12-15T03:13:24.998604+00:00",
+  "run_utc": "2026-12-15T05:59:40.034282+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -72,8 +72,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-15T03:13:24.998604+00:00",
-    "last_verified_at": "2026-12-15T03:13:24.998604+00:00",
+    "attempted_at": "2026-12-15T05:59:40.034282+00:00",
+    "last_verified_at": "2026-12-15T05:59:40.034282+00:00",
     "verified_video_details": 0
   },
   "coverage": {
