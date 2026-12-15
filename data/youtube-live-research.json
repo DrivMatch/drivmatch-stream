@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T21:50:01.348458+00:00",
+  "updated_at": "2026-12-15T03:00:18.699885+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -844,7 +844,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     },
     "UCUmEPYxmnyQDeRUcFkslmQw:XuZAl-ZPEcA": {
       "videoId": "XuZAl-ZPEcA",
@@ -889,7 +889,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     },
     "UC_OaSsAydgSIjUtjYn9qLog:l2_O7pDT0Fg": {
       "videoId": "l2_O7pDT0Fg",
@@ -973,7 +973,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -1105,7 +1105,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     },
     "UC4gPNusMDwx2Xm-YI35AkCA:wIeQDAyIYbo": {
       "videoId": "wIeQDAyIYbo",
@@ -1297,7 +1297,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     },
     "UCumLnAQDlMZ_CVbuGNwkgBg:_4XT92o4LyI": {
       "videoId": "_4XT92o4LyI",
@@ -1453,7 +1453,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     },
     "UC-5CVLXN0tBhGsqv-DMcHuw:fGYrAZAdHBU": {
       "videoId": "fGYrAZAdHBU",
@@ -1465,7 +1465,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     },
     "UC-5CVLXN0tBhGsqv-DMcHuw:hUg4ZLxczi0": {
       "videoId": "hUg4ZLxczi0",
@@ -1490,6 +1490,138 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+    },
+    "UCXooz9whNJZBRTHi9AqdjPw:_idnfGZdjmo": {
+      "videoId": "_idnfGZdjmo",
+      "channelId": "UCXooz9whNJZBRTHi9AqdjPw",
+      "title": "Gusttavo Lima 2026: As Melhores e Mais Tocadas | Embaixador | Estação/Station",
+      "channelTitle": "Gusttavo Lima Oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCWurQSGgLBQU-Lgy4ilu5-g:JpFI8pyDbCs": {
+      "videoId": "JpFI8pyDbCs",
+      "channelId": "UCWurQSGgLBQU-Lgy4ilu5-g",
+      "title": "🔴 EM DIRETO A Ram Sam Sam Está ao Vivo! Canções Infantis Para Toda a Família - LooLoo Kids Português",
+      "channelTitle": "LooLoo Kids Português - Músicas Infantis",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UC7TT0kvyNP74KLLgeEksJNg:F3ztpz77dvs": {
+      "videoId": "F3ztpz77dvs",
+      "channelId": "UC7TT0kvyNP74KLLgeEksJNg",
+      "title": "Transmissão Shaktar x cristal",
+      "channelTitle": "André Almeida",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCXXjkrL-Ue7P_cc8KG61l1g:pGo2_XteHGw": {
+      "videoId": "pGo2_XteHGw",
+      "channelId": "UCXXjkrL-Ue7P_cc8KG61l1g",
+      "title": "🔴 Praia do Itararé São Vicente  São Paulo -   Tem Onda - AO VIVO: @olhar013  🌊",
+      "channelTitle": "Tem Onda",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UC4roE4SbVIvcQGCYXlnijGQ:N_UQicZLqv8": {
+      "videoId": "N_UQicZLqv8",
+      "channelId": "UC4roE4SbVIvcQGCYXlnijGQ",
+      "title": "AO VIVO 24H OCIAN PRAIA GRANDE CÂMERAS",
+      "channelTitle": "Guia Turístico de Praia Grande",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCkskLrHR3ga1AG_QS-trE6w:CVPMHWByH6w": {
+      "videoId": "CVPMHWByH6w",
+      "channelId": "UCkskLrHR3ga1AG_QS-trE6w",
+      "title": "Musile Station - Transmissão ao vivo 24h | Louvores &amp; Adoração",
+      "channelTitle": "Musile Records",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCox7QdNwvjJcqMbWp2M3fdw:T59Ff_oFA4A": {
+      "videoId": "T59Ff_oFA4A",
+      "channelId": "UCox7QdNwvjJcqMbWp2M3fdw",
+      "title": "Rádio Imaculada - NOSSO MOMENTO DE FÉ | Família Consagrada | Em Sintonia",
+      "channelTitle": "Rádio Imaculada Atibaia",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCAjAwOKrfmZX1552JnE_i5g:CuHdKEcIL3E": {
+      "videoId": "CuHdKEcIL3E",
+      "channelId": "UCAjAwOKrfmZX1552JnE_i5g",
+      "title": "🔴 TÁ AO VIVO! NOVA CÂMERA, (EM TESTE) 4 cantos Olinda, a cidade vai ferver  #citylife  #urban",
+      "channelTitle": "Tá ao vivo",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCwuBNS7gH0rguuRj80VTeEw:_VviqTS_Bvc": {
+      "videoId": "_VviqTS_Bvc",
+      "channelId": "UCwuBNS7gH0rguuRj80VTeEw",
+      "title": "FORRÓZÃO",
+      "channelTitle": "Atração Divulga",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCYiM773ssvNMaBHvaWWeIoQ:GtG9OdQoFuI": {
+      "videoId": "GtG9OdQoFuI",
+      "channelId": "UCYiM773ssvNMaBHvaWWeIoQ",
+      "title": "FLÁVIO BOLSONARO ABRE O JOGO E CHUTA O BALDE EM ENTREVISTA INTERNACIONAL - MORAES, STF, LULA, TRUMP",
+      "channelTitle": "Folha Política",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
+    },
+    "UCV5Ni6O94jXj-tgQDtSnf-A:jmrPhRBg51U": {
+      "videoId": "jmrPhRBg51U",
+      "channelId": "UCV5Ni6O94jXj-tgQDtSnf-A",
+      "title": "Aquário Municipal em Santa Fé do Sul - SP",
+      "channelTitle": "TURISMO COMARCA DE SANTA FÉ DO SUL - AO VIVO",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-15T03:00:18.699885+00:00"
     }
   },
   "api_meter": {
