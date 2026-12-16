@@ -1,13 +1,13 @@
 {
   "community_candidates_research_only": 12846,
-  "curated_candidates": 8254,
+  "curated_candidates": 8321,
   "date_utc": "2026-12-16",
-  "expansion_exact_url_duplicates": 2429,
-  "expansion_passed": 186,
-  "expansion_tested": 229,
-  "expansion_unique_signals": 1829,
+  "expansion_exact_url_duplicates": 2412,
+  "expansion_passed": 183,
+  "expansion_tested": 259,
+  "expansion_unique_signals": 1878,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7054,
+  "not_tested_this_run": 7121,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -66,16 +66,16 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 87,
+  "published_added": 164,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5270,
-  "published_removed": 7,
-  "published_unchanged": 5183,
+  "published_healthy": 5403,
+  "published_removed": 31,
+  "published_unchanged": 5239,
   "schema": 1,
   "source_counts": {
-    "broadcastatlas-official": 850,
+    "broadcastatlas-official": 871,
     "coldopen-publisher": 94,
-    "doubo-public": 3124,
+    "doubo-public": 3156,
     "freecasthub": 98,
     "freetv-br": 6,
     "freetv-main": 1459,
@@ -101,7 +101,7 @@
     "iptv-org-world": 8015,
     "m3uplayerpro-public": 1046,
     "nanobuo-italy-research": 297,
-    "nexonic-all": 4269,
+    "nexonic-all": 4260,
     "nexonic-open": 4169,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
@@ -116,9 +116,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 95,
+  "teleonline_spain_passed": 97,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 351,
-  "tested_ok": 849
+  "tested_failed": 371,
+  "tested_ok": 829
 }
