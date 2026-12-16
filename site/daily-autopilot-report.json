@@ -2,9 +2,9 @@
   "community_candidates_research_only": 12846,
   "curated_candidates": 8254,
   "date_utc": "2026-12-16",
-  "expansion_exact_url_duplicates": 2435,
-  "expansion_passed": 179,
-  "expansion_tested": 224,
+  "expansion_exact_url_duplicates": 2429,
+  "expansion_passed": 180,
+  "expansion_tested": 222,
   "expansion_unique_signals": 1829,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
   "not_tested_this_run": 7054,
@@ -66,11 +66,11 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 69,
+  "published_added": 65,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5137,
-  "published_removed": 11,
-  "published_unchanged": 5068,
+  "published_healthy": 5190,
+  "published_removed": 12,
+  "published_unchanged": 5125,
   "schema": 1,
   "source_counts": {
     "broadcastatlas-official": 850,
@@ -99,7 +99,7 @@
     "iptv-org-us": 1342,
     "iptv-org-uy": 9,
     "iptv-org-world": 8015,
-    "m3uplayerpro-public": 1052,
+    "m3uplayerpro-public": 1046,
     "nanobuo-italy-research": 297,
     "nexonic-all": 4269,
     "nexonic-open": 4169,
@@ -119,6 +119,6 @@
   "teleonline_spain_passed": 95,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 345,
-  "tested_ok": 855
+  "tested_failed": 353,
+  "tested_ok": 847
 }
