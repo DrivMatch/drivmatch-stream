@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T05:59:40.034282+00:00",
+  "updated_at": "2026-12-16T00:50:15.138245+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -877,7 +877,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UCfYrK5JU5EznsnK3wQE7iIg:4CAmwaFJo6k": {
       "videoId": "4CAmwaFJo6k",
@@ -920,12 +920,12 @@
       "channelId": "UC6NVDkuzY2exMOVFw4i9oHw",
       "title": "🔴 AMÉRICA TV INTERNACIONAL EN VIVO 📺",
       "channelTitle": "América TV",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-10T20:25:55.992958+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UCzwTW6vgC7RcmxssUrGZnwA:zcwfIzEBi9E": {
       "videoId": "zcwfIzEBi9E",
@@ -966,14 +966,14 @@
     "UCRC3upGcj_decdPi7JXT7Bg:hAEXNkLjH_s": {
       "videoId": "hAEXNkLjH_s",
       "channelId": "UCRC3upGcj_decdPi7JXT7Bg",
-      "title": "RÁDIO GAÚCHA AO VIVO 24 HORAS🔴",
+      "title": "RÁDIO GAÚCHA AO VIVO 24 HORAS 🔴",
       "channelTitle": "Gaúcha",
       "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -1004,12 +1004,12 @@
       "channelId": "UCDqQY7P_5eVPR1JctquwpPQ",
       "title": "🔴 TV Brasil Internacional | AO VIVO",
       "channelTitle": "TV Brasil Internacional",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UCVrKQMmA2ew9LFzeIDaOFgw:xycae87nLUU": {
       "videoId": "xycae87nLUU",
@@ -1249,7 +1249,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UC3ACLDxuy75577-GDItIgNA:_pfB2fqmt8Q": {
       "videoId": "_pfB2fqmt8Q",
@@ -1273,7 +1273,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UCEEFEe66QI4ZQgONV-OETgg:BxFszmyUrXE": {
       "videoId": "BxFszmyUrXE",
@@ -1285,7 +1285,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
       "videoId": "Wl5vf4OdMq4",
@@ -1297,7 +1297,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UCumLnAQDlMZ_CVbuGNwkgBg:_4XT92o4LyI": {
       "videoId": "_4XT92o4LyI",
@@ -1309,7 +1309,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     },
     "UCAjxSIXZsBVZIjKOu_7F0lw:TrO5TqxN2r8": {
       "videoId": "TrO5TqxN2r8",
@@ -1622,10 +1622,148 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+    },
+    "UCv2BcgqxHSrl2QQfIkjR5Eg:h1NzJdYtQNc": {
+      "videoId": "h1NzJdYtQNc",
+      "channelId": "UCv2BcgqxHSrl2QQfIkjR5Eg",
+      "title": "DIRECTO: Telemadrid INT",
+      "channelTitle": "Telemadrid",
+      "topic": "entertainment",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "LIVE_EMBED_API_ELIGIBLE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00",
+      "language": "es",
+      "language_basis": "audio",
+      "sport": {},
+      "editorial_status": "approved",
+      "editorial_checked_at": "2026-12-16T00:50:15.138245+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-11-12T05:56:34Z"
+    },
+    "UCrpMfcQNog595v5gAS-oUsQ:eXp5AisiWxU": {
+      "videoId": "eXp5AisiWxU",
+      "channelId": "UCrpMfcQNog595v5gAS-oUsQ",
+      "title": "🔴 CANAL 26 EN VIVO EN 4K - Noticias internacionales",
+      "channelTitle": "Canal 26",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+    },
+    "UCcpE1fmG2qBZatj28bak2ng:HyuGqSkoeJg": {
+      "videoId": "HyuGqSkoeJg",
+      "channelId": "UCcpE1fmG2qBZatj28bak2ng",
+      "title": "Caracol Televisión EN VIVO 🔴 – Señal digital",
+      "channelTitle": "Caracol Televisión",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+    },
+    "UCLA_DiR1FfKNvjuUpBHmylQ:zY-ep8L9KGQ": {
+      "videoId": "zY-ep8L9KGQ",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "title": "Live Video from the International Space Station (Official NASA Stream)",
+      "channelTitle": "NASA",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+    },
+    "UC7QZIf0dta-XPXsp9Hv4dTw:b4tE5aKhtlg": {
+      "videoId": "b4tE5aKhtlg",
+      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw",
+      "title": "🔴DIRECTO | CANAL 24H | TODA LA ACTUALIDAD NACIONAL E INTERNACIONAL | RTVE Noticias",
+      "channelTitle": "RTVE Noticias",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "LIVE_EMBED_API_ELIGIBLE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00",
+      "language": "es",
+      "language_basis": "audio",
+      "sport": {},
+      "editorial_status": "approved",
+      "editorial_checked_at": "2026-12-16T00:50:15.138245+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-03-16T19:01:38Z"
+    },
+    "UCSQ2vulanpm-UYOzbDdu60A:0lHP7-dsT58": {
+      "videoId": "0lHP7-dsT58",
+      "channelId": "UCSQ2vulanpm-UYOzbDdu60A",
+      "title": "🔴 IPP TV AO VIVO | A sua TV Missionária | Programação 24h Online",
+      "channelTitle": "Igreja Presbiteriana de Pinheiros",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+    },
+    "UC0WYRNtJAVUxSA9iP7kIoTA:CP-xXCOW-WM": {
+      "videoId": "CP-xXCOW-WM",
+      "channelId": "UC0WYRNtJAVUxSA9iP7kIoTA",
+      "title": "🔴 CORINTHIANS X ATHLETICO-PR | AO VIVO | SUPERCOPA SUB-17 | JOGO AO VIVO COM IMAGENS DA NEO QUÍMICA",
+      "channelTitle": "Na Rede Oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+    },
+    "UCjbb_qVwWuA0MJgCKucBTFg:jQ98PydmGjA": {
+      "videoId": "jQ98PydmGjA",
+      "channelId": "UCjbb_qVwWuA0MJgCKucBTFg",
+      "title": "🔴 AO VIVO: Fabrício Bruno fala em títulos, Cruzeiro renova com Villalba e disputa Vitinho!",
+      "channelTitle": "Diário Celeste",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+    },
+    "UCVEMbhoUruPZD4sPfmQAuMQ:2EiUtdaKh4g": {
+      "videoId": "2EiUtdaKh4g",
+      "channelId": "UCVEMbhoUruPZD4sPfmQAuMQ",
+      "title": "Sorteios dos jogos Keno",
+      "channelTitle": "Keno Loteria",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+    },
+    "UC37R9R29MAwvrOBafYoBtow:vrF9aUslyFo": {
+      "videoId": "vrF9aUslyFo",
+      "channelId": "UC37R9R29MAwvrOBafYoBtow",
+      "title": "🔴 AO VIVO | Estrada da Rainha – Subida e Movimento em Balneário Camboriú SC | ConexãoDCTV + Roda FG",
+      "channelTitle": "ConexãoDCTV - Oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-14",
-    "used": 0
+    "day": "2026-12-15",
+    "used": 1
   }
 }
