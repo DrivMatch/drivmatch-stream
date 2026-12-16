@@ -1,79 +1,63 @@
 {
   "schema": 1,
-  "ended_video_ids": [],
+  "ended_video_ids": [
+    "Q7SaombjeDs",
+    "K6msIxkwna4",
+    "L32q32Msk5U",
+    "S1NMjSWA47s",
+    "FZ3GWFHnI-k",
+    "aoTei-siXM4",
+    "K9Uc4hDCOv0",
+    "5RNO9eKfu9M",
+    "mNMfHwXHiWY",
+    "Ko8dZWAkr8Q",
+    "dKFhLFS3qPU"
+  ],
   "api_calls": {
-    "channels": 2,
+    "channels": 3,
     "playlistItems": 32,
     "search": 1,
-    "videos": 7
+    "videos": 6
   },
   "read_quota": {
     "day": "2026-12-16",
-    "used": 83,
+    "used": 124,
     "available": 9450
   },
-  "run_utc": "2026-12-16T17:57:04.054382+00:00",
+  "run_utc": "2026-12-16T19:09:57.049638+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "all",
-      "country": "MO",
-      "term": null
+      "genre": "sports",
+      "country": "DE",
+      "term": "Sport",
+      "language": "de",
+      "dedicated_sports": true,
+      "modality": "broad"
     }
   ],
-  "candidates_total": 5022,
+  "candidates_total": 5088,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:Q7SaombjeDs",
-      "name": "ge tv (oficial)",
-      "code": "BR",
-      "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=Q7SaombjeDs",
-      "videoId": "Q7SaombjeDs",
-      "channelId": "UCgCKagVhzGnZcuP9bSMgMCg",
-      "title": "AO VIVO: PSG X MAMELODI SUNDOWNS | FINAL | MUNDIAL DE CLUBES FIFA | ge tv",
-      "channel_key": "br-getv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T15:00:10Z",
-      "region_restrictions": {
-        "allowed": [
-          "BR"
-        ]
-      },
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "event",
-        "modality": "other",
-        "images_evidence": "declared"
-      }
-    },
-    {
-      "id": "ytlive:K6msIxkwna4",
-      "name": "LiveNOW from FOX",
-      "code": "US",
+      "id": "ytlive:MLSEorKi-wM",
+      "name": "El Toro TV",
+      "code": "ES",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=K6msIxkwna4",
-      "videoId": "K6msIxkwna4",
-      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "LIVE: House hearing on U.S. competition with China",
-      "channel_key": "us-livenow-fox-youtube",
+      "url": "https://www.youtube.com/watch?v=MLSEorKi-wM",
+      "videoId": "MLSEorKi-wM",
+      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
+      "title": "🔴  DIRECTO | La Redacción Abierta",
+      "channel_key": "es-el-toro-tv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T15:11:51Z",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
+      "started_utc": "2026-12-16T18:28:10Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "en",
+      "language": "es",
       "language_basis": "audio"
     },
     {
@@ -88,10 +72,10 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T17:50:33Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -110,14 +94,14 @@
       "channel_key": "br-goat",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T17:45:12Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -130,67 +114,57 @@
       }
     },
     {
-      "id": "ytlive:L32q32Msk5U",
+      "id": "ytlive:coY7M3fBAEI",
+      "name": "ge tv (oficial)",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=coY7M3fBAEI",
+      "videoId": "coY7M3fBAEI",
+      "channelId": "UCgCKagVhzGnZcuP9bSMgMCg",
+      "title": "OS 11 JOGADORES MAIS FIÉIS DO FUTEBOL MUNDIAL! | 11+ | Tropa ge tv",
+      "channel_key": "br-getv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
+      "started_utc": "2026-12-16T19:00:11Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "football",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:fWJkQCBChY8",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=L32q32Msk5U",
-      "videoId": "L32q32Msk5U",
+      "url": "https://www.youtube.com/watch?v=fWJkQCBChY8",
+      "videoId": "fWJkQCBChY8",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴 AO VIVO: CENTRAL DE NOTÍCIAS | 16/12/2026",
+      "title": "🔴 AO VIVO: PODER EXPRESSO | 16/12/2026",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T16:28:54Z",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
+      "started_utc": "2026-12-16T18:41:52Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:S1NMjSWA47s",
-      "name": "Exitosa Noticias",
-      "title": "🔴🔵 EN VIVO EL ARRANQUE: ¿POR QUÉ FRACASÓ LA U?",
-      "code": "PE",
-      "genre": "sports",
-      "videoId": "S1NMjSWA47s",
-      "channelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T16:27:50Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "publisher_evidence": [
-        {
-          "publisher_site": "https://exitosanoticias.pe/",
-          "publisher_domain": "exitosanoticias.pe",
-          "youtube_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg",
-          "channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
-          "checked_at": "2026-12-14T01:54:24.552874+00:00",
-          "profile_checked_at": "2026-12-14T01:54:24.552874+00:00",
-          "criteria": "independent_directory_and_official_site_youtube_identity_v1",
-          "distribution_rights": "UNVERIFIED",
-          "directory_source": "https://iptv-org.github.io/api/channels.json",
-          "directory_entry": "ExitosaTV.pe",
-          "directory_day": 739966
-        }
-      ],
-      "editorial_status": "approved",
-      "language": "es",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
     },
     {
       "id": "ytlive:ipUztmxqJH0",
@@ -202,31 +176,10 @@
       "channelId": "UCzbMCXJWBPyHWA1E8BOHz2Q",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T03:59:17Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:FZ3GWFHnI-k",
-      "name": "Living Faith Church Worldwide",
-      "title": "MIDWEEK COMMUNION SERVICE | 16, DECEMBER 2026 | FAITH TABERNACLE, CANAANLAND OTA.",
-      "code": "NG",
-      "genre": "community",
-      "videoId": "FZ3GWFHnI-k",
-      "channelId": "UCyUKtrMdDilf74SPkCCKKtw",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T16:58:47Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -244,31 +197,10 @@
       "channelId": "UC5aATYG-mEny8VBUzf2TIjQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T15:50:05Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:aoTei-siXM4",
-      "name": "The PrimeTime",
-      "title": "🚨🚨 Lets SkyDive - Update from Go?? - Using OpenAIs new Computer Use!! Is it really that good?🚨🚨",
-      "code": "US",
-      "genre": "technology",
-      "videoId": "aoTei-siXM4",
-      "channelId": "UCUyeluBRhGPCW4rPe_UvBZQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T15:46:46Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -286,10 +218,10 @@
       "channelId": "UCvgfXK4nTYKudb0rFR6noLA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-15T17:00:15Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -302,27 +234,6 @@
       }
     },
     {
-      "id": "ytlive:K9Uc4hDCOv0",
-      "name": "LUZU TV",
-      "title": "PATRIA Y FAMILIA: FEDE POPGOLD, CAMI MAYAN, LUCAS SPADAFORA, ANITA ESPÓSITO, JULI CASTRO Y AGUSNETA",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "K9Uc4hDCOv0",
-      "channelId": "UCTHaNTsP7hsVgBxARZTuajw",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T16:45:46Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "es",
-      "language_basis": "audio"
-    },
-    {
       "id": "ytlive:uHQyQs0F5bs",
       "name": "剣持刀也",
       "title": "剣持刀也です【剣持刀也】",
@@ -332,10 +243,10 @@
       "channelId": "UCv1fFr156jc65EMiLbaLImw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T15:02:36Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -353,10 +264,10 @@
       "channelId": "UCWainKMJPyXikjekccFf3NA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T09:30:39Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -374,10 +285,10 @@
       "channelId": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T11:59:19Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -395,78 +306,15 @@
       "channelId": "UCPP3etACgdUWvizcES1dJ8Q",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T13:07:10Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
       "editorial_status": "approved",
       "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:5RNO9eKfu9M",
-      "name": "SaidSefa",
-      "title": "ERDOĞAN&#39;A NE OLDU?",
-      "code": "CA",
-      "genre": "entertainment",
-      "videoId": "5RNO9eKfu9M",
-      "channelId": "UCNg_N3cg93bzYTFnzmn-OLw",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T17:07:07Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "tr",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:mNMfHwXHiWY",
-      "name": "بدر العيدودي Badr Laidoudi",
-      "title": "تبون يهدد بالمواجهة العسكرية \\الجزائر تدعو لندن للاستثمار وتعزل المخزن\\المخزن يتحدى مدريد~الجزائر",
-      "code": "ES",
-      "genre": "news",
-      "videoId": "mNMfHwXHiWY",
-      "channelId": "UCkacxWq_hLHh0VZyBhzbsTQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T16:58:19Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:Ko8dZWAkr8Q",
-      "name": "Coluna do Fla",
-      "title": "🔴 PSG x MAMELODI SUNDOWNS | JOGO AO VIVO | COM IMAGENS DA CATAR | FINAL DO MUNDIAL DE CLUBES 2026",
-      "code": "BR",
-      "genre": "entertainment",
-      "videoId": "Ko8dZWAkr8Q",
-      "channelId": "UCOH0UtunvcOtBYvmHfHK3Nw",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T14:07:48Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "pt-BR",
       "language_basis": "audio"
     },
     {
@@ -479,45 +327,16 @@
       "channelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
+      "live_api_checked_at": "2026-12-16T19:09:57.049638+00:00",
       "started_utc": "2026-12-16T13:09:35Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
+      "expires_at": "2026-12-16T19:29:57.049638+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
       "editorial_status": "approved",
       "language": "ko",
       "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:dKFhLFS3qPU",
-      "name": "Dibrou Sports Brasil",
-      "title": "AO VIVO: AL-FAYHA X AL-NASSR LIGA SAUDITA DIRETO DO ESTÁDIO AL MAJMA&#39;AH SPORT CITY | NARRAÇÃO",
-      "code": "BR",
-      "genre": "sports",
-      "videoId": "dKFhLFS3qPU",
-      "channelId": "UCI6xsaYFLb2d9T9z4m6fCDw",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-16T17:57:04.054382+00:00",
-      "started_utc": "2026-12-16T15:32:43Z",
-      "region_restrictions": {
-        "blocked": [
-          "RU"
-        ]
-      },
-      "expires_at": "2026-12-16T18:17:04.054382+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "commentary_only",
-        "modality": "other"
-      }
     }
   ],
   "confirmed_external_lives": [],
@@ -526,22 +345,22 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-16",
-    "used": 2,
+    "used": 3,
     "available": 96
   },
   "watchlist_responded": 32,
-  "detail_batches": 7,
+  "detail_batches": 6,
   "discovered_live_links": [],
-  "confirmed_channels_for_review": 15,
+  "confirmed_channels_for_review": 8,
   "publisher_qualification": {
-    "sources_qualified": 17,
-    "live_sources_evaluated": 16,
-    "live_source_qualification_rate": 0.0625,
-    "sources_newly_qualified": 0,
-    "qualified_sources_live": 1,
-    "embedded_lives": 1,
+    "sources_qualified": 18,
+    "live_sources_evaluated": 8,
+    "live_source_qualification_rate": 0.0,
+    "sources_newly_qualified": 1,
+    "qualified_sources_live": 0,
+    "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 15,
+    "pending_sources": 8,
     "official_sites_available": 405,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -573,106 +392,107 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 13,
-    "proactive_profile_leads_checked": 0,
-    "proactive_qualified_sources": 16,
+    "profiles_refreshed": 2,
+    "proactive_profile_leads_checked": 2,
+    "proactive_qualified_sources": 18,
     "qualified_sources_monitored": 4,
-    "temporary_embeds": 15,
+    "temporary_embeds": 8,
     "sites_checked": [
       {
-        "url": "https://www.fisu.net/",
+        "url": "https://www.indycar.com/",
+        "country": "US",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.fifa.com/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.cafonline.com/",
         "country": "OTHER",
         "status": "TimeoutError",
         "identity_links": 0
       },
       {
-        "url": "https://www.fei.org/",
-        "country": "OTHER",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.paralympic.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.axn-asia.com/",
-        "country": "SG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sure.co.sh/",
-        "country": "SH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://viasathistory.si/",
-        "country": "SI",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://viasatnature.si/",
-        "country": "SI",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://zstv.sk/",
-        "country": "SK",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://detskyfest.sk/",
-        "country": "SK",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.slbc.gov.sl/",
-        "country": "SL",
-        "status": "gaierror",
-        "identity_links": 0
-      },
-      {
-        "url": "https://atvbase.live/",
-        "country": "SL",
-        "status": "gaierror",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sanmarinortv.sm/",
-        "country": "SM",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sunuyeuf.com/",
-        "country": "SN",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.telemusik.tv/",
-        "country": "SN",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://kgstv.wordpress.com/",
+        "url": "https://sntv.so/",
         "country": "SO",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.dbsuriname.com/",
+        "country": "SR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.sccn.tv/",
+        "country": "SR",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://ebcservice.wordpress.com/",
+        "country": "SS",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://jubaechotv.com.ss/",
+        "country": "SS",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.tvs.st/",
+        "country": "ST",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://radiocret.net/",
+        "country": "SV",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://radiomorazan.net/",
+        "country": "SV",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tvzabrze.pl/",
+        "country": "PL",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://viasatexplore.pl/",
+        "country": "PL",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.sg.inter.edu/",
+        "country": "PR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.triunfo969.fm/",
+        "country": "PR",
         "status": "REACHABLE",
         "identity_links": 0
       }
     ]
   },
   "discovery_decisions": {
-    "confirmed": 50
+    "confirmed": 8,
+    "ended": 7
   },
   "external_playback_policy": {
     "platform_or_territorial_restriction": 0,
@@ -682,84 +502,37 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 56,
-    "approved": 21,
-    "excluded": 31,
-    "pending": 4,
+    "confirmed_before_filter": 13,
+    "approved": 13,
+    "excluded": 0,
+    "pending": 0,
     "cached_exclusions": 0,
     "reasons": {
-      "games": 22,
+      "games": 0,
       "product_sales": 0,
       "course_and_mentoring_sales": 0,
       "other_commercial": 0,
       "PARLIAMENTARY_LIVE_RESTRICTED_REGION": 0,
       "PHILIPPINE_LANGUAGE_EXCLUDED": 0,
-      "INDIAN_LANGUAGE_EXCLUDED": 9,
+      "INDIAN_LANGUAGE_EXCLUDED": 0,
       "PARLIAMENTARY_KEYWORD_EXCLUDED": 0,
       "COMMISSION_KEYWORD_EXCLUDED": 0
     },
-    "held_video_ids": {
-      "f8GgUIexERs": "games",
-      "6gu6EA6J2KM": "pending",
-      "CC46CuHIvwM": "games",
-      "ItFK12h55Og": "games",
-      "6z-VsNQQuyk": "games",
-      "m4hsF_4cX8M": "games",
-      "dNOsXzPAna0": "games",
-      "mtJOSK8_tVQ": "INDIAN_LANGUAGE_EXCLUDED",
-      "FVn65lSVNyU": "games",
-      "5BtRSx5y0Ds": "games",
-      "O_nj-nn5YDI": "pending",
-      "nsEeJG0MkJQ": "games",
-      "ubm0th_mcQI": "games",
-      "4F_1J17a2yw": "games",
-      "eICHjzUYIJI": "games",
-      "w9VzZYdWqA0": "games",
-      "av0fS93Rm9U": "games",
-      "34ZskKl1zI8": "INDIAN_LANGUAGE_EXCLUDED",
-      "yZFvlGLut1g": "INDIAN_LANGUAGE_EXCLUDED",
-      "MSDolxKzZvY": "games",
-      "FXdoYBbiEoc": "games",
-      "g3g553VT1x0": "games",
-      "zsKD8eLT4YE": "games",
-      "wT7nzTb1ASg": "games",
-      "Es47VjHsvBE": "games",
-      "Geo1I58bZ-g": "games",
-      "2zj7AQnBzBI": "games",
-      "YdVi5szvj64": "pending",
-      "CmbUESLtXys": "INDIAN_LANGUAGE_EXCLUDED",
-      "-_SJj51e4ps": "pending",
-      "G2KsBGz3b5I": "INDIAN_LANGUAGE_EXCLUDED",
-      "fbfKUjk2G2U": "INDIAN_LANGUAGE_EXCLUDED",
-      "EPeD0e2Ofn8": "INDIAN_LANGUAGE_EXCLUDED",
-      "32BQfc4VK54": "INDIAN_LANGUAGE_EXCLUDED",
-      "IqJq10NTdL8": "INDIAN_LANGUAGE_EXCLUDED"
-    },
-    "excluded_languages": {
-      "en": 9,
-      "ur": 1,
-      "hi": 10,
-      "ja": 6,
-      "ta": 1,
-      "th": 1,
-      "bn": 3
-    },
+    "held_video_ids": {},
+    "excluded_languages": {},
     "languages": {
-      "pt-BR": 6,
-      "en": 8,
-      "es": 2,
+      "es": 1,
+      "pt-BR": 4,
+      "en": 4,
       "ja": 1,
       "ar": 1,
-      "ko": 2,
-      "tr": 1
+      "ko": 2
     },
     "categories": {
-      "sports": 5,
-      "news": 6,
+      "news": 5,
+      "sports": 3,
       "movies": 1,
-      "community": 1,
-      "entertainment": 5,
-      "technology": 1,
+      "entertainment": 2,
       "music": 1,
       "education": 1
     }
@@ -767,40 +540,38 @@
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
-    "event_claims_held": 2,
-    "quota_used_today": 1,
+    "searches_attempted": 1,
+    "event_claims_held": 0,
+    "quota_used_today": 2,
     "search_candidates": 0,
-    "published_sports_lives": 5,
+    "published_sports_lives": 3,
     "formats": {
-      "event": 1,
       "unverified_format": 2,
-      "program": 1,
-      "commentary_only": 1
+      "program": 1
     },
     "modalities": {
-      "other": 5
+      "other": 2,
+      "football": 1
     },
     "countries": {
-      "BR": 3,
-      "PE": 1,
+      "BR": 2,
       "US": 1
     },
-    "sources_monitored": 10,
+    "sources_monitored": 11,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 5
+    "eligible_embeds": 3
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-16T17:57:04.054382+00:00",
-    "last_verified_at": "2026-12-16T17:57:04.054382+00:00",
-    "verified_video_details": 307
+    "attempted_at": "2026-12-16T19:09:57.049638+00:00",
+    "last_verified_at": "2026-12-16T19:09:57.049638+00:00",
+    "verified_video_details": 273
   },
   "coverage": {
-    "returned_candidates": 308,
-    "confirmed_lives": 21,
-    "eligible_embeds": 21,
+    "returned_candidates": 274,
+    "confirmed_lives": 13,
+    "eligible_embeds": 13,
     "available_links": 0
   },
   "player_share": 1.0
