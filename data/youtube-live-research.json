@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T00:50:15.138245+00:00",
+  "updated_at": "2026-12-16T02:43:29.016941+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -877,7 +877,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCfYrK5JU5EznsnK3wQE7iIg:4CAmwaFJo6k": {
       "videoId": "4CAmwaFJo6k",
@@ -925,7 +925,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCzwTW6vgC7RcmxssUrGZnwA:zcwfIzEBi9E": {
       "videoId": "zcwfIzEBi9E",
@@ -973,7 +973,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -1009,7 +1009,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCVrKQMmA2ew9LFzeIDaOFgw:xycae87nLUU": {
       "videoId": "xycae87nLUU",
@@ -1249,7 +1249,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UC3ACLDxuy75577-GDItIgNA:_pfB2fqmt8Q": {
       "videoId": "_pfB2fqmt8Q",
@@ -1273,7 +1273,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCEEFEe66QI4ZQgONV-OETgg:BxFszmyUrXE": {
       "videoId": "BxFszmyUrXE",
@@ -1285,7 +1285,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
       "videoId": "Wl5vf4OdMq4",
@@ -1297,7 +1297,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCumLnAQDlMZ_CVbuGNwkgBg:_4XT92o4LyI": {
       "videoId": "_4XT92o4LyI",
@@ -1309,7 +1309,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCAjxSIXZsBVZIjKOu_7F0lw:TrO5TqxN2r8": {
       "videoId": "TrO5TqxN2r8",
@@ -1417,7 +1417,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCFgk2Q2mVO1BklRQhSv6p0w:rZtTUCxpPuI": {
       "videoId": "rZtTUCxpPuI",
@@ -1633,12 +1633,12 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00",
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00",
+      "editorial_status": "approved",
+      "editorial_checked_at": "2026-12-16T02:43:29.016941+00:00",
       "language": "es",
       "language_basis": "audio",
       "sport": {},
-      "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-16T00:50:15.138245+00:00",
       "playback_policy": "publisher_review_only",
       "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
@@ -1654,7 +1654,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCcpE1fmG2qBZatj28bak2ng:HyuGqSkoeJg": {
       "videoId": "HyuGqSkoeJg",
@@ -1666,7 +1666,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UCLA_DiR1FfKNvjuUpBHmylQ:zY-ep8L9KGQ": {
       "videoId": "zY-ep8L9KGQ",
@@ -1678,7 +1678,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UC7QZIf0dta-XPXsp9Hv4dTw:b4tE5aKhtlg": {
       "videoId": "b4tE5aKhtlg",
@@ -1690,12 +1690,12 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00",
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00",
+      "editorial_status": "approved",
+      "editorial_checked_at": "2026-12-16T02:43:29.016941+00:00",
       "language": "es",
       "language_basis": "audio",
       "sport": {},
-      "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-16T00:50:15.138245+00:00",
       "playback_policy": "publisher_review_only",
       "temporary_embed_policy": "public_youtube_embed",
       "region_restrictions": {},
@@ -1711,7 +1711,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UC0WYRNtJAVUxSA9iP7kIoTA:CP-xXCOW-WM": {
       "videoId": "CP-xXCOW-WM",
@@ -1747,7 +1747,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     },
     "UC37R9R29MAwvrOBafYoBtow:vrF9aUslyFo": {
       "videoId": "vrF9aUslyFo",
@@ -1759,11 +1759,23 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T00:50:15.138245+00:00"
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
+    },
+    "UC-qG7bd2BuARU7h4QYM5bSw:_8dZbFP5vfQ": {
+      "videoId": "_8dZbFP5vfQ",
+      "channelId": "UC-qG7bd2BuARU7h4QYM5bSw",
+      "title": "HORA DE EXPLICAR TUDO PRA VOCÊS DOS OCORRIDOS E DA QUESTÃO PÚBLICA ENVOLVIDA | VAMOS CONVERSAR",
+      "channelTitle": "LÉO BRASIL TV",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-16T02:43:29.016941+00:00"
     }
   },
   "api_meter": {
     "day": "2026-12-15",
-    "used": 1
+    "used": 2
   }
 }

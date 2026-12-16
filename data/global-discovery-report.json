@@ -43,43 +43,43 @@
   "errors": {
     "additional_world_country:UM": "HTTPError",
     "codeberg": "HTTPError",
-    "github:ar": "HTTPError",
     "github:education": "HTTPError",
-    "github:fr": "HTTPError",
-    "github:id": "HTTPError",
-    "github:ja": "HTTPError",
     "github:kids": "HTTPError",
     "github:movies": "HTTPError",
     "github:music": "HTTPError",
-    "github:news": "HTTPError",
     "github:sports": "HTTPError",
-    "github:uk": "HTTPError",
     "youtube": "ValueError"
   },
   "multilingual_searches": [
     {
+      "found": 0,
       "provider": "github:ja",
-      "status": "UNAVAILABLE"
+      "status": "OK"
     },
     {
+      "found": 0,
       "provider": "github:id",
-      "status": "UNAVAILABLE"
+      "status": "OK"
     },
     {
+      "found": 0,
       "provider": "github:ar",
-      "status": "UNAVAILABLE"
+      "status": "OK"
     },
     {
+      "found": 0,
       "provider": "github:uk",
-      "status": "UNAVAILABLE"
+      "status": "OK"
     },
     {
+      "found": 1,
       "provider": "github:fr",
-      "status": "UNAVAILABLE"
+      "status": "OK"
     },
     {
+      "found": 0,
       "provider": "github:news",
-      "status": "UNAVAILABLE"
+      "status": "OK"
     },
     {
       "provider": "github:sports",
@@ -125,9 +125,9 @@
       "status": "OK"
     }
   ],
-  "new_research_channel_records": 85,
-  "new_research_sources": 4,
-  "new_stream_alternatives_in_research": 5,
+  "new_research_channel_records": 0,
+  "new_research_sources": 0,
+  "new_stream_alternatives_in_research": 0,
   "note": "Research-only registry. No newly discovered URLs or repository links are automatically promoted into the playable catalog.",
   "official_publisher_pages": [
     {
@@ -206,7 +206,7 @@
   },
   "scheduled_local": "02:00 America/Sao_Paulo",
   "schema": 1,
-  "started_at_utc": "2026-12-16T01:02:45.623140+00:00",
+  "started_at_utc": "2026-12-16T02:56:01.187085+00:00",
   "state": "PARTIAL",
   "total_research_channels": 5767,
   "total_sources_recorded": 228

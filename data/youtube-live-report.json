@@ -7,10 +7,10 @@
   },
   "read_quota": {
     "day": "2026-12-15",
-    "used": 1,
+    "used": 2,
     "available": 50
   },
-  "run_utc": "2026-12-16T00:50:15.138245+00:00",
+  "run_utc": "2026-12-16T02:43:29.016941+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -24,7 +24,7 @@
       "term": "Atlético Mineiro TV ao vivo oficial"
     }
   ],
-  "candidates_total": 141,
+  "candidates_total": 142,
   "api_eligible_curated_lives": [
     {
       "id": "ytlive:h1NzJdYtQNc",
@@ -38,10 +38,10 @@
       "channel_key": "es-telemadrid-int-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-16T00:50:15.138245+00:00",
+      "live_api_checked_at": "2026-12-16T02:43:29.016941+00:00",
       "started_utc": "2026-11-12T05:56:34Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T02:50:15.138245+00:00",
+      "expires_at": "2026-12-16T04:43:29.016941+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -60,10 +60,10 @@
       "channel_key": "es-rtve-noticias",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-16T00:50:15.138245+00:00",
+      "live_api_checked_at": "2026-12-16T02:43:29.016941+00:00",
       "started_utc": "2026-03-16T19:01:38Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-16T02:50:15.138245+00:00",
+      "expires_at": "2026-12-16T04:43:29.016941+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -123,8 +123,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-16T00:50:15.138245+00:00",
-    "last_verified_at": "2026-12-16T00:50:15.138245+00:00",
+    "attempted_at": "2026-12-16T02:43:29.016941+00:00",
+    "last_verified_at": "2026-12-16T02:43:29.016941+00:00",
     "verified_video_details": 2
   },
   "coverage": {
