@@ -144793,6 +144793,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/saadarab2005hhihh/nordic-iptv-2027-teknisk-guide": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-16",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/sayed-development/iptv-pro": {
       "discovered_from": "gitlab",
       "first_seen": "2026-11-23",
