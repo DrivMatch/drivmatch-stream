@@ -1,13 +1,13 @@
 {
-  "community_candidates_research_only": 12857,
-  "curated_candidates": 8313,
+  "community_candidates_research_only": 12859,
+  "curated_candidates": 8271,
   "date_utc": "2026-12-17",
-  "expansion_exact_url_duplicates": 2411,
-  "expansion_passed": 203,
-  "expansion_tested": 247,
-  "expansion_unique_signals": 1877,
+  "expansion_exact_url_duplicates": 2407,
+  "expansion_passed": 199,
+  "expansion_tested": 240,
+  "expansion_unique_signals": 1834,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7113,
+  "not_tested_this_run": 7071,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -66,16 +66,16 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 46,
+  "published_added": 80,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5530,
-  "published_removed": 48,
-  "published_unchanged": 5484,
+  "published_healthy": 5582,
+  "published_removed": 28,
+  "published_unchanged": 5502,
   "schema": 1,
   "source_counts": {
     "broadcastatlas-official": 870,
     "coldopen-publisher": 94,
-    "doubo-public": 3156,
+    "doubo-public": 3109,
     "freecasthub": 98,
     "freetv-br": 6,
     "freetv-main": 1459,
@@ -100,9 +100,9 @@
     "iptv-org-uy": 9,
     "iptv-org-world": 8015,
     "m3uplayerpro-public": 1044,
-    "nanobuo-italy-research": 297,
+    "nanobuo-italy-research": 299,
     "nexonic-all": 4251,
-    "nexonic-open": 4168,
+    "nexonic-open": 4161,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
@@ -116,9 +116,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 97,
+  "teleonline_spain_passed": 99,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 358,
-  "tested_ok": 842
+  "tested_failed": 336,
+  "tested_ok": 864
 }
