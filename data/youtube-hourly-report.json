@@ -1,36 +1,54 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "aKiYSSFueig",
-    "4F9Puz_9Dao",
-    "kZLw-rzrkMc"
+    "4kLPFAO2lhI",
+    "6_tybDNSd3o"
   ],
   "api_calls": {
-    "channels": 6,
+    "channels": 1,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-16",
-    "used": 257,
+    "used": 296,
     "available": 9450
   },
-  "run_utc": "2026-12-17T05:49:24.833840+00:00",
+  "run_utc": "2026-12-17T07:47:39.992545+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "AU",
-      "term": "live FIFA fútbol",
-      "language": "en",
-      "dedicated_sports": true,
-      "modality": "football",
-      "video_category": "17"
+      "genre": "news",
+      "country": "PT",
+      "term": null,
+      "channelId": "UCpiCOeyRdCLh8vKXYQZjOeA"
     }
   ],
-  "candidates_total": 5353,
+  "candidates_total": 5379,
   "api_eligible_curated_lives": [
+    {
+      "id": "ytlive:6pUlCjjkq7k",
+      "name": "El Toro TV",
+      "code": "ES",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=6pUlCjjkq7k",
+      "videoId": "6pUlCjjkq7k",
+      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
+      "title": "🔴 DIRECTO | Mañanas en Libertad | 17 12 2026",
+      "channel_key": "es-el-toro-tv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
+      "started_utc": "2026-12-17T05:55:18Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "es",
+      "language_basis": "audio"
+    },
     {
       "id": "ytlive:oI-EuNSAIUQ",
       "name": "CNN Brasil — canal oficial",
@@ -43,10 +61,10 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-12-17T03:09:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -65,10 +83,10 @@
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-12-17T04:09:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -85,10 +103,10 @@
       "channelId": "UCns44B3GkzcG9k0objeyN_w",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-09-16T20:50:35Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -111,10 +129,10 @@
       "channelId": "UCO-g6h-thCD_ZApYnI4AmEg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-11-24T13:42:42Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -137,14 +155,14 @@
       "channelId": "UC-fzWbU1zavz77kP1gPPdSg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-11-24T13:36:11Z",
       "region_restrictions": {
         "blocked": [
           "IN"
         ]
       },
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -167,10 +185,10 @@
       "channelId": "UCEEFEe66QI4ZQgONV-OETgg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-11-19T11:37:01Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -193,10 +211,10 @@
       "channelId": "UC3yM6JHZSBlU8crXIDHK-kQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-02-09T09:22:31Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -219,10 +237,10 @@
       "channelId": "UCEEFEe66QI4ZQgONV-OETgg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-11-19T11:33:13Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -245,10 +263,10 @@
       "channelId": "UCtmrc-Mxdr6B8Xy3xpSPyzQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-11-17T22:25:12Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -271,10 +289,10 @@
       "channelId": "UCBzW2OZjxypv8BZv2ZJULJg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-11-30T14:26:47Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -297,10 +315,10 @@
       "channelId": "UCBzW2OZjxypv8BZv2ZJULJg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-11-25T12:36:57Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -323,10 +341,10 @@
       "channelId": "UCeeyg94JxFxnYz_KvXGfraQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2021-12-27T14:22:55Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -349,10 +367,10 @@
       "channelId": "UCWAssBLmJi9MNl6OgaW5p7w",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-12-04T08:00:07Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -375,10 +393,10 @@
       "channelId": "UC4Lp1tqrjwrbwDTYD5En0uQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2026-07-18T22:18:09Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -398,7 +416,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-16",
-    "used": 6,
+    "used": 7,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -414,10 +432,10 @@
       "channelId": "UCkfy8sPxqzT-z0tiDr4sqjg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-12-17T05:49:24.833840+00:00",
+      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
       "started_utc": "2025-01-10T23:52:14Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T06:09:24.833840+00:00",
+      "expires_at": "2026-12-17T08:07:39.992545+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "platform_or_territorial_restriction",
@@ -436,7 +454,7 @@
     "sources_qualified": 22,
     "live_sources_evaluated": 11,
     "live_source_qualification_rate": 0.0,
-    "sources_newly_qualified": 2,
+    "sources_newly_qualified": 0,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
@@ -472,106 +490,106 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 15,
-    "proactive_profile_leads_checked": 4,
+    "profiles_refreshed": 0,
+    "proactive_profile_leads_checked": 0,
     "proactive_qualified_sources": 22,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 12,
     "sites_checked": [
       {
-        "url": "https://www.gymnastics.sport/",
-        "country": "OTHER",
+        "url": "https://www.onesports.ph/",
+        "country": "PH",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.world.rugby/",
-        "country": "OTHER",
+        "url": "https://spikersturf.ph/schedule/",
+        "country": "PH",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://worldathletics.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
+        "url": "https://www.nascar.com/",
+        "country": "US",
+        "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.alinsen.tv/",
-        "country": "TN",
-        "status": "TimeoutError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://hopechannel.to/",
-        "country": "TO",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.dosttv.com/",
-        "country": "TR",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.dreamturk.com.tr/",
-        "country": "TR",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sankhyatv.com/",
-        "country": "TT",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.smashradiott.com/",
-        "country": "TT",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://tpum.org/",
-        "country": "TV",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.vivatv.com.tw/",
-        "country": "TW",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.wtvtw.com/",
-        "country": "TW",
-        "status": "ConnectionRefusedError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.barmedas.tv/",
-        "country": "TZ",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.christmandate.or.tz/",
-        "country": "TZ",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://equalympic.tv/",
+        "url": "https://espreso.tv/",
         "country": "UA",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://jameskawalyaministries.org/",
+        "country": "UG",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://jananschools.com/",
+        "country": "UG",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://futurism.com/",
+        "country": "US",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://g4tv.com/",
+        "country": "US",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.pazlanuevaradio.info/",
+        "country": "UY",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.perfiles.uy/",
+        "country": "UY",
+        "status": "RemoteDisconnected",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nablustv.net/",
+        "country": "PS",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.pbc.ps/",
+        "country": "PS",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://adalmada.org/",
+        "country": "PT",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://africa.rtp.pt/",
+        "country": "PT",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://palauwaveradio.com/",
+        "country": "PW",
         "status": "REACHABLE",
         "identity_links": 0
       }
     ]
   },
   "discovery_decisions": {
-    "confirmed": 22
+    "confirmed": 13
   },
   "external_playback_policy": {
     "platform_or_territorial_restriction": 1,
@@ -581,10 +599,10 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 24,
-    "approved": 15,
+    "confirmed_before_filter": 16,
+    "approved": 16,
     "excluded": 0,
-    "pending": 9,
+    "pending": 0,
     "cached_exclusions": 0,
     "reasons": {
       "games": 0,
@@ -597,36 +615,27 @@
       "PARLIAMENTARY_KEYWORD_EXCLUDED": 0,
       "COMMISSION_KEYWORD_EXCLUDED": 0
     },
-    "held_video_ids": {
-      "BEnU1JJw3WA": "pending",
-      "7N40FvMDcng": "pending",
-      "EwysujUfMoA": "pending",
-      "I3BT0bNl4Cw": "pending",
-      "PcV0I7NP1OE": "pending",
-      "H_-6eEy8G94": "pending",
-      "Z4MbFXc8KzM": "pending",
-      "C5MmGoVEoRs": "pending",
-      "NayxXWU8390": "pending"
-    },
+    "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
+      "es": 1,
       "pt-BR": 2,
       "en": 9,
       "it": 1,
       "id": 3
     },
     "categories": {
-      "news": 2,
+      "news": 3,
       "sports": 13
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
-    "event_claims_held": 9,
+    "searches_attempted": 0,
+    "event_claims_held": 0,
     "quota_used_today": 3,
-    "search_candidates": 22,
+    "search_candidates": 0,
     "published_sports_lives": 13,
     "formats": {
       "unverified_format": 13
@@ -652,15 +661,15 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-17T05:49:24.833840+00:00",
-    "last_verified_at": "2026-12-17T05:49:24.833840+00:00",
-    "verified_video_details": 279
+    "attempted_at": "2026-12-17T07:47:39.992545+00:00",
+    "last_verified_at": "2026-12-17T07:47:39.992545+00:00",
+    "verified_video_details": 271
   },
   "coverage": {
-    "returned_candidates": 280,
-    "confirmed_lives": 15,
-    "eligible_embeds": 14,
+    "returned_candidates": 272,
+    "confirmed_lives": 16,
+    "eligible_embeds": 15,
     "available_links": 1
   },
-  "player_share": 0.9333
+  "player_share": 0.9375
 }
