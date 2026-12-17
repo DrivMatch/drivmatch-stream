@@ -1,56 +1,139 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "kZh3O3cBZOY",
-    "aoAyuzc0zqY",
-    "X2uxn92PXMA"
+    "BVDGYC5o5tk",
+    "VUwz3v7TF-c",
+    "ZISeYg1pDM8",
+    "ZVgJEDxsIDs"
   ],
   "api_calls": {
-    "channels": 5,
+    "channels": 3,
     "playlistItems": 32,
     "search": 1,
-    "videos": 7
+    "videos": 6
   },
   "read_quota": {
     "day": "2026-12-17",
-    "used": 127,
+    "used": 168,
     "available": 9450
   },
-  "run_utc": "2026-12-17T18:25:47.569355+00:00",
+  "run_utc": "2026-12-17T20:00:02.686299+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "MX",
-      "term": "fútbol",
-      "language": "es",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "genre": "news",
+      "country": "ES",
+      "term": null,
+      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw"
     }
   ],
-  "candidates_total": 5752,
+  "candidates_total": 5821,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:VUwz3v7TF-c",
-      "name": "SBT News — ao vivo oficial",
-      "code": "BR",
+      "id": "ytlive:b4tE5aKhtlg",
+      "name": "RTVE Noticias",
+      "code": "ES",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=VUwz3v7TF-c",
-      "videoId": "VUwz3v7TF-c",
-      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴 AO VIVO: CENTRAL DE NOTÍCIAS, com Amanda Klein | SBT NEWS",
-      "channel_key": "br-sbtnews-youtube",
+      "url": "https://www.youtube.com/watch?v=b4tE5aKhtlg",
+      "videoId": "b4tE5aKhtlg",
+      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw",
+      "title": "🔴DIRECTO | CANAL 24H | TODA LA ACTUALIDAD NACIONAL E INTERNACIONAL | RTVE Noticias",
+      "channel_key": "es-rtve-noticias",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
-      "started_utc": "2026-12-17T16:15:51Z",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-03-16T19:01:38Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "es",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:5_xvihDAD7Q",
+      "name": "RTVE Noticias",
+      "code": "ES",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=5_xvihDAD7Q",
+      "videoId": "5_xvihDAD7Q",
+      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw",
+      "title": "La Comentada |6| Enlorquecidos, con Manuel Francisco Reina | RTVE Noticias",
+      "channel_key": "es-rtve-noticias",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:30:06Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "es",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:WjxmS2yAYDg",
+      "name": "Xsports Brasil — lives oficiais",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=WjxmS2yAYDg",
+      "videoId": "WjxmS2yAYDg",
+      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
+      "title": "AO VIVO: REAL MADRID X VALENCIA | EUROLIGA DE BASQUETE",
+      "channel_key": "br-xsports",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:30:36Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
-      "language_basis": "audio"
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "basketball",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:dDyBMrn36oE",
+      "name": "Xsports Brasil — lives oficiais",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=dDyBMrn36oE",
+      "videoId": "dDyBMrn36oE",
+      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
+      "title": "AO VIVO: MILANO X FENERBAHCE | LIGA DOS CAMPEÕES DE VÔLEI FEMININO",
+      "channel_key": "br-xsports",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:20:49Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "volleyball",
+        "claims_event": false
+      }
     },
     {
       "id": "ytlive:B1Biub5CiZ4",
@@ -64,14 +147,14 @@
       "channel_key": "br-getv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T18:15:10Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -95,14 +178,14 @@
       "channel_key": "br-getv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T18:00:09Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -113,6 +196,28 @@
         "modality": "other",
         "claims_event": false
       }
+    },
+    {
+      "id": "ytlive:_SH5mgNhsZA",
+      "name": "El Toro TV",
+      "code": "ES",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=_SH5mgNhsZA",
+      "videoId": "_SH5mgNhsZA",
+      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
+      "title": "🔴  DIRECTO | La Redacción Abierta",
+      "channel_key": "es-el-toro-tv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T18:26:47Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "es",
+      "language_basis": "audio"
     },
     {
       "id": "ytlive:wdtWTiGPkew",
@@ -126,37 +231,15 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T17:50:55Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:BVDGYC5o5tk",
-      "name": "Observador",
-      "code": "PT",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=BVDGYC5o5tk",
-      "videoId": "BVDGYC5o5tk",
-      "channelId": "UC35F6ktZodINwjQZjuwLcjg",
-      "title": "Bruno Nunes, Pedro Vaz e os ocupas | E o Vencedor É…",
-      "channel_key": "pt-observador",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
-      "started_utc": "2026-12-17T18:13:41Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-PT",
-      "language_basis": "portuguese_and_country"
     },
     {
       "id": "ytlive:hs5DuwjMhUo",
@@ -170,14 +253,14 @@
       "channel_key": "br-goat",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T17:45:14Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -201,14 +284,14 @@
       "channel_key": "br-cazetv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T17:58:53Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -232,14 +315,14 @@
       "channel_key": "br-cazetv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T17:58:28Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -263,14 +346,14 @@
       "channel_key": "br-cazetv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T17:58:17Z",
       "region_restrictions": {
         "allowed": [
           "BR"
         ]
       },
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -283,39 +366,273 @@
       }
     },
     {
-      "id": "ytlive:ZISeYg1pDM8",
-      "name": "MRTV",
-      "title": "𝗝𝗢𝗨𝗥𝗡𝗔𝗟-𝗙𝗥𝗔𝗡𝗖𝗔𝗜𝗦 |𝟭𝟵𝗛𝟬𝟬| 𝟭𝟳 𝗗𝗘𝗖𝗘𝗠𝗕𝗥𝗘 𝟮𝟬𝟮𝟲",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "ZISeYg1pDM8",
-      "channelId": "UCuOej_TortvdHqtv7H6Kwog",
-      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
-      "started_utc": "2026-12-17T17:59:56Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "id": "ytlive:6iO7gtkglZ8",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=6iO7gtkglZ8",
+      "videoId": "6iO7gtkglZ8",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): INTER ESCALDES X AGF FODBOLD | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "publisher_evidence": [
-        {
-          "publisher_site": "https://mrtvtchad.com/",
-          "publisher_domain": "mrtvtchad.com",
-          "youtube_url": "https://www.youtube.com/@mrtvtchad",
-          "channel_id": "UCuOej_TortvdHqtv7H6Kwog",
-          "checked_at": "2026-12-17T01:07:15.592742+00:00",
-          "profile_checked_at": "2026-12-17T01:07:15.592742+00:00",
-          "criteria": "independent_directory_and_official_site_youtube_identity_v1",
-          "distribution_rights": "UNVERIFIED",
-          "directory_source": "https://iptv-org.github.io/api/channels.json",
-          "directory_entry": "MRTV.td",
-          "directory_day": 739967
-        }
-      ],
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:31:43Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "fr",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:4yG-bKeN268",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=4yG-bKeN268",
+      "videoId": "4yG-bKeN268",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): TWENTE X KAIRAT | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:31:31Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:EZmcIAgptG8",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=EZmcIAgptG8",
+      "videoId": "EZmcIAgptG8",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): BORAC X RIGA FC | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:31:12Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:fWxZbKPvuo4",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=fWxZbKPvuo4",
+      "videoId": "fWxZbKPvuo4",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): PAFOS X HEARTS | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:30:16Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:wCMGBivn7aY",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=wCMGBivn7aY",
+      "videoId": "wCMGBivn7aY",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): LUGANO X SINT-TRUIDEN | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:30:15Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:pDaVOvzMXto",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=pDaVOvzMXto",
+      "videoId": "pDaVOvzMXto",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): ESTRELA VERMELHA X TRABZONSPOR | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:30:15Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:u4tKzOIIdDI",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=u4tKzOIIdDI",
+      "videoId": "u4tKzOIIdDI",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): KAUNO ŽALGIRIS X FREIBURG | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:30:13Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:tiHGQ4oSyHw",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=tiHGQ4oSyHw",
+      "videoId": "tiHGQ4oSyHw",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO (SOM AMBIENTE): NORDSJAELLAND X KUPS | CONFERENCE LEAGUE 26/27 | 6ª RODADA",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T19:30:12Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:HblDFKGmHwA",
+      "name": "SBT News — ao vivo oficial",
+      "code": "BR",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=HblDFKGmHwA",
+      "videoId": "HblDFKGmHwA",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "🔴 AO VIVO: PODER EXPRESSO | 17/12/2026",
+      "channel_key": "br-sbtnews-youtube",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
+      "started_utc": "2026-12-17T18:53:21Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
       "language_basis": "audio"
     },
     {
@@ -328,36 +645,10 @@
       "channelId": "UCrFHJ6hbeSD7CjFIh5BfndQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T12:29:42Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "es",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "football",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:ZVgJEDxsIDs",
-      "name": "La Radio Redonda",
-      "title": "ALÓ FÚTBOL I LA RADIO REDONDA I EN VIVO",
-      "code": "OTHER",
-      "genre": "sports",
-      "videoId": "ZVgJEDxsIDs",
-      "channelId": "UCA1zkrBEQYg3peShya6Z_yA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
-      "started_utc": "2026-12-17T17:05:45Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -380,10 +671,10 @@
       "channelId": "UCz_GQfPwA9vlsW61Fb6DoRA",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T17:28:58Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -401,10 +692,10 @@
       "channelId": "UCrhTka_vGfNyTzeydnJv0Qg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T18:06:42Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -422,10 +713,10 @@
       "channelId": "UCufIax9PIU1HY-mdXaIRgcQ",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-14T16:16:58Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -445,11 +736,11 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-17",
-    "used": 3,
+    "used": 4,
     "available": 96
   },
   "watchlist_responded": 32,
-  "detail_batches": 7,
+  "detail_batches": 6,
   "discovered_live_links": [
     {
       "id": "ytlive:Ux9Bnqez33M",
@@ -461,10 +752,10 @@
       "channelId": "UCwqMDh-_e41aXui7UF6hwsg",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-12-17T18:25:47.569355+00:00",
+      "live_api_checked_at": "2026-12-17T20:00:02.686299+00:00",
       "started_utc": "2026-12-17T17:48:15Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T18:45:47.569355+00:00",
+      "expires_at": "2026-12-17T20:20:02.686299+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "platform_or_territorial_restriction",
@@ -478,16 +769,16 @@
       }
     }
   ],
-  "confirmed_channels_for_review": 6,
+  "confirmed_channels_for_review": 5,
   "publisher_qualification": {
-    "sources_qualified": 29,
-    "live_sources_evaluated": 7,
-    "live_source_qualification_rate": 0.1429,
+    "sources_qualified": 33,
+    "live_sources_evaluated": 5,
+    "live_source_qualification_rate": 0.0,
     "sources_newly_qualified": 4,
-    "qualified_sources_live": 1,
-    "embedded_lives": 1,
+    "qualified_sources_live": 0,
+    "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 6,
+    "pending_sources": 5,
     "official_sites_available": 401,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -519,106 +810,107 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 9,
-    "proactive_profile_leads_checked": 5,
-    "proactive_qualified_sources": 28,
+    "profiles_refreshed": 5,
+    "proactive_profile_leads_checked": 6,
+    "proactive_qualified_sources": 33,
     "qualified_sources_monitored": 4,
-    "temporary_embeds": 5,
+    "temporary_embeds": 4,
     "sites_checked": [
       {
-        "url": "https://www.ijf.org/",
+        "url": "https://www.ittf.com/",
         "country": "OTHER",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.thefa.com/",
+        "country": "GB",
+        "status": "REACHABLE",
+        "identity_links": 2
+      },
+      {
+        "url": "https://www.cbf.com.br/",
+        "country": "BR",
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://www.worldaquatics.com/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.worldtabletennis.com/",
-        "country": "SG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.bjoern-schulz-stiftung.de/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.apho.gr/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://xn--80aesfpebagmfblc0a.xn--p1ai/",
-        "country": null,
-        "status": "TimeoutError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://exoduscry.com/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://billieholiday.com/",
+        "url": "https://fridaysforfuture.se/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://www.miga.org/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.tiff-jp.net/",
+        "url": "https://shaneofearghail.com/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.floatingfast.com/",
+        "url": "https://openssf.org/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.robertgouveia.com/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://dentistadafamilia.pt/",
+        "url": "https://www.extraliscio.it/",
         "country": null,
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://princecourt.com/",
+        "url": "https://www.mentholatum.com/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://meta.wikimedia.org/",
+        "url": "https://www.axelstivoli.com/",
         "country": null,
         "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://back4blood.com/",
+        "country": null,
+        "status": "ValueError",
         "identity_links": 0
+      },
+      {
+        "url": "https://naaga.co/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.awo-unterfranken.de/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.buddy.unicredit.com/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://nablagomira.ru/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://whispersredasmr.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 2
       }
     ]
   },
   "discovery_decisions": {
-    "confirmed": 50
+    "confirmed": 5,
+    "ended": 1
   },
   "external_playback_policy": {
     "platform_or_territorial_restriction": 1,
@@ -628,11 +920,11 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 60,
-    "approved": 16,
+    "confirmed_before_filter": 26,
+    "approved": 26,
     "excluded": 0,
-    "pending": 44,
-    "cached_exclusions": 2,
+    "pending": 0,
+    "cached_exclusions": 1,
     "reasons": {
       "games": 0,
       "product_sales": 0,
@@ -645,109 +937,61 @@
       "COMMISSION_KEYWORD_EXCLUDED": 0
     },
     "held_video_ids": {
-      "4wutTZdXTaw": "PARLIAMENTARY_KEYWORD_EXCLUDED",
-      "2J4dQ2ePo3I": "PARLIAMENTARY_KEYWORD_EXCLUDED",
-      "a_5TvXR3kHQ": "pending",
-      "LsMDwV34QJo": "pending",
-      "oAuDSURiOys": "pending",
-      "WHeS2zr3X_8": "pending",
-      "PIGAajrkPGM": "pending",
-      "CazEajRaigs": "pending",
-      "aLQYlzUx8Ak": "pending",
-      "njc-H25AIaE": "pending",
-      "kgjCyBa63fE": "pending",
-      "MDslbgR4tec": "pending",
-      "_dm5FtID0bw": "pending",
-      "Hf_NOyfBPCc": "pending",
-      "CcS0RjAlxxg": "pending",
-      "hM2euJoRPCA": "pending",
-      "DgyxYEfVviU": "pending",
-      "VGPQNigeIQ4": "pending",
-      "bCEXt9EyDyc": "pending",
-      "8eyPuxyn22Q": "pending",
-      "mI8UEngTwWw": "pending",
-      "JV0LI9Hz5zs": "pending",
-      "YUOwb6RgCT0": "pending",
-      "OzhIaqZ5Iks": "pending",
-      "9eMixXo4WtM": "pending",
-      "xEf6COQADco": "pending",
-      "e8ZDxTd_Yas": "pending",
-      "BJ28ospXLZA": "pending",
-      "pRyEJsFD83A": "pending",
-      "uhyraMUhEao": "pending",
-      "_CdgUM4TVog": "pending",
-      "nP4ftOY3iqs": "pending",
-      "Mb45DEcxht0": "pending",
-      "xYgKZXj0HfM": "pending",
-      "V_aLkfPcCCg": "pending",
-      "S_kF79TlJe4": "pending",
-      "p3TrBYw3utA": "pending",
-      "0b6aEN9WZT4": "pending",
-      "Suztda14SXI": "pending",
-      "MmZCUGmzC28": "pending",
-      "68XNVgiaojY": "pending",
-      "6GIKgMkIkh0": "pending",
-      "C2g4fz69Nd8": "pending",
-      "UwoslJm7mkI": "pending",
-      "Yf6EwpmEe1A": "pending",
-      "7YSsYWHc6ws": "pending"
+      "4wutTZdXTaw": "PARLIAMENTARY_KEYWORD_EXCLUDED"
     },
     "excluded_languages": {
-      "en": 1,
-      "pt-BR": 1
+      "en": 1
     },
     "languages": {
-      "pt-BR": 8,
-      "pt-PT": 1,
-      "fr": 1,
-      "es": 4,
+      "es": 6,
+      "pt-BR": 18,
       "en": 2
     },
     "categories": {
-      "news": 3,
-      "sports": 10,
-      "entertainment": 3
+      "news": 5,
+      "sports": 19,
+      "entertainment": 2
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
-    "event_claims_held": 44,
+    "searches_attempted": 0,
+    "event_claims_held": 0,
     "quota_used_today": 2,
-    "search_candidates": 50,
-    "published_sports_lives": 10,
+    "search_candidates": 0,
+    "published_sports_lives": 19,
     "formats": {
-      "unverified_format": 10
+      "unverified_format": 19
     },
     "modalities": {
-      "volleyball": 1,
-      "other": 5,
-      "football": 4
+      "basketball": 1,
+      "volleyball": 2,
+      "other": 13,
+      "football": 3
     },
     "countries": {
-      "BR": 6,
+      "BR": 16,
       "CO": 1,
-      "OTHER": 1,
       "US": 1,
       "ES": 1
     },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 9
+    "eligible_embeds": 18
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-17T18:25:47.569355+00:00",
-    "last_verified_at": "2026-12-17T18:25:47.569355+00:00",
-    "verified_video_details": 305
+    "attempted_at": "2026-12-17T20:00:02.686299+00:00",
+    "last_verified_at": "2026-12-17T20:00:02.686299+00:00",
+    "verified_video_details": 268
   },
   "coverage": {
-    "returned_candidates": 306,
-    "confirmed_lives": 16,
-    "eligible_embeds": 15,
+    "returned_candidates": 269,
+    "confirmed_lives": 26,
+    "eligible_embeds": 25,
     "available_links": 1
   },
-  "player_share": 0.9375
+  "player_share": 0.9615
 }
