@@ -1,48 +1,49 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "4kLPFAO2lhI",
-    "6_tybDNSd3o"
+    "6pUlCjjkq7k"
   ],
   "api_calls": {
-    "channels": 1,
+    "channels": 4,
     "playlistItems": 32,
     "search": 1,
-    "videos": 6
+    "videos": 7
   },
   "read_quota": {
-    "day": "2026-12-16",
-    "used": 296,
+    "day": "2026-12-17",
+    "used": 43,
     "available": 9450
   },
-  "run_utc": "2026-12-17T07:47:39.992545+00:00",
+  "run_utc": "2026-12-17T12:59:21.122177+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "news",
-      "country": "PT",
-      "term": null,
-      "channelId": "UCpiCOeyRdCLh8vKXYQZjOeA"
+      "genre": "sports",
+      "country": "BR",
+      "term": "futebol",
+      "language": "pt",
+      "dedicated_sports": true,
+      "modality": "broad"
     }
   ],
-  "candidates_total": 5379,
+  "candidates_total": 5536,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:6pUlCjjkq7k",
+      "id": "ytlive:UaOteZEWAqE",
       "name": "El Toro TV",
       "code": "ES",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=6pUlCjjkq7k",
-      "videoId": "6pUlCjjkq7k",
+      "url": "https://www.youtube.com/watch?v=UaOteZEWAqE",
+      "videoId": "UaOteZEWAqE",
       "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-      "title": "🔴 DIRECTO | Mañanas en Libertad | 17 12 2026",
+      "title": "🔴 DIRECTO | Dando Caña | 17/12/2026",
       "channel_key": "es-el-toro-tv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-12-17T05:55:18Z",
+      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
+      "started_utc": "2026-12-17T10:52:09Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
+      "expires_at": "2026-12-17T13:19:21.122177+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -50,21 +51,21 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:oI-EuNSAIUQ",
+      "id": "ytlive:-nsoYIRRhcY",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=oI-EuNSAIUQ",
-      "videoId": "oI-EuNSAIUQ",
+      "url": "https://www.youtube.com/watch?v=-nsoYIRRhcY",
+      "videoId": "-nsoYIRRhcY",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN MADRUGADA - 17/12/2026",
+      "title": "AO VIVO: FACHIN ENVIA CASO MORAES E MENDONÇA À PGR | LIVE CNN",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-12-17T03:09:41Z",
+      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
+      "started_utc": "2026-12-17T11:48:56Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
+      "expires_at": "2026-12-17T13:19:21.122177+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -72,21 +73,21 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:wBPq3NmXlvs",
+      "id": "ytlive:F5wYEBHA7So",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=wBPq3NmXlvs",
-      "videoId": "wBPq3NmXlvs",
+      "url": "https://www.youtube.com/watch?v=F5wYEBHA7So",
+      "videoId": "F5wYEBHA7So",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "SBT NOTÍCIAS | 17/12/2026",
+      "title": "🔴 AO VIVO: NEWS MANHÃ, com Nathalia Fruet | SBT NEWS",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-12-17T04:09:41Z",
+      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
+      "started_utc": "2026-12-17T11:26:42Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
+      "expires_at": "2026-12-17T13:19:21.122177+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -94,19 +95,19 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:5FOxrzVMBbA",
-      "name": "Peak Fighting",
-      "title": "🔴 LIVE MMA 24/7 • BRUTAL KNOCKOUTS &amp; SUBMISSIONS! | Peak Fighting Full Events PFC 29-32",
-      "code": "US",
+      "id": "ytlive:t3pd_WvDq6k",
+      "name": "Tribün Plan",
+      "title": "🔴LIVE Football Scores 24/7 ⚽ Premier League · LaLiga · Serie A · Bundesliga · Süper Lig · UCL · NBA",
+      "code": "TR",
       "genre": "sports",
-      "videoId": "5FOxrzVMBbA",
-      "channelId": "UCns44B3GkzcG9k0objeyN_w",
+      "videoId": "t3pd_WvDq6k",
+      "channelId": "UCSvUBv1Vvy-CiuGYwIVzw3Q",
       "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-09-16T20:50:35Z",
+      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
+      "started_utc": "2026-12-17T12:00:30Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
+      "expires_at": "2026-12-17T13:19:21.122177+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "provider": "youtube",
       "playback_basis": "public_youtube_embed",
@@ -115,297 +116,7 @@
       "language_basis": "audio",
       "sport": {
         "kind": "unverified_format",
-        "modality": "combat",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:lD0GzMHFyUY",
-      "name": "SPORTS HUB",
-      "title": "RE-LIVE | Abu Dhabi T10 League Season 10 2026 | All Matches | Non Stop Action | ZU1K",
-      "code": "US",
-      "genre": "sports",
-      "videoId": "lD0GzMHFyUY",
-      "channelId": "UCO-g6h-thCD_ZApYnI4AmEg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-11-24T13:42:42Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "declared",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:oiwAHRHrDo4",
-      "name": "Sports Central by DRM",
-      "title": "RE-LIVE | Abu Dhabi T10 League Season 10 2026 | All Matches | Non Stop Action | ZU1K",
-      "code": "US",
-      "genre": "sports",
-      "videoId": "oiwAHRHrDo4",
-      "channelId": "UC-fzWbU1zavz77kP1gPPdSg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-11-24T13:36:11Z",
-      "region_restrictions": {
-        "blocked": [
-          "IN"
-        ]
-      },
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:mq0iiwiH5_8",
-      "name": "APT Sports",
-      "title": "LIVE: Gabriel, David Raya, Mosquera, Eze and Ødegaard Lead Arsenal Training Session | APT Sports",
-      "code": "GB",
-      "genre": "sports",
-      "videoId": "mq0iiwiH5_8",
-      "channelId": "UCEEFEe66QI4ZQgONV-OETgg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-11-19T11:37:01Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "declared",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:smcQvzsh5Qo",
-      "name": "QSVS - Qui Studio a Voi Stadio - TELELOMBARDIA",
-      "title": "STREAMING TOP CALCIO 24 HD",
-      "code": "IT",
-      "genre": "sports",
-      "videoId": "smcQvzsh5Qo",
-      "channelId": "UC3yM6JHZSBlU8crXIDHK-kQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-02-09T09:22:31Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "it",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:BxFszmyUrXE",
-      "name": "APT Sports",
-      "title": "LIVE: Kylian Mbappe, Jude Bellingham, Konate and Yan Diomandé Lead Real Madrid Training | APT Sports",
-      "code": "GB",
-      "genre": "sports",
-      "videoId": "BxFszmyUrXE",
-      "channelId": "UCEEFEe66QI4ZQgONV-OETgg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-11-19T11:33:13Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "declared",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:odM5RtzPBLU",
-      "name": "MatchRadar - World football live",
-      "title": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
-      "code": "NO",
-      "genre": "sports",
-      "videoId": "odM5RtzPBLU",
-      "channelId": "UCtmrc-Mxdr6B8Xy3xpSPyzQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-11-17T22:25:12Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:5nXgYlHwJ9s",
-      "name": "Galeri 12",
-      "title": "🔴 KABAR MANTAP TIMNAS! Indonesia jadi tuan rumah piala ASIA, Luis Milla kembali latih Timnas",
-      "code": "ID",
-      "genre": "sports",
-      "videoId": "5nXgYlHwJ9s",
-      "channelId": "UCBzW2OZjxypv8BZv2ZJULJg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-11-30T14:26:47Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "id",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:ZGbgcN7KqwE",
-      "name": "Galeri 12",
-      "title": "🔴PSSI UMUMKAN PENGGANTI JHON HERDMAN! Vietnam akui kualitas Timnas Indonesia di ASEAN paling unggul",
-      "code": "ID",
-      "genre": "sports",
-      "videoId": "ZGbgcN7KqwE",
-      "channelId": "UCBzW2OZjxypv8BZv2ZJULJg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-11-25T12:36:57Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "id",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:m2sOuMpkPKo",
-      "name": "Golfclub Donau-Riss e.V.",
-      "title": "Golfclub Donau-Riss e.V. Ehingen-Rißtissen - Kamera 1 Nordwest",
-      "code": "DE",
-      "genre": "sports",
-      "videoId": "m2sOuMpkPKo",
-      "channelId": "UCeeyg94JxFxnYz_KvXGfraQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2021-12-27T14:22:55Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:XaR_vdx_Qxk",
-      "name": "KRISIS NUSANTARA",
-      "title": "MALAYSIA DITOLAK! HAJIME MORIYASU RESMI TEKEN KONTRAK LATIH TIMNAS U20, NOVA OUT, TARGET JUARA ASIA!",
-      "code": "ID",
-      "genre": "sports",
-      "videoId": "XaR_vdx_Qxk",
-      "channelId": "UCWAssBLmJi9MNl6OgaW5p7w",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-12-04T08:00:07Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "id",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:XAa2ofHnYyY",
-      "name": "Energy Padel Cancha 1",
-      "title": "Energy Padel Cancha 1",
-      "code": "OTHER",
-      "genre": "sports",
-      "videoId": "XAa2ofHnYyY",
-      "channelId": "UC4Lp1tqrjwrbwDTYD5En0uQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2026-07-18T22:18:09Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "regional",
+        "modality": "football",
         "claims_event": false
       }
     }
@@ -415,50 +126,23 @@
   "errors": [],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
-    "day": "2026-12-16",
-    "used": 7,
+    "day": "2026-12-17",
+    "used": 1,
     "available": 96
   },
   "watchlist_responded": 32,
-  "detail_batches": 6,
-  "discovered_live_links": [
-    {
-      "id": "ytlive:KtbQKJF0Ads",
-      "name": "LifeSport Athletics",
-      "title": "Lifesport Lincolnshire Paddle Court 1",
-      "code": "OTHER",
-      "genre": "sports",
-      "videoId": "KtbQKJF0Ads",
-      "channelId": "UCkfy8sPxqzT-z0tiDr4sqjg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-12-17T07:47:39.992545+00:00",
-      "started_utc": "2025-01-10T23:52:14Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T08:07:39.992545+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "platform_or_territorial_restriction",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    }
-  ],
-  "confirmed_channels_for_review": 11,
+  "detail_batches": 7,
+  "discovered_live_links": [],
+  "confirmed_channels_for_review": 1,
   "publisher_qualification": {
-    "sources_qualified": 22,
-    "live_sources_evaluated": 11,
+    "sources_qualified": 23,
+    "live_sources_evaluated": 1,
     "live_source_qualification_rate": 0.0,
-    "sources_newly_qualified": 0,
+    "sources_newly_qualified": 1,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 11,
+    "pending_sources": 1,
     "official_sites_available": 401,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -490,119 +174,119 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 0,
-    "proactive_profile_leads_checked": 0,
-    "proactive_qualified_sources": 22,
+    "profiles_refreshed": 4,
+    "proactive_profile_leads_checked": 3,
+    "proactive_qualified_sources": 23,
     "qualified_sources_monitored": 4,
-    "temporary_embeds": 12,
+    "temporary_embeds": 1,
     "sites_checked": [
       {
-        "url": "https://www.onesports.ph/",
-        "country": "PH",
+        "url": "https://www.fiba.basketball/",
+        "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://spikersturf.ph/schedule/",
-        "country": "PH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.nascar.com/",
-        "country": "US",
+        "url": "https://en.volleyballworld.com/",
+        "country": "OTHER",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://espreso.tv/",
-        "country": "UA",
+        "url": "https://www.olympics.com/",
+        "country": "OTHER",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://jameskawalyaministries.org/",
-        "country": "UG",
+        "url": "https://tmcpalau.com/",
+        "country": "PW",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://jananschools.com/",
-        "country": "UG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://futurism.com/",
-        "country": "US",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://g4tv.com/",
-        "country": "US",
+        "url": "https://limpiodigital.com.py/",
+        "country": "PY",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://www.pazlanuevaradio.info/",
-        "country": "UY",
+        "url": "https://losangelestvradio.com/",
+        "country": "PY",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://almaaref.ch/",
+        "country": "QA",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://baraem.tv/",
+        "country": "QA",
+        "status": "SSLCertVerificationError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://cnjoi.fr/",
+        "country": "RE",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tvimpact.ro/",
+        "country": "RO",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://viasatexplore.ro/",
+        "country": "RO",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.perfiles.uy/",
-        "country": "UY",
-        "status": "RemoteDisconnected",
+        "url": "https://www.stkittsvisitorchannel.com/",
+        "country": "KN",
+        "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://www.nablustv.net/",
-        "country": "PS",
+        "url": "https://kcnawatch.org/",
+        "country": "KP",
         "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://gfm.sn/",
+        "country": null,
+        "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.pbc.ps/",
-        "country": "PS",
+        "url": "https://www.igfm.sn/",
+        "country": null,
         "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://adalmada.org/",
-        "country": "PT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://africa.rtp.pt/",
-        "country": "PT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://palauwaveradio.com/",
-        "country": "PW",
-        "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 1
       }
     ]
   },
   "discovery_decisions": {
-    "confirmed": 13
+    "confirmed": 50
   },
   "external_playback_policy": {
-    "platform_or_territorial_restriction": 1,
+    "platform_or_territorial_restriction": 0,
     "audience_restriction": 0,
     "permission_not_confirmed": 0
   },
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 16,
-    "approved": 16,
-    "excluded": 0,
-    "pending": 0,
+    "confirmed_before_filter": 54,
+    "approved": 4,
+    "excluded": 1,
+    "pending": 49,
     "cached_exclusions": 0,
     "reasons": {
       "games": 0,
@@ -612,64 +296,107 @@
       "PARLIAMENTARY_LIVE_RESTRICTED_REGION": 0,
       "PHILIPPINE_LANGUAGE_EXCLUDED": 0,
       "INDIAN_LANGUAGE_EXCLUDED": 0,
-      "PARLIAMENTARY_KEYWORD_EXCLUDED": 0,
+      "PARLIAMENTARY_KEYWORD_EXCLUDED": 1,
       "COMMISSION_KEYWORD_EXCLUDED": 0
     },
-    "held_video_ids": {},
-    "excluded_languages": {},
+    "held_video_ids": {
+      "f4e2wuqiOU8": "PARLIAMENTARY_KEYWORD_EXCLUDED",
+      "he7umIu_dZc": "pending",
+      "AtgcW93jC0Y": "pending",
+      "oI7JSFbfe7U": "pending",
+      "C2g4fz69Nd8": "pending",
+      "g-nH5rrjNok": "pending",
+      "QqE6oKMfpYE": "pending",
+      "Mb45DEcxht0": "pending",
+      "sbmkr3Cy0DQ": "pending",
+      "kgjCyBa63fE": "pending",
+      "68XNVgiaojY": "pending",
+      "8eyPuxyn22Q": "pending",
+      "7ruxnGSiarA": "pending",
+      "AfYfxihMBwQ": "pending",
+      "nP4ftOY3iqs": "pending",
+      "xYgKZXj0HfM": "pending",
+      "MDslbgR4tec": "pending",
+      "MCLGoSka0yw": "pending",
+      "U9YG-39Uch0": "pending",
+      "Koi3yoRUa4s": "pending",
+      "hM2euJoRPCA": "pending",
+      "CTyMYLF4I9E": "pending",
+      "fcmi0bdnfUs": "pending",
+      "yoYFNHu_Hrc": "pending",
+      "0d_sC9IiJ7g": "pending",
+      "PIGAajrkPGM": "pending",
+      "s_fFS_vk95k": "pending",
+      "p3TrBYw3utA": "pending",
+      "zl08W3n9UkM": "pending",
+      "Ac8g6SGKlFg": "pending",
+      "7I8PAeSaSQg": "pending",
+      "XO591vqcRdk": "pending",
+      "vfHHnWT-odU": "pending",
+      "Z4IyXZodZdo": "pending",
+      "uhyraMUhEao": "pending",
+      "FKgD9-wRuKI": "pending",
+      "JV0LI9Hz5zs": "pending",
+      "S_kF79TlJe4": "pending",
+      "bCEXt9EyDyc": "pending",
+      "A-9GUbP6RTI": "pending",
+      "LsMDwV34QJo": "pending",
+      "oAuDSURiOys": "pending",
+      "6GIKgMkIkh0": "pending",
+      "VGPQNigeIQ4": "pending",
+      "TWpw3tFklGs": "pending",
+      "_CdgUM4TVog": "pending",
+      "YUOwb6RgCT0": "pending",
+      "1lxQHTO2mrA": "pending",
+      "RRLjhLlnDDE": "pending",
+      "Suztda14SXI": "pending"
+    },
+    "excluded_languages": {
+      "en": 1
+    },
     "languages": {
       "es": 1,
       "pt-BR": 2,
-      "en": 9,
-      "it": 1,
-      "id": 3
+      "en": 1
     },
     "categories": {
       "news": 3,
-      "sports": 13
+      "sports": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
-    "event_claims_held": 0,
-    "quota_used_today": 3,
-    "search_candidates": 0,
-    "published_sports_lives": 13,
+    "searches_attempted": 1,
+    "event_claims_held": 49,
+    "quota_used_today": 1,
+    "search_candidates": 50,
+    "published_sports_lives": 1,
     "formats": {
-      "unverified_format": 13
+      "unverified_format": 1
     },
     "modalities": {
-      "combat": 1,
-      "other": 11,
-      "regional": 1
+      "football": 1
     },
     "countries": {
-      "US": 3,
-      "GB": 2,
-      "IT": 1,
-      "NO": 1,
-      "ID": 3,
-      "DE": 1,
-      "OTHER": 2
+      "TR": 1
     },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 12
+    "eligible_embeds": 1
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-17T07:47:39.992545+00:00",
-    "last_verified_at": "2026-12-17T07:47:39.992545+00:00",
-    "verified_video_details": 271
+    "attempted_at": "2026-12-17T12:59:21.122177+00:00",
+    "last_verified_at": "2026-12-17T12:59:21.122177+00:00",
+    "verified_video_details": 307
   },
   "coverage": {
-    "returned_candidates": 272,
-    "confirmed_lives": 16,
-    "eligible_embeds": 15,
-    "available_links": 1
+    "returned_candidates": 308,
+    "confirmed_lives": 4,
+    "eligible_embeds": 4,
+    "available_links": 0
   },
-  "player_share": 0.9375
+  "player_share": 1.0
 }
