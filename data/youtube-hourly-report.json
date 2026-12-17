@@ -1,93 +1,79 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "6pUlCjjkq7k"
+    "F5wYEBHA7So",
+    "-nsoYIRRhcY"
   ],
   "api_calls": {
-    "channels": 4,
+    "channels": 2,
     "playlistItems": 32,
     "search": 1,
-    "videos": 7
+    "videos": 6
   },
   "read_quota": {
     "day": "2026-12-17",
-    "used": 43,
+    "used": 83,
     "available": 9450
   },
-  "run_utc": "2026-12-17T12:59:21.122177+00:00",
+  "run_utc": "2026-12-17T15:24:39.085579+00:00",
   "searches_attempted": 1,
   "queries": [
     {
       "genre": "sports",
       "country": "BR",
-      "term": "futebol",
-      "language": "pt",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "term": null,
+      "channelId": "UCdQuDaRww5NkKpQQ1BJBWww"
     }
   ],
-  "candidates_total": 5536,
+  "candidates_total": 5603,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:UaOteZEWAqE",
-      "name": "El Toro TV",
-      "code": "ES",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=UaOteZEWAqE",
-      "videoId": "UaOteZEWAqE",
-      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-      "title": "🔴 DIRECTO | Dando Caña | 17/12/2026",
-      "channel_key": "es-el-toro-tv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
-      "started_utc": "2026-12-17T10:52:09Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T13:19:21.122177+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "es",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:-nsoYIRRhcY",
-      "name": "CNN Brasil — canal oficial",
+      "id": "ytlive:X2uxn92PXMA",
+      "name": "Canal GOAT — lives oficiais",
       "code": "BR",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=-nsoYIRRhcY",
-      "videoId": "-nsoYIRRhcY",
-      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: FACHIN ENVIA CASO MORAES E MENDONÇA À PGR | LIVE CNN",
-      "channel_key": "br-cnn",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=X2uxn92PXMA",
+      "videoId": "X2uxn92PXMA",
+      "channelId": "UC_oToDrJ6uca7d1dFVBmLtg",
+      "title": "AL RIYADH X AL ITTIHAD | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
+      "channel_key": "br-goat",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
-      "started_utc": "2026-12-17T11:48:56Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T13:19:21.122177+00:00",
+      "live_api_checked_at": "2026-12-17T15:24:39.085579+00:00",
+      "started_utc": "2026-12-17T14:32:22Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T15:44:39.085579+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
-      "language_basis": "audio"
+      "language_basis": "portuguese_and_title",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "other",
+        "claims_event": false
+      }
     },
     {
-      "id": "ytlive:F5wYEBHA7So",
+      "id": "ytlive:kZh3O3cBZOY",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=F5wYEBHA7So",
-      "videoId": "F5wYEBHA7So",
+      "url": "https://www.youtube.com/watch?v=kZh3O3cBZOY",
+      "videoId": "kZh3O3cBZOY",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴 AO VIVO: NEWS MANHÃ, com Nathalia Fruet | SBT NEWS",
+      "title": "🔴 AO VIVO: RADAR NEWS, com Marcelo Casagrande | SBT NEWS",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
-      "started_utc": "2026-12-17T11:26:42Z",
+      "live_api_checked_at": "2026-12-17T15:24:39.085579+00:00",
+      "started_utc": "2026-12-17T13:51:22Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-17T13:19:21.122177+00:00",
+      "expires_at": "2026-12-17T15:44:39.085579+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -95,28 +81,55 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:t3pd_WvDq6k",
-      "name": "Tribün Plan",
-      "title": "🔴LIVE Football Scores 24/7 ⚽ Premier League · LaLiga · Serie A · Bundesliga · Süper Lig · UCL · NBA",
-      "code": "TR",
-      "genre": "sports",
-      "videoId": "t3pd_WvDq6k",
-      "channelId": "UCSvUBv1Vvy-CiuGYwIVzw3Q",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-17T12:59:21.122177+00:00",
-      "started_utc": "2026-12-17T12:00:30Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-17T13:19:21.122177+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "id": "ytlive:wkvvOQofdhk",
+      "name": "LiveNOW from FOX",
+      "code": "US",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=wkvvOQofdhk",
+      "videoId": "wkvvOQofdhk",
+      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
+      "title": "LIVE: House debates Trump's veto on Epstein files",
+      "channel_key": "us-livenow-fox-youtube",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T15:24:39.085579+00:00",
+      "started_utc": "2026-12-17T14:31:23Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-17T15:44:39.085579+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "en",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:aoAyuzc0zqY",
+      "name": "ge tv (oficial)",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=aoAyuzc0zqY",
+      "videoId": "aoAyuzc0zqY",
+      "channelId": "UCgCKagVhzGnZcuP9bSMgMCg",
+      "title": "AO VIVO: SORTEIO DA LIBERTADORES 2027 | FASE PRELIMINAR | ge tv",
+      "channel_key": "br-getv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-17T15:24:39.085579+00:00",
+      "started_utc": "2026-12-17T14:48:00Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-17T15:44:39.085579+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
       "language_basis": "audio",
       "sport": {
         "kind": "unverified_format",
-        "modality": "football",
+        "modality": "other",
         "claims_event": false
       }
     }
@@ -127,22 +140,22 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-17",
-    "used": 1,
+    "used": 2,
     "available": 96
   },
   "watchlist_responded": 32,
-  "detail_batches": 7,
+  "detail_batches": 6,
   "discovered_live_links": [],
-  "confirmed_channels_for_review": 1,
+  "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 23,
-    "live_sources_evaluated": 1,
-    "live_source_qualification_rate": 0.0,
-    "sources_newly_qualified": 1,
+    "sources_qualified": 25,
+    "live_sources_evaluated": 0,
+    "live_source_qualification_rate": null,
+    "sources_newly_qualified": 2,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 1,
+    "pending_sources": 0,
     "official_sites_available": 401,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -174,107 +187,105 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 4,
-    "proactive_profile_leads_checked": 3,
-    "proactive_qualified_sources": 23,
+    "profiles_refreshed": 2,
+    "proactive_profile_leads_checked": 2,
+    "proactive_qualified_sources": 25,
     "qualified_sources_monitored": 4,
-    "temporary_embeds": 1,
+    "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.fiba.basketball/",
+        "url": "https://www.indycar.com/",
+        "country": "US",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.fifa.com/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://en.volleyballworld.com/",
+        "url": "https://www.cafonline.com/",
         "country": "OTHER",
-        "status": "ValueError",
+        "status": "TimeoutError",
         "identity_links": 0
       },
       {
-        "url": "https://www.olympics.com/",
-        "country": "OTHER",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tmcpalau.com/",
-        "country": "PW",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://limpiodigital.com.py/",
-        "country": "PY",
-        "status": "gaierror",
-        "identity_links": 0
-      },
-      {
-        "url": "https://losangelestvradio.com/",
-        "country": "PY",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://almaaref.ch/",
-        "country": "QA",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://baraem.tv/",
-        "country": "QA",
-        "status": "SSLCertVerificationError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://cnjoi.fr/",
-        "country": "RE",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tvimpact.ro/",
-        "country": "RO",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://viasatexplore.ro/",
-        "country": "RO",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.stkittsvisitorchannel.com/",
-        "country": "KN",
-        "status": "gaierror",
-        "identity_links": 0
-      },
-      {
-        "url": "https://kcnawatch.org/",
-        "country": "KP",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://gfm.sn/",
+        "url": "https://typical.store/",
         "country": null,
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.igfm.sn/",
+        "url": "https://www.teignmouth-devon.gov.uk/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.uppinghamtowncouncil.gov.uk/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://stiftung.lions.de/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 1
+      },
+      {
+        "url": "https://kinderwerk-lima.de/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.byggmax.se/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://byggma.no/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.franciskurkdjian.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://inky-pen.com/",
+        "country": null,
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.raceofchampions.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://kaizengameworks.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.tomohalloran.net.au/",
+        "country": null,
+        "status": "gaierror",
+        "identity_links": 0
       }
     ]
   },
-  "discovery_decisions": {
-    "confirmed": 50
-  },
+  "discovery_decisions": {},
   "external_playback_policy": {
     "platform_or_territorial_restriction": 0,
     "audience_restriction": 0,
@@ -283,11 +294,11 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 54,
+    "confirmed_before_filter": 6,
     "approved": 4,
-    "excluded": 1,
-    "pending": 49,
-    "cached_exclusions": 0,
+    "excluded": 2,
+    "pending": 0,
+    "cached_exclusions": 1,
     "reasons": {
       "games": 0,
       "product_sales": 0,
@@ -296,104 +307,57 @@
       "PARLIAMENTARY_LIVE_RESTRICTED_REGION": 0,
       "PHILIPPINE_LANGUAGE_EXCLUDED": 0,
       "INDIAN_LANGUAGE_EXCLUDED": 0,
-      "PARLIAMENTARY_KEYWORD_EXCLUDED": 1,
+      "PARLIAMENTARY_KEYWORD_EXCLUDED": 2,
       "COMMISSION_KEYWORD_EXCLUDED": 0
     },
     "held_video_ids": {
       "f4e2wuqiOU8": "PARLIAMENTARY_KEYWORD_EXCLUDED",
-      "he7umIu_dZc": "pending",
-      "AtgcW93jC0Y": "pending",
-      "oI7JSFbfe7U": "pending",
-      "C2g4fz69Nd8": "pending",
-      "g-nH5rrjNok": "pending",
-      "QqE6oKMfpYE": "pending",
-      "Mb45DEcxht0": "pending",
-      "sbmkr3Cy0DQ": "pending",
-      "kgjCyBa63fE": "pending",
-      "68XNVgiaojY": "pending",
-      "8eyPuxyn22Q": "pending",
-      "7ruxnGSiarA": "pending",
-      "AfYfxihMBwQ": "pending",
-      "nP4ftOY3iqs": "pending",
-      "xYgKZXj0HfM": "pending",
-      "MDslbgR4tec": "pending",
-      "MCLGoSka0yw": "pending",
-      "U9YG-39Uch0": "pending",
-      "Koi3yoRUa4s": "pending",
-      "hM2euJoRPCA": "pending",
-      "CTyMYLF4I9E": "pending",
-      "fcmi0bdnfUs": "pending",
-      "yoYFNHu_Hrc": "pending",
-      "0d_sC9IiJ7g": "pending",
-      "PIGAajrkPGM": "pending",
-      "s_fFS_vk95k": "pending",
-      "p3TrBYw3utA": "pending",
-      "zl08W3n9UkM": "pending",
-      "Ac8g6SGKlFg": "pending",
-      "7I8PAeSaSQg": "pending",
-      "XO591vqcRdk": "pending",
-      "vfHHnWT-odU": "pending",
-      "Z4IyXZodZdo": "pending",
-      "uhyraMUhEao": "pending",
-      "FKgD9-wRuKI": "pending",
-      "JV0LI9Hz5zs": "pending",
-      "S_kF79TlJe4": "pending",
-      "bCEXt9EyDyc": "pending",
-      "A-9GUbP6RTI": "pending",
-      "LsMDwV34QJo": "pending",
-      "oAuDSURiOys": "pending",
-      "6GIKgMkIkh0": "pending",
-      "VGPQNigeIQ4": "pending",
-      "TWpw3tFklGs": "pending",
-      "_CdgUM4TVog": "pending",
-      "YUOwb6RgCT0": "pending",
-      "1lxQHTO2mrA": "pending",
-      "RRLjhLlnDDE": "pending",
-      "Suztda14SXI": "pending"
+      "4wutTZdXTaw": "PARLIAMENTARY_KEYWORD_EXCLUDED",
+      "2J4dQ2ePo3I": "PARLIAMENTARY_KEYWORD_EXCLUDED"
     },
     "excluded_languages": {
-      "en": 1
+      "en": 2,
+      "pt-BR": 1
     },
     "languages": {
-      "es": 1,
-      "pt-BR": 2,
+      "pt-BR": 3,
       "en": 1
     },
     "categories": {
-      "news": 3,
-      "sports": 1
+      "sports": 2,
+      "news": 2
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
-    "event_claims_held": 49,
+    "searches_attempted": 0,
+    "event_claims_held": 0,
     "quota_used_today": 1,
-    "search_candidates": 50,
-    "published_sports_lives": 1,
+    "search_candidates": 0,
+    "published_sports_lives": 2,
     "formats": {
-      "unverified_format": 1
+      "unverified_format": 2
     },
     "modalities": {
-      "football": 1
+      "other": 2
     },
     "countries": {
-      "TR": 1
+      "BR": 2
     },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 1
+    "eligible_embeds": 2
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-17T12:59:21.122177+00:00",
-    "last_verified_at": "2026-12-17T12:59:21.122177+00:00",
-    "verified_video_details": 307
+    "attempted_at": "2026-12-17T15:24:39.085579+00:00",
+    "last_verified_at": "2026-12-17T15:24:39.085579+00:00",
+    "verified_video_details": 256
   },
   "coverage": {
-    "returned_candidates": 308,
+    "returned_candidates": 257,
     "confirmed_lives": 4,
     "eligible_embeds": 4,
     "available_links": 0
