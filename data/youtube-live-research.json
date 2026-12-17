@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T15:42:52.441045+00:00",
+  "updated_at": "2026-12-17T07:48:47.542745+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -889,7 +889,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UC_OaSsAydgSIjUtjYn9qLog:l2_O7pDT0Fg": {
       "videoId": "l2_O7pDT0Fg",
@@ -901,7 +901,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UCkkqXUQYUT0pC8RjZpfTZCQ:VNrOmdfuCXU": {
       "videoId": "VNrOmdfuCXU",
@@ -973,7 +973,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T15:42:52.441045+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -1064,12 +1064,12 @@
       "channelId": "UCkkqXUQYUT0pC8RjZpfTZCQ",
       "title": "Rádio TUPI - AO VIVO",
       "channelTitle": "Rádio Tupi",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UCJozD5RVug7EZdTjqkGISYQ:jOKmBKi9Flg": {
       "videoId": "jOKmBKi9Flg",
@@ -1098,14 +1098,14 @@
     "UCwQ6N3gJGWFG8bXgaxkedIw:Nr9muBR6v9Y": {
       "videoId": "Nr9muBR6v9Y",
       "channelId": "UCwQ6N3gJGWFG8bXgaxkedIw",
-      "title": "TV Gazeta | AO VIVO | 14/12/2026",
+      "title": "TV Gazeta | AO VIVO | 16/12/2026",
       "channelTitle": "TV Gazeta",
       "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UC4gPNusMDwx2Xm-YI35AkCA:wIeQDAyIYbo": {
       "videoId": "wIeQDAyIYbo",
@@ -1273,7 +1273,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T15:42:52.441045+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UCEEFEe66QI4ZQgONV-OETgg:BxFszmyUrXE": {
       "videoId": "BxFszmyUrXE",
@@ -1465,7 +1465,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UC-5CVLXN0tBhGsqv-DMcHuw:hUg4ZLxczi0": {
       "videoId": "hUg4ZLxczi0",
@@ -1513,7 +1513,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UC7TT0kvyNP74KLLgeEksJNg:F3ztpz77dvs": {
       "videoId": "F3ztpz77dvs",
@@ -1525,7 +1525,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UCXXjkrL-Ue7P_cc8KG61l1g:pGo2_XteHGw": {
       "videoId": "pGo2_XteHGw",
@@ -1609,7 +1609,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UCV5Ni6O94jXj-tgQDtSnf-A:jmrPhRBg51U": {
       "videoId": "jmrPhRBg51U",
@@ -1747,7 +1747,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T15:42:52.441045+00:00"
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     },
     "UC37R9R29MAwvrOBafYoBtow:vrF9aUslyFo": {
       "videoId": "vrF9aUslyFo",
@@ -1844,6 +1844,90 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-16T15:42:52.441045+00:00"
+    },
+    "UC37R9R29MAwvrOBafYoBtow:geIqGgZp3xg": {
+      "videoId": "geIqGgZp3xg",
+      "channelId": "UC37R9R29MAwvrOBafYoBtow",
+      "title": "ITAJAÍ SC AO VIVO | PORTO DE ITAJAÍ – 2K – FASTSIGNAL | CONEXÃODCTV",
+      "channelTitle": "ConexãoDCTV - Oficial",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
+    },
+    "UCpdI21rGF-U3fMoTMCHotSA:DzzRkuI4OrA": {
+      "videoId": "DzzRkuI4OrA",
+      "channelId": "UCpdI21rGF-U3fMoTMCHotSA",
+      "title": "Você Tem um Sonho para 2026 Essa Mensagem é Para Você! | Pastor Marco Feliciano",
+      "channelTitle": "Marco Feliciano",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
+    },
+    "UC4roE4SbVIvcQGCYXlnijGQ:BwedIYeNMiA": {
+      "videoId": "BwedIYeNMiA",
+      "channelId": "UC4roE4SbVIvcQGCYXlnijGQ",
+      "title": "CÂMERA AO VIVO MARACANÃ CAIÇARA PRAIA GRANDE",
+      "channelTitle": "Guia Turístico de Praia Grande",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
+    },
+    "UCeo1c8wZUrwt4L7E1Q9yxdQ:sCmXpBwHvqY": {
+      "videoId": "sCmXpBwHvqY",
+      "channelId": "UCeo1c8wZUrwt4L7E1Q9yxdQ",
+      "title": "PRAIA DE CALHETAS PE - BAR DO ARTUR - CÂMERA AO VIVO - LIVE CAM - RECIFE",
+      "channelTitle": "TARTADRONE",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
+    },
+    "UCH9JbKmqTI6gwhA4ghl32FQ:79yBWYzMkeg": {
+      "videoId": "79yBWYzMkeg",
+      "channelId": "UCH9JbKmqTI6gwhA4ghl32FQ",
+      "title": "Encontro das Águas - Manaus, Amazonas",
+      "channelTitle": "AmzLive",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
+    },
+    "UCIIiBdT0sQWEuDwcemuKJiw:4-_bAmg0sZE": {
+      "videoId": "4-_bAmg0sZE",
+      "channelId": "UCIIiBdT0sQWEuDwcemuKJiw",
+      "title": "LIVE SÃO JOÃO 2026 | CAMPINA GRANDE E CARUARU COM FORRÓ PRA DANÇAR HOJE EM JULHO 2026 NO ARRAIÁ",
+      "channelTitle": "Topz Virais",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
+    },
+    "UCfG0o17SqRg8qAjlpTdxZag:syWchrDrXF0": {
+      "videoId": "syWchrDrXF0",
+      "channelId": "UCfG0o17SqRg8qAjlpTdxZag",
+      "title": "Guilherme e Benuto 2026 - As melhores ESTAÇÃO / STATION (AO VIVO)",
+      "channelTitle": "Guilherme e Benuto",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-17T07:48:47.542745+00:00"
     }
   },
   "api_meter": {
