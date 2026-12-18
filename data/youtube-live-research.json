@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T11:20:20.842408+00:00",
+  "updated_at": "2026-12-18T08:31:37.325411+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -901,7 +901,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-17T11:20:20.842408+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCkkqXUQYUT0pC8RjZpfTZCQ:VNrOmdfuCXU": {
       "videoId": "VNrOmdfuCXU",
@@ -944,12 +944,12 @@
       "channelId": "UCz46p3cffUXUSGUtcnw_Ouw",
       "title": "EN DIRECTO TVG 🔴📺 Televisión de Galicia 24/7",
       "channelTitle": "Televisión de Galicia",
-      "topic": "news",
+      "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-10T20:25:55.992958+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCR61XV4ROXhkcfLO31hTGuw:-RogqxfnBdg": {
       "videoId": "-RogqxfnBdg",
@@ -966,14 +966,14 @@
     "UCRC3upGcj_decdPi7JXT7Bg:hAEXNkLjH_s": {
       "videoId": "hAEXNkLjH_s",
       "channelId": "UCRC3upGcj_decdPi7JXT7Bg",
-      "title": "RÁDIO GAÚCHA AO VIVO 24 HORAS 🔴",
+      "title": "Últimas notícias do RS, previsão do tempo, trânsito e mais | Gaúcha Hoje 18/12/2026",
       "channelTitle": "Gaúcha",
       "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-17T11:20:20.842408+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -997,7 +997,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCDqQY7P_5eVPR1JctquwpPQ:6NocD2RQQOw": {
       "videoId": "6NocD2RQQOw",
@@ -1069,7 +1069,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-17T11:20:20.842408+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCJozD5RVug7EZdTjqkGISYQ:jOKmBKi9Flg": {
       "videoId": "jOKmBKi9Flg",
@@ -1098,14 +1098,14 @@
     "UCwQ6N3gJGWFG8bXgaxkedIw:Nr9muBR6v9Y": {
       "videoId": "Nr9muBR6v9Y",
       "channelId": "UCwQ6N3gJGWFG8bXgaxkedIw",
-      "title": "TV Gazeta | AO VIVO | 16/12/2026",
+      "title": "TV Gazeta | AO VIVO | 17/12/2026",
       "channelTitle": "TV Gazeta",
       "topic": "sports",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-17T11:20:20.842408+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UC4gPNusMDwx2Xm-YI35AkCA:wIeQDAyIYbo": {
       "videoId": "wIeQDAyIYbo",
@@ -1333,7 +1333,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCL7Te6rdTcfsdlbeUDJzUhw:_yTLFMH9CPM": {
       "videoId": "_yTLFMH9CPM",
@@ -1381,7 +1381,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCL64gn1KZ1C-u87BGQv3b6w:qfgIrpcyheg": {
       "videoId": "qfgIrpcyheg",
@@ -1525,7 +1525,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-17T11:20:20.842408+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCXXjkrL-Ue7P_cc8KG61l1g:pGo2_XteHGw": {
       "videoId": "pGo2_XteHGw",
@@ -1585,7 +1585,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-15T05:59:40.034282+00:00"
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     },
     "UCwuBNS7gH0rguuRj80VTeEw:_VviqTS_Bvc": {
       "videoId": "_VviqTS_Bvc",
@@ -1690,9 +1690,9 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-16T15:42:52.441045+00:00",
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-16T15:42:52.441045+00:00",
+      "editorial_checked_at": "2026-12-18T08:31:37.325411+00:00",
       "language": "es",
       "language_basis": "audio",
       "sport": {},
@@ -1940,10 +1940,82 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-17T11:20:20.842408+00:00"
+    },
+    "UCPdzJD3yJ8To_bUI1fJn0Cg:4KCUKfax26M": {
+      "videoId": "4KCUKfax26M",
+      "channelId": "UCPdzJD3yJ8To_bUI1fJn0Cg",
+      "title": "🔴AO VIVO - Pr. Marco Feliciano &amp; Maestro Roberto Marinho | 44º CONFERÊNCIA DA UMADC 2026",
+      "channelTitle": "Maestro Roberto Marinho",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
+    },
+    "UChWGYkK0I8U83C0FxAxWy4w:mWJXvFSirAc": {
+      "videoId": "mWJXvFSirAc",
+      "channelId": "UChWGYkK0I8U83C0FxAxWy4w",
+      "title": "Rio de Janeiro Cam - Copacabana Posto 3",
+      "channelTitle": "Homes in Rio",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
+    },
+    "UCH6WyZxB-SMr8hRnawJBOrQ:7iXjraEc2mY": {
+      "videoId": "7iXjraEc2mY",
+      "channelId": "UCH6WyZxB-SMr8hRnawJBOrQ",
+      "title": "Kamisa 10 - As melhores do Pagode 24hs - Estação/Station Ao Vivo",
+      "channelTitle": "Kamisa 10",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
+    },
+    "UCsW4QSB1USsu9ouuFUWe4Iw:kCyGQEcQv6c": {
+      "videoId": "kCyGQEcQv6c",
+      "channelId": "UCsW4QSB1USsu9ouuFUWe4Iw",
+      "title": "PONTOJUS - Ao vivo",
+      "channelTitle": "STF",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
+    },
+    "UCTQrUTmzCWIfG6h4EVCdOCQ:DByMAYdYEmc": {
+      "videoId": "DByMAYdYEmc",
+      "channelId": "UCTQrUTmzCWIfG6h4EVCdOCQ",
+      "title": "TELEVISIÓN CANARIA  🔴EN DIRECTO🔴",
+      "channelTitle": "TelevisionCanaria",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
+    },
+    "UCs1U5lRXvUJHn0CgXI6oXAw:1oDRHCaKh4U": {
+      "videoId": "1oDRHCaKh4U",
+      "channelId": "UCs1U5lRXvUJHn0CgXI6oXAw",
+      "title": "🔴 RADIO LA RED EN VIVO",
+      "channelTitle": "Radio La Red AM 910",
+      "topic": "sports",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-18T08:31:37.325411+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-17",
-    "used": 0
+    "day": "2026-12-18",
+    "used": 1
   }
 }
