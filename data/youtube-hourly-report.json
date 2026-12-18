@@ -1,71 +1,45 @@
 {
   "schema": 1,
-  "ended_video_ids": [
-    "51LviUGRpGY"
-  ],
+  "ended_video_ids": [],
   "api_calls": {
     "channels": 3,
     "playlistItems": 32,
     "search": 1,
-    "videos": 7
+    "videos": 6
   },
   "read_quota": {
     "day": "2026-12-18",
-    "used": 42,
+    "used": 83,
     "available": 9450
   },
-  "run_utc": "2026-12-18T09:32:50.810087+00:00",
+  "run_utc": "2026-12-18T13:25:57.219984+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "BR",
-      "term": "esporte",
-      "language": "pt",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "genre": "news",
+      "country": "ES",
+      "term": null,
+      "channelId": "UC-9V-k1ugOGSePgIw3UevTQ"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:RblSXEuy_GI",
-      "name": "CNN Brasil — canal oficial",
-      "code": "BR",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=RblSXEuy_GI",
-      "videoId": "RblSXEuy_GI",
-      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN NOVO DIA- 18/12/2026",
-      "channel_key": "br-cnn",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T08:49:20Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:oNxm8NYLUls",
+      "id": "ytlive:d9z01mutDT4",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=oNxm8NYLUls",
-      "videoId": "oNxm8NYLUls",
+      "url": "https://www.youtube.com/watch?v=d9z01mutDT4",
+      "videoId": "d9z01mutDT4",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴 AO VIVO: NEWS PRIMEIRA EDIÇÃO | 18/12/2026",
+      "title": "NEWS MANHÃ | 18/12/2026",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T08:50:57Z",
+      "live_api_checked_at": "2026-12-18T13:25:57.219984+00:00",
+      "started_utc": "2026-12-18T11:17:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
+      "expires_at": "2026-12-18T13:45:57.219984+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -73,491 +47,147 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:lgWdY0qhXv8",
-      "name": "VAI CORINTHIANS TV",
-      "title": "PLANTÃO MEGA URGENTE!! CHEGADA DE ALLAN PATRICK! FOMOS PEGOS DE SURPRESA! ESPN SOLTA BOMBA!",
+      "id": "ytlive:NWaVI2SQuiI",
+      "name": "CNN Brasil — canal oficial",
       "code": "BR",
-      "genre": "sports",
-      "videoId": "lgWdY0qhXv8",
-      "channelId": "UCG_Z8O7biQO5fYF-DfcJD1g",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-17T21:15:12Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=NWaVI2SQuiI",
+      "videoId": "NWaVI2SQuiI",
+      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
+      "title": "AO VIVO: GOVERNO ANUNCIA SALÁRIO MÍNIMO DE R$ 1.743 | LIVE CNN",
+      "channel_key": "br-cnn",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "pt-PT",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:qcc8q65beiE",
-      "name": "NMB Sports Complex 1",
-      "title": "NMB Park and Sports Complex Baseball Field 2",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "qcc8q65beiE",
-      "channelId": "UCe2f82sovzFqtnTw-TF_ygA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-06-16T13:33:06Z",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-18T13:25:57.219984+00:00",
+      "started_utc": "2026-12-18T11:54:41Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:Tv0ZxavI8e4",
-      "name": "NMB Sports Complex 1",
-      "title": "NMB Park and Sports Complex Baseball Field 3",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "Tv0ZxavI8e4",
-      "channelId": "UCe2f82sovzFqtnTw-TF_ygA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "expires_at": "2026-12-18T13:45:57.219984+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-06-16T13:17:31Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:O8Of3NpggV0",
-      "name": "Live Sports Odds",
-      "title": "Live Sports Odds Ticker",
-      "code": "US",
-      "genre": "sports",
-      "videoId": "O8Of3NpggV0",
-      "channelId": "UCuyWI78Z3sIx2Ji1oC_4-SA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-05-30T23:36:03Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "declared",
-      "sport": {
-        "kind": "commentary_only",
-        "modality": "other"
-      }
-    },
-    {
-      "id": "ytlive:lL8XPgj-NV8",
-      "name": "SportCenter Cancha 3",
-      "title": "SportCenter Cancha Central",
-      "code": "OTHER",
-      "genre": "sports",
-      "videoId": "lL8XPgj-NV8",
-      "channelId": "UCrZS7UbJVwifSbpqYq8ILxA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-07-20T12:37:31Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "es",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:MwwEjdqY1IE",
-      "name": "NMB Sports Complex 1",
-      "title": "NMB Park and Sports Complex Baseball Field 6",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "MwwEjdqY1IE",
-      "channelId": "UCe2f82sovzFqtnTw-TF_ygA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-06-16T13:15:52Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:4thuokLJMR0",
-      "name": "NMB Sports Complex 1",
-      "title": "NMB Park and Sports Complex Baseball Field 4",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "4thuokLJMR0",
-      "channelId": "UCe2f82sovzFqtnTw-TF_ygA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-06-16T13:32:36Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:NtT2lL8CUMg",
-      "name": "MRTV",
-      "title": "𝗗𝗜𝗥𝗘𝗖𝗧 – 𝗝𝗢𝗨𝗥𝗡𝗘́𝗘 𝗡𝗔𝗧𝗜𝗢𝗡𝗔𝗟𝗘 𝗗𝗨 𝗕𝗔𝗡𝗤𝗨𝗜𝗘𝗥",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "NtT2lL8CUMg",
-      "channelId": "UCuOej_TortvdHqtv7H6Kwog",
-      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T09:04:06Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "publisher_evidence": [
-        {
-          "publisher_site": "https://mrtvtchad.com/",
-          "publisher_domain": "mrtvtchad.com",
-          "youtube_url": "https://www.youtube.com/@mrtvtchad",
-          "channel_id": "UCuOej_TortvdHqtv7H6Kwog",
-          "checked_at": "2026-12-17T01:07:15.592742+00:00",
-          "profile_checked_at": "2026-12-17T01:07:15.592742+00:00",
-          "criteria": "independent_directory_and_official_site_youtube_identity_v1",
-          "distribution_rights": "UNVERIFIED",
-          "directory_source": "https://iptv-org.github.io/api/channels.json",
-          "directory_entry": "MRTV.td",
-          "directory_day": 739967
-        }
-      ],
-      "editorial_status": "approved",
-      "language": "fr",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:LtJ9PKiPusQ",
-      "name": "Mbah MUN TV",
-      "title": "🔴 TANPA MEGAWATI ! IBK ALTOS VS HYUNDAI E&amp;C | LIVE SCORE &amp; LIVE REACTION KOREA V-LEAGUE 2026/2027 R2",
-      "code": "ID",
-      "genre": "sports",
-      "videoId": "LtJ9PKiPusQ",
-      "channelId": "UCBl10fRRhuQu1p85m13TF3A",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T08:50:47Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "id",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "commentary_only",
-        "modality": "other"
-      }
-    },
-    {
-      "id": "ytlive:enTqMqXdD4M",
-      "name": "YBL Thailand",
-      "title": "YBL Thailand VS PRIMA",
-      "code": "TH",
-      "genre": "entertainment",
-      "videoId": "enTqMqXdD4M",
-      "channelId": "UCDicBV1U0mB2fce3KFTTEeA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T08:49:50Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "th",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:Ishb_UO8aKY",
-      "name": "LifeSport Athletics",
-      "title": "Lifesport Vernon Hills Pickleball Court 4",
-      "code": "OTHER",
-      "genre": "sports",
-      "videoId": "Ishb_UO8aKY",
-      "channelId": "UCkfy8sPxqzT-z0tiDr4sqjg",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-13T19:41:50Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:WejVnHHGqgs",
-      "name": "JPBA LIVE",
-      "title": "(43-44L)予選PartⅣ 11/13メイン",
-      "code": "JP",
-      "genre": "sports",
-      "videoId": "WejVnHHGqgs",
-      "channelId": "UCZhBTBHPsEFEO047w0ynZ0Q",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T05:35:51Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "ja",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:5EAS-AkFjMI",
-      "name": "TV Cidade Monte Alegre",
-      "title": "As Primeiras do Esporte | Rádio Clube do Pará",
-      "code": "BR",
-      "genre": "sports",
-      "videoId": "5EAS-AkFjMI",
-      "channelId": "UCCEGhzj60Nj_In-SXwybVFw",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T09:06:04Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
       "editorial_status": "approved",
       "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
+      "language_basis": "audio"
     },
     {
-      "id": "ytlive:dx2xT00Fh-k",
-      "name": "NetAndGoal",
-      "title": "Johor Darul Ta&#39;zim vs Sabah Live Scoreboard | Malaysian Super League",
-      "code": "US",
+      "id": "ytlive:-7wDUWuPr_c",
+      "name": "One Sports",
+      "code": "PH",
       "genre": "sports",
-      "videoId": "dx2xT00Fh-k",
-      "channelId": "UCvGqCdVclrdr8HDO3EtLx1A",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T08:30:40Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "url": "https://www.youtube.com/watch?v=-7wDUWuPr_c",
+      "videoId": "-7wDUWuPr_c",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "title": "LIVE: NLEX vs TNT | PBA SEASON 50 GOVERNORS’ CUP FINALS GAME 2 | DEC 18, 2026 | INTERNATIONAL STREAM",
+      "channel_key": "ph-one-sports",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-18T13:25:57.219984+00:00",
+      "started_utc": "2026-12-18T10:27:44Z",
+      "region_restrictions": {
+        "blocked": [
+          "PH"
+        ]
+      },
+      "expires_at": "2026-12-18T13:45:57.219984+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "en",
       "language_basis": "audio",
       "sport": {
         "kind": "event",
         "modality": "other",
-        "images_evidence": "declared"
+        "images_evidence": "official_source"
       }
     },
     {
-      "id": "ytlive:kJJfmkRf2wg",
-      "name": "A CASA DAS LIGAS ALTERNATIVAS - LL TV 🇧🇷",
-      "title": "LLTV BRASIL AO VIVO 24H — Esporte Total | Estaduais, Brasil e Mundo",
+      "id": "ytlive:UQo867iuRa0",
+      "name": "CazéTV — canal oficial",
       "code": "BR",
       "genre": "sports",
-      "videoId": "kJJfmkRf2wg",
-      "channelId": "UCxywQtnojwrqhIJ-fy8qR4w",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-17T01:26:47Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "url": "https://www.youtube.com/watch?v=UQo867iuRa0",
+      "videoId": "UQo867iuRa0",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "AO VIVO: JUDÔ | WORLD JUDO MASTERS | GRAND SLAM DE JUDÔ 2026 | DIA 1",
+      "channel_key": "br-cazetv",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-18T13:25:57.219984+00:00",
+      "started_utc": "2026-12-18T11:35:37Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-18T13:45:57.219984+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio",
       "sport": {
         "kind": "unverified_format",
-        "modality": "other",
+        "modality": "combat",
         "claims_event": false
       }
-    },
-    {
-      "id": "ytlive:mQZ44w0HdQ4",
-      "name": "NSCTV ESPORTE",
-      "title": "National Sports Channel - OLD CHANNEL",
-      "code": "BR",
-      "genre": "sports",
-      "videoId": "mQZ44w0HdQ4",
-      "channelId": "UCPI2sJATSs1YctziXN1f72g",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-16T13:41:40Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:NaqUe2naask",
-      "name": "Brief24Hours",
-      "title": "🔴 AO VIVO: ÚLTIMAS NOTÍCIAS DE HOJE 24H | Política, Economia, Esporte e Clima | Brief24Hours",
-      "code": "BR",
-      "genre": "varieties",
-      "videoId": "NaqUe2naask",
-      "channelId": "UCyv7BqBds8sTC5Sb2DOMEEQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-12T22:43:12Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "editorial_status": "approved",
-      "language": "pt-PT",
-      "language_basis": "declared"
     }
   ],
-  "confirmed_external_lives": [],
+  "confirmed_external_lives": [
+    {
+      "id": "ytlive:KuWEtEG7p6M",
+      "name": "One Sports",
+      "code": "PH",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=KuWEtEG7p6M",
+      "videoId": "KuWEtEG7p6M",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "title": "LIVE: NLEX vs TNT | PBA SEASON 50 GOVERNORS’ CUP FINALS GAME 2 | DEC 18, 2026",
+      "channel_key": "ph-one-sports",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-18T13:25:57.219984+00:00",
+      "started_utc": "2026-12-18T10:27:26Z",
+      "region_restrictions": {
+        "allowed": [
+          "PH"
+        ]
+      },
+      "expires_at": "2026-12-18T13:45:57.219984+00:00",
+      "embed_status": "EXTERNAL_ONLY",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "event",
+        "modality": "other",
+        "images_evidence": "official_source"
+      }
+    }
+  ],
   "auto_published": 0,
-  "errors": [],
+  "errors": [
+    "publisher-profile:ValueError",
+    "publisher-profile:ValueError"
+  ],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-18",
-    "used": 1,
+    "used": 2,
     "available": 96
   },
   "watchlist_responded": 32,
-  "detail_batches": 7,
-  "discovered_live_links": [
-    {
-      "id": "ytlive:udAGFsELvfE",
-      "name": "MatchPointStream",
-      "title": "Q-F Court 4.2 - PAPAGO Badminton Carnival Season 2 (Tier 2) Dec 2026",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "udAGFsELvfE",
-      "channelId": "UCd2Mi8_sEImT3XvRPKnJ2kQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T08:46:08Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "platform_or_territorial_restriction",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:e1_FZjt-9JI",
-      "name": "MatchPointStream",
-      "title": "Q-F Court 8 - PAPAGO Badminton Carnival Season 2 (Tier 2) Dec 2026",
-      "code": "OTHER",
-      "genre": "entertainment",
-      "videoId": "e1_FZjt-9JI",
-      "channelId": "UCd2Mi8_sEImT3XvRPKnJ2kQ",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-12-18T09:32:50.810087+00:00",
-      "started_utc": "2026-12-18T03:56:59Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T09:52:50.810087+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "platform_or_territorial_restriction",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    }
-  ],
-  "confirmed_channels_for_review": 14,
+  "detail_batches": 6,
+  "discovered_live_links": [],
+  "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 34,
-    "live_sources_evaluated": 15,
-    "live_source_qualification_rate": 0.0667,
-    "sources_newly_qualified": 0,
-    "qualified_sources_live": 1,
-    "embedded_lives": 1,
+    "sources_qualified": 35,
+    "live_sources_evaluated": 0,
+    "live_source_qualification_rate": null,
+    "sources_newly_qualified": 1,
+    "qualified_sources_live": 0,
+    "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 14,
+    "pending_sources": 0,
     "official_sites_available": 400,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -589,231 +219,180 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 11,
-    "proactive_profile_leads_checked": 1,
-    "proactive_qualified_sources": 33,
+    "profiles_refreshed": 0,
+    "proactive_profile_leads_checked": 3,
+    "proactive_qualified_sources": 35,
     "qualified_sources_monitored": 4,
-    "temporary_embeds": 16,
+    "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.conmebol.com/",
+        "url": "https://www.ijf.org/",
         "country": "OTHER",
         "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 1
       },
       {
-        "url": "https://www.the-afc.com/",
+        "url": "https://www.worldaquatics.com/",
         "country": "OTHER",
         "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 1
       },
       {
-        "url": "https://www.uci.org/",
-        "country": "OTHER",
+        "url": "https://www.worldtabletennis.com/",
+        "country": "SG",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://mayotteone.fr/",
-        "country": "YT",
+        "url": "https://abstvradio.com/",
+        "country": "AG",
         "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 1
       },
       {
-        "url": "https://telemante.io/",
-        "country": "YT",
+        "url": "https://jump268.com/",
+        "country": "AG",
         "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 1
       },
       {
-        "url": "https://www.sabcsport.co.za/",
-        "country": "ZA",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sowetotv.co.za/",
-        "country": "ZA",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://naczam.org.zm/",
-        "country": "ZM",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://powertv.powerhousemediazm.com/",
-        "country": "ZM",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://keyonatv.com/",
-        "country": "ZW",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.abjtv.net/",
-        "country": "ZW",
+        "url": "https://anguillatv.net/",
+        "country": "AI",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://www.andorradifusio.ad/",
-        "country": "AD",
+        "url": "https://kcn4.net/",
+        "country": "AI",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://ntvkenya.co.ke/",
+        "country": "KE",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.rts.sn/",
+        "country": "SN",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://record.r7.com/novidades-no-recordplus/recordplus-lanca-canal-da-n-sports-e-amplia-cobertura-esportiva-na-plataforma-04032026/",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://agromais.uol.com.br/",
+        "country": "BR",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.skynewsarabia.com/",
-        "country": "AE",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://arezo.news/",
-        "country": "AF",
-        "status": "SSLCertVerificationError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://ariananews.af/",
-        "country": "AF",
+        "url": "https://record.r7.com/",
+        "country": "BR",
         "status": "REACHABLE",
         "identity_links": 1
+      },
+      {
+        "url": "https://rbtv.com.br/pagina/2/tv-ao-vivo",
+        "country": "BR",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tvbrasil.ebc.com.br/",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.gov.br/secom/pt-br/assuntos/canal-gov",
+        "country": "BR",
+        "status": "ValueError",
+        "identity_links": 0
       }
     ]
   },
-  "discovery_decisions": {
-    "confirmed": 50
-  },
+  "discovery_decisions": {},
   "external_playback_policy": {
-    "platform_or_territorial_restriction": 2,
+    "platform_or_territorial_restriction": 1,
     "audience_restriction": 0,
     "permission_not_confirmed": 0
   },
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 54,
-    "approved": 21,
-    "excluded": 21,
-    "pending": 12,
-    "cached_exclusions": 0,
+    "confirmed_before_filter": 5,
+    "approved": 5,
+    "excluded": 0,
+    "pending": 0,
+    "cached_exclusions": 1,
     "reasons": {
-      "games": 1,
+      "games": 0,
       "product_sales": 0,
       "course_and_mentoring_sales": 0,
       "other_commercial": 0,
       "PARLIAMENTARY_LIVE_RESTRICTED_REGION": 0,
       "PHILIPPINE_LANGUAGE_EXCLUDED": 0,
-      "INDIAN_LANGUAGE_EXCLUDED": 19,
-      "PARLIAMENTARY_KEYWORD_EXCLUDED": 1,
+      "INDIAN_LANGUAGE_EXCLUDED": 0,
+      "PARLIAMENTARY_KEYWORD_EXCLUDED": 0,
       "COMMISSION_KEYWORD_EXCLUDED": 0
     },
     "held_video_ids": {
-      "QoQY6fgmaSk": "PARLIAMENTARY_KEYWORD_EXCLUDED",
-      "jAmD-9OD6lw": "INDIAN_LANGUAGE_EXCLUDED",
-      "1Jpzq-3xRqs": "pending",
-      "C5qizi3eusw": "INDIAN_LANGUAGE_EXCLUDED",
-      "QzREDiD2JIo": "INDIAN_LANGUAGE_EXCLUDED",
-      "53hZdgEKsYk": "INDIAN_LANGUAGE_EXCLUDED",
-      "zPET7NRJfhY": "pending",
-      "wEQV3w7JiGw": "pending",
-      "Sd00t-QjRkw": "INDIAN_LANGUAGE_EXCLUDED",
-      "FjF-AquoBaA": "pending",
-      "kU9deLN9g4o": "INDIAN_LANGUAGE_EXCLUDED",
-      "8S9_Z8aY3Q4": "INDIAN_LANGUAGE_EXCLUDED",
-      "p60e1288Hrs": "pending",
-      "djpjgFcq-jQ": "pending",
-      "nDllNXEiORE": "pending",
-      "TazSTZsxy-U": "pending",
-      "eIP9nTj70CA": "pending",
-      "LKZ2cg99mww": "INDIAN_LANGUAGE_EXCLUDED",
-      "LzHfT1oEUAY": "INDIAN_LANGUAGE_EXCLUDED",
-      "nOjp_ii75OI": "INDIAN_LANGUAGE_EXCLUDED",
-      "oDTg3X0A7Zs": "INDIAN_LANGUAGE_EXCLUDED",
-      "h7rkaR4GmzI": "INDIAN_LANGUAGE_EXCLUDED",
-      "YzxLpgCNHtw": "INDIAN_LANGUAGE_EXCLUDED",
-      "IwM7sMP3YLU": "pending",
-      "XkFK-2T8hTI": "INDIAN_LANGUAGE_EXCLUDED",
-      "-wE-vVHzOiA": "INDIAN_LANGUAGE_EXCLUDED",
-      "-mT15mwlY94": "pending",
-      "MHprVf3QbdQ": "games",
-      "H84HBrGCpyA": "INDIAN_LANGUAGE_EXCLUDED",
-      "AJvf5Ar2WmM": "INDIAN_LANGUAGE_EXCLUDED",
-      "KvDvNQy2hVk": "INDIAN_LANGUAGE_EXCLUDED",
-      "4_LJo-rySNc": "INDIAN_LANGUAGE_EXCLUDED",
-      "8iuOeBZMlOo": "pending"
+      "QoQY6fgmaSk": "PARLIAMENTARY_KEYWORD_EXCLUDED"
     },
     "excluded_languages": {
-      "es": 1,
-      "pa": 1,
-      "hi": 14,
-      "sat": 1,
-      "ne": 1,
-      "ur": 1,
-      "bn": 2
+      "es": 1
     },
     "languages": {
-      "pt-BR": 5,
-      "pt-PT": 2,
-      "en": 9,
-      "es": 1,
-      "fr": 1,
-      "id": 1,
-      "th": 1,
-      "ja": 1
+      "pt-BR": 3,
+      "en": 2
     },
     "categories": {
       "news": 2,
-      "sports": 10,
-      "entertainment": 8,
-      "varieties": 1
+      "sports": 3
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
-    "event_claims_held": 7,
+    "searches_attempted": 0,
+    "event_claims_held": 0,
     "quota_used_today": 1,
-    "search_candidates": 50,
-    "published_sports_lives": 10,
+    "search_candidates": 0,
+    "published_sports_lives": 3,
     "formats": {
-      "unverified_format": 7,
-      "commentary_only": 2,
-      "event": 1
+      "event": 2,
+      "unverified_format": 1
     },
     "modalities": {
-      "other": 10
+      "other": 2,
+      "combat": 1
     },
     "countries": {
-      "BR": 4,
-      "US": 2,
-      "OTHER": 2,
-      "ID": 1,
-      "JP": 1
+      "PH": 2,
+      "BR": 1
     },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 10
+    "eligible_embeds": 2
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-18T09:32:50.810087+00:00",
-    "last_verified_at": "2026-12-18T09:32:50.810087+00:00",
-    "verified_video_details": 307
+    "attempted_at": "2026-12-18T13:25:57.219984+00:00",
+    "last_verified_at": "2026-12-18T13:25:57.219984+00:00",
+    "verified_video_details": 256
   },
   "coverage": {
-    "returned_candidates": 308,
-    "confirmed_lives": 21,
-    "eligible_embeds": 19,
-    "available_links": 2
+    "returned_candidates": 257,
+    "confirmed_lives": 5,
+    "eligible_embeds": 4,
+    "available_links": 1
   },
-  "player_share": 0.9048
+  "player_share": 0.8
 }
