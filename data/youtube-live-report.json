@@ -7,10 +7,10 @@
   },
   "read_quota": {
     "day": "2026-12-18",
-    "used": 1,
+    "used": 2,
     "available": 50
   },
-  "run_utc": "2026-12-18T08:31:37.325411+00:00",
+  "run_utc": "2026-12-18T10:52:46.405164+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -38,10 +38,10 @@
       "channel_key": "es-rtve-noticias",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-18T08:31:37.325411+00:00",
+      "live_api_checked_at": "2026-12-18T10:52:46.405164+00:00",
       "started_utc": "2026-03-16T19:01:38Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-18T10:31:37.325411+00:00",
+      "expires_at": "2026-12-18T12:52:46.405164+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -100,8 +100,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-18T08:31:37.325411+00:00",
-    "last_verified_at": "2026-12-18T08:31:37.325411+00:00",
+    "attempted_at": "2026-12-18T10:52:46.405164+00:00",
+    "last_verified_at": "2026-12-18T10:52:46.405164+00:00",
     "verified_video_details": 1
   },
   "coverage": {

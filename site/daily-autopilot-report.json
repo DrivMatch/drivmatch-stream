@@ -1,13 +1,13 @@
 {
-  "community_candidates_research_only": 12858,
-  "curated_candidates": 8281,
+  "community_candidates_research_only": 12856,
+  "curated_candidates": 8288,
   "date_utc": "2026-12-18",
-  "expansion_exact_url_duplicates": 2392,
-  "expansion_passed": 186,
-  "expansion_tested": 223,
-  "expansion_unique_signals": 1843,
+  "expansion_exact_url_duplicates": 2386,
+  "expansion_passed": 217,
+  "expansion_tested": 264,
+  "expansion_unique_signals": 1849,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7081,
+  "not_tested_this_run": 7088,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -71,11 +71,11 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 39,
+  "published_added": 53,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5519,
-  "published_removed": 102,
-  "published_unchanged": 5480,
+  "published_healthy": 5540,
+  "published_removed": 32,
+  "published_unchanged": 5487,
   "schema": 1,
   "source_counts": {
     "broadcastatlas-official": 873,
@@ -105,9 +105,9 @@
     "iptv-org-uy": 9,
     "iptv-org-world": 8014,
     "m3uplayerpro-public": 1038,
-    "nanobuo-italy-research": 299,
+    "nanobuo-italy-research": 297,
     "nexonic-all": 4246,
-    "nexonic-open": 4158,
+    "nexonic-open": 4163,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
@@ -121,9 +121,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 99,
+  "teleonline_spain_passed": 98,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 358,
-  "tested_ok": 842
+  "tested_failed": 336,
+  "tested_ok": 864
 }
