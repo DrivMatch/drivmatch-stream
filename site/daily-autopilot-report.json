@@ -1,13 +1,13 @@
 {
   "community_candidates_research_only": 12879,
-  "curated_candidates": 8282,
+  "curated_candidates": 8319,
   "date_utc": "2026-12-19",
-  "expansion_exact_url_duplicates": 2387,
-  "expansion_passed": 179,
+  "expansion_exact_url_duplicates": 2427,
+  "expansion_passed": 187,
   "expansion_tested": 221,
-  "expansion_unique_signals": 1848,
+  "expansion_unique_signals": 1814,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7082,
+  "not_tested_this_run": 7119,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -58,29 +58,29 @@
     ],
     "note": "Public search results only; approval/provenance pending; not included in playable catalog",
     "pages_attempted": 7,
-    "pages_responded": 4,
+    "pages_responded": 3,
     "pages_unavailable": [
       "reddit-legal-iptv",
       "reddit-public-tv",
-      "youtube-official-live"
+      "youtube-official-live",
+      "youtube-free-movies"
     ],
     "surfaces_reached": [
       "github-new-free-tv",
       "github-official-hls",
-      "youtube-free-movies",
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 53,
+  "published_added": 100,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5315,
-  "published_removed": 278,
-  "published_unchanged": 5262,
+  "published_healthy": 5363,
+  "published_removed": 52,
+  "published_unchanged": 5263,
   "schema": 1,
   "source_counts": {
-    "broadcastatlas-official": 871,
+    "broadcastatlas-official": 870,
     "coldopen-publisher": 94,
-    "doubo-public": 3109,
+    "doubo-public": 3115,
     "freecasthub": 98,
     "freetv-br": 6,
     "freetv-main": 1459,
@@ -106,8 +106,8 @@
     "iptv-org-world": 8028,
     "m3uplayerpro-public": 1038,
     "nanobuo-italy-research": 297,
-    "nexonic-all": 4241,
-    "nexonic-open": 4154,
+    "nexonic-all": 4316,
+    "nexonic-open": 4206,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
@@ -121,9 +121,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 96,
+  "teleonline_spain_passed": 99,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 356,
-  "tested_ok": 844
+  "tested_failed": 353,
+  "tested_ok": 847
 }

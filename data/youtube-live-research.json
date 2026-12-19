@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T07:01:30.628708+00:00",
+  "updated_at": "2026-12-19T10:23:28.766203+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -2023,7 +2023,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UConsW7bxRwetBihLsschPvw:2mttd_qMaXk": {
       "videoId": "2mttd_qMaXk",
@@ -2047,7 +2047,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UCnRtdFyCau444ZFg9jlLgLA:5NVpVdxLi-o": {
       "videoId": "5NVpVdxLi-o",
@@ -2071,7 +2071,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UCBPF7NAPxz_txauJ6whbcKg:pQavqS6QQvM": {
       "videoId": "pQavqS6QQvM",
@@ -2095,7 +2095,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UCNSnSemXKDc9UEZ7m31wY9Q:e4L2JCHy45Y": {
       "videoId": "e4L2JCHy45Y",
@@ -2131,7 +2131,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UC5G6kTnHXDz0WIBC2VGBOqg:1vaOnc8XbQU": {
       "videoId": "1vaOnc8XbQU",
@@ -2143,7 +2143,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UC7-XVNi5gl-sEc6Jqrw7phA:8kc1f0uguCE": {
       "videoId": "8kc1f0uguCE",
@@ -2155,7 +2155,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UCM2sJV3TKxmUNZYzsn9ZycA:OAMl_p9QKmY": {
       "videoId": "OAMl_p9QKmY",
@@ -2167,7 +2167,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UCNcESpbk_GaTcxZAMTMYC_Q:SvfVIiYeCiM": {
       "videoId": "SvfVIiYeCiM",
@@ -2179,7 +2179,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     },
     "UCx6xmIOXqnQ79ZI6VVpARXw:Xw2Xu5wKQVw": {
       "videoId": "Xw2Xu5wKQVw",
@@ -2191,11 +2191,71 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-19T07:01:30.628708+00:00"
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
+    },
+    "UCAjrvRYNDKCCgYs5U3LG1nQ:qOrWWtPJU50": {
+      "videoId": "qOrWWtPJU50",
+      "channelId": "UCAjrvRYNDKCCgYs5U3LG1nQ",
+      "title": "Quest Ivanhoe 129th Austral Wheelrace week | Saturday Evening",
+      "channelTitle": "AusCycling",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
+    },
+    "UCYH4lDJKbTq2YTGQC76mkcQ:gUVEJnNXIVA": {
+      "videoId": "gUVEJnNXIVA",
+      "channelId": "UCYH4lDJKbTq2YTGQC76mkcQ",
+      "title": "Val di Fassa (ITA), Men&#39;s Slalom 1st run | FIS Ski Europa Cup | FIS Ski European Cup",
+      "channelTitle": "Ski & Snowboard World Cup",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
+    },
+    "UChuLeaTGRcfzo0UjL-2qSbQ:EnYnhNjzBnY": {
+      "videoId": "EnYnhNjzBnY",
+      "channelId": "UChuLeaTGRcfzo0UjL-2qSbQ",
+      "title": "RE-AIR Lexus Pipe Masters 2026 - DAY 3 PREVIOUSLY RECORDED",
+      "channelTitle": "World Surf League",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
+    },
+    "UCYH4lDJKbTq2YTGQC76mkcQ:Ecmw_kgjVvw": {
+      "videoId": "Ecmw_kgjVvw",
+      "channelId": "UCYH4lDJKbTq2YTGQC76mkcQ",
+      "title": "3 Zinnen Dolomites (ITA), Men&#39;s &amp; Women&#39;s Ski Cross | FIS Ski Cross World Cup",
+      "channelTitle": "Ski & Snowboard World Cup",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
+    },
+    "UCns44B3GkzcG9k0objeyN_w:5FOxrzVMBbA": {
+      "videoId": "5FOxrzVMBbA",
+      "channelId": "UCns44B3GkzcG9k0objeyN_w",
+      "title": "🔴 LIVE MMA 24/7 • BRUTAL KNOCKOUTS &amp; SUBMISSIONS! | Peak Fighting Full Events PFC 29-32",
+      "channelTitle": "Peak Fighting",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-19T10:23:28.766203+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-18",
-    "used": 2
+    "day": "2026-12-19",
+    "used": 0
   }
 }
