@@ -2,53 +2,29 @@
   "schema": 1,
   "ended_video_ids": [],
   "api_calls": {
-    "search": 2,
-    "videos": 1
+    "search": 2
   },
   "read_quota": {
     "day": "2026-12-18",
     "used": 2,
     "available": 50
   },
-  "run_utc": "2026-12-18T10:52:46.405164+00:00",
+  "run_utc": "2026-12-19T07:01:30.628708+00:00",
   "searches_attempted": 2,
   "queries": [
     {
       "genre": "sports",
-      "country": "BR",
-      "term": "Botafogo TV ao vivo oficial"
+      "country": "OTHER",
+      "term": "official extreme sports live stream"
     },
     {
       "genre": "sports",
-      "country": "BR",
-      "term": "Vasco TV ao vivo oficial"
+      "country": "OTHER",
+      "term": "official rally motorsport live WRC"
     }
   ],
-  "candidates_total": 162,
-  "api_eligible_curated_lives": [
-    {
-      "id": "ytlive:b4tE5aKhtlg",
-      "name": "RTVE Noticias",
-      "code": "ES",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=b4tE5aKhtlg",
-      "videoId": "b4tE5aKhtlg",
-      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw",
-      "title": "🔴DIRECTO | CANAL 24H | TODA LA ACTUALIDAD NACIONAL E INTERNACIONAL | RTVE Noticias",
-      "channel_key": "es-rtve-noticias",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-18T10:52:46.405164+00:00",
-      "started_utc": "2026-03-16T19:01:38Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-18T12:52:46.405164+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "es",
-      "language_basis": "audio"
-    }
-  ],
+  "candidates_total": 177,
+  "api_eligible_curated_lives": [],
   "confirmed_external_lives": [],
   "auto_published": 0,
   "errors": [],
@@ -57,8 +33,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 1,
-    "approved": 1,
+    "confirmed_before_filter": 0,
+    "approved": 0,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -75,12 +51,8 @@
     },
     "held_video_ids": {},
     "excluded_languages": {},
-    "languages": {
-      "es": 1
-    },
-    "categories": {
-      "news": 1
-    }
+    "languages": {},
+    "categories": {}
   },
   "sports_discovery": {
     "policy_revision": 3,
@@ -100,14 +72,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-18T10:52:46.405164+00:00",
-    "last_verified_at": "2026-12-18T10:52:46.405164+00:00",
-    "verified_video_details": 1
+    "attempted_at": "2026-12-19T07:01:30.628708+00:00",
+    "last_verified_at": "2026-12-19T07:01:30.628708+00:00",
+    "verified_video_details": 0
   },
   "coverage": {
-    "returned_candidates": 1,
-    "confirmed_lives": 1,
-    "eligible_embeds": 1,
+    "returned_candidates": 0,
+    "confirmed_lives": 0,
+    "eligible_embeds": 0,
     "available_links": 0
   }
 }
