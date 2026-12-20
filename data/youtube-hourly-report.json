@@ -1,54 +1,31 @@
 {
   "schema": 1,
-  "ended_video_ids": [
-    "-5Y00u1rhSI",
-    "yCyfpU1gJVw"
-  ],
+  "ended_video_ids": [],
   "api_calls": {
-    "channels": 3,
+    "channels": 2,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
-    "day": "2026-12-19",
-    "used": 415,
+    "day": "2026-12-20",
+    "used": 40,
     "available": 9450
   },
-  "run_utc": "2026-12-20T05:41:53.028674+00:00",
+  "run_utc": "2026-12-20T08:07:21.867634+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "news",
-      "country": "US",
-      "term": null,
-      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg"
+      "genre": "sports",
+      "country": "ES",
+      "term": "deportes",
+      "language": "es",
+      "dedicated_sports": true,
+      "modality": "broad"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
-    {
-      "id": "ytlive:NCgkLZySIl8",
-      "name": "LiveNOW from FOX",
-      "code": "US",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=NCgkLZySIl8",
-      "videoId": "NCgkLZySIl8",
-      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "LIVE NEWS: French protesters, Busiest holiday travel in 20 years",
-      "channel_key": "us-livenow-fox-youtube",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-20T05:41:53.028674+00:00",
-      "started_utc": "2026-12-18T14:57:50Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-20T06:01:53.028674+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
     {
       "id": "ytlive:LT4Zc6tT3zE",
       "name": "CNN Brasil — canal oficial",
@@ -61,36 +38,14 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-20T05:41:53.028674+00:00",
+      "live_api_checked_at": "2026-12-20T08:07:21.867634+00:00",
       "started_utc": "2026-12-20T01:35:50Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-20T06:01:53.028674+00:00",
+      "expires_at": "2026-12-20T08:27:21.867634+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:C96oohpWBGw",
-      "name": "LiveNOW from FOX",
-      "code": "US",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-      "videoId": "C96oohpWBGw",
-      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
-      "channel_key": "us-livenow-fox-youtube",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-20T05:41:53.028674+00:00",
-      "started_utc": "2026-03-12T22:53:41Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-20T06:01:53.028674+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
       "language_basis": "audio"
     }
   ],
@@ -99,8 +54,8 @@
   "errors": [],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
-    "day": "2026-12-19",
-    "used": 10,
+    "day": "2026-12-20",
+    "used": 1,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -108,10 +63,10 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 36,
+    "sources_qualified": 37,
     "live_sources_evaluated": 0,
     "live_source_qualification_rate": null,
-    "sources_newly_qualified": 3,
+    "sources_newly_qualified": 1,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
@@ -147,99 +102,99 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 3,
-    "proactive_profile_leads_checked": 3,
-    "proactive_qualified_sources": 36,
+    "profiles_refreshed": 1,
+    "proactive_profile_leads_checked": 1,
+    "proactive_qualified_sources": 37,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.conmebol.com/",
+        "url": "https://www.ijf.org/",
         "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.the-afc.com/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.uci.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://krembz.com/",
-        "country": "BZ",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.fightnetwork.com/",
-        "country": "CA",
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://www.flavournetwork.ca/",
-        "country": "CA",
-        "status": "REACHABLE",
-        "identity_links": 1
+        "url": "https://www.worldaquatics.com/",
+        "country": "OTHER",
+        "status": "ValueError",
+        "identity_links": 0
       },
       {
-        "url": "https://egliselacompassion.org/",
-        "country": "CD",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://egraditv.github.io/",
-        "country": "CD",
+        "url": "https://www.worldtabletennis.com/",
+        "country": "SG",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://globaltvafrica.tv/",
-        "country": "CF",
+        "url": "https://ar.voie-tv.online/",
+        "country": "CI",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tumutevarovarotv.com/",
+        "country": "CK",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.vakatv.com/",
+        "country": "CK",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://opinionsur.cl/",
+        "country": "CL",
+        "status": "TimeoutError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://orbitachiletv.org/",
+        "country": "CL",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://shop.afrobitproductions.com/",
+        "country": "CM",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tv.acerfi.net/",
+        "country": "CM",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://arabic.cgtn.com/",
+        "country": "CN",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://bread-tv.com/",
+        "country": "CN",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://canalcncdigital.com/",
+        "country": "CO",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://vision4.tv/",
-        "country": "CF",
+        "url": "https://canalcncsantamarta1.blogspot.com/",
+        "country": "CO",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://62fdf78065e78.site123.me/",
-        "country": "CG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://luxmediagroup.org/",
-        "country": "CG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://meteonews.ch/",
-        "country": "CH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://radio.discount/",
-        "country": "CH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://a12television.com/",
-        "country": "CI",
+        "url": "https://www.bugatti-fashion.com/",
+        "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       }
@@ -254,8 +209,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 3,
-    "approved": 3,
+    "confirmed_before_filter": 1,
+    "approved": 1,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -273,19 +228,18 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "en": 2,
       "pt-BR": 1
     },
     "categories": {
-      "news": 3
+      "news": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
+    "searches_attempted": 1,
     "event_claims_held": 0,
-    "quota_used_today": 4,
+    "quota_used_today": 1,
     "search_candidates": 0,
     "published_sports_lives": 0,
     "formats": {},
@@ -298,14 +252,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-20T05:41:53.028674+00:00",
-    "last_verified_at": "2026-12-20T05:41:53.028674+00:00",
-    "verified_video_details": 259
+    "attempted_at": "2026-12-20T08:07:21.867634+00:00",
+    "last_verified_at": "2026-12-20T08:07:21.867634+00:00",
+    "verified_video_details": 257
   },
   "coverage": {
-    "returned_candidates": 260,
-    "confirmed_lives": 3,
-    "eligible_embeds": 3,
+    "returned_candidates": 258,
+    "confirmed_lives": 1,
+    "eligible_embeds": 1,
     "available_links": 0
   },
   "player_share": 1.0
