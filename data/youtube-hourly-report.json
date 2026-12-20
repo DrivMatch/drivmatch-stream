@@ -1,61 +1,157 @@
 {
   "schema": 1,
-  "ended_video_ids": [],
+  "ended_video_ids": [
+    "LT4Zc6tT3zE"
+  ],
   "api_calls": {
-    "channels": 2,
+    "channels": 4,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-20",
-    "used": 40,
+    "used": 82,
     "available": 9450
   },
-  "run_utc": "2026-12-20T08:07:21.867634+00:00",
+  "run_utc": "2026-12-20T11:13:38.281399+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "ES",
-      "term": "deportes",
-      "language": "es",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "genre": "news",
+      "country": "PT",
+      "term": null,
+      "channelId": "UCsEC-wMKyvx5EIxKHsG0q3g"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:LT4Zc6tT3zE",
+      "id": "ytlive:YoIhHRUO1nw",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=LT4Zc6tT3zE",
-      "videoId": "LT4Zc6tT3zE",
+      "url": "https://www.youtube.com/watch?v=YoIhHRUO1nw",
+      "videoId": "YoIhHRUO1nw",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN MADRUGADA - 20/12/2026",
+      "title": "AO VIVO: CNN NEWSROOM - 20/12/2026",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-20T08:07:21.867634+00:00",
-      "started_utc": "2026-12-20T01:35:50Z",
+      "live_api_checked_at": "2026-12-20T11:13:38.281399+00:00",
+      "started_utc": "2026-12-20T09:01:49Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-20T08:27:21.867634+00:00",
+      "expires_at": "2026-12-20T11:33:38.281399+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:h6FVsNC-j2E",
+      "name": "One Sports",
+      "code": "PH",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=h6FVsNC-j2E",
+      "videoId": "h6FVsNC-j2E",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "title": "LIVE: TNT vs NLEX | PBA SEASON 50 GOVERNORS’ CUP FINALS GAME 3 | DEC 20, 2026 | INTERNATIONAL STREAM",
+      "channel_key": "ph-one-sports",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-20T11:13:38.281399+00:00",
+      "started_utc": "2026-12-20T10:25:35Z",
+      "region_restrictions": {
+        "blocked": [
+          "PH"
+        ]
+      },
+      "expires_at": "2026-12-20T11:33:38.281399+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "event",
+        "modality": "other",
+        "images_evidence": "official_source"
+      }
+    },
+    {
+      "id": "ytlive:ik_HEjTiNeI",
+      "name": "CazéTV — canal oficial",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=ik_HEjTiNeI",
+      "videoId": "ik_HEjTiNeI",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "title": "BIA SOUZA TROCANDO O JUDÔ PELA CERÂMICA?! UM PAPO SOBRE SONHOS E OLIMPÍADAS! | OLIMPAPINHO",
+      "channel_key": "br-cazetv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-20T11:13:38.281399+00:00",
+      "started_utc": "2026-12-20T09:25:42Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-20T11:33:38.281399+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "combat",
+        "claims_event": false
+      }
     }
   ],
-  "confirmed_external_lives": [],
+  "confirmed_external_lives": [
+    {
+      "id": "ytlive:yhNpnKFP-Rk",
+      "name": "One Sports",
+      "code": "PH",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=yhNpnKFP-Rk",
+      "videoId": "yhNpnKFP-Rk",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "title": "LIVE: TNT vs NLEX | PBA SEASON 50 GOVERNORS’ CUP FINALS GAME 3 | DEC 20, 2026",
+      "channel_key": "ph-one-sports",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-20T11:13:38.281399+00:00",
+      "started_utc": "2026-12-20T10:25:05Z",
+      "region_restrictions": {
+        "allowed": [
+          "PH"
+        ]
+      },
+      "expires_at": "2026-12-20T11:33:38.281399+00:00",
+      "embed_status": "EXTERNAL_ONLY",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "event",
+        "modality": "other",
+        "images_evidence": "official_source"
+      }
+    }
+  ],
   "auto_published": 0,
-  "errors": [],
+  "errors": [
+    "publisher-profile:ValueError"
+  ],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-20",
-    "used": 1,
+    "used": 2,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -63,10 +159,10 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 37,
+    "sources_qualified": 39,
     "live_sources_evaluated": 0,
     "live_source_qualification_rate": null,
-    "sources_newly_qualified": 1,
+    "sources_newly_qualified": 2,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
@@ -102,98 +198,98 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 1,
-    "proactive_profile_leads_checked": 1,
-    "proactive_qualified_sources": 37,
+    "profiles_refreshed": 5,
+    "proactive_profile_leads_checked": 6,
+    "proactive_qualified_sources": 39,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.ijf.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.worldaquatics.com/",
+        "url": "https://www.ittf.com/",
         "country": "OTHER",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.worldtabletennis.com/",
-        "country": "SG",
+        "url": "https://www.thefa.com/",
+        "country": "GB",
         "status": "REACHABLE",
-        "identity_links": 0
+        "identity_links": 2
       },
       {
-        "url": "https://ar.voie-tv.online/",
-        "country": "CI",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tumutevarovarotv.com/",
-        "country": "CK",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.vakatv.com/",
-        "country": "CK",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://opinionsur.cl/",
-        "country": "CL",
-        "status": "TimeoutError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://orbitachiletv.org/",
-        "country": "CL",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://shop.afrobitproductions.com/",
-        "country": "CM",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tv.acerfi.net/",
-        "country": "CM",
+        "url": "https://www.cbf.com.br/",
+        "country": "BR",
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://arabic.cgtn.com/",
-        "country": "CN",
+        "url": "https://www.kanald.com.tr/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.punkalaidun.fi/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://primariaclujnapoca.ro/",
+        "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://bread-tv.com/",
-        "country": "CN",
+        "url": "https://vokk.cz/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.cityofholland.com/",
+        "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://canalcncdigital.com/",
-        "country": "CO",
-        "status": "gaierror",
+        "url": "https://www.librerie.coop/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.playmagiclegends.com/",
+        "country": null,
+        "status": "ConnectionRefusedError",
         "identity_links": 0
       },
       {
-        "url": "https://canalcncsantamarta1.blogspot.com/",
-        "country": "CO",
+        "url": "https://instituteofpublichealth.org/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.budejovickybudvar.cz/",
+        "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.bugatti-fashion.com/",
+        "url": "https://www.deafplus.org/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://web2.ph.utexas.edu/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://addressforall.org/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 0
@@ -202,15 +298,15 @@
   },
   "discovery_decisions": {},
   "external_playback_policy": {
-    "platform_or_territorial_restriction": 0,
+    "platform_or_territorial_restriction": 1,
     "audience_restriction": 0,
     "permission_not_confirmed": 0
   },
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 1,
-    "approved": 1,
+    "confirmed_before_filter": 4,
+    "approved": 4,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -228,39 +324,50 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "pt-BR": 1
+      "pt-BR": 2,
+      "en": 2
     },
     "categories": {
-      "news": 1
+      "news": 1,
+      "sports": 3
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 1,
     "search_candidates": 0,
-    "published_sports_lives": 0,
-    "formats": {},
-    "modalities": {},
-    "countries": {},
+    "published_sports_lives": 3,
+    "formats": {
+      "event": 2,
+      "unverified_format": 1
+    },
+    "modalities": {
+      "other": 2,
+      "combat": 1
+    },
+    "countries": {
+      "PH": 2,
+      "BR": 1
+    },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 0
+    "eligible_embeds": 2
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-20T08:07:21.867634+00:00",
-    "last_verified_at": "2026-12-20T08:07:21.867634+00:00",
+    "attempted_at": "2026-12-20T11:13:38.281399+00:00",
+    "last_verified_at": "2026-12-20T11:13:38.281399+00:00",
     "verified_video_details": 257
   },
   "coverage": {
     "returned_candidates": 258,
-    "confirmed_lives": 1,
-    "eligible_embeds": 1,
-    "available_links": 0
+    "confirmed_lives": 4,
+    "eligible_embeds": 3,
+    "available_links": 1
   },
-  "player_share": 1.0
+  "player_share": 0.75
 }
