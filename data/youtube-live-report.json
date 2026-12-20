@@ -5,25 +5,25 @@
     "search": 2
   },
   "read_quota": {
-    "day": "2026-12-19",
+    "day": "2026-12-20",
     "used": 0,
     "available": 50
   },
-  "run_utc": "2026-12-19T10:23:28.766203+00:00",
+  "run_utc": "2026-12-20T08:08:28.233028+00:00",
   "searches_attempted": 2,
   "queries": [
     {
       "genre": "sports",
       "country": "OTHER",
-      "term": "official extreme sports live stream"
+      "term": "official snooker live tournament"
     },
     {
       "genre": "sports",
       "country": "OTHER",
-      "term": "official rally motorsport live WRC"
+      "term": "official bowling live tournament"
     }
   ],
-  "candidates_total": 182,
+  "candidates_total": 202,
   "api_eligible_curated_lives": [],
   "confirmed_external_lives": [],
   "auto_published": 0,
@@ -72,8 +72,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-19T10:23:28.766203+00:00",
-    "last_verified_at": "2026-12-19T10:23:28.766203+00:00",
+    "attempted_at": "2026-12-20T08:08:28.233028+00:00",
+    "last_verified_at": "2026-12-20T08:08:28.233028+00:00",
     "verified_video_details": 0
   },
   "coverage": {

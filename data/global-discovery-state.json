@@ -162,7 +162,7 @@
       "genre": "",
       "international_name": "SABC News (720p) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SABC News (720p) [Geo-blocked]",
@@ -663,7 +663,7 @@
       "genre": "",
       "international_name": "SBT Nacional (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SBT Nacional (1080p)",
@@ -1488,7 +1488,7 @@
       "genre": "",
       "international_name": "MTV Reality (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Reality (720p)",
@@ -1638,7 +1638,7 @@
       "genre": "",
       "international_name": "TV Cidade Verde Cuiaba",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Cidade Verde Cuiaba",
@@ -1813,7 +1813,7 @@
       "genre": "",
       "international_name": "Trigger",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Trigger",
@@ -1863,7 +1863,7 @@
       "genre": "",
       "international_name": "VEJA+ TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "VEJA+ TV (1080p)",
@@ -2540,7 +2540,7 @@
       "genre": "",
       "international_name": "TV Camara Salvador (288p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Camara Salvador (288p) [Not 24/7]",
@@ -2606,7 +2606,8 @@
     "03785e2e7c1629076b76dea4": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "RecordTV Sao Paulo (720p) [Geo-blocked]"
+        "RecordTV Sao Paulo (720p) [Geo-blocked]",
+        "RecordTV Sao Paulo (720p)"
       ],
       "channel_id": "03785e2e7c1629076b76dea4",
       "country_code": "BR",
@@ -2615,7 +2616,7 @@
       "genre": "",
       "international_name": "RecordTV Sao Paulo (720p) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "RecordTV Sao Paulo (720p) [Geo-blocked]",
@@ -2624,7 +2625,8 @@
         "https://iptv-org.github.io/iptv/countries/br.m3u"
       ],
       "stream_candidates": [
-        "https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8"
+        "https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8",
+        "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
       ],
       "tvg_id": "RecordTVSaoPaulo.br@SD"
     },
@@ -3078,6 +3080,31 @@
       ],
       "tvg_id": "SophiaTV.it@SD"
     },
+    "048aa675c69e658c68aad0d2": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Rede TV! (720p)"
+      ],
+      "channel_id": "048aa675c69e658c68aad0d2",
+      "country_code": "BR",
+      "display_name_pt": "Rede TV! (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Rede TV! (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Rede TV! (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8"
+      ],
+      "tvg_id": "RedeTV.br@HD"
+    },
     "04908a22fef44db7fc4dc126": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -3466,7 +3493,7 @@
       "genre": "",
       "international_name": "LoveworldSAT (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "LoveworldSAT (1080p)",
@@ -3491,7 +3518,7 @@
       "genre": "",
       "international_name": "GNN TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "GNN TV (1080p)",
@@ -3616,7 +3643,7 @@
       "genre": "",
       "international_name": "Pluto TV Turbo",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Turbo",
@@ -3916,7 +3943,7 @@
       "genre": "",
       "international_name": "Classique TV (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Classique TV (360p)",
@@ -4041,7 +4068,7 @@
       "genre": "",
       "international_name": "South Park: Colecao Kenny",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "South Park: Colecao Kenny",
@@ -4066,7 +4093,7 @@
       "genre": "",
       "international_name": "Rede TV! Mais (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Rede TV! Mais (720p)",
@@ -4641,7 +4668,7 @@
       "genre": "",
       "international_name": "TV Arapuan (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Arapuan (720p)",
@@ -4867,7 +4894,7 @@
       "genre": "",
       "international_name": "BET Pluto TV BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "BET Pluto TV BR",
@@ -6171,7 +6198,7 @@
       "genre": "",
       "international_name": "UMA TV",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "UMA TV",
@@ -6359,6 +6386,31 @@
       ],
       "tvg_id": "SaltoADE.nl@SD"
     },
+    "0ade797a77313cf0e2bc9689": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HBO Pop (720p)"
+      ],
+      "channel_id": "0ade797a77313cf0e2bc9689",
+      "country_code": "BR",
+      "display_name_pt": "HBO Pop (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HBO Pop (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HBO Pop (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
+      ],
+      "tvg_id": "HBOPop.br@SD"
+    },
     "0ae50df4588a6df208d4ff61": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -6521,7 +6573,7 @@
       "genre": "",
       "international_name": "SBT Rondonopolis (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SBT Rondonopolis (720p)",
@@ -7410,6 +7462,31 @@
         "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8"
       ],
       "tvg_id": "InWonder.nl@SD"
+    },
+    "0c2ca19c496cd9737e2c4528": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Urban Kids (720p)"
+      ],
+      "channel_id": "0c2ca19c496cd9737e2c4528",
+      "country_code": "BR",
+      "display_name_pt": "Urban Kids (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Urban Kids (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Urban Kids (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
+      ],
+      "tvg_id": "UrbanKids.br@SD"
     },
     "0c45f59ff27f9d2f0a7edf70": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -8673,7 +8750,7 @@
       "genre": "",
       "international_name": "Pluto TV Shows por Stingray (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Shows por Stingray (720p)",
@@ -9011,6 +9088,31 @@
       ],
       "tvg_id": "Strongman.us@Germany"
     },
+    "0f49004107da27f73571721a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV Pirot (576p) [Not 24/7]"
+      ],
+      "channel_id": "0f49004107da27f73571721a",
+      "country_code": "RS",
+      "display_name_pt": "TV Pirot (576p) [Not 24/7]",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV Pirot (576p) [Not 24/7]",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV Pirot (576p) [Not 24/7]",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8"
+      ],
+      "tvg_id": "TVPirot.rs@SD"
+    },
     "0f49a2dab09a664bea5ccdf6": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -9200,7 +9302,7 @@
       "genre": "",
       "international_name": "TV Encontro das Aguas",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Encontro das Aguas",
@@ -10176,7 +10278,7 @@
       "genre": "",
       "international_name": "SOU TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SOU TV (720p)",
@@ -11653,7 +11755,7 @@
       "genre": "",
       "international_name": "BandNews (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "BandNews (1080p)",
@@ -11728,7 +11830,7 @@
       "genre": "",
       "international_name": "Comedy Central Pluto TV BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Comedy Central Pluto TV BR",
@@ -12053,7 +12155,7 @@
       "genre": "",
       "international_name": "SIC TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SIC TV (720p)",
@@ -12504,7 +12606,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Comedia (United States) BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Comedia (United States) BR",
@@ -12729,7 +12831,7 @@
       "genre": "",
       "international_name": "TV Zoom (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Zoom (720p)",
@@ -12804,7 +12906,7 @@
       "genre": "",
       "international_name": "1KZN TV (576p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "1KZN TV (576p)",
@@ -13131,7 +13233,7 @@
       "genre": "",
       "international_name": "Loading (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Loading (720p)",
@@ -13456,7 +13558,7 @@
       "genre": "",
       "international_name": "TV Assembleia Piaui",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Assembleia Piaui",
@@ -13607,7 +13709,7 @@
       "genre": "",
       "international_name": "Blitstv",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Blitstv",
@@ -15632,7 +15734,7 @@
       "genre": "",
       "international_name": "One Piece BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "One Piece BR",
@@ -16382,7 +16484,7 @@
       "genre": "",
       "international_name": "SBT News (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SBT News (720p)",
@@ -17070,6 +17172,31 @@
       ],
       "tvg_id": "IndiaTVSpeedNews.in@HD"
     },
+    "1cb003e3eb88ba67b710344a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HBO Signature (720p)"
+      ],
+      "channel_id": "1cb003e3eb88ba67b710344a",
+      "country_code": "BR",
+      "display_name_pt": "HBO Signature (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HBO Signature (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HBO Signature (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
+      ],
+      "tvg_id": "HBOSignature.br@SD"
+    },
     "1cc3c090e52192d484fac171": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -17382,7 +17509,7 @@
       "genre": "",
       "international_name": "TV A Folha (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV A Folha (720p)",
@@ -17944,6 +18071,31 @@
         "https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8"
       ],
       "tvg_id": "Fox.us@WHNS"
+    },
+    "1e53958d5e7d5474266ac3f0": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Food Network Latin America Brazil (720p)"
+      ],
+      "channel_id": "1e53958d5e7d5474266ac3f0",
+      "country_code": "BR",
+      "display_name_pt": "Food Network Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Food Network Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Food Network Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8"
+      ],
+      "tvg_id": "FoodNetworkLatinAmerica.us@Brazil"
     },
     "1e5a79d19bb5b6695178fbe0": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -18833,7 +18985,7 @@
       "genre": "",
       "international_name": "NTV (Brazil) (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "NTV (Brazil) (720p)",
@@ -19008,7 +19160,7 @@
       "genre": "",
       "international_name": "TVCOM Maceio (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TVCOM Maceio (480p)",
@@ -19133,7 +19285,7 @@
       "genre": "",
       "international_name": "Band Sports (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Band Sports (1080p)",
@@ -19383,7 +19535,7 @@
       "genre": "",
       "international_name": "MTV Are you the One?",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Are you the One?",
@@ -20035,7 +20187,7 @@
       "genre": "",
       "international_name": "Pluto TV Netmovies",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Netmovies",
@@ -20122,6 +20274,31 @@
         "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8"
       ],
       "tvg_id": "AlephNews.ro@SD"
+    },
+    "220b7a10e81bb5f2107cefda": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TNT Novelas Brazil (720p)"
+      ],
+      "channel_id": "220b7a10e81bb5f2107cefda",
+      "country_code": "BR",
+      "display_name_pt": "TNT Novelas Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TNT Novelas Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TNT Novelas Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8"
+      ],
+      "tvg_id": "TNTNovelas.us@Brazil"
     },
     "220e5809a527c4fc65570619": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -20473,6 +20650,31 @@
       ],
       "tvg_id": "CBS.us@WCBITV"
     },
+    "2318f83420b8dbd16e1c57d9": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "CBN TV (720p)"
+      ],
+      "channel_id": "2318f83420b8dbd16e1c57d9",
+      "country_code": "VG",
+      "display_name_pt": "CBN TV (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "CBN TV (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "CBN TV (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/vg.m3u"
+      ],
+      "stream_candidates": [
+        "https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8"
+      ],
+      "tvg_id": "CBNTV.vg@SD"
+    },
     "232d9054d7d9904e52df54df": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -20635,7 +20837,7 @@
       "genre": "",
       "international_name": "Canal 38 (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal 38 (720p)",
@@ -20760,7 +20962,7 @@
       "genre": "",
       "international_name": "Amazon Sat (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Amazon Sat (1080p)",
@@ -22736,7 +22938,7 @@
       "genre": "",
       "international_name": "The Pet Collective Brazil (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "The Pet Collective Brazil (720p)",
@@ -22786,7 +22988,7 @@
       "genre": "",
       "international_name": "CSI: Miami BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "CSI: Miami BR",
@@ -23852,7 +24054,8 @@
     "2906eebe4b76acde6b3f066c": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Cartoon Network Latin America Brazil"
+        "Cartoon Network Latin America Brazil",
+        "Cartoon Network Latin America Brazil (720p)"
       ],
       "channel_id": "2906eebe4b76acde6b3f066c",
       "country_code": "BR",
@@ -23861,7 +24064,7 @@
       "genre": "",
       "international_name": "Cartoon Network Latin America Brazil",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Cartoon Network Latin America Brazil",
@@ -23870,7 +24073,8 @@
         "https://iptv-org.github.io/iptv/countries/br.m3u"
       ],
       "stream_candidates": [
-        "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
+        "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+        "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8"
       ],
       "tvg_id": "CartoonNetworkLatinAmerica.us@Brazil"
     },
@@ -24786,7 +24990,7 @@
       "genre": "",
       "international_name": "TV Asahi [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Asahi [Not 24/7]",
@@ -25074,6 +25278,31 @@
       ],
       "tvg_id": "KTVBangla.in@SD"
     },
+    "2b8e3307161ff59d3c0e289c": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Discovery World Brazil (720p)"
+      ],
+      "channel_id": "2b8e3307161ff59d3c0e289c",
+      "country_code": "BR",
+      "display_name_pt": "Discovery World Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Discovery World Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Discovery World Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8"
+      ],
+      "tvg_id": "DiscoveryWorld.us@Brazil"
+    },
     "2b9551966cfaca65c6de8889": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -25173,6 +25402,31 @@
         "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
       ],
       "tvg_id": "WaterBear.ch@SD"
+    },
+    "2bae43e5bcec457608394921": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Animal Planet (Brazil) HD (720p)"
+      ],
+      "channel_id": "2bae43e5bcec457608394921",
+      "country_code": "BR",
+      "display_name_pt": "Animal Planet (Brazil) HD (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Animal Planet (Brazil) HD (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Animal Planet (Brazil) HD (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
+      ],
+      "tvg_id": "AnimalPlanet.br@HD"
     },
     "2baf45ab133a3693baca40d6": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -25753,6 +26007,31 @@
       ],
       "tvg_id": "TraceAfrica.fr@SD"
     },
+    "2cd11a8bc3121f84ebe60c2e": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV AS (Serbia) (576p)"
+      ],
+      "channel_id": "2cd11a8bc3121f84ebe60c2e",
+      "country_code": "RS",
+      "display_name_pt": "TV AS (Serbia) (576p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV AS (Serbia) (576p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV AS (Serbia) (576p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://stream.toobimedia.org/public/assabac.m3u8"
+      ],
+      "tvg_id": "TVAS.rs@SD"
+    },
     "2ce905fe436a7879a46e115e": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -25815,7 +26094,7 @@
       "genre": "",
       "international_name": "Rede Minas (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Rede Minas (720p)",
@@ -25940,7 +26219,7 @@
       "genre": "",
       "international_name": "Red Bull TV BR (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Red Bull TV BR (1080p)",
@@ -26065,7 +26344,7 @@
       "genre": "",
       "international_name": "TV Profissao",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Profissao",
@@ -26090,7 +26369,7 @@
       "genre": "",
       "international_name": "Pluto TV Junior",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Junior",
@@ -26327,6 +26606,31 @@
         "https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
       ],
       "tvg_id": "CurrentTimeTV.cz@SD"
+    },
+    "2df0e931d7f102fd298f6a61": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TNT Latin America Brazil (720p)"
+      ],
+      "channel_id": "2df0e931d7f102fd298f6a61",
+      "country_code": "BR",
+      "display_name_pt": "TNT Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TNT Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TNT Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8"
+      ],
+      "tvg_id": "TNTLatinAmerica.us@Brazil"
     },
     "2dffaea5bf86de4763255916": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -26565,7 +26869,7 @@
       "genre": "",
       "international_name": "Conecta Mais TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Conecta Mais TV (720p)",
@@ -27192,7 +27496,7 @@
       "genre": "",
       "international_name": "TV Petropolis (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Petropolis (720p)",
@@ -27554,6 +27858,31 @@
         "https://tbn02a.ltnschedule.com/hls/nx21i.m3u8"
       ],
       "tvg_id": "KanalHayat.tr@SD"
+    },
+    "2ffef7073b41839852984d3a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "CBN Gospel (720p)"
+      ],
+      "channel_id": "2ffef7073b41839852984d3a",
+      "country_code": "VG",
+      "display_name_pt": "CBN Gospel (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "CBN Gospel (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "CBN Gospel (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/vg.m3u"
+      ],
+      "stream_candidates": [
+        "https://59d39900ebfb8.streamlock.net/ccbn/ccbn/playlist.m3u8"
+      ],
+      "tvg_id": "CBNGospel.vg@SD"
     },
     "30041e00b15d52bedfb5b4a9": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -28068,7 +28397,7 @@
       "genre": "",
       "international_name": "BTL TV (Netherlands) (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "BTL TV (Netherlands) (1080p)",
@@ -28118,7 +28447,7 @@
       "genre": "",
       "international_name": "Cinturao Verde",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Cinturao Verde",
@@ -28418,7 +28747,7 @@
       "genre": "",
       "international_name": "Plena TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Plena TV (720p)",
@@ -28893,7 +29222,7 @@
       "genre": "",
       "international_name": "Pluto TV KFOOD",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV KFOOD",
@@ -29809,7 +30138,8 @@
     "336da38053a89654a5fc669f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "NickOnline Bob Esponja [Not 24/7]"
+        "NickOnline Bob Esponja [Not 24/7]",
+        "NickOnline Bob Esponja (720p) [Not 24/7]"
       ],
       "channel_id": "336da38053a89654a5fc669f",
       "country_code": "BR",
@@ -29818,7 +30148,7 @@
       "genre": "",
       "international_name": "NickOnline Bob Esponja [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "NickOnline Bob Esponja [Not 24/7]",
@@ -29827,7 +30157,8 @@
         "https://iptv-org.github.io/iptv/countries/br.m3u"
       ],
       "stream_candidates": [
-        "https://bob.x1colegal.com/hls/stream.m3u8"
+        "https://bob.x1colegal.com/hls/stream.m3u8",
+        "https://bob.x1co.com.br/hls/stream.m3u8"
       ],
       "tvg_id": "NickOnlineBobEsponja.br@HD"
     },
@@ -30606,6 +30937,31 @@
       ],
       "tvg_id": "PlutoTVComediesCultes.de@FR"
     },
+    "34afaca0896f907a4fc33cc7": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV Hram (576p) [Not 24/7]"
+      ],
+      "channel_id": "34afaca0896f907a4fc33cc7",
+      "country_code": "RS",
+      "display_name_pt": "TV Hram (576p) [Not 24/7]",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV Hram (576p) [Not 24/7]",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV Hram (576p) [Not 24/7]",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://vod1.laki.eu/live/hram/index.m3u8"
+      ],
+      "tvg_id": "TVHram.rs@SD"
+    },
     "34c380ff7a5f2111030081f4": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -31155,6 +31511,31 @@
         "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8"
       ],
       "tvg_id": "INFAST.nl@SD"
+    },
+    "35b73cd5dcd9921712a34bb8": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Radio Karolina TV (720p)"
+      ],
+      "channel_id": "35b73cd5dcd9921712a34bb8",
+      "country_code": "RS",
+      "display_name_pt": "Radio Karolina TV (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Radio Karolina TV (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Radio Karolina TV (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8"
+      ],
+      "tvg_id": "RadioKarolinaTV.rs@SD"
     },
     "35bc93948b464c6b5447cad1": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -32097,7 +32478,7 @@
       "genre": "",
       "international_name": "Rede Meio Norte (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Rede Meio Norte (720p)",
@@ -32447,7 +32828,7 @@
       "genre": "",
       "international_name": "COM Brasil (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "COM Brasil (720p)",
@@ -32837,6 +33218,31 @@
       ],
       "tvg_id": "DukhnivaranPatialaLive.in@HD"
     },
+    "3849b41c7ef4bc9c426c2127": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "FashionTV (Brazil) (720p)"
+      ],
+      "channel_id": "3849b41c7ef4bc9c426c2127",
+      "country_code": "BR",
+      "display_name_pt": "FashionTV (Brazil) (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "FashionTV (Brazil) (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "FashionTV (Brazil) (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
+      ],
+      "tvg_id": "FashionTV.br@SD"
+    },
     "384ddbe2b9c53b14189ead3a": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -32911,6 +33317,31 @@
         "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8"
       ],
       "tvg_id": "dlaCiebietv.pl@SD"
+    },
+    "3860de52fcfe64c44f2a21e2": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TNT Series Latin America Brazil (720p)"
+      ],
+      "channel_id": "3860de52fcfe64c44f2a21e2",
+      "country_code": "BR",
+      "display_name_pt": "TNT Series Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TNT Series Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TNT Series Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8"
+      ],
+      "tvg_id": "TNTSeriesLatinAmerica.us@Brazil"
     },
     "387a513ab029d8e2db6eb262": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -33049,7 +33480,7 @@
       "genre": "",
       "international_name": "Gospel Cartoon (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Gospel Cartoon (360p)",
@@ -33115,7 +33546,8 @@
     "38a00dddc7c63eaaba6a5374": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Tooncast Brasil (480p)"
+        "Tooncast Brasil (480p)",
+        "Tooncast Brasil"
       ],
       "channel_id": "38a00dddc7c63eaaba6a5374",
       "country_code": "BR",
@@ -33124,7 +33556,7 @@
       "genre": "",
       "international_name": "Tooncast Brasil (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Tooncast Brasil (480p)",
@@ -33133,7 +33565,8 @@
         "https://iptv-org.github.io/iptv/countries/br.m3u"
       ],
       "stream_candidates": [
-        "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
+        "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
+        "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
       ],
       "tvg_id": "TooncastBrasil.br@SD"
     },
@@ -33351,7 +33784,7 @@
       "genre": "",
       "international_name": "Rede Gospel (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Rede Gospel (1080p)",
@@ -33801,7 +34234,7 @@
       "genre": "",
       "international_name": "Bob Esponja Calca Quadrada (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Bob Esponja Calca Quadrada (720p)",
@@ -34426,7 +34859,7 @@
       "genre": "",
       "international_name": "South Park: Colecao Kyle",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "South Park: Colecao Kyle",
@@ -34451,7 +34884,7 @@
       "genre": "",
       "international_name": "Naruto Brazil",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Naruto Brazil",
@@ -34764,6 +35197,31 @@
       ],
       "tvg_id": "Number1Damar.tr@SD"
     },
+    "3b06d5db73ac1e517614275c": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Investigation Discovery (Brazil) (720p)"
+      ],
+      "channel_id": "3b06d5db73ac1e517614275c",
+      "country_code": "BR",
+      "display_name_pt": "Investigation Discovery (Brazil) (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Investigation Discovery (Brazil) (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Investigation Discovery (Brazil) (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
+      ],
+      "tvg_id": "InvestigationDiscovery.br@SD"
+    },
     "3b1b607ae3d4e7f3c47d4931": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -34853,7 +35311,7 @@
       "genre": "",
       "international_name": "TVideoNews (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TVideoNews (720p) [Not 24/7]",
@@ -34940,6 +35398,31 @@
         "https://live3vox.antenaplay.ro/a3free/a3free.m3u8"
       ],
       "tvg_id": "Antena3CNN.ro@SD"
+    },
+    "3b699fce65555548dfcef428": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HGTV Latin America Brazil (720p)"
+      ],
+      "channel_id": "3b699fce65555548dfcef428",
+      "country_code": "BR",
+      "display_name_pt": "HGTV Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HGTV Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HGTV Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
+      ],
+      "tvg_id": "HGTVLatinAmerica.us@Brazil"
     },
     "3b6cd87f08d103b690b5f4cf": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -35053,7 +35536,7 @@
       "genre": "",
       "international_name": "MTV Dating",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Dating",
@@ -36503,7 +36986,7 @@
       "genre": "",
       "international_name": "Lamore Rock Show WebTV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Lamore Rock Show WebTV (720p)",
@@ -36666,6 +37149,31 @@
         "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8"
       ],
       "tvg_id": "ESPN3LatinAmerica.us@South"
+    },
+    "3dfa1425489d113016c74052": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Sci Fi (720p)"
+      ],
+      "channel_id": "3dfa1425489d113016c74052",
+      "country_code": "RS",
+      "display_name_pt": "Sci Fi (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Sci Fi (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Sci Fi (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://webtvstream.bhtelecom.ba/sci-fi.m3u8"
+      ],
+      "tvg_id": "SciFi.rs@SD"
     },
     "3dfcd85d3ad8caf4d9d882da": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -37279,7 +37787,7 @@
       "genre": "",
       "international_name": "Filmes Suspense",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Filmes Suspense",
@@ -37429,7 +37937,7 @@
       "genre": "",
       "international_name": "Comedy Central Brasil (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Comedy Central Brasil (480p)",
@@ -39814,7 +40322,7 @@
       "genre": "",
       "international_name": "Weathernews (720p)",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Weathernews (720p)",
@@ -39964,7 +40472,7 @@
       "genre": "",
       "international_name": "NHK General TV JOJG-DTV (1080i)",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "NHK General TV JOJG-DTV (1080i)",
@@ -40189,7 +40697,7 @@
       "genre": "",
       "international_name": "Pluto TV Anime BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Anime BR",
@@ -40389,7 +40897,7 @@
       "genre": "",
       "international_name": "TV Sim Cachoeiro (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Sim Cachoeiro (720p)",
@@ -41390,7 +41898,7 @@
       "genre": "",
       "international_name": "NickOnline HD (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "NickOnline HD (720p)",
@@ -41440,7 +41948,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Inspiracao",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Inspiracao",
@@ -41728,6 +42236,31 @@
       ],
       "tvg_id": "PrarthanaBhawanTV.in@SD"
     },
+    "46a31aee8360f598eefe6ad0": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV Arta (720p)"
+      ],
+      "channel_id": "46a31aee8360f598eefe6ad0",
+      "country_code": "RS",
+      "display_name_pt": "TV Arta (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV Arta (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV Arta (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8"
+      ],
+      "tvg_id": "TVArta.xk@SD"
+    },
     "46a43886adec6175aa6db7d9": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -41740,7 +42273,7 @@
       "genre": "",
       "international_name": "N Sports (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "N Sports (1080p)",
@@ -41865,7 +42398,7 @@
       "genre": "",
       "international_name": "Nippon TV",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Nippon TV",
@@ -42040,7 +42573,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Sucessos",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Sucessos",
@@ -42140,7 +42673,7 @@
       "genre": "",
       "international_name": "TV Mana Brasil (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Mana Brasil (1080p)",
@@ -42340,7 +42873,7 @@
       "genre": "",
       "international_name": "Pluto TV Animais",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Animais",
@@ -44190,7 +44723,7 @@
       "genre": "",
       "international_name": "TVitape (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TVitape (720p)",
@@ -44240,7 +44773,7 @@
       "genre": "",
       "international_name": "Cine Terror BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Cine Terror BR",
@@ -44315,7 +44848,7 @@
       "genre": "",
       "international_name": "TV Brusque (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Brusque (720p)",
@@ -45591,7 +46124,7 @@
       "genre": "",
       "international_name": "TELE 6 (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TELE 6 (1080p)",
@@ -45816,7 +46349,7 @@
       "genre": "",
       "international_name": "Numbers",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Numbers",
@@ -46316,7 +46849,7 @@
       "genre": "",
       "international_name": "Pluto TV Paisagens por Stingray (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Paisagens por Stingray (720p)",
@@ -46691,7 +47224,7 @@
       "genre": "",
       "international_name": "Elemental Channel (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Elemental Channel (1080p)",
@@ -46841,7 +47374,7 @@
       "genre": "",
       "international_name": "Pluto TV Series Drama",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Series Drama",
@@ -47118,7 +47651,7 @@
       "genre": "",
       "international_name": "TV Fronteira (480i)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Fronteira (480i)",
@@ -47243,7 +47776,7 @@
       "genre": "",
       "international_name": "TCM 10 HD (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TCM 10 HD (1080p)",
@@ -47343,7 +47876,7 @@
       "genre": "",
       "international_name": "SBT Cuiaba (818p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SBT Cuiaba (818p)",
@@ -47593,7 +48126,7 @@
       "genre": "",
       "international_name": "Canal Libras (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal Libras (720p)",
@@ -48068,7 +48601,7 @@
       "genre": "",
       "international_name": "SBT Kids (1080p) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SBT Kids (1080p) [Geo-blocked]",
@@ -48218,7 +48751,7 @@
       "genre": "",
       "international_name": "Despertar TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Despertar TV (720p)",
@@ -48743,7 +49276,7 @@
       "genre": "",
       "international_name": "Pluto TV Filmes Nacionais",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Filmes Nacionais",
@@ -48780,6 +49313,31 @@
         "https://fta.ektv.in/live/188/master.m3u8"
       ],
       "tvg_id": "FaktMarathi.in@SD"
+    },
+    "5268dd9fb5875c80b4365566": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Cinemax (Brazil) (720p)"
+      ],
+      "channel_id": "5268dd9fb5875c80b4365566",
+      "country_code": "BR",
+      "display_name_pt": "Cinemax (Brazil) (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Cinemax (Brazil) (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Cinemax (Brazil) (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
+      ],
+      "tvg_id": "Cinemax.br@SD"
     },
     "526ef73a69a31e9f8cb1d244": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -49468,7 +50026,7 @@
       "genre": "",
       "international_name": "Cape Town TV (576p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Cape Town TV (576p)",
@@ -49618,7 +50176,7 @@
       "genre": "",
       "international_name": "e.tv News & Sport (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "e.tv News & Sport (720p)",
@@ -49943,7 +50501,7 @@
       "genre": "",
       "international_name": "Pluto TV Anime Acao",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Anime Acao",
@@ -50093,7 +50651,7 @@
       "genre": "",
       "international_name": "Rede Brasil (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Rede Brasil (1080p)",
@@ -51356,6 +51914,31 @@
       ],
       "tvg_id": "ONStyleTV.vn@SD"
     },
+    "55f82ab7372fc42e539881bc": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "ESPN 4 HD (720p)"
+      ],
+      "channel_id": "55f82ab7372fc42e539881bc",
+      "country_code": "BR",
+      "display_name_pt": "ESPN 4 HD (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "ESPN 4 HD (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "ESPN 4 HD (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
+      ],
+      "tvg_id": "ESPN4.br@HD"
+    },
     "5607915b677fba5b56f6bd8f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -51819,7 +52402,7 @@
       "genre": "",
       "international_name": "Canal FDR (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal FDR (1080p)",
@@ -51869,7 +52452,7 @@
       "genre": "",
       "international_name": "MTV Catfish BR (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Catfish BR (720p)",
@@ -51969,7 +52552,7 @@
       "genre": "",
       "international_name": "Smithsonian Channel Pluto TV",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Smithsonian Channel Pluto TV",
@@ -52069,7 +52652,7 @@
       "genre": "",
       "international_name": "Pluto TV Kids Club",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Kids Club",
@@ -52144,7 +52727,7 @@
       "genre": "",
       "international_name": "Nickelodeon (Brazil) (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Nickelodeon (Brazil) (480p)",
@@ -52619,7 +53202,7 @@
       "genre": "",
       "international_name": "Pluto TV Kids",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Kids",
@@ -52969,7 +53552,7 @@
       "genre": "",
       "international_name": "TV-U Yamagata (1080i)",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV-U Yamagata (1080i)",
@@ -53094,7 +53677,7 @@
       "genre": "",
       "international_name": "RCTV Brasil",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "RCTV Brasil",
@@ -53394,7 +53977,7 @@
       "genre": "",
       "international_name": "Pluto TV Filmes Aventura",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Filmes Aventura",
@@ -54119,7 +54702,7 @@
       "genre": "",
       "international_name": "MTV Biggest Pop BR (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Biggest Pop BR (1080p)",
@@ -55300,7 +55883,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Crime",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Crime",
@@ -55325,7 +55908,7 @@
       "genre": "",
       "international_name": "Pluto TV Bang Bang",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Bang Bang",
@@ -55450,7 +56033,7 @@
       "genre": "",
       "international_name": "Pluto TV Series Comedia",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Series Comedia",
@@ -56252,7 +56835,7 @@
       "genre": "",
       "international_name": "Chroma TV (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Chroma TV (480p)",
@@ -56828,7 +57411,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Comedia Romantica",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Comedia Romantica",
@@ -57393,6 +57976,31 @@
       ],
       "tvg_id": "HLNLive.be@SD"
     },
+    "604a1f4f8c2e1d6e8c3ea626": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Space Brazil (720p)"
+      ],
+      "channel_id": "604a1f4f8c2e1d6e8c3ea626",
+      "country_code": "BR",
+      "display_name_pt": "Space Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Space Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Space Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8"
+      ],
+      "tvg_id": "Space.ar@Brazil"
+    },
     "604f4ef2947eb5a626b8efdf": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -57555,7 +58163,7 @@
       "genre": "",
       "international_name": "NuView TV (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "NuView TV (360p)",
@@ -58307,7 +58915,7 @@
       "genre": "",
       "international_name": "Caribbean Gospel TV",
       "language_codes": [],
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Caribbean Gospel TV",
@@ -58407,7 +59015,7 @@
       "genre": "",
       "international_name": "Kuriakos Kids (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Kuriakos Kids (1080p)",
@@ -58609,7 +59217,7 @@
       "genre": "",
       "international_name": "Araruna TV (614p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Araruna TV (614p)",
@@ -58787,7 +59395,7 @@
       "genre": "",
       "international_name": "EUTV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "EUTV (720p)",
@@ -58988,7 +59596,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Drama",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Drama",
@@ -59538,7 +60146,7 @@
       "genre": "",
       "international_name": "LN24SA (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "LN24SA (1080p)",
@@ -59863,7 +60471,7 @@
       "genre": "",
       "international_name": "Trace Brazuca HD (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Trace Brazuca HD (1080p)",
@@ -60463,7 +61071,7 @@
       "genre": "",
       "international_name": "O Reino Infantil",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "O Reino Infantil",
@@ -60701,6 +61309,31 @@
       ],
       "tvg_id": "BTLTV.nl@SD"
     },
+    "65af6aea40d960a57b83c12a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "AXN Spin (576i)"
+      ],
+      "channel_id": "65af6aea40d960a57b83c12a",
+      "country_code": "RS",
+      "display_name_pt": "AXN Spin (576i)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "AXN Spin (576i)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "AXN Spin (576i)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8"
+      ],
+      "tvg_id": "AXNSpin.hu@SD"
+    },
     "65b27d76807af49b42fe9154": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -60863,7 +61496,7 @@
       "genre": "",
       "international_name": "Detetives Medicos",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Detetives Medicos",
@@ -61013,7 +61646,7 @@
       "genre": "",
       "international_name": "CNN Brasil (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "CNN Brasil (1080p)",
@@ -61830,6 +62463,31 @@
       ],
       "tvg_id": "Salto2.nl@SD"
     },
+    "679b6b12e5dae1e21f1f99d0": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Radio Hit FM TV (720p)"
+      ],
+      "channel_id": "679b6b12e5dae1e21f1f99d0",
+      "country_code": "RS",
+      "display_name_pt": "Radio Hit FM TV (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Radio Hit FM TV (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Radio Hit FM TV (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8"
+      ],
+      "tvg_id": "RadioHitFMTV.rs@SD"
+    },
     "679d8c77ae53ff6c6bf3c608": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -62092,7 +62750,7 @@
       "genre": "",
       "international_name": "MKK Web TV (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MKK Web TV (720p) [Not 24/7]",
@@ -63394,7 +64052,7 @@
       "genre": "",
       "international_name": "Canal 25 Jundiai (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal 25 Jundiai (720p)",
@@ -64895,7 +65553,7 @@
       "genre": "",
       "international_name": "Pluto TV Negocio Fechado",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Negocio Fechado",
@@ -65395,7 +66053,7 @@
       "genre": "",
       "international_name": "Nickelodeon Toons (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Nickelodeon Toons (720p)",
@@ -65720,7 +66378,7 @@
       "genre": "",
       "international_name": "Ghost TV (712p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Ghost TV (712p) [Not 24/7]",
@@ -66070,7 +66728,7 @@
       "genre": "",
       "international_name": "Jornada nas Estrelas: Deep Space Nine",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Jornada nas Estrelas: Deep Space Nine",
@@ -66521,7 +67179,7 @@
       "genre": "",
       "international_name": "Petlovers TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Petlovers TV (720p)",
@@ -66897,7 +67555,7 @@
       "genre": "",
       "international_name": "TV BRICS English (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV BRICS English (1080p)",
@@ -66972,7 +67630,7 @@
       "genre": "",
       "international_name": "Seraphim TV [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Seraphim TV [Not 24/7]",
@@ -67072,7 +67730,7 @@
       "genre": "",
       "international_name": "Show do Milhao (1080p) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Show do Milhao (1080p) [Geo-blocked]",
@@ -67222,7 +67880,7 @@
       "genre": "",
       "international_name": "STZ TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "STZ TV (1080p)",
@@ -68047,7 +68705,7 @@
       "genre": "",
       "international_name": "Pluto TV Filmes Acao",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Filmes Acao",
@@ -68072,7 +68730,7 @@
       "genre": "",
       "international_name": "NCIS",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "NCIS",
@@ -68497,7 +69155,7 @@
       "genre": "",
       "international_name": "Pluto TV Series Criminais",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Series Criminais",
@@ -69200,7 +69858,7 @@
       "genre": "",
       "international_name": "BR8 TV",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "BR8 TV",
@@ -69651,7 +70309,7 @@
       "genre": "",
       "international_name": "Gospel Movie TV (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Gospel Movie TV (360p)",
@@ -70380,7 +71038,7 @@
       "genre": "",
       "international_name": "Tshwane TV (576p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Tshwane TV (576p)",
@@ -70780,7 +71438,7 @@
       "genre": "",
       "international_name": "RLW TV (576p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "RLW TV (576p) [Not 24/7]",
@@ -70855,7 +71513,7 @@
       "genre": "",
       "international_name": "MTV Rocks",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Rocks",
@@ -70930,7 +71588,7 @@
       "genre": "",
       "international_name": "FailArmy Brazil",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "FailArmy Brazil",
@@ -71155,7 +71813,7 @@
       "genre": "",
       "international_name": "TV Camara 2 (1080p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Camara 2 (1080p) [Not 24/7]",
@@ -71355,7 +72013,7 @@
       "genre": "",
       "international_name": "Crime and Evidence (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Crime and Evidence (720p)",
@@ -71530,7 +72188,7 @@
       "genre": "",
       "international_name": "SBT Interior (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SBT Interior (720p)",
@@ -71692,6 +72350,31 @@
         "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8"
       ],
       "tvg_id": "SozcuTV.tr@SD"
+    },
+    "78afc7fe506289d971d064df": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "ZICO TV (720p)"
+      ],
+      "channel_id": "78afc7fe506289d971d064df",
+      "country_code": "RS",
+      "display_name_pt": "ZICO TV (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "ZICO TV (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "ZICO TV (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8"
+      ],
+      "tvg_id": "ZICOTV.rs@SD"
     },
     "78b4ada39ead1fc6d42f44db": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -71855,7 +72538,7 @@
       "genre": "",
       "international_name": "TV Curuca (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Curuca (360p)",
@@ -71892,6 +72575,31 @@
         "https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8"
       ],
       "tvg_id": "RTP1.pt@HD"
+    },
+    "790d4f7dcc979d89e515f5ab": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "RTS 2 (720p) [Not 24/7]"
+      ],
+      "channel_id": "790d4f7dcc979d89e515f5ab",
+      "country_code": "RS",
+      "display_name_pt": "RTS 2 (720p) [Not 24/7]",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "RTS 2 (720p) [Not 24/7]",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "RTS 2 (720p) [Not 24/7]",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://webtvstream.bhtelecom.ba/rts2.m3u8"
+      ],
+      "tvg_id": "RTS2.rs@SD"
     },
     "79125e0cd83966883318d484": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -71980,7 +72688,7 @@
       "genre": "",
       "international_name": "TV Alternativa (410p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Alternativa (410p)",
@@ -72468,6 +73176,31 @@
       ],
       "tvg_id": "NTDTVCanada.us@West"
     },
+    "7a47e7da2b36f1e31e273d83": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "RTS Svet (720p)"
+      ],
+      "channel_id": "7a47e7da2b36f1e31e273d83",
+      "country_code": "RS",
+      "display_name_pt": "RTS Svet (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "RTS Svet (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "RTS Svet (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://webtvstream.bhtelecom.ba/rts_svet.m3u8"
+      ],
+      "tvg_id": "RTSSvet.rs@SD"
+    },
     "7a5133fe2594689ba1fb82d2": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -72680,7 +73413,7 @@
       "genre": "",
       "international_name": "Canal do Criador (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal do Criador (1080p)",
@@ -72880,7 +73613,7 @@
       "genre": "",
       "international_name": "TV Camara (Brazil) (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Camara (Brazil) (1080p)",
@@ -73834,7 +74567,7 @@
       "genre": "",
       "international_name": "MBC Brasil TV",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MBC Brasil TV",
@@ -73909,7 +74642,7 @@
       "genre": "",
       "international_name": "TVLatinaSat (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TVLatinaSat (720p)",
@@ -74034,7 +74767,7 @@
       "genre": "",
       "international_name": "Pluto TV Ficcao Cientifica",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Ficcao Cientifica",
@@ -74985,7 +75718,7 @@
       "genre": "",
       "international_name": "Jamaica Travel Channel (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Jamaica Travel Channel (720p)",
@@ -75160,7 +75893,7 @@
       "genre": "",
       "international_name": "TV Assembleia Ceara (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Assembleia Ceara (720p)",
@@ -76063,7 +76796,7 @@
       "genre": "",
       "international_name": "Fuji TV [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Fuji TV [Not 24/7]",
@@ -76213,7 +76946,7 @@
       "genre": "",
       "international_name": "Fame95 FM (614p)",
       "language_codes": [],
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Fame95 FM (614p)",
@@ -76390,7 +77123,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Familia",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Familia",
@@ -78091,7 +78824,7 @@
       "genre": "",
       "international_name": "FIFA+ Portuguese (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "FIFA+ Portuguese (720p)",
@@ -78116,7 +78849,7 @@
       "genre": "",
       "international_name": "SABC 2 [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SABC 2 [Geo-blocked]",
@@ -78166,7 +78899,7 @@
       "genre": "",
       "international_name": "Canal Metropolitano de Noticias",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal Metropolitano de Noticias",
@@ -78341,7 +79074,7 @@
       "genre": "",
       "international_name": "TikTok Radio Brasil (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TikTok Radio Brasil (1080p)",
@@ -78441,7 +79174,7 @@
       "genre": "",
       "international_name": "Shop Channel (1080p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Shop Channel (1080p) [Not 24/7]",
@@ -78941,7 +79674,7 @@
       "genre": "",
       "international_name": "MyTime Movie Network (Brazil) (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MyTime Movie Network (Brazil) (720p)",
@@ -79166,7 +79899,7 @@
       "genre": "",
       "international_name": "TV Liberdade (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Liberdade (720p) [Not 24/7]",
@@ -79416,7 +80149,7 @@
       "genre": "",
       "international_name": "TV BRICS Portuguese (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV BRICS Portuguese (1080p)",
@@ -79541,7 +80274,7 @@
       "genre": "",
       "international_name": "TVJ (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TVJ (720p) [Not 24/7]",
@@ -80191,7 +80924,7 @@
       "genre": "",
       "international_name": "Pluto TV Historia (United States)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Historia (United States)",
@@ -80516,7 +81249,7 @@
       "genre": "",
       "international_name": "TV Life America (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Life America (720p)",
@@ -81941,7 +82674,7 @@
       "genre": "",
       "international_name": "Adrenalina Pura TV Brazil",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Adrenalina Pura TV Brazil",
@@ -82466,7 +83199,7 @@
       "genre": "",
       "international_name": "TV Sul de Minas (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Sul de Minas (720p)",
@@ -82853,6 +83586,31 @@
         "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8"
       ],
       "tvg_id": "ABCTeleshow.pe@SD"
+    },
+    "8b10badc30ec0d2393edcb9d": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "ESPN 3 HD (720p)"
+      ],
+      "channel_id": "8b10badc30ec0d2393edcb9d",
+      "country_code": "BR",
+      "display_name_pt": "ESPN 3 HD (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "ESPN 3 HD (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "ESPN 3 HD (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
+      ],
+      "tvg_id": "ESPN3.br@HD"
     },
     "8b14e424d7773baf3ada6cbf": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -83991,7 +84749,7 @@
       "genre": "",
       "international_name": "Tokusato",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Tokusato",
@@ -84529,6 +85287,31 @@
       ],
       "tvg_id": "PSN.mx@SD"
     },
+    "8de64b4b0b3e5bb53252f4ca": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Discovery Channel Latin America Brazil (720p)"
+      ],
+      "channel_id": "8de64b4b0b3e5bb53252f4ca",
+      "country_code": "BR",
+      "display_name_pt": "Discovery Channel Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Discovery Channel Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Discovery Channel Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8"
+      ],
+      "tvg_id": "DiscoveryChannelLatinAmerica.us@Brazil"
+    },
     "8de68591d347f49f65305005": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -84969,7 +85752,7 @@
       "genre": "",
       "international_name": "TV Comunitaria (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Comunitaria (360p)",
@@ -85545,7 +86328,7 @@
       "genre": "",
       "international_name": "TVC-Rio",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TVC-Rio",
@@ -86446,7 +87229,7 @@
       "genre": "",
       "international_name": "Adesso TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Adesso TV (720p)",
@@ -86683,6 +87466,31 @@
         "https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1373908906.m3u8"
       ],
       "tvg_id": "OndaTV.it@SD"
+    },
+    "91e17dddc18731d67b1566c0": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Informer TV (720p)"
+      ],
+      "channel_id": "91e17dddc18731d67b1566c0",
+      "country_code": "RS",
+      "display_name_pt": "Informer TV (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Informer TV (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Informer TV (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8"
+      ],
+      "tvg_id": "InformerTV.rs@SD"
     },
     "91e1b1348616c8c7208d7afb": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -87096,7 +87904,7 @@
       "genre": "",
       "international_name": "Jornada nas Estrelas: A Nova Geracao",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Jornada nas Estrelas: A Nova Geracao",
@@ -87297,7 +88105,7 @@
       "genre": "",
       "international_name": "Nick Jr. Club (United States) BR (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Nick Jr. Club (United States) BR (720p)",
@@ -88373,7 +89181,7 @@
       "genre": "",
       "international_name": "TV Universal (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Universal (480p)",
@@ -89436,6 +90244,31 @@
       ],
       "tvg_id": "QVC.de@SD"
     },
+    "9709a9325b71576328bf852a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Discovery Turbo Latin America Brazil (720p)"
+      ],
+      "channel_id": "9709a9325b71576328bf852a",
+      "country_code": "BR",
+      "display_name_pt": "Discovery Turbo Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Discovery Turbo Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Discovery Turbo Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8"
+      ],
+      "tvg_id": "DiscoveryTurboLatinAmerica.us@Brazil"
+    },
     "970ab5abb4df971d6c04efc8": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -89874,7 +90707,7 @@
       "genre": "",
       "international_name": "CGNTV Japan (1080p)",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "CGNTV Japan (1080p)",
@@ -90049,7 +90882,7 @@
       "genre": "",
       "international_name": "Pluto TV Natureza",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Natureza",
@@ -90274,7 +91107,7 @@
       "genre": "",
       "international_name": "TV Aldeia (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Aldeia (720p)",
@@ -90737,6 +91570,31 @@
       ],
       "tvg_id": "TELE6.bo@SD"
     },
+    "992cfc8fe0f7bb5ecd6f4471": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Urban Docs (720p)"
+      ],
+      "channel_id": "992cfc8fe0f7bb5ecd6f4471",
+      "country_code": "BR",
+      "display_name_pt": "Urban Docs (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Urban Docs (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Urban Docs (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
+      ],
+      "tvg_id": "UrbanDocs.br@SD"
+    },
     "99375feb7ca0ce35e6b26d20": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -90924,7 +91782,7 @@
       "genre": "",
       "international_name": "Angel TV Portuguese (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Angel TV Portuguese (720p)",
@@ -91200,7 +92058,7 @@
       "genre": "",
       "international_name": "Pronto-socorro: Historias De Emergencia",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pronto-socorro: Historias De Emergencia",
@@ -91855,7 +92713,7 @@
       "genre": "",
       "international_name": "Canal UOL (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal UOL (1080p)",
@@ -92619,6 +93477,31 @@
       ],
       "tvg_id": "TVRI.id@EastKalimantan"
     },
+    "9cd2a66062f0ccd595ef5077": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TDI Radio TV (720p)"
+      ],
+      "channel_id": "9cd2a66062f0ccd595ef5077",
+      "country_code": "RS",
+      "display_name_pt": "TDI Radio TV (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TDI Radio TV (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TDI Radio TV (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8"
+      ],
+      "tvg_id": "TDIRadioTV.rs@SD"
+    },
     "9cd40ebcf7e23462bda0b12f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -92881,7 +93764,7 @@
       "genre": "",
       "international_name": "TV Tokyo",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Tokyo",
@@ -92931,7 +93814,7 @@
       "genre": "",
       "international_name": "South Park: Colecao Stan",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "South Park: Colecao Stan",
@@ -93612,7 +94495,7 @@
       "genre": "",
       "international_name": "TV Sao Raimundo (268p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Sao Raimundo (268p)",
@@ -94214,7 +95097,7 @@
       "genre": "",
       "international_name": "TV UFOP (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV UFOP (1080p)",
@@ -94239,7 +95122,7 @@
       "genre": "",
       "international_name": "Pluto TV Novelas BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Novelas BR",
@@ -94439,7 +95322,7 @@
       "genre": "",
       "international_name": "Pluto TV Series Sci-Fi",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Series Sci-Fi",
@@ -94539,7 +95422,7 @@
       "genre": "",
       "international_name": "MTV Jovens e Maes (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Jovens e Maes (720p)",
@@ -94939,7 +95822,7 @@
       "genre": "",
       "international_name": "TV Mega Brejo HD (1080i)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Mega Brejo HD (1080i)",
@@ -94951,6 +95834,31 @@
         "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
       ],
       "tvg_id": "TVMegaBrejo.br@HD"
+    },
+    "a0a6085a7fed7cdac8d0840d": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV Pi Kanal (576p) [Not 24/7]"
+      ],
+      "channel_id": "a0a6085a7fed7cdac8d0840d",
+      "country_code": "RS",
+      "display_name_pt": "TV Pi Kanal (576p) [Not 24/7]",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV Pi Kanal (576p) [Not 24/7]",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV Pi Kanal (576p) [Not 24/7]",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://stream.pikanal.rs/pikanal/pgm.m3u8"
+      ],
+      "tvg_id": "TVPiKanal.rs@SD"
     },
     "a0b2aee4bce27b75eba37d1e": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -94976,6 +95884,31 @@
         "https://samitaorigin.tangotv.in/GRACETV/SAMITAORIGIN/index.m3u8"
       ],
       "tvg_id": "GraceTV.in@SD"
+    },
+    "a0d186f828fea95b2a9eda8a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HBO Mundi (720p)"
+      ],
+      "channel_id": "a0d186f828fea95b2a9eda8a",
+      "country_code": "BR",
+      "display_name_pt": "HBO Mundi (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HBO Mundi (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HBO Mundi (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
+      ],
+      "tvg_id": "HBOMundi.br@SD"
     },
     "a0d28c94444d002ca3cbfea1": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -95302,6 +96235,31 @@
       ],
       "tvg_id": "TVKU.id@SD"
     },
+    "a1892f2e43c258df6ba68921": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HBO+ (720p)"
+      ],
+      "channel_id": "a1892f2e43c258df6ba68921",
+      "country_code": "BR",
+      "display_name_pt": "HBO+ (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HBO+ (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HBO+ (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
+      ],
+      "tvg_id": "HBOPlus.br@SD"
+    },
     "a193e63c0bc1d5700bbd4d35": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -95539,7 +96497,7 @@
       "genre": "",
       "international_name": "Pluto TV Series Novelescas",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Series Novelescas",
@@ -95714,7 +96672,7 @@
       "genre": "",
       "international_name": "TV A Critica (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV A Critica (1080p)",
@@ -96564,7 +97522,7 @@
       "genre": "",
       "international_name": "Laboral TV (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Laboral TV (360p)",
@@ -96589,7 +97547,7 @@
       "genre": "",
       "international_name": "Pluto TV Investigacao",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Investigacao",
@@ -97090,7 +98048,7 @@
       "genre": "",
       "international_name": "KpopTV Play (576p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "KpopTV Play (576p)",
@@ -97381,6 +98339,31 @@
       ],
       "tvg_id": "AghapyTV.eg@SD"
     },
+    "a51b744e74da97c81784870a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Warner Channel Brazil (720p)"
+      ],
+      "channel_id": "a51b744e74da97c81784870a",
+      "country_code": "BR",
+      "display_name_pt": "Warner Channel Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Warner Channel Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Warner Channel Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8"
+      ],
+      "tvg_id": "WarnerChannel.us@Brazil"
+    },
     "a52a3fc6b00a8cc0ce110073": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -97518,7 +98501,7 @@
       "genre": "",
       "international_name": "TV Difusao (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Difusao (720p)",
@@ -97568,7 +98551,7 @@
       "genre": "",
       "international_name": "Pluto TV Retro",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Retro",
@@ -98418,7 +99401,7 @@
       "genre": "",
       "international_name": "TV Terceiro Anjo (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Terceiro Anjo (360p)",
@@ -99158,6 +100141,31 @@
       ],
       "tvg_id": "HalalTV.th@SD"
     },
+    "a7d11577f3581211a794ca12": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "DreamWorks Channel Latin America Brazil (720p)"
+      ],
+      "channel_id": "a7d11577f3581211a794ca12",
+      "country_code": "BR",
+      "display_name_pt": "DreamWorks Channel Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "DreamWorks Channel Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "DreamWorks Channel Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
+      ],
+      "tvg_id": "DreamWorksChannelLatinAmerica.us@Brazil"
+    },
     "a7d3951615d3a226350e65f5": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -99220,7 +100228,7 @@
       "genre": "",
       "international_name": "Comedy Central South Park",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Comedy Central South Park",
@@ -99508,6 +100516,31 @@
       ],
       "tvg_id": "OKWeinstrasseNeustadt.de@SD"
     },
+    "a848c2e9fb2c6431997e346b": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Kurir TV (720p)"
+      ],
+      "channel_id": "a848c2e9fb2c6431997e346b",
+      "country_code": "RS",
+      "display_name_pt": "Kurir TV (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Kurir TV (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Kurir TV (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8"
+      ],
+      "tvg_id": "KurirTV.rs@SD"
+    },
     "a85328f4a852f15e90c671da": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -99570,7 +100603,7 @@
       "genre": "",
       "international_name": "TV Mais Marica (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Mais Marica (1080p)",
@@ -99721,7 +100754,7 @@
       "genre": "",
       "international_name": "ConecTV Brasil (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "ConecTV Brasil (720p)",
@@ -99996,7 +101029,7 @@
       "genre": "",
       "international_name": "BM&C News (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "BM&C News (720p)",
@@ -100446,7 +101479,7 @@
       "genre": "",
       "international_name": "Pluto TV Filmes de Luta",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Filmes de Luta",
@@ -101300,7 +102333,7 @@
       "genre": "",
       "international_name": "Homebase TV (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Homebase TV (480p)",
@@ -101350,7 +102383,7 @@
       "genre": "",
       "international_name": "TV Passo Fundo (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Passo Fundo (720p)",
@@ -101450,7 +102483,7 @@
       "genre": "",
       "international_name": "TV Gideoes (1080p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Gideoes (1080p) [Not 24/7]",
@@ -101525,7 +102558,7 @@
       "genre": "",
       "international_name": "SABC 1 (720p) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SABC 1 (720p) [Geo-blocked]",
@@ -101901,7 +102934,7 @@
       "genre": "",
       "international_name": "Soweto TV (576p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Soweto TV (576p)",
@@ -102526,7 +103559,7 @@
       "genre": "",
       "international_name": "TV 3 Curitiba (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV 3 Curitiba (720p)",
@@ -102701,7 +103734,7 @@
       "genre": "",
       "international_name": "Pluto TV Esportes",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Esportes",
@@ -103201,7 +104234,7 @@
       "genre": "",
       "international_name": "Pluto TV Series Acao",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Series Acao",
@@ -103663,6 +104696,31 @@
         "https://stream.ottlive.co.in/livetimetv/index.m3u8"
       ],
       "tvg_id": "LiveTimes.in@SD"
+    },
+    "af5133ec1ae00fbff1bc93d2": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "ESPN (Brazil) HD (720p)"
+      ],
+      "channel_id": "af5133ec1ae00fbff1bc93d2",
+      "country_code": "BR",
+      "display_name_pt": "ESPN (Brazil) HD (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "ESPN (Brazil) HD (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "ESPN (Brazil) HD (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
+      ],
+      "tvg_id": "ESPN.br@HD"
     },
     "af535d5b29f1a56535c45ba0": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -105328,7 +106386,7 @@
       "genre": "",
       "international_name": "J3NEWS TV",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "J3NEWS TV",
@@ -106082,7 +107140,7 @@
       "genre": "",
       "international_name": "Demais TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Demais TV (720p)",
@@ -108839,7 +109897,7 @@
       "genre": "",
       "international_name": "Jamaica Online TV (1080p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Jamaica Online TV (1080p) [Not 24/7]",
@@ -109090,7 +110148,7 @@
       "genre": "",
       "international_name": "GNF TV (576p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "GNF TV (576p)",
@@ -109140,7 +110198,7 @@
       "genre": "",
       "international_name": "Bem Mais TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Bem Mais TV (1080p)",
@@ -109981,6 +111039,31 @@
       ],
       "tvg_id": "MovieMusicbyStingray.ca@HD"
     },
+    "b9f908318a26e2d9c4963726": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Novosadska TV (1080p)"
+      ],
+      "channel_id": "b9f908318a26e2d9c4963726",
+      "country_code": "RS",
+      "display_name_pt": "Novosadska TV (1080p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Novosadska TV (1080p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Novosadska TV (1080p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://live.novosadska.tv/hls/mystream.m3u8"
+      ],
+      "tvg_id": "NovosadskaTV.rs@SD"
+    },
     "b9fae83db77d38d3739cd6dd": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -110005,6 +111088,31 @@
         "https://cloud.streamingconnect.tv/hls/anove/anove.m3u8"
       ],
       "tvg_id": "ANoveTV.es@SD"
+    },
+    "b9fdd7188ef54af7e3e93ded": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TCM Latin America Brazil (720p)"
+      ],
+      "channel_id": "b9fdd7188ef54af7e3e93ded",
+      "country_code": "BR",
+      "display_name_pt": "TCM Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TCM Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TCM Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
+      ],
+      "tvg_id": "TCMLatinAmerica.us@Brazil"
     },
     "b9fff2f976590b35ffd3d435": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -111446,7 +112554,7 @@
       "genre": "",
       "international_name": "Boas Novas (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Boas Novas (1080p)",
@@ -111546,7 +112654,7 @@
       "genre": "",
       "international_name": "Retro Cartoon (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Retro Cartoon (720p)",
@@ -111746,7 +112854,7 @@
       "genre": "",
       "international_name": "Rede NGT (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Rede NGT (1080p)",
@@ -112196,7 +113304,7 @@
       "genre": "",
       "international_name": "TV Guara (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Guara (720p) [Not 24/7]",
@@ -112321,7 +113429,7 @@
       "genre": "",
       "international_name": "Canal Saude",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal Saude",
@@ -112521,7 +113629,7 @@
       "genre": "",
       "international_name": "Pluto TV Cozinha",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cozinha",
@@ -112546,7 +113654,7 @@
       "genre": "",
       "international_name": "TV Brasil Oeste (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Brasil Oeste (720p)",
@@ -112646,7 +113754,7 @@
       "genre": "",
       "international_name": "MTV Com o Ex",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Com o Ex",
@@ -112796,7 +113904,7 @@
       "genre": "",
       "international_name": "Jornada nas Estrelas: Voyager",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Jornada nas Estrelas: Voyager",
@@ -113021,7 +114129,7 @@
       "genre": "",
       "international_name": "TV Pantanal MS (360p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Pantanal MS (360p) [Not 24/7]",
@@ -113096,7 +114204,7 @@
       "genre": "",
       "international_name": "RBATV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "RBATV (720p)",
@@ -113662,6 +114770,31 @@
       ],
       "tvg_id": "ETVKayseri.tr@SD"
     },
+    "bf45b391eb2870ebe3f0b62a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Discovery Kids Latin America Brazil (720p)"
+      ],
+      "channel_id": "bf45b391eb2870ebe3f0b62a",
+      "country_code": "BR",
+      "display_name_pt": "Discovery Kids Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Discovery Kids Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Discovery Kids Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8"
+      ],
+      "tvg_id": "DiscoveryKidsLatinAmerica.us@Brazil"
+    },
     "bf4d7e0bb09e21cdf912f702": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -114049,7 +115182,7 @@
       "genre": "",
       "international_name": "ISTV (Brazil) (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "ISTV (Brazil) (720p) [Not 24/7]",
@@ -114099,7 +115232,7 @@
       "genre": "",
       "international_name": "Avatar: A lenda de Aang",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Avatar: A lenda de Aang",
@@ -114924,7 +116057,7 @@
       "genre": "",
       "international_name": "Star Trek",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Star Trek",
@@ -115050,7 +116183,7 @@
       "genre": "",
       "international_name": "TV Caravelas (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Caravelas (1080p)",
@@ -115325,7 +116458,7 @@
       "genre": "",
       "international_name": "Pluto TV Policial",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Policial",
@@ -115500,7 +116633,7 @@
       "genre": "",
       "international_name": "Rede SPTV (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Rede SPTV (360p)",
@@ -116050,7 +117183,7 @@
       "genre": "",
       "international_name": "Pluto TV Canal UOL (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Canal UOL (720p)",
@@ -116112,6 +117245,31 @@
         "https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8"
       ],
       "tvg_id": "Rai3.it@TrentinoAltoAdigeTrento"
+    },
+    "c32517b00bb2aeaaf20388e8": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Radio Lola TV (720p) [Not 24/7]"
+      ],
+      "channel_id": "c32517b00bb2aeaaf20388e8",
+      "country_code": "RS",
+      "display_name_pt": "Radio Lola TV (720p) [Not 24/7]",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Radio Lola TV (720p) [Not 24/7]",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Radio Lola TV (720p) [Not 24/7]",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8"
+      ],
+      "tvg_id": "RadioLolaTV.rs@SD"
     },
     "c3324e1b344cccf51a88e532": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -116450,7 +117608,7 @@
       "genre": "",
       "international_name": "Pluto TV Desenhos Classicos",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Desenhos Classicos",
@@ -117428,7 +118586,7 @@
       "genre": "",
       "international_name": "iCarly",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "iCarly",
@@ -117966,6 +119124,31 @@
       ],
       "tvg_id": "OntarioParliamentaryNetwork.ca@SD"
     },
+    "c64e029ba8ca6b6af495fb44": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Super TV Smederevo (360p)"
+      ],
+      "channel_id": "c64e029ba8ca6b6af495fb44",
+      "country_code": "RS",
+      "display_name_pt": "Super TV Smederevo (360p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Super TV Smederevo (360p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Super TV Smederevo (360p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8"
+      ],
+      "tvg_id": "SuperTVSmederevo.rs@SD"
+    },
     "c6559b4cc44486d934e22acf": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -118065,6 +119248,31 @@
         "https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8"
       ],
       "tvg_id": "SummerofMovies.us@CA"
+    },
+    "c67cb2db0f376cdb54d81680": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "RTS 1 (Serbia) (720p) [Not 24/7]"
+      ],
+      "channel_id": "c67cb2db0f376cdb54d81680",
+      "country_code": "RS",
+      "display_name_pt": "RTS 1 (Serbia) (720p) [Not 24/7]",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "RTS 1 (Serbia) (720p) [Not 24/7]",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "RTS 1 (Serbia) (720p) [Not 24/7]",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://webtvstream.bhtelecom.ba/rts1.m3u8"
+      ],
+      "tvg_id": "RTS1.rs@SD"
     },
     "c67d0f997c62474a5e310f81": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -118628,7 +119836,7 @@
       "genre": "",
       "international_name": "MTV Drag",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Drag",
@@ -119003,7 +120211,7 @@
       "genre": "",
       "international_name": "L!ke (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "L!ke (1080p)",
@@ -119078,7 +120286,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Romance",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Romance",
@@ -119228,7 +120436,7 @@
       "genre": "",
       "international_name": "SBT Nova Mutum (818p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SBT Nova Mutum (818p)",
@@ -120078,7 +121286,7 @@
       "genre": "",
       "international_name": "SABC Lehae (1080p) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SABC Lehae (1080p) [Geo-blocked]",
@@ -120481,7 +121689,7 @@
       "genre": "",
       "international_name": "TV Vila Real (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Vila Real (720p)",
@@ -120656,7 +121864,7 @@
       "genre": "",
       "international_name": "TV Sim Sao Mateus (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Sim Sao Mateus (720p)",
@@ -121306,7 +122514,7 @@
       "genre": "",
       "international_name": "Nickelodeon (Australia) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Nickelodeon (Australia) [Geo-blocked]",
@@ -121356,7 +122564,7 @@
       "genre": "",
       "international_name": "Pluto TV Terror Trash",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Terror Trash",
@@ -121681,7 +122889,7 @@
       "genre": "",
       "international_name": "Bless TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Bless TV (1080p)",
@@ -122582,7 +123790,7 @@
       "genre": "",
       "international_name": "TV Sul Bahia (320p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Sul Bahia (320p)",
@@ -122782,7 +123990,7 @@
       "genre": "",
       "international_name": "Tastemade Brasil (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Tastemade Brasil (720p)",
@@ -122969,6 +124177,31 @@
         "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8"
       ],
       "tvg_id": "XizangTVChinese.cn@SD"
+    },
+    "ce723ff9268c54a26118adf3": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV Kragujevac (576p)"
+      ],
+      "channel_id": "ce723ff9268c54a26118adf3",
+      "country_code": "RS",
+      "display_name_pt": "TV Kragujevac (576p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV Kragujevac (576p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV Kragujevac (576p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8"
+      ],
+      "tvg_id": "TVKragujevac.rs@SD"
     },
     "ce77a6ca661581c7715337d4": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -123207,7 +124440,7 @@
       "genre": "",
       "international_name": "Plenitude TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Plenitude TV (1080p)",
@@ -123333,7 +124566,7 @@
       "genre": "",
       "international_name": "Pluto TV Vida Real",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Vida Real",
@@ -123583,7 +124816,7 @@
       "genre": "",
       "international_name": "QVC (Japan) (1080p)",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "QVC (Japan) (1080p)",
@@ -124258,7 +125491,7 @@
       "genre": "",
       "international_name": "TV Series (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Series (480p)",
@@ -124833,7 +126066,7 @@
       "genre": "",
       "international_name": "SESC TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SESC TV (1080p)",
@@ -124995,6 +126228,31 @@
         "https://sscsott.com/7news/live/index.m3u8"
       ],
       "tvg_id": "7News.pk@SD"
+    },
+    "d1b49161515400a5419742fe": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Band RS (720p)"
+      ],
+      "channel_id": "d1b49161515400a5419742fe",
+      "country_code": "BR",
+      "display_name_pt": "Band RS (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Band RS (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Band RS (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
+      ],
+      "tvg_id": "BandRS.br@SD"
     },
     "d1b97fe3694f2926a1da721b": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -125245,6 +126503,31 @@
         "https://live.obslivestream.com/sanjuanera/index.m3u8"
       ],
       "tvg_id": "SanjuaneraTV.pe@SD"
+    },
+    "d23b5bfb76f2e6ee41112eed": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Discovery Science Latin America Brazil (720p)"
+      ],
+      "channel_id": "d23b5bfb76f2e6ee41112eed",
+      "country_code": "BR",
+      "display_name_pt": "Discovery Science Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Discovery Science Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Discovery Science Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8"
+      ],
+      "tvg_id": "DiscoveryScienceLatinAmerica.us@Brazil"
     },
     "d254a0dea4365d05550d445a": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -125545,6 +126828,31 @@
         "https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8"
       ],
       "tvg_id": "SabrinaTotalverhext.de@DACH"
+    },
+    "d2b6ade4d0d7bc193b91139c": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "SOS Kanal Plus (1080p)"
+      ],
+      "channel_id": "d2b6ade4d0d7bc193b91139c",
+      "country_code": "RS",
+      "display_name_pt": "SOS Kanal Plus (1080p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "SOS Kanal Plus (1080p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "SOS Kanal Plus (1080p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8"
+      ],
+      "tvg_id": "SOSKanalPlus.rs@SD"
     },
     "d2bc047d05ae9ff19448748b": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -126059,7 +127367,7 @@
       "genre": "",
       "international_name": "Aratu On (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Aratu On (1080p)",
@@ -126436,7 +127744,7 @@
       "genre": "",
       "international_name": "Oggy e as Baratas Tontas",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Oggy e as Baratas Tontas",
@@ -127888,7 +129196,7 @@
       "genre": "",
       "international_name": "MasterChef",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MasterChef",
@@ -129265,7 +130573,7 @@
       "genre": "",
       "international_name": "O Encantador de Caes",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "O Encantador de Caes",
@@ -129290,7 +130598,7 @@
       "genre": "",
       "international_name": "Sakuranbo TV (1080i)",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Sakuranbo TV (1080i)",
@@ -129640,7 +130948,7 @@
       "genre": "",
       "international_name": "TV Empire (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Empire (720p)",
@@ -130115,7 +131423,7 @@
       "genre": "",
       "international_name": "TV+Pet",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV+Pet",
@@ -130516,7 +131824,7 @@
       "genre": "",
       "international_name": "TV Alianca Catarinense (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Alianca Catarinense (720p)",
@@ -130716,7 +132024,7 @@
       "genre": "",
       "international_name": "Santa Cecilia TV (1080p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Santa Cecilia TV (1080p)",
@@ -131366,7 +132674,7 @@
       "genre": "",
       "international_name": "Pluto TV Record News (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Record News (720p)",
@@ -132091,7 +133399,7 @@
       "genre": "",
       "international_name": "Fora Tedio TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Fora Tedio TV (720p)",
@@ -132342,7 +133650,7 @@
       "genre": "",
       "international_name": "Fala Litoral (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Fala Litoral (480p)",
@@ -132667,7 +133975,7 @@
       "genre": "",
       "international_name": "Canal do Inter (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal do Inter (720p) [Not 24/7]",
@@ -132729,6 +134037,31 @@
         "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8"
       ],
       "tvg_id": "VPlusTVI.pt@SD"
+    },
+    "dfdef08d9522efff7146ce33": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "KTV (Serbia) (1080p)"
+      ],
+      "channel_id": "dfdef08d9522efff7146ce33",
+      "country_code": "RS",
+      "display_name_pt": "KTV (Serbia) (1080p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "KTV (Serbia) (1080p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "KTV (Serbia) (1080p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8"
+      ],
+      "tvg_id": "KTV.rs@SD"
     },
     "dfe9926243442a08084202cc": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -134305,6 +135638,31 @@
       ],
       "tvg_id": "TVNET.lv@SD"
     },
+    "e2eeb2413aafa73bdf0c8f38": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Discovery Theater (720p)"
+      ],
+      "channel_id": "e2eeb2413aafa73bdf0c8f38",
+      "country_code": "BR",
+      "display_name_pt": "Discovery Theater (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Discovery Theater (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Discovery Theater (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8"
+      ],
+      "tvg_id": "DiscoveryTheater.br@SD"
+    },
     "e2fb325acc3d828b216c3be0": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -134669,7 +136027,7 @@
       "genre": "",
       "international_name": "TV Diario Macapa (1080p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Diario Macapa (1080p) [Not 24/7]",
@@ -134856,6 +136214,31 @@
         "https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8"
       ],
       "tvg_id": "ESPN2LatinAmerica.us@South"
+    },
+    "e3a40ddf48bcccccdef1185f": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "RTV Bap (768p)"
+      ],
+      "channel_id": "e3a40ddf48bcccccdef1185f",
+      "country_code": "RS",
+      "display_name_pt": "RTV Bap (768p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "RTV Bap (768p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "RTV Bap (768p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8"
+      ],
+      "tvg_id": "RTVBap.rs@SD"
     },
     "e3af9b07eb6e8bb4107d40f9": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -135094,7 +136477,7 @@
       "genre": "",
       "international_name": "Pluto TV Viagens",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Viagens",
@@ -135144,7 +136527,7 @@
       "genre": "",
       "international_name": "Nickelodeon Teen (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Nickelodeon Teen (720p)",
@@ -136519,7 +137902,7 @@
       "genre": "",
       "international_name": "Nickelodeon Classico (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Nickelodeon Classico (720p)",
@@ -136782,6 +138165,31 @@
         "https://ibc.massstream.net/IBC/index.m3u8"
       ],
       "tvg_id": "IBCTamil.uk@SD"
+    },
+    "e6d1c01fdb2855afec68e3d1": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Sandzak TV (576p)"
+      ],
+      "channel_id": "e6d1c01fdb2855afec68e3d1",
+      "country_code": "RS",
+      "display_name_pt": "Sandzak TV (576p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Sandzak TV (576p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Sandzak TV (576p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8"
+      ],
+      "tvg_id": "SandzakTV.rs@SD"
     },
     "e6e11be8ec9557e9af158438": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -137071,7 +138479,7 @@
       "genre": "",
       "international_name": "BOKTV (720p) [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "BOKTV (720p) [Not 24/7]",
@@ -137446,7 +138854,7 @@
       "genre": "",
       "international_name": "TV Clube (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Clube (720p)",
@@ -137834,6 +139242,31 @@
         "https://live1.1tvcrimea.ru/milletlive.m3u8"
       ],
       "tvg_id": "Millet.ru@SD"
+    },
+    "e8db332b4e7b6371157bee4c": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV Jefimija (576p)"
+      ],
+      "channel_id": "e8db332b4e7b6371157bee4c",
+      "country_code": "RS",
+      "display_name_pt": "TV Jefimija (576p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV Jefimija (576p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV Jefimija (576p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://live.jefimija.eu/hls/stream.m3u8"
+      ],
+      "tvg_id": "TVJefimija.rs@SD"
     },
     "e8dd0b70c7e9136cb4b4a474": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -138360,6 +139793,31 @@
       ],
       "tvg_id": "LaTremendaTV.pe@TDT62"
     },
+    "e9dfce22150f649cc391fe66": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TV Escola (720p)"
+      ],
+      "channel_id": "e9dfce22150f649cc391fe66",
+      "country_code": "BR",
+      "display_name_pt": "TV Escola (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "TV Escola (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TV Escola (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
+      ],
+      "tvg_id": "TVEscola.br@SD"
+    },
     "e9f956340e190ed45b6ae6c6": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -138372,7 +139830,7 @@
       "genre": "",
       "international_name": "SABC 3 (576i) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "SABC 3 (576i) [Geo-blocked]",
@@ -139098,7 +140556,7 @@
       "genre": "",
       "international_name": "MTV Pluto TV BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Pluto TV BR",
@@ -139298,7 +140756,7 @@
       "genre": "",
       "international_name": "Gloob Web [Not 24/7]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Gloob Web [Not 24/7]",
@@ -139498,7 +140956,7 @@
       "genre": "",
       "international_name": "Times Brasil (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Times Brasil (720p)",
@@ -140086,6 +141544,31 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039"
       ],
       "tvg_id": "TNAWrestlingChannel.pl@SD"
+    },
+    "ec97ed651a9a21833135bab7": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "RTV Novi Pazar (1080p)"
+      ],
+      "channel_id": "ec97ed651a9a21833135bab7",
+      "country_code": "RS",
+      "display_name_pt": "RTV Novi Pazar (1080p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "RTV Novi Pazar (1080p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "RTV Novi Pazar (1080p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/rs.m3u"
+      ],
+      "stream_candidates": [
+        "https://tv.rtvnp.rs/stream.m3u8"
+      ],
+      "tvg_id": "RTVNoviPazar.rs@SD"
     },
     "ec98e30518a377aa718844aa": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -141625,7 +143108,7 @@
       "genre": "",
       "international_name": "O Dia TV (450p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "O Dia TV (450p)",
@@ -141900,7 +143383,7 @@
       "genre": "",
       "international_name": "TV Guarapari (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Guarapari (720p)",
@@ -142050,7 +143533,7 @@
       "genre": "",
       "international_name": "AWTV (1080p) [Geo-blocked]",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "AWTV (1080p) [Geo-blocked]",
@@ -142351,7 +143834,7 @@
       "genre": "",
       "international_name": "MTV Shore",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Shore",
@@ -142626,7 +144109,7 @@
       "genre": "",
       "international_name": "MacGyver",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MacGyver",
@@ -142802,7 +144285,7 @@
       "genre": "",
       "international_name": "YTS Yamagata TV (1080i)",
       "language_codes": [],
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "YTS Yamagata TV (1080i)",
@@ -142827,7 +144310,7 @@
       "genre": "",
       "international_name": "Diff'rent Strokes Arnold",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Diff'rent Strokes Arnold",
@@ -142914,6 +144397,31 @@
         "https://s7.iptv-24.net/1439/playlist.m3u8"
       ],
       "tvg_id": "Eurosport1.fr@Russia"
+    },
+    "f0af9e872dfc775761d7cb93": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HBO Family (720p)"
+      ],
+      "channel_id": "f0af9e872dfc775761d7cb93",
+      "country_code": "BR",
+      "display_name_pt": "HBO Family (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HBO Family (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HBO Family (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
+      ],
+      "tvg_id": "HBOFamily.br@SD"
     },
     "f0c8985e51ede655fde97074": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -143052,7 +144560,7 @@
       "genre": "",
       "international_name": "Turma da Monica (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Turma da Monica (720p)",
@@ -143077,7 +144585,7 @@
       "genre": "",
       "international_name": "ElyTV (360p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "ElyTV (360p)",
@@ -143177,7 +144685,7 @@
       "genre": "",
       "international_name": "Fonte TV",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Fonte TV",
@@ -143202,7 +144710,7 @@
       "genre": "",
       "international_name": "ROV TV (576p)",
       "language_codes": [],
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "ROV TV (576p)",
@@ -143852,7 +145360,7 @@
       "genre": "",
       "international_name": "Pluto TV Cine Classicos",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Cine Classicos",
@@ -144829,7 +146337,7 @@
       "genre": "",
       "international_name": "TV Litoral RN (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Litoral RN (720p)",
@@ -145206,7 +146714,7 @@
       "genre": "",
       "international_name": "TVNBN (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TVNBN (720p)",
@@ -145381,7 +146889,7 @@
       "genre": "",
       "international_name": "Pluto TV Aliens",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Aliens",
@@ -145631,7 +147139,7 @@
       "genre": "",
       "international_name": "Conexao TV (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Conexao TV (720p)",
@@ -145793,6 +147301,31 @@
         "https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8"
       ],
       "tvg_id": "Russia1.ru@Plus3"
+    },
+    "f5cbffbbf1cf48ef1498afcb": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "NatureTime BR (720p)"
+      ],
+      "channel_id": "f5cbffbbf1cf48ef1498afcb",
+      "country_code": "BR",
+      "display_name_pt": "NatureTime BR (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "NatureTime BR (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "NatureTime BR (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8"
+      ],
+      "tvg_id": "NatureTime.ca@BR"
     },
     "f5db91de161ce81ee81a05b4": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -146143,6 +147676,31 @@
         "https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8"
       ],
       "tvg_id": "MoreTVCrime.de@GB"
+    },
+    "f66353f271bf23b9f3d3527d": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Cartoonito Latin America Brazil (720p)"
+      ],
+      "channel_id": "f66353f271bf23b9f3d3527d",
+      "country_code": "BR",
+      "display_name_pt": "Cartoonito Latin America Brazil (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "Cartoonito Latin America Brazil (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Cartoonito Latin America Brazil (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
+      ],
+      "tvg_id": "CartoonitoLatinAmerica.us@Brazil"
     },
     "f6712bdc4569afe8c7f19eeb": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -147056,7 +148614,7 @@
       "genre": "",
       "international_name": "Pluto TV Misterios",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Pluto TV Misterios",
@@ -147945,6 +149503,31 @@
         "https://master.tucableip.com/ascontenido/index.m3u8"
       ],
       "tvg_id": "AsContenidos.bo@SD"
+    },
+    "f9d62eb2af17ecf02d91b6f3": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HBO (Brazil) HD (720p)"
+      ],
+      "channel_id": "f9d62eb2af17ecf02d91b6f3",
+      "country_code": "BR",
+      "display_name_pt": "HBO (Brazil) HD (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HBO (Brazil) HD (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HBO (Brazil) HD (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
+      ],
+      "tvg_id": "HBO.br@HD"
     },
     "f9e4e3f67dcdfd10923cbc22": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -148965,7 +150548,7 @@
       "genre": "",
       "international_name": "South Park: Colecao Cartman",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "South Park: Colecao Cartman",
@@ -149315,7 +150898,7 @@
       "genre": "",
       "international_name": "Canal Ricos (480p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Canal Ricos (480p)",
@@ -150090,7 +151673,7 @@
       "genre": "",
       "international_name": "MTV Classic BR (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "MTV Classic BR (720p)",
@@ -150477,6 +152060,31 @@
         "https://gtk.tv/hls/gtyar.m3u8"
       ],
       "tvg_id": "Gorodskoytelekanal.ru@SD"
+    },
+    "fdd623bf621c8a03a21f89d6": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "HBO 2 (Brazil) (720p)"
+      ],
+      "channel_id": "fdd623bf621c8a03a21f89d6",
+      "country_code": "BR",
+      "display_name_pt": "HBO 2 (Brazil) (720p)",
+      "first_seen": "2026-12-20",
+      "genre": "",
+      "international_name": "HBO 2 (Brazil) (720p)",
+      "language_codes": [],
+      "last_seen": "2026-12-20",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "HBO 2 (Brazil) (720p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
+      ],
+      "tvg_id": "HBO2.br@SD"
     },
     "fdf4ebecf17e37a26f662601": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -151367,7 +152975,7 @@
       "genre": "",
       "international_name": "Kenan & Kel BR",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "Kenan & Kel BR",
@@ -151467,7 +153075,7 @@
       "genre": "",
       "international_name": "TV Padre Cicero (720p)",
       "language_codes": [],
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-20",
       "name_provenance": "original",
       "official_name": "",
       "original_name": "TV Padre Cicero (720p)",
@@ -151597,7 +153205,7 @@
     },
     "https://canalonce.mx/": {
       "country": "MX",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
@@ -152216,8 +153824,8 @@
     },
     "https://iptv-org.github.io/iptv/countries/br.m3u": {
       "country": "BR",
-      "entries": 258,
-      "last_checked": "2026-12-10",
+      "entries": 294,
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
     },
@@ -152322,7 +153930,7 @@
     "https://iptv-org.github.io/iptv/countries/fj.m3u": {
       "country": "FJ",
       "entries": 1,
-      "last_checked": "2026-12-16",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
     },
@@ -152399,14 +154007,14 @@
     "https://iptv-org.github.io/iptv/countries/jm.m3u": {
       "country": "JM",
       "entries": 7,
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
     },
     "https://iptv-org.github.io/iptv/countries/jp.m3u": {
       "country": "JP",
       "entries": 12,
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
     },
@@ -152547,6 +154155,13 @@
       "country": "RO",
       "entries": 173,
       "last_checked": "2026-12-18",
+      "state": "RESEARCH_ONLY",
+      "type": "country_playlist"
+    },
+    "https://iptv-org.github.io/iptv/countries/rs.m3u": {
+      "country": "RS",
+      "entries": 26,
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
     },
@@ -152718,6 +154333,13 @@
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
     },
+    "https://iptv-org.github.io/iptv/countries/vg.m3u": {
+      "country": "VG",
+      "entries": 2,
+      "last_checked": "2026-12-20",
+      "state": "RESEARCH_ONLY",
+      "type": "country_playlist"
+    },
     "https://iptv-org.github.io/iptv/countries/vn.m3u": {
       "country": "VN",
       "entries": 93,
@@ -152728,7 +154350,7 @@
     "https://iptv-org.github.io/iptv/countries/za.m3u": {
       "country": "ZA",
       "entries": 23,
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
     },
@@ -152812,7 +154434,7 @@
     },
     "https://spikersturf.ph/schedule/": {
       "country": "PH",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
@@ -152878,7 +154500,7 @@
     },
     "https://webtv.un.org/": {
       "country": "OTHER",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
@@ -152986,7 +154608,7 @@
     },
     "https://www.fifa.com/": {
       "country": "OTHER",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
@@ -153028,7 +154650,7 @@
     },
     "https://www.indycar.com/": {
       "country": "US",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
@@ -153064,7 +154686,7 @@
     },
     "https://www.onesports.ph/": {
       "country": "PH",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
@@ -153089,6 +154711,12 @@
     "https://www.redbull.tv/pt_BR": {
       "country": "BR",
       "last_checked": "2026-12-18",
+      "state": "RESEARCH_ONLY",
+      "type": "publisher_page"
+    },
+    "https://www.rnz.co.nz/": {
+      "country": "NZ",
+      "last_checked": "2026-12-20",
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
@@ -153218,6 +154846,12 @@
       "state": "RESEARCH_ONLY",
       "type": "publisher_page"
     },
+    "https://www.tvn.cl/": {
+      "country": "CL",
+      "last_checked": "2026-12-20",
+      "state": "RESEARCH_ONLY",
+      "type": "publisher_page"
+    },
     "https://www.uci.org/": {
       "country": "OTHER",
       "last_checked": "2026-12-10",
@@ -153243,5 +154877,5 @@
       "type": "publisher_page"
     }
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
