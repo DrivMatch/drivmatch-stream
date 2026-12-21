@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T10:29:44.421054+00:00",
+  "updated_at": "2026-12-21T06:26:36.263203+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -2588,6 +2588,126 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-20T10:29:44.421054+00:00"
+    },
+    "UCIkroHfgkgO_wCBd8A7s45Q:OUW8lh_JkhE": {
+      "videoId": "OUW8lh_JkhE",
+      "channelId": "UCIkroHfgkgO_wCBd8A7s45Q",
+      "title": "JAPANESE HORSE RACING LIVESTREAM 21 Dec 2026",
+      "channelTitle": "THE LAYMAN METRICS",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UC6Jceep27pBSIkOuaXDQJsg:qg7r3dspKqk": {
+      "videoId": "qg7r3dspKqk",
+      "channelId": "UC6Jceep27pBSIkOuaXDQJsg",
+      "title": "Live Horse Racing 24/7 🏇 Odds, Results &amp; Post Times | USA • Australia • UK • Ireland",
+      "channelTitle": "🔴 Live Horse Racing Hub",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCdtB0m4BIjadiqV3C0Vi9SQ:0JdlCAtJsnM": {
+      "videoId": "0JdlCAtJsnM",
+      "channelId": "UCdtB0m4BIjadiqV3C0Vi9SQ",
+      "title": "2026年12月21日（月）【浦和競馬LIVE】～全レース配信＆パドック解説～",
+      "channelTitle": "浦和競馬【公式】",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCyjlxPcoYAbpwlr5wjUA_5g:eWZ1FDPhdpY": {
+      "videoId": "eWZ1FDPhdpY",
+      "channelId": "UCyjlxPcoYAbpwlr5wjUA_5g",
+      "title": "ばんえい十勝ＬＩＶＥ　2026年12月21日",
+      "channelTitle": "ばんえい十勝 【公式】",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCuAGB0_QDb68etl8v-JcSzA:zTmCO539C3s": {
+      "videoId": "zTmCO539C3s",
+      "channelId": "UCuAGB0_QDb68etl8v-JcSzA",
+      "title": "名古屋競馬Live中継　R08.12.21",
+      "channelTitle": "金シャチけいば情報",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCVMhQ20_Y0vseUV7doOotwg:N7FadsTzijk": {
+      "videoId": "N7FadsTzijk",
+      "channelId": "UCVMhQ20_Y0vseUV7doOotwg",
+      "title": "2026年12月21日　岩手競馬LIVE",
+      "channelTitle": "岩手競馬",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCPFtGDPa6BkaJJJpvmQazIA:I1FgwiDqpS8": {
+      "videoId": "I1FgwiDqpS8",
+      "channelId": "UCPFtGDPa6BkaJJJpvmQazIA",
+      "title": "Yarıştayız Canlı Yayın I Canlı At Yarışı İzle",
+      "channelTitle": "Yarıştayız",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCgvr6vhKLo5Jgyko1m_28kw:eQCUmoZBQkw": {
+      "videoId": "eQCUmoZBQkw",
+      "channelId": "UCgvr6vhKLo5Jgyko1m_28kw",
+      "title": "Oak Ridge Training Center Track Live Stream",
+      "channelTitle": "Big Lick Stall Rental at Oak Ridge Training Center",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCZzb1HnlFCuOXuz8ny0QbWg:ewmF8-LcnEQ": {
+      "videoId": "ewmF8-LcnEQ",
+      "channelId": "UCZzb1HnlFCuOXuz8ny0QbWg",
+      "title": "Live stream of the North East field",
+      "channelTitle": "Dayton Wingmasters Radio Control Club",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+    },
+    "UCMZJYTds4N7nVyfoZI9lcPg:FhiRPo4yzPA": {
+      "videoId": "FhiRPo4yzPA",
+      "channelId": "UCMZJYTds4N7nVyfoZI9lcPg",
+      "title": "INH OFICIAL LA RINCONADA 2026  #live  Mejores Caballos DEL AÑO #pronosticos",
+      "channelTitle": "DEPORTES MAX",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
     }
   },
   "api_meter": {

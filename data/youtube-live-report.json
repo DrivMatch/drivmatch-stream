@@ -9,21 +9,21 @@
     "used": 0,
     "available": 50
   },
-  "run_utc": "2026-12-20T10:29:44.421054+00:00",
+  "run_utc": "2026-12-21T06:26:36.263203+00:00",
   "searches_attempted": 2,
   "queries": [
     {
       "genre": "sports",
       "country": "OTHER",
-      "term": "official snooker live tournament"
+      "term": "official equestrian polo live match"
     },
     {
       "genre": "sports",
       "country": "OTHER",
-      "term": "official bowling live tournament"
+      "term": "official horse racing turf live"
     }
   ],
-  "candidates_total": 210,
+  "candidates_total": 220,
   "api_eligible_curated_lives": [],
   "confirmed_external_lives": [],
   "auto_published": 0,
@@ -72,8 +72,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-20T10:29:44.421054+00:00",
-    "last_verified_at": "2026-12-20T10:29:44.421054+00:00",
+    "attempted_at": "2026-12-21T06:26:36.263203+00:00",
+    "last_verified_at": "2026-12-21T06:26:36.263203+00:00",
     "verified_video_details": 0
   },
   "coverage": {
