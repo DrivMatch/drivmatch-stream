@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T06:26:36.263203+00:00",
+  "updated_at": "2026-12-21T12:27:57.931282+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -2611,7 +2611,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
     },
     "UCdtB0m4BIjadiqV3C0Vi9SQ:0JdlCAtJsnM": {
       "videoId": "0JdlCAtJsnM",
@@ -2671,7 +2671,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
     },
     "UCgvr6vhKLo5Jgyko1m_28kw:eQCUmoZBQkw": {
       "videoId": "eQCUmoZBQkw",
@@ -2683,7 +2683,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
     },
     "UCZzb1HnlFCuOXuz8ny0QbWg:ewmF8-LcnEQ": {
       "videoId": "ewmF8-LcnEQ",
@@ -2695,7 +2695,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
     },
     "UCMZJYTds4N7nVyfoZI9lcPg:FhiRPo4yzPA": {
       "videoId": "FhiRPo4yzPA",
@@ -2707,11 +2707,71 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-21T06:26:36.263203+00:00"
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+    },
+    "UCQAUar1NtFTr-y8HeLDUXnQ:616T_eFiwRU": {
+      "videoId": "616T_eFiwRU",
+      "channelId": "UCQAUar1NtFTr-y8HeLDUXnQ",
+      "title": "🔴🏇Live Turf du 21/12/2026 : Deauville et Argentan. Quinté+/SuperTop5 à 13h55🔴🏇",
+      "channelTitle": "Flambeau Turf",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+    },
+    "UChsaLdzsBsclmg_xGFzk0Hg:ssHSY_StgYg": {
+      "videoId": "ssHSY_StgYg",
+      "channelId": "UChsaLdzsBsclmg_xGFzk0Hg",
+      "title": "🏇🔴UK HORSE RACING 21/12/26 - LIVE COVERAGE - AI RACE ANIMATION SO DEAF FRIENDLY. Get Jimmy&#39;s picks.",
+      "channelTitle": "Catch It Live Sports",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+    },
+    "UCsPzTlRn9qGmD35YgSi87ng:qZZmRfLxU6c": {
+      "videoId": "qZZmRfLxU6c",
+      "channelId": "UCsPzTlRn9qGmD35YgSi87ng",
+      "title": "TRANSMISION EN VIVO",
+      "channelTitle": "HIPÓDROMO DE PALERMO ~ SHOWS ",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+    },
+    "UCsPzTlRn9qGmD35YgSi87ng:OviVOQjGEqo": {
+      "videoId": "OviVOQjGEqo",
+      "channelId": "UCsPzTlRn9qGmD35YgSi87ng",
+      "title": "HIPÓDROMO DE PALERMO ~ Competidores y Montas",
+      "channelTitle": "HIPÓDROMO DE PALERMO ~ SHOWS ",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+    },
+    "UCxH1UPGYG-UUEeY34M0y2sg:sAhdHNOB5vc": {
+      "videoId": "sAhdHNOB5vc",
+      "channelId": "UCxH1UPGYG-UUEeY34M0y2sg",
+      "title": "CANLI 7/24 Altılı Ganyan Tahminleri At Yarışı Programı, Ganyan Oranları ve Sonuçlar",
+      "channelTitle": "EF MEDYA / Mehmet Ercan Fırtına",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "used": 0
   }
 }
