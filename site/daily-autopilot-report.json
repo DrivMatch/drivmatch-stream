@@ -1,15 +1,20 @@
 {
-  "community_candidates_research_only": 12884,
-  "curated_candidates": 8206,
-  "date_utc": "2026-12-21",
-  "expansion_exact_url_duplicates": 2396,
-  "expansion_passed": 220,
-  "expansion_tested": 254,
-  "expansion_unique_signals": 1844,
+  "community_candidates_research_only": 12889,
+  "curated_candidates": 8284,
+  "date_utc": "2026-12-22",
+  "expansion_exact_url_duplicates": 2427,
+  "expansion_passed": 172,
+  "expansion_tested": 206,
+  "expansion_unique_signals": 1830,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7006,
+  "not_tested_this_run": 7084,
   "open_web_research": {
     "candidate_sources": [
+      {
+        "discovered_from": "github-new-free-tv",
+        "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+        "url": "https://github.com/PsyOhm23/alt-iptv-releases"
+      },
       {
         "discovered_from": "github-new-free-tv",
         "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -58,29 +63,29 @@
     ],
     "note": "Public search results only; approval/provenance pending; not included in playable catalog",
     "pages_attempted": 7,
-    "pages_responded": 3,
+    "pages_responded": 4,
     "pages_unavailable": [
       "reddit-legal-iptv",
       "reddit-public-tv",
-      "youtube-official-live",
-      "youtube-free-movies"
+      "youtube-official-live"
     ],
     "surfaces_reached": [
       "github-new-free-tv",
       "github-official-hls",
+      "youtube-free-movies",
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 52,
+  "published_added": 187,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5202,
-  "published_removed": 114,
-  "published_unchanged": 5150,
+  "published_healthy": 5274,
+  "published_removed": 115,
+  "published_unchanged": 5087,
   "schema": 1,
   "source_counts": {
-    "broadcastatlas-official": 406,
+    "broadcastatlas-official": 886,
     "coldopen-publisher": 94,
-    "doubo-public": 3109,
+    "doubo-public": 3127,
     "freecasthub": 98,
     "freetv-br": 6,
     "freetv-main": 1472,
@@ -103,11 +108,11 @@
     "iptv-org-uk": 187,
     "iptv-org-us": 1341,
     "iptv-org-uy": 10,
-    "iptv-org-world": 8035,
-    "m3uplayerpro-public": 1043,
+    "iptv-org-world": 8040,
+    "m3uplayerpro-public": 1042,
     "nanobuo-italy-research": 291,
-    "nexonic-all": 4264,
-    "nexonic-open": 4183,
+    "nexonic-all": 4239,
+    "nexonic-open": 4156,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
@@ -124,6 +129,6 @@
   "teleonline_spain_passed": 99,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 340,
-  "tested_ok": 860
+  "tested_failed": 348,
+  "tested_ok": 852
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T12:27:57.931282+00:00",
+  "updated_at": "2026-12-22T11:34:51.926273+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -2304,14 +2304,14 @@
     "UCQe7wB0o_cZgv1miyYB9TMA:AYAHmmQSDQI": {
       "videoId": "AYAHmmQSDQI",
       "channelId": "UCQe7wB0o_cZgv1miyYB9TMA",
-      "title": "Alan Keating, Haralabos, Aaron Zang - High Stakes Live Legendary Poker Cash Games",
+      "title": "Alan Keating, JRB, Rob Yong - High Stakes Live Legendary Poker Cash Games",
       "channelTitle": "Hustler Casino Live",
       "topic": "sports",
-      "countryHint": "OTHER",
+      "countryHint": "GB",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-20T10:29:44.421054+00:00"
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
     },
     "UCPSSgJVH-ppHUfmdHXm55rQ:2wqpy036z24": {
       "videoId": "2wqpy036z24",
@@ -2607,11 +2607,11 @@
       "title": "Live Horse Racing 24/7 🏇 Odds, Results &amp; Post Times | USA • Australia • UK • Ireland",
       "channelTitle": "🔴 Live Horse Racing Hub",
       "topic": "sports",
-      "countryHint": "OTHER",
+      "countryHint": "GB",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
     },
     "UCdtB0m4BIjadiqV3C0Vi9SQ:0JdlCAtJsnM": {
       "videoId": "0JdlCAtJsnM",
@@ -2703,11 +2703,11 @@
       "title": "INH OFICIAL LA RINCONADA 2026  #live  Mejores Caballos DEL AÑO #pronosticos",
       "channelTitle": "DEPORTES MAX",
       "topic": "sports",
-      "countryHint": "OTHER",
+      "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
     },
     "UCQAUar1NtFTr-y8HeLDUXnQ:616T_eFiwRU": {
       "videoId": "616T_eFiwRU",
@@ -2768,10 +2768,106 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-21T12:27:57.931282+00:00"
+    },
+    "UCWw6scNyopJ0yjMu1SyOEyw:uLWEssCrXYc": {
+      "videoId": "uLWEssCrXYc",
+      "channelId": "UCWw6scNyopJ0yjMu1SyOEyw",
+      "title": "LIVE: talkSPORT 24/7 🚨",
+      "channelTitle": "talkSPORT",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UCsBpaO5MA7_eXMabkdzT8ZA:YA1ruaeoZZY": {
+      "videoId": "YA1ruaeoZZY",
+      "channelId": "UCsBpaO5MA7_eXMabkdzT8ZA",
+      "title": "LIVE NOW: FloRacing 24/7",
+      "channelTitle": "FloRacing",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UCW4QTka08QOHRNxKcJLEuUA:cu-0mGA8x50": {
+      "videoId": "cu-0mGA8x50",
+      "channelId": "UCW4QTka08QOHRNxKcJLEuUA",
+      "title": "MTA TV Live - Original Track",
+      "channelTitle": "mtaOnline1",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UC8dXdHZshMmgDmvFVzjl55Q:Zswxn5QW_54": {
+      "videoId": "Zswxn5QW_54",
+      "channelId": "UC8dXdHZshMmgDmvFVzjl55Q",
+      "title": "TJC Live",
+      "channelTitle": "TJC Style",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UC9cGX5x0_EXkdfmWlvPbu3g:N77zeD7hmOc": {
+      "videoId": "N77zeD7hmOc",
+      "channelId": "UC9cGX5x0_EXkdfmWlvPbu3g",
+      "title": "Everything You Missed On Gold Rush Series 17 So Far!",
+      "channelTitle": "Discovery UK",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UC33OGvU5mkzc1MV14iY7Ppw:kbEN1MlM0PY": {
+      "videoId": "kbEN1MlM0PY",
+      "channelId": "UC33OGvU5mkzc1MV14iY7Ppw",
+      "title": "🔴 Ryde Pier Camera | Solent &amp; Isle of Wight | Wightlink Cat &amp; Island Line Railway | LIVE UK Webcams",
+      "channelTitle": "Isle of Wight Webcams - Channel 2",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UCOIkT9bq-1N2BvrsBjhNlag:ssuM6NJQ2no": {
+      "videoId": "ssuM6NJQ2no",
+      "channelId": "UCOIkT9bq-1N2BvrsBjhNlag",
+      "title": "Horseshoe Curve – Altoona, Pennsylvania, USA | LIVE Train Camera (PTZ)",
+      "channelTitle": "Virtual Railfan",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UC9X6gGKDv2yhMoofoeS7-Gg:ydYDqZQpim8": {
+      "videoId": "ydYDqZQpim8",
+      "channelId": "UC9X6gGKDv2yhMoofoeS7-Gg",
+      "title": "Namibia: Live stream in the Namib Desert",
+      "channelTitle": "NamibiaCam",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "used": 0
   }
 }
