@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T11:34:51.926273+00:00",
+  "updated_at": "2026-12-22T12:18:15.651784+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -2311,7 +2311,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UCPSSgJVH-ppHUfmdHXm55rQ:2wqpy036z24": {
       "videoId": "2wqpy036z24",
@@ -2611,7 +2611,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UCdtB0m4BIjadiqV3C0Vi9SQ:0JdlCAtJsnM": {
       "videoId": "0JdlCAtJsnM",
@@ -2707,7 +2707,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UCQAUar1NtFTr-y8HeLDUXnQ:616T_eFiwRU": {
       "videoId": "616T_eFiwRU",
@@ -2779,7 +2779,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UCsBpaO5MA7_eXMabkdzT8ZA:YA1ruaeoZZY": {
       "videoId": "YA1ruaeoZZY",
@@ -2791,7 +2791,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UCW4QTka08QOHRNxKcJLEuUA:cu-0mGA8x50": {
       "videoId": "cu-0mGA8x50",
@@ -2803,7 +2803,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UC8dXdHZshMmgDmvFVzjl55Q:Zswxn5QW_54": {
       "videoId": "Zswxn5QW_54",
@@ -2815,7 +2815,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UC9cGX5x0_EXkdfmWlvPbu3g:N77zeD7hmOc": {
       "videoId": "N77zeD7hmOc",
@@ -2827,7 +2827,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UC33OGvU5mkzc1MV14iY7Ppw:kbEN1MlM0PY": {
       "videoId": "kbEN1MlM0PY",
@@ -2839,7 +2839,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UCOIkT9bq-1N2BvrsBjhNlag:ssuM6NJQ2no": {
       "videoId": "ssuM6NJQ2no",
@@ -2851,7 +2851,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     },
     "UC9X6gGKDv2yhMoofoeS7-Gg:ydYDqZQpim8": {
       "videoId": "ydYDqZQpim8",
@@ -2864,6 +2864,18 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-22T11:34:51.926273+00:00"
+    },
+    "UChsaLdzsBsclmg_xGFzk0Hg:f5dPHhVPe1I": {
+      "videoId": "f5dPHhVPe1I",
+      "channelId": "UChsaLdzsBsclmg_xGFzk0Hg",
+      "title": "🏇🔴UK HORSE RACING 22/12/26 - LIVE COVERAGE - AI RACE ANIMATION SO DEAF FRIENDLY. Get Jimmy&#39;s picks.",
+      "channelTitle": "Catch It Live Sports",
+      "topic": "sports",
+      "countryHint": "GB",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
     }
   },
   "api_meter": {

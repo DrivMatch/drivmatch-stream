@@ -9,7 +9,7 @@
     "used": 0,
     "available": 50
   },
-  "run_utc": "2026-12-22T11:34:51.926273+00:00",
+  "run_utc": "2026-12-22T12:18:15.651784+00:00",
   "searches_attempted": 2,
   "queries": [
     {
@@ -23,7 +23,7 @@
       "term": "corrida de cavalo turf hipismo ao vivo oficial"
     }
   ],
-  "candidates_total": 233,
+  "candidates_total": 234,
   "api_eligible_curated_lives": [],
   "confirmed_external_lives": [],
   "auto_published": 0,
@@ -72,8 +72,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-22T11:34:51.926273+00:00",
-    "last_verified_at": "2026-12-22T11:34:51.926273+00:00",
+    "attempted_at": "2026-12-22T12:18:15.651784+00:00",
+    "last_verified_at": "2026-12-22T12:18:15.651784+00:00",
     "verified_video_details": 0
   },
   "coverage": {

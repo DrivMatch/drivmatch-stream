@@ -4534,7 +4534,8 @@
     "075c8a77e47e88ff52d033a7": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "BTL TV (Netherlands) (1080p)"
+        "BTL TV (Netherlands) (1080p)",
+        "BTL TV (1080p)"
       ],
       "channel_id": "075c8a77e47e88ff52d033a7",
       "country_code": "DE",
@@ -5890,7 +5891,8 @@
     "0a0d8090706cd55f8cf7792c": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "TLC (Germany) (576p)"
+        "TLC (Germany) (576p)",
+        "TLC (576p)"
       ],
       "channel_id": "0a0d8090706cd55f8cf7792c",
       "country_code": "DE",
@@ -7169,7 +7171,8 @@
     "0bb5f6945131269a9ee4a8d8": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Nickelodeon (Australia) [Geo-blocked]"
+        "Nickelodeon (Australia) [Geo-blocked]",
+        "Nickelodeon [Geo-blocked]"
       ],
       "channel_id": "0bb5f6945131269a9ee4a8d8",
       "country_code": "AU",
@@ -8744,7 +8747,8 @@
     "0e6e073bbb16fbd135df6ca7": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "QVC Style (Germany) (540p)"
+        "QVC Style (Germany) (540p)",
+        "QVC Style (540p)"
       ],
       "channel_id": "0e6e073bbb16fbd135df6ca7",
       "country_code": "DE",
@@ -8969,7 +8973,8 @@
     "0edf2ab673c1729affe6efe3": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Channel 9 (Australia) Perth (720p) [Geo-blocked]"
+        "Channel 9 (Australia) Perth (720p) [Geo-blocked]",
+        "Channel 9 Perth (720p) [Geo-blocked]"
       ],
       "channel_id": "0edf2ab673c1729affe6efe3",
       "country_code": "AU",
@@ -14982,7 +14987,8 @@
     "1851fdbf42b399cd870b2bea": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "arte (Germany) (720p) [Geo-blocked]"
+        "arte (Germany) (720p) [Geo-blocked]",
+        "arte (720p) [Geo-blocked]"
       ],
       "channel_id": "1851fdbf42b399cd870b2bea",
       "country_code": "DE",
@@ -17132,7 +17138,8 @@
     "1c663a185a6b025885577115": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "KTV (Indonesia) (720p)"
+        "KTV (Indonesia) (720p)",
+        "KTV (720p)"
       ],
       "channel_id": "1c663a185a6b025885577115",
       "country_code": "ID",
@@ -17357,7 +17364,8 @@
     "1cd976995c8830771acde71a": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Awkward (Germany)"
+        "Awkward (Germany)",
+        "Awkward"
       ],
       "channel_id": "1cd976995c8830771acde71a",
       "country_code": "DE",
@@ -17532,7 +17540,8 @@
     "1d3fee2054f5415c5ae0396f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "RCTV (Indonesia) (720p) [Not 24/7]"
+        "RCTV (Indonesia) (720p) [Not 24/7]",
+        "RCTV (720p) [Not 24/7]"
       ],
       "channel_id": "1d3fee2054f5415c5ae0396f",
       "country_code": "ID",
@@ -17757,7 +17766,8 @@
     "1d72f9da36e0fc3e14a59d22": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "City TV (Hungary)"
+        "City TV (Hungary)",
+        "City TV"
       ],
       "channel_id": "1d72f9da36e0fc3e14a59d22",
       "country_code": "HU",
@@ -20690,7 +20700,8 @@
     "22d6b6a1eab219edf494d5f8": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Polar TV (Chile) (1080p)"
+        "Polar TV (Chile) (1080p)",
+        "Polar TV (1080p)"
       ],
       "channel_id": "22d6b6a1eab219edf494d5f8",
       "country_code": "CL",
@@ -23966,7 +23977,8 @@
     "285d827f06527cf397f860fd": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Channel 9 (Australia) (720p) [Geo-blocked]"
+        "Channel 9 (Australia) (720p) [Geo-blocked]",
+        "Channel 9 (720p) [Geo-blocked]"
       ],
       "channel_id": "285d827f06527cf397f860fd",
       "country_code": "AU",
@@ -25593,7 +25605,8 @@
     "2b6abc54cb2dc7b3cf22dd3f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Channel 9 (Australia) Adelaide (720p) [Geo-blocked]"
+        "Channel 9 (Australia) Adelaide (720p) [Geo-blocked]",
+        "Channel 9 Adelaide (720p) [Geo-blocked]"
       ],
       "channel_id": "2b6abc54cb2dc7b3cf22dd3f",
       "country_code": "AU",
@@ -27297,7 +27310,8 @@
     "2e676e05a2d9aa632a3f4d8f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Golf Channel (United States) (576p)"
+        "Golf Channel (United States) (576p)",
+        "Golf Channel (576p)"
       ],
       "channel_id": "2e676e05a2d9aa632a3f4d8f",
       "country_code": "CA",
@@ -27472,7 +27486,8 @@
     "2e977c49fb5b2c819ea8af82": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "BTL TV (Netherlands) (1080p)"
+        "BTL TV (Netherlands) (1080p)",
+        "BTL TV (1080p)"
       ],
       "channel_id": "2e977c49fb5b2c819ea8af82",
       "country_code": "KE",
@@ -27849,7 +27864,8 @@
     "2f5d9a75b659ce4970a0f7f8": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "TVR (Chile) (1080p) [Not 24/7]"
+        "TVR (Chile) (1080p) [Not 24/7]",
+        "TVR (1080p) [Not 24/7]"
       ],
       "channel_id": "2f5d9a75b659ce4970a0f7f8",
       "country_code": "CL",
@@ -33485,7 +33501,8 @@
     "37e13da154be6de71d44a96a": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Channel 9 (Australia) Brisbane (720p) [Geo-blocked]"
+        "Channel 9 (Australia) Brisbane (720p) [Geo-blocked]",
+        "Channel 9 Brisbane (720p) [Geo-blocked]"
       ],
       "channel_id": "37e13da154be6de71d44a96a",
       "country_code": "AU",
@@ -34666,7 +34683,8 @@
     "397151cecba3318e8f1fb107": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "BRTV (Indonesia) (720p)"
+        "BRTV (Indonesia) (720p)",
+        "BRTV (720p)"
       ],
       "channel_id": "397151cecba3318e8f1fb107",
       "country_code": "ID",
@@ -36618,7 +36636,8 @@
     "3cac99660c52570186f18cb3": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "South Park: Butters Collection (Germany)"
+        "South Park: Butters Collection (Germany)",
+        "South Park: Butters Collection"
       ],
       "channel_id": "3cac99660c52570186f18cb3",
       "country_code": "DE",
@@ -38371,7 +38390,8 @@
     "3effabc676dc71b33f4da123": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Televida (Chile) (1080p)"
+        "Televida (Chile) (1080p)",
+        "Televida (1080p)"
       ],
       "channel_id": "3effabc676dc71b33f4da123",
       "country_code": "CL",
@@ -39825,7 +39845,8 @@
     "4153d699f731d2b08c34b5dc": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Pluto TV Bud & Terence (Germany)"
+        "Pluto TV Bud & Terence (Germany)",
+        "Pluto TV Bud & Terence"
       ],
       "channel_id": "4153d699f731d2b08c34b5dc",
       "country_code": "DE",
@@ -49862,7 +49883,8 @@
     "51e7c29f485b6cbe52fe1b0f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Oli TV (Chile) (1080p)"
+        "Oli TV (Chile) (1080p)",
+        "Oli TV (1080p)"
       ],
       "channel_id": "51e7c29f485b6cbe52fe1b0f",
       "country_code": "CL",
@@ -52012,7 +52034,8 @@
     "55160ca35e35b41d4d56b8b5": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Pluto TV Snooker 900 (United States)"
+        "Pluto TV Snooker 900 (United States)",
+        "Pluto TV Snooker 900"
       ],
       "channel_id": "55160ca35e35b41d4d56b8b5",
       "country_code": "CA",
@@ -54713,7 +54736,8 @@
     "58d612971c588284de95fa4c": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Globo TV (Hungary) (720p) [Geo-blocked]"
+        "Globo TV (Hungary) (720p) [Geo-blocked]",
+        "Globo TV (720p) [Geo-blocked]"
       ],
       "channel_id": "58d612971c588284de95fa4c",
       "country_code": "HU",
@@ -56969,7 +56993,8 @@
     "5cf73374b0af3975eadd5654": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Comedy Central (United States) CA"
+        "Comedy Central (United States) CA",
+        "Comedy Central CA"
       ],
       "channel_id": "5cf73374b0af3975eadd5654",
       "country_code": "CA",
@@ -57194,7 +57219,8 @@
     "5d507b228af5a6a57a2d2b64": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "RTL Gold (Hungary)"
+        "RTL Gold (Hungary)",
+        "RTL Gold"
       ],
       "channel_id": "5d507b228af5a6a57a2d2b64",
       "country_code": "HU",
@@ -58875,7 +58901,8 @@
     "6055f555045364ab829cb2b1": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "arte (Germany) HD"
+        "arte (Germany) HD",
+        "arte HD"
       ],
       "channel_id": "6055f555045364ab829cb2b1",
       "country_code": "DE",
@@ -59250,7 +59277,8 @@
     "60ec8bd76beec2235f87979d": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "TCM (United States) West (720p) [Geo-blocked]"
+        "TCM (United States) West (720p) [Geo-blocked]",
+        "TCM West (720p) [Geo-blocked]"
       ],
       "channel_id": "60ec8bd76beec2235f87979d",
       "country_code": "CA",
@@ -63437,7 +63465,8 @@
     "679d8c77ae53ff6c6bf3c608": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "TV Senado (Chile) (360p)"
+        "TV Senado (Chile) (360p)",
+        "TV Senado (360p)"
       ],
       "channel_id": "679d8c77ae53ff6c6bf3c608",
       "country_code": "CL",
@@ -64137,7 +64166,8 @@
     "688a580b225e2e9cb68a3436": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Central TV (Chile) (720p)"
+        "Central TV (Chile) (720p)",
+        "Central TV (720p)"
       ],
       "channel_id": "688a580b225e2e9cb68a3436",
       "country_code": "CL",
@@ -65191,7 +65221,8 @@
     "69ea087497c332908eb90a4c": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Sport1 (Germany) (540p)"
+        "Sport1 (Germany) (540p)",
+        "Sport1 (540p)"
       ],
       "channel_id": "69ea087497c332908eb90a4c",
       "country_code": "DE",
@@ -67141,7 +67172,8 @@
     "6d6ae4a7e4a782423dbefc30": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "TVA (Canada) CFTM-DT [Geo-blocked]"
+        "TVA (Canada) CFTM-DT [Geo-blocked]",
+        "TVA CFTM-DT [Geo-blocked]"
       ],
       "channel_id": "6d6ae4a7e4a782423dbefc30",
       "country_code": "CA",
@@ -67616,7 +67648,8 @@
     "6e084452a6f5330669cad5f7": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "UTV (Chile) (720p)"
+        "UTV (Chile) (720p)",
+        "UTV (720p)"
       ],
       "channel_id": "6e084452a6f5330669cad5f7",
       "country_code": "CL",
@@ -78765,7 +78798,8 @@
     "81812ca5fc3524d6af0f952f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Auction Hunters (Germany)"
+        "Auction Hunters (Germany)",
+        "Auction Hunters"
       ],
       "channel_id": "81812ca5fc3524d6af0f952f",
       "country_code": "DE",
@@ -83217,7 +83251,8 @@
     "88da38111cf178ae62ce4afa": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "AXN White (United States) (576i)"
+        "AXN White (United States) (576i)",
+        "AXN White (576i)"
       ],
       "channel_id": "88da38111cf178ae62ce4afa",
       "country_code": "HU",
@@ -85243,7 +85278,8 @@
     "8bfab7d82bdd547e11e292c7": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Nicktoons (United States) CA"
+        "Nicktoons (United States) CA",
+        "Nicktoons CA"
       ],
       "channel_id": "8bfab7d82bdd547e11e292c7",
       "country_code": "CA",
@@ -85468,7 +85504,8 @@
     "8c4beffb770b3cff71d1ed4e": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "VTV (Indonesia) (720p)"
+        "VTV (Indonesia) (720p)",
+        "VTV (720p)"
       ],
       "channel_id": "8c4beffb770b3cff71d1ed4e",
       "country_code": "ID",
@@ -87272,7 +87309,8 @@
     "8f4585c0f5c382982fed632f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "DMAX (Germany) HD (576p)"
+        "DMAX (Germany) HD (576p)",
+        "DMAX HD (576p)"
       ],
       "channel_id": "8f4585c0f5c382982fed632f",
       "country_code": "DE",
@@ -90951,7 +90989,8 @@
     "95b0a6af02fe9b3a9380d997": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "BTV (Indonesia) (1080p)"
+        "BTV (Indonesia) (1080p)",
+        "BTV (1080p)"
       ],
       "channel_id": "95b0a6af02fe9b3a9380d997",
       "country_code": "ID",
@@ -91501,7 +91540,8 @@
     "96ad54efad1ce11dc0d4ee29": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "QVC (Germany) (720p)"
+        "QVC (Germany) (720p)",
+        "QVC (720p)"
       ],
       "channel_id": "96ad54efad1ce11dc0d4ee29",
       "country_code": "DE",
@@ -92327,7 +92367,8 @@
     "983d7a64543fa258ed96e7e0": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Sophia TV (Germany) (720p)"
+        "Sophia TV (Germany) (720p)",
+        "Sophia TV (720p)"
       ],
       "channel_id": "983d7a64543fa258ed96e7e0",
       "country_code": "DE",
@@ -95641,7 +95682,8 @@
     "9e2accd77651dcf2e43197de": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Juwelo (Germany) (720p)"
+        "Juwelo (Germany) (720p)",
+        "Juwelo (720p)"
       ],
       "channel_id": "9e2accd77651dcf2e43197de",
       "country_code": "DE",
@@ -95691,7 +95733,8 @@
     "9e635dc94443f08991c1869f": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "EWTN (Germany) (720p)"
+        "EWTN (Germany) (720p)",
+        "EWTN (720p)"
       ],
       "channel_id": "9e635dc94443f08991c1869f",
       "country_code": "DE",
@@ -102474,6 +102517,31 @@
       ],
       "tvg_id": "7TV.es@Jaen"
     },
+    "a9b1475fdbaa3356c9b36d1f": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Animal Planet Latin America HD (1080p)"
+      ],
+      "channel_id": "a9b1475fdbaa3356c9b36d1f",
+      "country_code": "CL",
+      "display_name_pt": "Animal Planet Latin America HD (1080p)",
+      "first_seen": "2026-12-22",
+      "genre": "",
+      "international_name": "Animal Planet Latin America HD (1080p)",
+      "language_codes": [],
+      "last_seen": "2026-12-22",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Animal Planet Latin America HD (1080p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/cl.m3u"
+      ],
+      "stream_candidates": [
+        "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
+      ],
+      "tvg_id": "AnimalPlanetLatinAmerica.us@HD"
+    },
     "a9b25cfcb83f564d2ba02f44": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -102902,7 +102970,8 @@
     "aa36f0acea47e0e1b673ba5a": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Becker (Germany)"
+        "Becker (Germany)",
+        "Becker"
       ],
       "channel_id": "aa36f0acea47e0e1b673ba5a",
       "country_code": "DE",
@@ -103731,7 +103800,8 @@
     "ab69ad54c709ee30bf7952ae": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "WeatherSpy (Australia) (720p)"
+        "WeatherSpy (Australia) (720p)",
+        "WeatherSpy (720p)"
       ],
       "channel_id": "ab69ad54c709ee30bf7952ae",
       "country_code": "AU",
@@ -103856,7 +103926,8 @@
     "ab9331cfda7d022ba6e305a5": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "EWTN (United States) Canada (720p)"
+        "EWTN (United States) Canada (720p)",
+        "EWTN Canada (720p)"
       ],
       "channel_id": "ab9331cfda7d022ba6e305a5",
       "country_code": "CA",
@@ -105757,7 +105828,8 @@
     "aeb7b131497dd3081f2e523a": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "RTL (Germany)"
+        "RTL (Germany)",
+        "RTL"
       ],
       "channel_id": "aeb7b131497dd3081f2e523a",
       "country_code": "DE",
@@ -109818,7 +109890,8 @@
     "b5484d4defb02bd1aed0f090": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "BTL TV (Netherlands) (1080p)"
+        "BTL TV (Netherlands) (1080p)",
+        "BTL TV (1080p)"
       ],
       "channel_id": "b5484d4defb02bd1aed0f090",
       "country_code": "AU",
@@ -121160,7 +121233,8 @@
     "c7176af3e158663cf4fff537": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Star Trek: The Original Series (Germany)"
+        "Star Trek: The Original Series (Germany)",
+        "Star Trek: The Original Series"
       ],
       "channel_id": "c7176af3e158663cf4fff537",
       "country_code": "DE",
@@ -124363,7 +124437,8 @@
     "cc030763dfedf072889fe7d4": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "NTV (Canada) CJON-DT (480p)"
+        "NTV (Canada) CJON-DT (480p)",
+        "NTV CJON-DT (480p)"
       ],
       "channel_id": "cc030763dfedf072889fe7d4",
       "country_code": "CA",
@@ -127940,7 +128015,8 @@
     "d1c0635208d09a60a91d295d": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "ATV (Hungary) (160p)"
+        "ATV (Hungary) (160p)",
+        "ATV (160p)"
       ],
       "channel_id": "d1c0635208d09a60a91d295d",
       "country_code": "HU",
@@ -129619,7 +129695,8 @@
     "d516145cf14d35eadf11f0e8": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Pluto TV Space (Germany)"
+        "Pluto TV Space (Germany)",
+        "Pluto TV Space"
       ],
       "channel_id": "d516145cf14d35eadf11f0e8",
       "country_code": "DE",
@@ -130946,7 +131023,8 @@
     "d7092f7bf9d88c9293bc5325": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "TVA (Germany) (1080p) [Not 24/7]"
+        "TVA (Germany) (1080p) [Not 24/7]",
+        "TVA (1080p) [Not 24/7]"
       ],
       "channel_id": "d7092f7bf9d88c9293bc5325",
       "country_code": "DE",
@@ -131271,7 +131349,8 @@
     "d78e7f90e6e1a4afee235b69": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "BTL TV (Netherlands) (1080p)"
+        "BTL TV (Netherlands) (1080p)",
+        "BTL TV (1080p)"
       ],
       "channel_id": "d78e7f90e6e1a4afee235b69",
       "country_code": "CA",
@@ -131523,7 +131602,8 @@
     "d7fa05210be572c6d36dab40": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Pluto TV Star Trek (Germany)"
+        "Pluto TV Star Trek (Germany)",
+        "Pluto TV Star Trek"
       ],
       "channel_id": "d7fa05210be572c6d36dab40",
       "country_code": "DE",
@@ -147545,7 +147625,8 @@
     "f25fd30c8b2202f5ad42dfdc": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "CRTV (Chile) (720p)"
+        "CRTV (Chile) (720p)",
+        "CRTV (720p)"
       ],
       "channel_id": "f25fd30c8b2202f5ad42dfdc",
       "country_code": "CL",
@@ -147620,7 +147701,8 @@
     "f28076988aebdbf2075b8c83": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Metro TV (Indonesia)"
+        "Metro TV (Indonesia)",
+        "Metro TV"
       ],
       "channel_id": "f28076988aebdbf2075b8c83",
       "country_code": "ID",
@@ -147670,7 +147752,8 @@
     "f2976e2e29407f78623d7458": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Nick Jr. Club (Germany) (720p)"
+        "Nick Jr. Club (Germany) (720p)",
+        "Nick Jr. Club (720p)"
       ],
       "channel_id": "f2976e2e29407f78623d7458",
       "country_code": "DE",
@@ -149298,7 +149381,8 @@
     "f5ac1edb13ab3d6e830d784b": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Al-Iman TV (Indonesia) (720p)"
+        "Al-Iman TV (Indonesia) (720p)",
+        "Al-Iman TV (720p)"
       ],
       "channel_id": "f5ac1edb13ab3d6e830d784b",
       "country_code": "ID",
@@ -155894,7 +155978,7 @@
     },
     "https://iptv-org.github.io/iptv/countries/au.m3u": {
       "country": "AU",
-      "entries": 74,
+      "entries": 73,
       "last_checked": "2026-12-22",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
@@ -155950,7 +156034,7 @@
     },
     "https://iptv-org.github.io/iptv/countries/cl.m3u": {
       "country": "CL",
-      "entries": 147,
+      "entries": 148,
       "last_checked": "2026-12-22",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
@@ -155992,7 +156076,7 @@
     },
     "https://iptv-org.github.io/iptv/countries/de.m3u": {
       "country": "DE",
-      "entries": 241,
+      "entries": 240,
       "last_checked": "2026-12-22",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
