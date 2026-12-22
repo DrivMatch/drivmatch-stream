@@ -1,48 +1,78 @@
 {
   "schema": 1,
-  "ended_video_ids": [
-    "lb-38QXmXNk",
-    "oafuQbKdkiw"
-  ],
+  "ended_video_ids": [],
   "api_calls": {
-    "channels": 5,
+    "channels": 2,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-22",
-    "used": 82,
+    "used": 122,
     "available": 9450
   },
-  "run_utc": "2026-12-22T12:09:15.590905+00:00",
+  "run_utc": "2026-12-22T19:17:39.113668+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "news",
-      "country": "ES",
-      "term": null,
-      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw"
+      "genre": "sports",
+      "country": "MX",
+      "term": "fútbol",
+      "language": "es",
+      "dedicated_sports": true,
+      "modality": "broad"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:aveBcBx9WlQ",
+      "id": "ytlive:Cd8KTtmBzdo",
+      "name": "Xsports Brasil — lives oficiais",
+      "code": "BR",
+      "genre": "sports",
+      "url": "https://www.youtube.com/watch?v=Cd8KTtmBzdo",
+      "videoId": "Cd8KTtmBzdo",
+      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
+      "title": "AO VIVO: VIRTUS BOLOGNA X REAL MADRID | EUROLIGA DE BASQUETE",
+      "channel_key": "br-xsports",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-22T19:17:39.113668+00:00",
+      "started_utc": "2026-12-22T19:09:57Z",
+      "region_restrictions": {
+        "allowed": [
+          "BR"
+        ]
+      },
+      "expires_at": "2026-12-22T19:37:39.113668+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {
+        "kind": "unverified_format",
+        "modality": "basketball",
+        "claims_event": false
+      }
+    },
+    {
+      "id": "ytlive:O_Qpu8wwUBk",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=aveBcBx9WlQ",
-      "videoId": "aveBcBx9WlQ",
+      "url": "https://www.youtube.com/watch?v=O_Qpu8wwUBk",
+      "videoId": "O_Qpu8wwUBk",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: LIVE CNN - 22/12/2026",
+      "title": "AO VIVO:  COM WILLER NOS EUA, PF MIRA FAMILIARES DE ADVOGADO | CNN 360°",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-22T12:09:15.590905+00:00",
-      "started_utc": "2026-12-22T11:51:01Z",
+      "live_api_checked_at": "2026-12-22T19:17:39.113668+00:00",
+      "started_utc": "2026-12-22T17:52:38Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-22T12:29:15.590905+00:00",
+      "expires_at": "2026-12-22T19:37:39.113668+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -50,21 +80,43 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:b4tE5aKhtlg",
-      "name": "RTVE Noticias",
-      "code": "ES",
+      "id": "ytlive:GfjmScnBmlE",
+      "name": "Observador",
+      "code": "PT",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=b4tE5aKhtlg",
-      "videoId": "b4tE5aKhtlg",
-      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw",
-      "title": "🔴DIRECTO | CANAL 24H | TODA LA ACTUALIDAD NACIONAL E INTERNACIONAL | RTVE Noticias",
-      "channel_key": "es-rtve-noticias",
+      "url": "https://www.youtube.com/watch?v=GfjmScnBmlE",
+      "videoId": "GfjmScnBmlE",
+      "channelId": "UC35F6ktZodINwjQZjuwLcjg",
+      "title": "D. Duarte Nuno, o homem que sonhou com o trono que não teve | E o Resto é História",
+      "channel_key": "pt-observador",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-22T12:09:15.590905+00:00",
-      "started_utc": "2026-03-16T19:01:38Z",
+      "live_api_checked_at": "2026-12-22T19:17:39.113668+00:00",
+      "started_utc": "2026-12-22T19:00:10Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-22T12:29:15.590905+00:00",
+      "expires_at": "2026-12-22T19:37:39.113668+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-PT",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:bgS8UpM92HI",
+      "name": "Telemadrid Internacional — YouTube",
+      "code": "ES",
+      "genre": "other",
+      "url": "https://www.youtube.com/watch?v=bgS8UpM92HI",
+      "videoId": "bgS8UpM92HI",
+      "channelId": "UCv2BcgqxHSrl2QQfIkjR5Eg",
+      "title": "DIRECTO:  Telemadrid Internacional",
+      "channel_key": "es-telemadrid-int-youtube",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-22T19:17:39.113668+00:00",
+      "started_utc": "2026-12-22T17:26:10Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-22T19:37:39.113668+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -72,21 +124,21 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:IOcU4qMANJc",
+      "id": "ytlive:bzKH3Wptluc",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=IOcU4qMANJc",
-      "videoId": "IOcU4qMANJc",
+      "url": "https://www.youtube.com/watch?v=bzKH3Wptluc",
+      "videoId": "bzKH3Wptluc",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "NEWS MANHÃ | 22/12/2026",
+      "title": "🔴 AO VIVO: PODER EXPRESSO | 22/12/2026",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-22T12:09:15.590905+00:00",
-      "started_utc": "2026-12-22T11:14:06Z",
+      "live_api_checked_at": "2026-12-22T19:17:39.113668+00:00",
+      "started_utc": "2026-12-22T18:55:30Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-22T12:29:15.590905+00:00",
+      "expires_at": "2026-12-22T19:37:39.113668+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -94,25 +146,75 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:PkgEHT-hY_Y",
-      "name": "El Toro TV",
-      "code": "ES",
+      "id": "ytlive:OhTFUnUHpMs",
+      "name": "Syria TV تلفزيون سوريا",
+      "title": "هل تمتلك الحكومة خطة لمعالجة مخاطر الأبنية الآيلة للسقوط؟ | سوريا اليوم",
+      "code": "TR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=PkgEHT-hY_Y",
-      "videoId": "PkgEHT-hY_Y",
-      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-      "title": "🔴 DIRECTO | Dando Caña | 22/12/2026",
-      "channel_key": "es-el-toro-tv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-22T12:09:15.590905+00:00",
-      "started_utc": "2026-12-22T10:59:29Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-22T12:29:15.590905+00:00",
+      "videoId": "OhTFUnUHpMs",
+      "channelId": "UCJsZ22yL1IW0R2u0jnnyYog",
+      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-22T19:17:39.113668+00:00",
+      "started_utc": "2026-12-22T19:13:35Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-22T19:37:39.113668+00:00",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "publisher_evidence": [
+        {
+          "publisher_site": "https://www.syria.tv/",
+          "publisher_domain": "syria.tv",
+          "youtube_url": "https://www.youtube.com/channel/UCJsZ22yL1IW0R2u0jnnyYog",
+          "channel_id": "UCJsZ22yL1IW0R2u0jnnyYog",
+          "checked_at": "2026-12-17T00:03:10.172188+00:00",
+          "profile_checked_at": "2026-12-17T01:07:15.592742+00:00",
+          "criteria": "independent_directory_and_official_site_youtube_identity_v1",
+          "distribution_rights": "UNVERIFIED",
+          "directory_source": "https://iptv-org.github.io/api/channels.json",
+          "directory_entry": "SyriaTV.sy",
+          "directory_day": 739972
+        }
+      ],
       "editorial_status": "approved",
-      "language": "es",
+      "language": "ar",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:0eoTYeZsi30",
+      "name": "Syria TV تلفزيون سوريا",
+      "title": "مناصب للشعراء .. بودكاست | منازل القصيد",
+      "code": "TR",
+      "genre": "news",
+      "videoId": "0eoTYeZsi30",
+      "channelId": "UCJsZ22yL1IW0R2u0jnnyYog",
+      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-22T19:17:39.113668+00:00",
+      "started_utc": "2026-12-22T19:00:07Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-22T19:37:39.113668+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "publisher_evidence": [
+        {
+          "publisher_site": "https://www.syria.tv/",
+          "publisher_domain": "syria.tv",
+          "youtube_url": "https://www.youtube.com/channel/UCJsZ22yL1IW0R2u0jnnyYog",
+          "channel_id": "UCJsZ22yL1IW0R2u0jnnyYog",
+          "checked_at": "2026-12-17T00:03:10.172188+00:00",
+          "profile_checked_at": "2026-12-17T01:07:15.592742+00:00",
+          "criteria": "independent_directory_and_official_site_youtube_identity_v1",
+          "distribution_rights": "UNVERIFIED",
+          "directory_source": "https://iptv-org.github.io/api/channels.json",
+          "directory_entry": "SyriaTV.sy",
+          "directory_day": 739972
+        }
+      ],
+      "editorial_status": "approved",
+      "language": "ar",
       "language_basis": "audio"
     }
   ],
@@ -122,7 +224,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-22",
-    "used": 2,
+    "used": 3,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -130,12 +232,12 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 44,
-    "live_sources_evaluated": 0,
-    "live_source_qualification_rate": null,
-    "sources_newly_qualified": 2,
-    "qualified_sources_live": 0,
-    "embedded_lives": 0,
+    "sources_qualified": 47,
+    "live_sources_evaluated": 1,
+    "live_source_qualification_rate": 1.0,
+    "sources_newly_qualified": 3,
+    "qualified_sources_live": 1,
+    "embedded_lives": 2,
     "external_lives": 0,
     "pending_sources": 0,
     "official_sites_available": 457,
@@ -170,100 +272,100 @@
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
     "profiles_refreshed": 4,
-    "proactive_profile_leads_checked": 5,
-    "proactive_qualified_sources": 44,
+    "proactive_profile_leads_checked": 4,
+    "proactive_qualified_sources": 46,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.onesports.ph/",
-        "country": "PH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://spikersturf.ph/schedule/",
-        "country": "PH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.nascar.com/",
+        "url": "https://www.indycar.com/",
         "country": "US",
-        "status": "ValueError",
+        "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.atticatv.gr/",
-        "country": "GR",
+        "url": "https://www.fifa.com/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.cafonline.com/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://strike4future.org.il/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://hololive.hololivepro.com/",
+        "country": null,
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://www.channel8.gr/",
-        "country": "GR",
-        "status": "RemoteDisconnected",
+        "url": "https://www.gbnews.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://snap.berkeley.edu/",
+        "country": null,
+        "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.elolam.tv/",
-        "country": "GT",
+        "url": "https://www.buildabear.com/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.buildabear.co.uk/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nationalplastics.co.uk/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.keyline.co.uk/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://journals.univie.ac.at/",
+        "country": null,
+        "status": "TimeoutError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.foreverliving.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://foreverliving.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://rozdzielchleb.pl/",
+        "country": null,
         "status": "gaierror",
         "identity_links": 0
-      },
-      {
-        "url": "https://www.guatemala.com/",
-        "country": "GT",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://guamnewsnow.com/",
-        "country": "GU",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.radiobantaba.com/",
-        "country": "GW",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.cm-proencanova.pt/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://jlefevrewriter.wixsite.com/",
-        "country": null,
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://brandonlake.co/",
-        "country": null,
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.cm-sernancelhe.pt/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.cm-viladerei.pt/",
-        "country": null,
-        "status": "ConnectionResetError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.nurmalkurz.org/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 1
       }
     ]
   },
@@ -276,8 +378,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 4,
-    "approved": 4,
+    "confirmed_before_filter": 7,
+    "approved": 7,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -295,39 +397,49 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "pt-BR": 2,
-      "es": 2
+      "pt-BR": 3,
+      "pt-PT": 1,
+      "es": 1,
+      "ar": 2
     },
     "categories": {
-      "news": 4
+      "sports": 1,
+      "news": 5,
+      "other": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
+    "searches_attempted": 1,
     "event_claims_held": 0,
-    "quota_used_today": 1,
+    "quota_used_today": 2,
     "search_candidates": 0,
-    "published_sports_lives": 0,
-    "formats": {},
-    "modalities": {},
-    "countries": {},
+    "published_sports_lives": 1,
+    "formats": {
+      "unverified_format": 1
+    },
+    "modalities": {
+      "basketball": 1
+    },
+    "countries": {
+      "BR": 1
+    },
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 0
+    "eligible_embeds": 1
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-22T12:09:15.590905+00:00",
-    "last_verified_at": "2026-12-22T12:09:15.590905+00:00",
-    "verified_video_details": 258
+    "attempted_at": "2026-12-22T19:17:39.113668+00:00",
+    "last_verified_at": "2026-12-22T19:17:39.113668+00:00",
+    "verified_video_details": 257
   },
   "coverage": {
-    "returned_candidates": 259,
-    "confirmed_lives": 4,
-    "eligible_embeds": 4,
+    "returned_candidates": 258,
+    "confirmed_lives": 7,
+    "eligible_embeds": 7,
     "available_links": 0
   },
   "player_share": 1.0
