@@ -1,31 +1,52 @@
 {
   "schema": 1,
-  "ended_video_ids": [],
+  "ended_video_ids": [
+    "kAWjYsJR2Rg"
+  ],
   "api_calls": {
-    "channels": 2,
+    "channels": 4,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-23",
-    "used": 40,
+    "used": 82,
     "available": 9450
   },
-  "run_utc": "2026-12-23T14:24:52.704237+00:00",
+  "run_utc": "2026-12-23T14:53:49.298344+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "BR",
-      "term": "esporte",
-      "language": "pt",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "genre": "all",
+      "country": "OTHER",
+      "term": null
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
+    {
+      "id": "ytlive:b7q4uY7C0O4",
+      "name": "CNN Brasil — canal oficial",
+      "code": "BR",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=b7q4uY7C0O4",
+      "videoId": "b7q4uY7C0O4",
+      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
+      "title": "AO VIVO: BASTIDORES CNN - 23/12/2026",
+      "channel_key": "br-cnn",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-23T14:53:49.298344+00:00",
+      "started_utc": "2026-12-23T14:50:20Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-23T15:13:49.298344+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio"
+    },
     {
       "id": "ytlive:bgS8UpM92HI",
       "name": "Telemadrid Internacional — YouTube",
@@ -38,10 +59,10 @@
       "channel_key": "es-telemadrid-int-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T14:24:52.704237+00:00",
+      "live_api_checked_at": "2026-12-23T14:53:49.298344+00:00",
       "started_utc": "2026-12-22T17:26:10Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T14:44:52.704237+00:00",
+      "expires_at": "2026-12-23T15:13:49.298344+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -60,10 +81,10 @@
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T14:24:52.704237+00:00",
+      "live_api_checked_at": "2026-12-23T14:53:49.298344+00:00",
       "started_utc": "2026-12-23T13:50:20Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T14:44:52.704237+00:00",
+      "expires_at": "2026-12-23T15:13:49.298344+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -82,10 +103,10 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T14:24:52.704237+00:00",
+      "live_api_checked_at": "2026-12-23T14:53:49.298344+00:00",
       "started_utc": "2026-12-23T11:52:13Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T14:44:52.704237+00:00",
+      "expires_at": "2026-12-23T15:13:49.298344+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -104,10 +125,10 @@
       "channel_key": "br-getv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T14:24:52.704237+00:00",
+      "live_api_checked_at": "2026-12-23T14:53:49.298344+00:00",
       "started_utc": "2026-12-23T14:02:25Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T14:44:52.704237+00:00",
+      "expires_at": "2026-12-23T15:13:49.298344+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -131,51 +152,15 @@
       "channel_key": "us-livenow-fox-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T14:24:52.704237+00:00",
+      "live_api_checked_at": "2026-12-23T14:53:49.298344+00:00",
       "started_utc": "2026-12-23T13:58:53Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T14:44:52.704237+00:00",
+      "expires_at": "2026-12-23T15:13:49.298344+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "en",
       "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:kAWjYsJR2Rg",
-      "name": "Ten Canal 10",
-      "title": "HONDURAS AL PUNTO - TEN TV CANAL 10",
-      "code": "OTHER",
-      "genre": "news",
-      "videoId": "kAWjYsJR2Rg",
-      "channelId": "UCFd89ie8Y-9F4fm5FC6HZCQ",
-      "identity": "PUBLISHER_EVIDENCE_VERIFIED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-23T14:24:52.704237+00:00",
-      "started_utc": "2026-12-22T20:00:04Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-23T14:44:52.704237+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
-      "publisher_evidence": [
-        {
-          "publisher_site": "https://www.tencanal10.tv/",
-          "publisher_domain": "tencanal10.tv",
-          "youtube_url": "https://www.youtube.com/@tencanal10hn",
-          "channel_id": "UCFd89ie8Y-9F4fm5FC6HZCQ",
-          "checked_at": "2026-12-23T00:28:23.170788+00:00",
-          "profile_checked_at": "2026-12-23T00:28:23.170788+00:00",
-          "criteria": "independent_directory_and_official_site_youtube_identity_v1",
-          "distribution_rights": "UNVERIFIED",
-          "directory_source": "https://iptv-org.github.io/api/channels.json",
-          "directory_entry": "TENCanal10.hn",
-          "directory_day": 739973
-        }
-      ],
-      "editorial_status": "approved",
-      "language": "gl",
-      "language_basis": "declared"
     }
   ],
   "confirmed_external_lives": [],
@@ -184,7 +169,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-23",
-    "used": 1,
+    "used": 2,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -192,12 +177,12 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 50,
-    "live_sources_evaluated": 1,
-    "live_source_qualification_rate": 1.0,
+    "sources_qualified": 52,
+    "live_sources_evaluated": 0,
+    "live_source_qualification_rate": null,
     "sources_newly_qualified": 2,
-    "qualified_sources_live": 1,
-    "embedded_lives": 1,
+    "qualified_sources_live": 0,
+    "embedded_lives": 0,
     "external_lives": 0,
     "pending_sources": 0,
     "official_sites_available": 478,
@@ -231,98 +216,98 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 3,
-    "proactive_profile_leads_checked": 3,
-    "proactive_qualified_sources": 49,
+    "profiles_refreshed": 2,
+    "proactive_profile_leads_checked": 4,
+    "proactive_qualified_sources": 52,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.indycar.com/",
-        "country": "US",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.fifa.com/",
+        "url": "https://www.conmebol.com/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.cafonline.com/",
+        "url": "https://www.the-afc.com/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://darsak.gov.jo/",
-        "country": "JO",
+        "url": "https://www.uci.org/",
+        "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.pachitele.com/",
-        "country": "JP",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.pod.tv/",
-        "country": "JP",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://cmtvkenya.co.ke/",
-        "country": "KE",
-        "status": "gaierror",
-        "identity_links": 0
-      },
-      {
-        "url": "https://dominiongeneration.org/",
-        "country": "KE",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://oshpirim.kg/",
-        "country": "KG",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://oshtv.kg/",
-        "country": "KG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://khmerkomsan.net/",
-        "country": "KH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://mytv.com.kh/",
-        "country": "KH",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://highteafrog.com/",
+        "url": "https://www.flirt4free.com/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://kairatnurtas.kz/",
+        "url": "https://ladv.de/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.pb-franja.si/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://nane.ro/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.tbtukraine.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://maximilyahov.ru/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.shiftadmin.com/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://lena-miro.ru/",
+        "country": null,
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.emiliavancini.com/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://levanah.art/",
+        "url": "https://www.uwb.edu/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.haravgottlib.org/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tropicalforesters.org/",
         "country": null,
         "status": "REACHABLE",
         "identity_links": 1
@@ -357,21 +342,20 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
+      "pt-BR": 3,
       "es": 1,
-      "pt-BR": 2,
-      "en": 2,
-      "gl": 1
+      "en": 2
     },
     "categories": {
-      "other": 1,
       "news": 4,
+      "other": 1,
       "sports": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 1,
     "search_candidates": 0,
@@ -392,12 +376,12 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-23T14:24:52.704237+00:00",
-    "last_verified_at": "2026-12-23T14:24:52.704237+00:00",
-    "verified_video_details": 257
+    "attempted_at": "2026-12-23T14:53:49.298344+00:00",
+    "last_verified_at": "2026-12-23T14:53:49.298344+00:00",
+    "verified_video_details": 259
   },
   "coverage": {
-    "returned_candidates": 258,
+    "returned_candidates": 260,
     "confirmed_lives": 6,
     "eligible_embeds": 6,
     "available_links": 0
