@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "ended_video_ids": [
-    "v4UhcCmm_M0"
-  ],
+  "ended_video_ids": [],
   "api_calls": {
     "channels": 3,
     "playlistItems": 32,
     "search": 1,
-    "videos": 5
+    "videos": 6
   },
   "read_quota": {
     "day": "2026-12-22",
-    "used": 285,
+    "used": 326,
     "available": 9450
   },
-  "run_utc": "2026-12-23T06:35:41.418227+00:00",
+  "run_utc": "2026-12-23T07:13:26.067397+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "news",
-      "country": "BR",
-      "term": null,
-      "channelId": "UC376n347Ob5Lwzq2WGzF1AA"
+      "genre": "sports",
+      "country": "ID",
+      "term": "siaran langsung handball",
+      "language": "id",
+      "dedicated_sports": true,
+      "modality": "handball"
     }
   ],
   "candidates_total": 6000,
@@ -38,10 +38,10 @@
       "channel_key": "es-el-toro-tv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
       "started_utc": "2026-12-23T05:54:56Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T06:55:41.418227+00:00",
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -60,10 +60,10 @@
       "channel_key": "es-telemadrid-int-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
       "started_utc": "2026-12-22T17:26:10Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T06:55:41.418227+00:00",
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -82,10 +82,10 @@
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
       "started_utc": "2026-12-23T02:00:13Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T06:55:41.418227+00:00",
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -104,41 +104,129 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
       "started_utc": "2026-12-23T03:15:11Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T06:55:41.418227+00:00",
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:pykpO5kQJ98",
+      "name": "euronews",
+      "title": "Euronews English Live",
+      "code": "GB",
+      "genre": "news",
+      "videoId": "pykpO5kQJ98",
+      "channelId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
+      "started_utc": "2022-12-12T16:50:08Z",
+      "region_restrictions": {
+        "blocked": [
+          "TR"
+        ]
+      },
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:UsWNxSlcEYk",
+      "name": "Restless Soul Blues",
+      "title": "Winter Morning Coffee Jazz LIVE☕🍂 | Cozy Jazz Music for Work, Study &amp; Relax | 24/7 Live Stream",
+      "code": "US",
+      "genre": "music",
+      "videoId": "UsWNxSlcEYk",
+      "channelId": "UCBEMysVdVlFJmsbtdnKiV3w",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
+      "started_utc": "2026-12-02T05:41:19Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:Kwz-0udZwEQ",
+      "name": "tvberlin",
+      "title": "tv.berlin LIVE",
+      "code": "DE",
+      "genre": "news",
+      "videoId": "Kwz-0udZwEQ",
+      "channelId": "UCwtBLZ8VGfchDTJ_cYZ5S1A",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
+      "started_utc": "2026-09-17T07:58:21Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "editorial_status": "approved",
+      "language": "de",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:xP4IQFTgVQU",
+      "name": "Kalaallit Nunaata Radioa | KNR TV",
+      "title": "KNR 1 TV Streaming | Kalaallit Nunaata Radioa // Greenlandic Broadcasting Corporation",
+      "code": "GL",
+      "genre": "entertainment",
+      "videoId": "xP4IQFTgVQU",
+      "channelId": "UCIjOAtv53RHerlfl98fZmcQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "live_api_checked_at": "2026-12-23T07:13:26.067397+00:00",
+      "started_utc": "2026-08-27T16:57:56Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-23T07:33:26.067397+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "public_youtube_embed",
+      "editorial_status": "approved",
+      "language": "kl",
       "language_basis": "audio"
     }
   ],
   "confirmed_external_lives": [],
   "auto_published": 0,
   "errors": [
-    "uploads:HTTP_404"
+    "publisher-profile:ValueError"
   ],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-22",
-    "used": 7,
+    "used": 8,
     "available": 96
   },
-  "watchlist_responded": 31,
-  "detail_batches": 5,
+  "watchlist_responded": 32,
+  "detail_batches": 6,
   "discovered_live_links": [],
-  "confirmed_channels_for_review": 0,
+  "confirmed_channels_for_review": 4,
   "publisher_qualification": {
     "sources_qualified": 48,
-    "live_sources_evaluated": 0,
-    "live_source_qualification_rate": null,
-    "sources_newly_qualified": 1,
+    "live_sources_evaluated": 4,
+    "live_source_qualification_rate": 0.0,
+    "sources_newly_qualified": 0,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 0,
+    "pending_sources": 4,
     "official_sites_available": 478,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -171,104 +259,106 @@
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
     "profiles_refreshed": 3,
-    "proactive_profile_leads_checked": 3,
+    "proactive_profile_leads_checked": 1,
     "proactive_qualified_sources": 48,
     "qualified_sources_monitored": 4,
-    "temporary_embeds": 0,
+    "temporary_embeds": 4,
     "sites_checked": [
       {
-        "url": "https://www.fisu.net/",
-        "country": "OTHER",
+        "url": "https://www.onesports.ph/",
+        "country": "PH",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.fei.org/",
-        "country": "OTHER",
+        "url": "https://spikersturf.ph/schedule/",
+        "country": "PH",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nascar.com/",
+        "country": "US",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.paralympic.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
+        "url": "https://www.saamtv.com/",
+        "country": "IN",
+        "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.rtl.hr/",
-        "country": "HR",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.radioteleskyway.com/",
-        "country": "HT",
+        "url": "https://www.wtv-watan.com/",
+        "country": "IQ",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://www.rtghaiti.com/",
-        "country": "HT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://galaxy4.network4.hu/",
-        "country": "HU",
+        "url": "https://www.zagrosnews.net/",
+        "country": "IQ",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://gyongyostv.hu/",
-        "country": "HU",
-        "status": "REACHABLE",
+        "url": "https://www.doctv.ir/",
+        "country": "IR",
+        "status": "SSLCertVerificationError",
         "identity_links": 0
       },
       {
-        "url": "https://www.jawapos.com/",
-        "country": "ID",
+        "url": "https://www.hispantv.com/",
+        "country": "IR",
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://www.k-vision.tv/",
-        "country": "ID",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.dctv.ie/",
-        "country": "IE",
+        "url": "https://www.siminn.is/",
+        "country": "IS",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.nowtv.com/",
-        "country": "IE",
+        "url": "https://www.visir.is/",
+        "country": "IS",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.sport5.co.il/",
-        "country": "IL",
+        "url": "https://www.telearena.it/",
+        "country": "IT",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.tbnisrael.com/",
-        "country": "IL",
+        "url": "https://www.teleartetv.it/",
+        "country": "IT",
         "status": "REACHABLE",
-        "identity_links": 1
+        "identity_links": 0
       },
       {
-        "url": "https://www.ruposhibangla.in/",
-        "country": "IN",
-        "status": "TimeoutError",
+        "url": "https://www.bessfm.com/",
+        "country": "JM",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.ceen.tv/",
+        "country": "JM",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://ammantv.net/",
+        "country": "JO",
+        "status": "SSLCertVerificationError",
         "identity_links": 0
       }
     ]
   },
-  "discovery_decisions": {},
+  "discovery_decisions": {
+    "confirmed": 5
+  },
   "external_playback_policy": {
     "platform_or_territorial_restriction": 0,
     "audience_restriction": 0,
@@ -277,10 +367,10 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 4,
-    "approved": 4,
+    "confirmed_before_filter": 9,
+    "approved": 8,
     "excluded": 0,
-    "pending": 0,
+    "pending": 1,
     "cached_exclusions": 0,
     "reasons": {
       "games": 0,
@@ -293,24 +383,31 @@
       "PARLIAMENTARY_KEYWORD_EXCLUDED": 0,
       "COMMISSION_KEYWORD_EXCLUDED": 0
     },
-    "held_video_ids": {},
+    "held_video_ids": {
+      "DVFPjDWH0_E": "pending"
+    },
     "excluded_languages": {},
     "languages": {
       "es": 2,
-      "pt-BR": 2
+      "pt-BR": 2,
+      "en": 2,
+      "de": 1,
+      "kl": 1
     },
     "categories": {
-      "news": 3,
-      "other": 1
+      "news": 5,
+      "other": 1,
+      "music": 1,
+      "entertainment": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
-    "event_claims_held": 0,
-    "quota_used_today": 3,
-    "search_candidates": 0,
+    "searches_attempted": 1,
+    "event_claims_held": 1,
+    "quota_used_today": 4,
+    "search_candidates": 5,
     "published_sports_lives": 0,
     "formats": {},
     "modalities": {},
@@ -322,14 +419,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-23T06:35:41.418227+00:00",
-    "last_verified_at": "2026-12-23T06:35:41.418227+00:00",
-    "verified_video_details": 249
+    "attempted_at": "2026-12-23T07:13:26.067397+00:00",
+    "last_verified_at": "2026-12-23T07:13:26.067397+00:00",
+    "verified_video_details": 262
   },
   "coverage": {
-    "returned_candidates": 250,
-    "confirmed_lives": 4,
-    "eligible_embeds": 4,
+    "returned_candidates": 263,
+    "confirmed_lives": 8,
+    "eligible_embeds": 8,
     "available_links": 0
   },
   "player_share": 1.0
