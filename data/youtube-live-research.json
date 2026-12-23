@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T12:18:15.651784+00:00",
+  "updated_at": "2026-12-23T06:36:53.653222+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -2876,6 +2876,18 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
+    },
+    "UCsdOMX6xaENpEuysoZSn2cA:cMczfpgHo1E": {
+      "videoId": "cMczfpgHo1E",
+      "channelId": "UCsdOMX6xaENpEuysoZSn2cA",
+      "title": "Bon Appétit - Dunedin Sunset",
+      "channelTitle": "Crabby Bills Family Brands",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-23T06:36:53.653222+00:00"
     }
   },
   "api_meter": {
