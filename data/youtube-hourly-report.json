@@ -1,52 +1,51 @@
 {
   "schema": 1,
-  "ended_video_ids": [],
+  "ended_video_ids": [
+    "v4UhcCmm_M0"
+  ],
   "api_calls": {
-    "channels": 4,
-    "playlistItems": 33,
+    "channels": 3,
+    "playlistItems": 32,
     "search": 1,
-    "videos": 6
+    "videos": 5
   },
   "read_quota": {
     "day": "2026-12-22",
-    "used": 245,
+    "used": 285,
     "available": 9450
   },
-  "run_utc": "2026-12-23T00:28:23.170788+00:00",
+  "run_utc": "2026-12-23T06:35:41.418227+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "OTHER",
-      "term": "생중계 ice hockey",
-      "language": "ko",
-      "dedicated_sports": true,
-      "modality": "hockey",
-      "video_category": "17"
+      "genre": "news",
+      "country": "BR",
+      "term": null,
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:0gN3O9WGvfg",
-      "name": "CNN Brasil — canal oficial",
-      "code": "BR",
+      "id": "ytlive:bcDITxmvvRw",
+      "name": "El Toro TV",
+      "code": "ES",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=0gN3O9WGvfg",
-      "videoId": "0gN3O9WGvfg",
-      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN PRIME TIME - 22/12/2026",
-      "channel_key": "br-cnn",
+      "url": "https://www.youtube.com/watch?v=bcDITxmvvRw",
+      "videoId": "bcDITxmvvRw",
+      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
+      "title": "🔴 DIRECTO | Mañanas en Libertad | 23 12 2026",
+      "channel_key": "es-el-toro-tv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T00:28:23.170788+00:00",
-      "started_utc": "2026-12-22T22:50:50Z",
+      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
+      "started_utc": "2026-12-23T05:54:56Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T00:48:23.170788+00:00",
+      "expires_at": "2026-12-23T06:55:41.418227+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "en",
+      "language": "es",
       "language_basis": "audio"
     },
     {
@@ -61,10 +60,10 @@
       "channel_key": "es-telemadrid-int-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T00:28:23.170788+00:00",
+      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
       "started_utc": "2026-12-22T17:26:10Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T00:48:23.170788+00:00",
+      "expires_at": "2026-12-23T06:55:41.418227+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -72,52 +71,43 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:7pkVcfbflIM",
-      "name": "CazéTV — canal oficial",
+      "id": "ytlive:jzcjSNE12Fg",
+      "name": "SBT News — ao vivo oficial",
       "code": "BR",
-      "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=7pkVcfbflIM",
-      "videoId": "7pkVcfbflIM",
-      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
-      "title": "BIGODE X CAVANHAQUE! A PELADA DE FIM DE ANO DA CAZÉTV SAIU DO CONTROLE!",
-      "channel_key": "br-cazetv",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=jzcjSNE12Fg",
+      "videoId": "jzcjSNE12Fg",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "SBT NOTÍCIAS | 23/12/2026",
+      "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T00:28:23.170788+00:00",
-      "started_utc": "2026-12-22T20:10:13Z",
-      "region_restrictions": {
-        "allowed": [
-          "BR"
-        ]
-      },
-      "expires_at": "2026-12-23T00:48:23.170788+00:00",
+      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
+      "started_utc": "2026-12-23T02:00:13Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-23T06:55:41.418227+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
+      "language_basis": "audio"
     },
     {
-      "id": "ytlive:v4UhcCmm_M0",
-      "name": "SBT News — ao vivo oficial",
+      "id": "ytlive:63Rtkm_wauk",
+      "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=v4UhcCmm_M0",
-      "videoId": "v4UhcCmm_M0",
-      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴 AO VIVO: JORNAL DO SBT NEWS, com Carla Araújo | 22/12/2026",
-      "channel_key": "br-sbtnews-youtube",
+      "url": "https://www.youtube.com/watch?v=63Rtkm_wauk",
+      "videoId": "63Rtkm_wauk",
+      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
+      "title": "AO VIVO: CNN MADRUGADA - 23/12/2026",
+      "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-23T00:28:23.170788+00:00",
-      "started_utc": "2026-12-22T21:29:14Z",
+      "live_api_checked_at": "2026-12-23T06:35:41.418227+00:00",
+      "started_utc": "2026-12-23T03:15:11Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-23T00:48:23.170788+00:00",
+      "expires_at": "2026-12-23T06:55:41.418227+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -127,53 +117,28 @@
   ],
   "confirmed_external_lives": [],
   "auto_published": 0,
-  "errors": [],
+  "errors": [
+    "uploads:HTTP_404"
+  ],
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-22",
-    "used": 6,
+    "used": 7,
     "available": 96
   },
-  "watchlist_responded": 32,
-  "detail_batches": 6,
-  "discovered_live_links": [
-    {
-      "id": "ytlive:fBec1g9v7R4",
-      "name": "Stephen Rec Centre",
-      "title": "Stephen Arena South Huron Minor Hockey Live Stream",
-      "code": "CA",
-      "genre": "sports",
-      "videoId": "fBec1g9v7R4",
-      "channelId": "UC6jOBbjiTDaw3wJZGtEMMKA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "EXTERNAL_ONLY",
-      "live_api_checked_at": "2026-12-23T00:28:23.170788+00:00",
-      "started_utc": "2024-09-23T21:21:49Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-23T00:48:23.170788+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "provider": "youtube",
-      "playback_basis": "platform_or_territorial_restriction",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    }
-  ],
-  "confirmed_channels_for_review": 1,
+  "watchlist_responded": 31,
+  "detail_batches": 5,
+  "discovered_live_links": [],
+  "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 47,
-    "live_sources_evaluated": 1,
-    "live_source_qualification_rate": 0.0,
+    "sources_qualified": 48,
+    "live_sources_evaluated": 0,
+    "live_source_qualification_rate": null,
     "sources_newly_qualified": 1,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 1,
+    "pending_sources": 0,
     "official_sites_available": 478,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -205,117 +170,115 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 54,
-    "proactive_profile_leads_checked": 1,
-    "proactive_qualified_sources": 47,
+    "profiles_refreshed": 3,
+    "proactive_profile_leads_checked": 3,
+    "proactive_qualified_sources": 48,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.ittf.com/",
+        "url": "https://www.fisu.net/",
+        "country": "OTHER",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.fei.org/",
         "country": "OTHER",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.thefa.com/",
-        "country": "GB",
-        "status": "REACHABLE",
-        "identity_links": 2
-      },
-      {
-        "url": "https://www.cbf.com.br/",
-        "country": "BR",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://play.google.com/",
-        "country": "CO",
+        "url": "https://www.paralympic.org/",
+        "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.thanthitv.com/",
-        "country": "IN",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://wa.me/",
-        "country": "PE",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sabcnews.com/sabcnews/",
-        "country": "ZA",
-        "status": "SSLCertVerificationError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://aninews.in/",
-        "country": null,
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://dtv8.net/",
-        "country": "GY",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://education.gov.gy/",
-        "country": "GY",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://promo.mytvsuper.com/",
-        "country": "HK",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tvnmovies.net/",
-        "country": "HK",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.tencanal10.tv/",
-        "country": "HN",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.tvcopan.com/",
-        "country": "HN",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.pickbox.hr/",
+        "url": "https://www.rtl.hr/",
         "country": "HR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.radioteleskyway.com/",
+        "country": "HT",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.rtghaiti.com/",
+        "country": "HT",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://galaxy4.network4.hu/",
+        "country": "HU",
         "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://gyongyostv.hu/",
+        "country": "HU",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.jawapos.com/",
+        "country": "ID",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.k-vision.tv/",
+        "country": "ID",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.dctv.ie/",
+        "country": "IE",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nowtv.com/",
+        "country": "IE",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.sport5.co.il/",
+        "country": "IL",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.tbnisrael.com/",
+        "country": "IL",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.ruposhibangla.in/",
+        "country": "IN",
+        "status": "TimeoutError",
         "identity_links": 0
       }
     ]
   },
-  "discovery_decisions": {
-    "confirmed": 1
-  },
+  "discovery_decisions": {},
   "external_playback_policy": {
-    "platform_or_territorial_restriction": 1,
+    "platform_or_territorial_restriction": 0,
     "audience_restriction": 0,
     "permission_not_confirmed": 0
   },
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 5,
-    "approved": 5,
+    "confirmed_before_filter": 4,
+    "approved": 4,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -333,50 +296,41 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "en": 2,
-      "es": 1,
+      "es": 2,
       "pt-BR": 2
     },
     "categories": {
-      "news": 2,
-      "other": 1,
-      "sports": 2
+      "news": 3,
+      "other": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 3,
-    "search_candidates": 1,
-    "published_sports_lives": 2,
-    "formats": {
-      "unverified_format": 2
-    },
-    "modalities": {
-      "other": 2
-    },
-    "countries": {
-      "BR": 1,
-      "CA": 1
-    },
+    "search_candidates": 0,
+    "published_sports_lives": 0,
+    "formats": {},
+    "modalities": {},
+    "countries": {},
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 1
+    "eligible_embeds": 0
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-23T00:28:23.170788+00:00",
-    "last_verified_at": "2026-12-23T00:28:23.170788+00:00",
-    "verified_video_details": 258
+    "attempted_at": "2026-12-23T06:35:41.418227+00:00",
+    "last_verified_at": "2026-12-23T06:35:41.418227+00:00",
+    "verified_video_details": 249
   },
   "coverage": {
-    "returned_candidates": 259,
-    "confirmed_lives": 5,
+    "returned_candidates": 250,
+    "confirmed_lives": 4,
     "eligible_embeds": 4,
-    "available_links": 1
+    "available_links": 0
   },
-  "player_share": 0.8
+  "player_share": 1.0
 }
