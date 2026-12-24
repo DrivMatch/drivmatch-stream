@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T07:55:49.805815+00:00",
+  "updated_at": "2026-12-24T12:00:03.169517+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -493,24 +493,24 @@
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "title": "CNN Headlines: 24/7 Live News",
       "channelTitle": "CNN",
-      "topic": "news",
-      "countryHint": "QA",
+      "topic": "sports",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q:KQhNZQ_Uag8": {
       "videoId": "KQhNZQ_Uag8",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
       "channelTitle": "ABC News",
-      "topic": "news",
-      "countryHint": "JP",
+      "topic": "sports",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-10T07:10:07.910710+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -2023,7 +2023,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UConsW7bxRwetBihLsschPvw:2mttd_qMaXk": {
       "videoId": "2mttd_qMaXk",
@@ -2779,7 +2779,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UCsBpaO5MA7_eXMabkdzT8ZA:YA1ruaeoZZY": {
       "videoId": "YA1ruaeoZZY",
@@ -2899,7 +2899,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UCEGNa931UjJEZnTZ8afMmfA:52AujlOtG7o": {
       "videoId": "52AujlOtG7o",
@@ -2923,7 +2923,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UCU4Diuu_J3KRX2Rkj40ZZnA:fG1qW6z7hwU": {
       "videoId": "fG1qW6z7hwU",
@@ -2935,7 +2935,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UCuv6gP5Nx0bq5Mdfb-Vl_fQ:PFZgo6Hhhns": {
       "videoId": "PFZgo6Hhhns",
@@ -2947,7 +2947,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UC2t9imwIR7xlDfma3CmRKJQ:veY24KHm6Z4": {
       "videoId": "veY24KHm6Z4",
@@ -3007,7 +3007,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     },
     "UCHCR4UFsGwd_VcDa0-a4haw:qtAZyh9o2v4": {
       "videoId": "qtAZyh9o2v4",
@@ -3044,10 +3044,70 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-24T07:55:49.805815+00:00"
+    },
+    "UC2t9imwIR7xlDfma3CmRKJQ:G83eNxs5swU": {
+      "videoId": "G83eNxs5swU",
+      "channelId": "UC2t9imwIR7xlDfma3CmRKJQ",
+      "title": "LIVE | CITIZENS BANK VS ACME | 3rd Match | D3 Trophy 2026-27 | Cricket | T Sports",
+      "channelTitle": "T Sports",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+    },
+    "UCG7JI87raV6HrgJheRi0MVg:Y2CYj9m69Hs": {
+      "videoId": "Y2CYj9m69Hs",
+      "channelId": "UCG7JI87raV6HrgJheRi0MVg",
+      "title": "Santa Tracker 2026 LIVE | NORAD Tracks Santa&#39;s Journey Around The World on Christmas Eve!",
+      "channelTitle": "The Daily Guardian",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+    },
+    "UCiCRZscSwxtFESN66cyIiMg:S8xM1iPiVWk": {
+      "videoId": "S8xM1iPiVWk",
+      "channelId": "UCiCRZscSwxtFESN66cyIiMg",
+      "title": "🔴LIVE: Balakrishna&#39;s Dada Movie Review | Kajal Aggarwal | Tollywood | Vizag News | Dada First Review",
+      "channelTitle": "SumanTV Chittoor",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+    },
+    "UC-f7r46JhYv78q5pGrO6ivA:fQmRJpiLEdM": {
+      "videoId": "fQmRJpiLEdM",
+      "channelId": "UC-f7r46JhYv78q5pGrO6ivA",
+      "title": "Out Of Focus Live | 24 December 2026",
+      "channelTitle": "MediaoneTV Live",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+    },
+    "UCmyKnNRH0wH-r8I-ceP-dsg:xUemC5jmA5A": {
+      "videoId": "xUemC5jmA5A",
+      "channelId": "UCmyKnNRH0wH-r8I-ceP-dsg",
+      "title": "🔴LIVE: Today Tamil Headlines | மாலை முக்கிய தலைப்புச் செய்திகள் - 24.12.2026 | Vijay | TVK | DMK",
+      "channelTitle": "PuthiyathalaimuraiTV",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "used": 0
   }
 }
