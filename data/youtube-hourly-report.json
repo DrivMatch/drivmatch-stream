@@ -1,69 +1,47 @@
 {
   "schema": 1,
-  "ended_video_ids": [],
+  "ended_video_ids": [
+    "3vEKpEE9ZU0"
+  ],
   "api_calls": {
-    "channels": 5,
+    "channels": 2,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-24",
-    "used": 128,
+    "used": 168,
     "available": 9450
   },
-  "run_utc": "2026-12-24T16:29:07.651516+00:00",
+  "run_utc": "2026-12-24T21:36:48.533776+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "FR",
-      "term": "sport",
-      "language": "fr",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "genre": "news",
+      "country": "PT",
+      "term": null,
+      "channelId": "UCIM-wfyv9hg2oEiA81mQc2A"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:3vEKpEE9ZU0",
-      "name": "SBT News — ao vivo oficial",
-      "code": "BR",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=3vEKpEE9ZU0",
-      "videoId": "3vEKpEE9ZU0",
-      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "CENTRAL DE NOTÍCIAS | 24/12/2026",
-      "channel_key": "br-sbtnews-youtube",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T16:29:07.651516+00:00",
-      "started_utc": "2026-12-24T16:25:35Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-24T16:49:07.651516+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:LKOM3ZZa2xY",
+      "id": "ytlive:no5yQEeF6Pg",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=LKOM3ZZa2xY",
-      "videoId": "LKOM3ZZa2xY",
+      "url": "https://www.youtube.com/watch?v=no5yQEeF6Pg",
+      "videoId": "no5yQEeF6Pg",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: BASTIDORES CNN - 24/12/2026",
+      "title": "AO VIVO:  HORA H - 24/12/2026",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T16:29:07.651516+00:00",
-      "started_utc": "2026-12-24T14:50:35Z",
+      "live_api_checked_at": "2026-12-24T21:36:48.533776+00:00",
+      "started_utc": "2026-12-24T20:47:07Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T16:49:07.651516+00:00",
+      "expires_at": "2026-12-24T21:56:48.533776+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -71,57 +49,48 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:CeaH7rggXL4",
+      "id": "ytlive:W3hJcgzu4VI",
+      "name": "El Toro TV",
+      "code": "ES",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=W3hJcgzu4VI",
+      "videoId": "W3hJcgzu4VI",
+      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
+      "title": "🔴 DIRECTO |  Santa Misa de la Noche de Navidad - Misa del Gallo",
+      "channel_key": "es-el-toro-tv",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-24T21:36:48.533776+00:00",
+      "started_utc": "2026-12-24T21:03:21Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-24T21:56:48.533776+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "es",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:SyHKZT26vaQ",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=CeaH7rggXL4",
-      "videoId": "CeaH7rggXL4",
+      "url": "https://www.youtube.com/watch?v=SyHKZT26vaQ",
+      "videoId": "SyHKZT26vaQ",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "RADAR NEWS | 24/12/2026",
+      "title": "JORNAL DO SBT NEWS | 24/12/2026",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T16:29:07.651516+00:00",
-      "started_utc": "2026-12-24T13:46:17Z",
+      "live_api_checked_at": "2026-12-24T21:36:48.533776+00:00",
+      "started_utc": "2026-12-24T21:24:06Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T16:49:07.651516+00:00",
+      "expires_at": "2026-12-24T21:56:48.533776+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
       "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:GbxMs3LGWhM",
-      "name": "CazéTV — canal oficial",
-      "code": "BR",
-      "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=GbxMs3LGWhM",
-      "videoId": "GbxMs3LGWhM",
-      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
-      "title": "RODA DE BOBO AUUUARDS 2026 | OS MELHORES E PIORES DO ANO DA CAZÉTV EM UMA NOITE DE GALA!",
-      "channel_key": "br-cazetv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T16:29:07.651516+00:00",
-      "started_utc": "2026-12-24T15:02:45Z",
-      "region_restrictions": {
-        "allowed": [
-          "BR"
-        ]
-      },
-      "expires_at": "2026-12-24T16:49:07.651516+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
     },
     {
       "id": "ytlive:OjJpz9yA_58",
@@ -135,10 +104,10 @@
       "channel_key": "us-livenow-fox-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T16:29:07.651516+00:00",
+      "live_api_checked_at": "2026-12-24T21:36:48.533776+00:00",
       "started_utc": "2026-12-24T13:20:56Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T16:49:07.651516+00:00",
+      "expires_at": "2026-12-24T21:56:48.533776+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -157,10 +126,10 @@
       "channel_key": "us-livenow-fox-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T16:29:07.651516+00:00",
+      "live_api_checked_at": "2026-12-24T21:36:48.533776+00:00",
       "started_utc": "2026-12-24T12:56:43Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T16:49:07.651516+00:00",
+      "expires_at": "2026-12-24T21:56:48.533776+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -174,7 +143,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-24",
-    "used": 3,
+    "used": 4,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -182,10 +151,10 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 52,
+    "sources_qualified": 53,
     "live_sources_evaluated": 0,
     "live_source_qualification_rate": null,
-    "sources_newly_qualified": 4,
+    "sources_newly_qualified": 1,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
@@ -221,100 +190,100 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 6,
-    "proactive_profile_leads_checked": 6,
-    "proactive_qualified_sources": 52,
+    "profiles_refreshed": 1,
+    "proactive_profile_leads_checked": 1,
+    "proactive_qualified_sources": 53,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.ijf.org/",
+        "url": "https://www.ittf.com/",
         "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.worldaquatics.com/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.worldtabletennis.com/",
-        "country": "SG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.ampex-band.de/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://hoo.be/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.reapermusic.de/",
-        "country": null,
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.austin-white.com/",
-        "country": null,
+        "url": "https://www.thefa.com/",
+        "country": "GB",
+        "status": "REACHABLE",
+        "identity_links": 2
+      },
+      {
+        "url": "https://www.cbf.com.br/",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.twitch.tv/",
+        "country": "KW",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.syria.tv/",
-        "country": "SY",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.smashradiott.com/",
-        "country": "TT",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://tvvestjylland.dk/",
-        "country": "DK",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.igfm.sn/",
-        "country": "SN",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.nasa.gov/",
-        "country": "US",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://ntvkenya.co.ke/",
-        "country": "KE",
+        "url": "https://www.patrika.com/",
+        "country": "IN",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.rts.sn/",
-        "country": "SN",
+        "url": "https://www.sbt.com.br/",
+        "country": "BR",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://agromais.uol.com.br/",
+        "url": "https://rbtv.com.br/pagina/2/tv-ao-vivo",
         "country": "BR",
         "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tvbrasil.ebc.com.br/",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.gov.br/secom/pt-br/assuntos/canal-gov",
+        "country": "BR",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://pt.euronews.com/live",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://pluto.tv/br/live-tv",
+        "country": "BR",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.runtime.tv/pt-br/linear/runtime",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://play.mercadolivre.com.br/filtrar/filmes",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://watch.plex.tv/",
+        "country": "BR",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.samsung.com/br/tvs/smart-tv/samsung-tv-plus/",
+        "country": "BR",
+        "status": "REACHABLE",
         "identity_links": 0
       }
     ]
@@ -328,8 +297,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 6,
-    "approved": 6,
+    "confirmed_before_filter": 5,
+    "approved": 5,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -347,46 +316,40 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "pt-BR": 4,
+      "pt-BR": 2,
+      "es": 1,
       "en": 2
     },
     "categories": {
-      "news": 5,
-      "sports": 1
+      "news": 5
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 2,
     "search_candidates": 0,
-    "published_sports_lives": 1,
-    "formats": {
-      "unverified_format": 1
-    },
-    "modalities": {
-      "other": 1
-    },
-    "countries": {
-      "BR": 1
-    },
+    "published_sports_lives": 0,
+    "formats": {},
+    "modalities": {},
+    "countries": {},
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 1
+    "eligible_embeds": 0
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-24T16:29:07.651516+00:00",
-    "last_verified_at": "2026-12-24T16:29:07.651516+00:00",
+    "attempted_at": "2026-12-24T21:36:48.533776+00:00",
+    "last_verified_at": "2026-12-24T21:36:48.533776+00:00",
     "verified_video_details": 257
   },
   "coverage": {
     "returned_candidates": 258,
-    "confirmed_lives": 6,
-    "eligible_embeds": 6,
+    "confirmed_lives": 5,
+    "eligible_embeds": 5,
     "available_links": 0
   },
   "player_share": 1.0
