@@ -1,27 +1,31 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "ER63vDNP69M"
+    "rh3JSroFBRg",
+    "70a5zOiRSS4"
   ],
   "api_calls": {
-    "channels": 6,
+    "channels": 7,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-23",
-    "used": 209,
+    "used": 254,
     "available": 9450
   },
-  "run_utc": "2026-12-24T00:55:08.931658+00:00",
+  "run_utc": "2026-12-24T01:28:04.515394+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "news",
-      "country": "PT",
-      "term": null,
-      "channelId": "UC35F6ktZodINwjQZjuwLcjg"
+      "genre": "sports",
+      "country": "FR",
+      "term": "en direct World Archery golf",
+      "language": "fr",
+      "dedicated_sports": true,
+      "modality": "precision",
+      "video_category": "17"
     }
   ],
   "candidates_total": 6000,
@@ -38,63 +42,14 @@
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T00:55:08.931658+00:00",
+      "live_api_checked_at": "2026-12-24T01:28:04.515394+00:00",
       "started_utc": "2026-12-24T00:50:17Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T01:15:08.931658+00:00",
+      "expires_at": "2026-12-24T01:48:04.515394+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "pt-BR",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:70a5zOiRSS4",
-      "name": "Xsports Brasil — lives oficiais",
-      "code": "BR",
-      "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=70a5zOiRSS4",
-      "videoId": "70a5zOiRSS4",
-      "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
-      "title": "AO VIVO: FLAMENGO X PINHEIROS | NBB",
-      "channel_key": "br-xsports",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T00:55:08.931658+00:00",
-      "started_utc": "2026-12-23T22:43:09Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-24T01:15:08.931658+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:rh3JSroFBRg",
-      "name": "CNN Brasil — canal oficial",
-      "code": "BR",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=rh3JSroFBRg",
-      "videoId": "rh3JSroFBRg",
-      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: PF INDICIA PAULO GUEDES POR CRIMES FINANCEIROS | CNN PRIME TIME",
-      "channel_key": "br-cnn",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T00:55:08.931658+00:00",
-      "started_utc": "2026-12-23T22:50:45Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-24T01:15:08.931658+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
       "language_basis": "audio"
     },
     {
@@ -109,10 +64,10 @@
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T00:55:08.931658+00:00",
+      "live_api_checked_at": "2026-12-24T01:28:04.515394+00:00",
       "started_utc": "2026-12-23T23:21:54Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T01:15:08.931658+00:00",
+      "expires_at": "2026-12-24T01:48:04.515394+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -126,7 +81,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-23",
-    "used": 5,
+    "used": 6,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -180,94 +135,94 @@
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.gymnastics.sport/",
+        "url": "https://www.fiba.basketball/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.world.rugby/",
+        "url": "https://en.volleyballworld.com/",
         "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://worldathletics.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://play.google.com/",
-        "country": "CO",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.thanthitv.com/",
-        "country": "IN",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://wa.me/",
-        "country": "PE",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.sabcnews.com/sabcnews/",
-        "country": "ZA",
+        "url": "https://www.olympics.com/",
+        "country": "OTHER",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://alanwar.tv/",
+        "country": "KW",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://alshahed.tv/",
+        "country": "KW",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://caymanadventist.org/",
+        "country": "KY",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://cmrtv.com/",
+        "country": "KY",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://novoetv.kz/",
+        "country": "KZ",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://otautv.kz/",
+        "country": "KZ",
         "status": "SSLCertVerificationError",
         "identity_links": 0
       },
       {
-        "url": "https://aninews.in/",
-        "country": null,
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.rsbnetwork.com/",
-        "country": "US",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://ortc.km/",
-        "country": "KM",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.comorestelecom.km/",
-        "country": "KM",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.nevistvonline.com/",
-        "country": "KN",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://www.stkittsvisitorchannel.com/",
-        "country": "KN",
+        "url": "https://laopstv.com/",
+        "country": "LA",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://kcnawatch.org/",
-        "country": "KP",
+        "url": "https://www.laostar.tv/",
+        "country": "LA",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://ltv.com.lb/",
+        "country": "LB",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://nabaatv.net/",
+        "country": "LB",
         "status": "REACHABLE",
         "identity_links": 1
       },
       {
-        "url": "https://www.yonhapnewstv.co.kr/",
-        "country": "KR",
+        "url": "https://dbstvstlucia.com/",
+        "country": "LC",
         "status": "REACHABLE",
-        "identity_links": 2
+        "identity_links": 0
+      },
+      {
+        "url": "https://greatvisionsdesignsslu.com/",
+        "country": "LC",
+        "status": "REACHABLE",
+        "identity_links": 0
       }
     ]
   },
@@ -280,8 +235,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 4,
-    "approved": 4,
+    "confirmed_before_filter": 2,
+    "approved": 2,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -299,46 +254,38 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "pt-BR": 3,
-      "en": 1
+      "pt-BR": 2
     },
     "categories": {
-      "news": 3,
-      "sports": 1
+      "news": 2
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
+    "searches_attempted": 1,
     "event_claims_held": 0,
-    "quota_used_today": 2,
+    "quota_used_today": 3,
     "search_candidates": 0,
-    "published_sports_lives": 1,
-    "formats": {
-      "unverified_format": 1
-    },
-    "modalities": {
-      "other": 1
-    },
-    "countries": {
-      "BR": 1
-    },
+    "published_sports_lives": 0,
+    "formats": {},
+    "modalities": {},
+    "countries": {},
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 1
+    "eligible_embeds": 0
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-24T00:55:08.931658+00:00",
-    "last_verified_at": "2026-12-24T00:55:08.931658+00:00",
+    "attempted_at": "2026-12-24T01:28:04.515394+00:00",
+    "last_verified_at": "2026-12-24T01:28:04.515394+00:00",
     "verified_video_details": 257
   },
   "coverage": {
     "returned_candidates": 258,
-    "confirmed_lives": 4,
-    "eligible_embeds": 4,
+    "confirmed_lives": 2,
+    "eligible_embeds": 2,
     "available_links": 0
   },
   "player_share": 1.0
