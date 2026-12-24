@@ -1,51 +1,49 @@
 {
   "schema": 1,
   "ended_video_ids": [
-    "rh3JSroFBRg",
-    "70a5zOiRSS4"
+    "KcAxfqlOX3U",
+    "fggWFaT2K2A",
+    "ppYZoXXannw"
   ],
   "api_calls": {
-    "channels": 7,
+    "channels": 2,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-23",
-    "used": 254,
+    "used": 294,
     "available": 9450
   },
-  "run_utc": "2026-12-24T01:28:04.515394+00:00",
+  "run_utc": "2026-12-24T07:54:57.184298+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "FR",
-      "term": "en direct World Archery golf",
-      "language": "fr",
-      "dedicated_sports": true,
-      "modality": "precision",
-      "video_category": "17"
+      "genre": "news",
+      "country": "PT",
+      "term": null,
+      "channelId": "UCpiCOeyRdCLh8vKXYQZjOeA"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:ppYZoXXannw",
+      "id": "ytlive:SP-jutAZw3w",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=ppYZoXXannw",
-      "videoId": "ppYZoXXannw",
+      "url": "https://www.youtube.com/watch?v=SP-jutAZw3w",
+      "videoId": "SP-jutAZw3w",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: WW - 23/12/2026",
+      "title": "AO VIVO: CNN MADRUGADA - 24/12/2026",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T01:28:04.515394+00:00",
-      "started_utc": "2026-12-24T00:50:17Z",
+      "live_api_checked_at": "2026-12-24T07:54:57.184298+00:00",
+      "started_utc": "2026-12-24T02:40:25Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T01:48:04.515394+00:00",
+      "expires_at": "2026-12-24T08:14:57.184298+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -53,21 +51,21 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:KcAxfqlOX3U",
+      "id": "ytlive:LuMXBDf5Eps",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=KcAxfqlOX3U",
-      "videoId": "KcAxfqlOX3U",
+      "url": "https://www.youtube.com/watch?v=LuMXBDf5Eps",
+      "videoId": "LuMXBDf5Eps",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴AO VIVO: NEWS NOITE | 23/12/2026",
+      "title": "SBT NOTÍCIAS | 24/12/2026",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-24T01:28:04.515394+00:00",
-      "started_utc": "2026-12-23T23:21:54Z",
+      "live_api_checked_at": "2026-12-24T07:54:57.184298+00:00",
+      "started_utc": "2026-12-24T02:02:12Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-24T01:48:04.515394+00:00",
+      "expires_at": "2026-12-24T08:14:57.184298+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -81,7 +79,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-23",
-    "used": 6,
+    "used": 7,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -128,99 +126,99 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 6,
-    "proactive_profile_leads_checked": 6,
+    "profiles_refreshed": 1,
+    "proactive_profile_leads_checked": 1,
     "proactive_qualified_sources": 44,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.fiba.basketball/",
-        "country": "OTHER",
+        "url": "https://www.onesports.ph/",
+        "country": "PH",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://en.volleyballworld.com/",
-        "country": "OTHER",
+        "url": "https://spikersturf.ph/schedule/",
+        "country": "PH",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nascar.com/",
+        "country": "US",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.olympics.com/",
-        "country": "OTHER",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://alanwar.tv/",
-        "country": "KW",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://alshahed.tv/",
-        "country": "KW",
+        "url": "https://1fl.li/",
+        "country": "LI",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://caymanadventist.org/",
-        "country": "KY",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://cmrtv.com/",
-        "country": "KY",
-        "status": "REACHABLE",
-        "identity_links": 1
-      },
-      {
-        "url": "https://novoetv.kz/",
-        "country": "KZ",
+        "url": "https://www.arcadiatelevision.com/",
+        "country": "LI",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://otautv.kz/",
-        "country": "KZ",
-        "status": "SSLCertVerificationError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://laopstv.com/",
-        "country": "LA",
+        "url": "https://methtv.lk/",
+        "country": "LK",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://www.laostar.tv/",
-        "country": "LA",
+        "url": "https://monaratv.lk/",
+        "country": "LK",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://intelsports.tv/",
+        "country": "LR",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://ltv.com.lb/",
-        "country": "LB",
+        "url": "https://kingsradioliberia.com/",
+        "country": "LR",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://lnbs.gov.ls/",
+        "country": "LS",
+        "status": "ConnectionRefusedError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.ignet.lt/",
+        "country": "LT",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://nabaatv.net/",
-        "country": "LB",
-        "status": "REACHABLE",
-        "identity_links": 1
+        "url": "https://www.lrs.lt/",
+        "country": "LT",
+        "status": "ValueError",
+        "identity_links": 0
       },
       {
-        "url": "https://dbstvstlucia.com/",
-        "country": "LC",
+        "url": "https://www.hesperange.lu/",
+        "country": "LU",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://greatvisionsdesignsslu.com/",
-        "country": "LC",
+        "url": "https://www.nordliicht.lu/",
+        "country": "LU",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tv24.lv/",
+        "country": "LV",
         "status": "REACHABLE",
         "identity_links": 0
       }
@@ -263,7 +261,7 @@
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 3,
     "search_candidates": 0,
@@ -278,8 +276,8 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-24T01:28:04.515394+00:00",
-    "last_verified_at": "2026-12-24T01:28:04.515394+00:00",
+    "attempted_at": "2026-12-24T07:54:57.184298+00:00",
+    "last_verified_at": "2026-12-24T07:54:57.184298+00:00",
     "verified_video_details": 257
   },
   "coverage": {
