@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T12:00:03.169517+00:00",
+  "updated_at": "2026-12-25T08:12:53.544213+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -308,11 +308,11 @@
       "title": "LIVE: 6abc Philadelphia",
       "channelTitle": "6abc Philadelphia",
       "topic": "sports",
-      "countryHint": "US",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-02T03:48:54.998853+00:00"
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
     },
     "UCJg9wBPyKMNA5sRDnvzmkdg:C96oohpWBGw": {
       "videoId": "C96oohpWBGw",
@@ -695,12 +695,12 @@
       "channelId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
       "title": "Euronews English Live",
       "channelTitle": "euronews",
-      "topic": "news",
-      "countryHint": "QA",
+      "topic": "sports",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T11:04:48.972868+00:00"
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
     },
     "UC_gUM8rL-Lrg6O3adPW9K1g:X-7LAkvfA5s": {
       "videoId": "X-7LAkvfA5s",
@@ -1281,11 +1281,11 @@
       "title": "LIVE: Kylian Mbappe, Jude Bellingham, Konate and Yan Diomandé Lead Real Madrid Training | APT Sports",
       "channelTitle": "APT Sports",
       "topic": "sports",
-      "countryHint": "BR",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T15:42:52.441045+00:00"
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
     },
     "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
       "videoId": "Wl5vf4OdMq4",
@@ -2779,7 +2779,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
     },
     "UCsBpaO5MA7_eXMabkdzT8ZA:YA1ruaeoZZY": {
       "videoId": "YA1ruaeoZZY",
@@ -2799,11 +2799,11 @@
       "title": "MTA TV Live - Original Track",
       "channelTitle": "mtaOnline1",
       "topic": "sports",
-      "countryHint": "GB",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
     },
     "UC8dXdHZshMmgDmvFVzjl55Q:Zswxn5QW_54": {
       "videoId": "Zswxn5QW_54",
@@ -3104,10 +3104,190 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+    },
+    "UCJAPMWB9MCRv6wwcU-k-n3A:vobHDtXXnyY": {
+      "videoId": "vobHDtXXnyY",
+      "channelId": "UCJAPMWB9MCRv6wwcU-k-n3A",
+      "title": "🔴 LIVE | SPAIN vs PORTUGAL | FULL MATCH",
+      "channelTitle": "Cuồng Thể Thao",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCtmrc-Mxdr6B8Xy3xpSPyzQ:odM5RtzPBLU": {
+      "videoId": "odM5RtzPBLU",
+      "channelId": "UCtmrc-Mxdr6B8Xy3xpSPyzQ",
+      "title": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
+      "channelTitle": "MatchRadar - World football live",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCdPYqDltOMfPc4yoGCoSvFA:s0fFXz0euLA": {
+      "videoId": "s0fFXz0euLA",
+      "channelId": "UCdPYqDltOMfPc4yoGCoSvFA",
+      "title": "Alfasports.TV – LIVE 24/7",
+      "channelTitle": "AlfaSports WebTV",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCEEFEe66QI4ZQgONV-OETgg:xKpYjfyHEQ4": {
+      "videoId": "xKpYjfyHEQ4",
+      "channelId": "UCEEFEe66QI4ZQgONV-OETgg",
+      "title": "WATCH: Barcola, Wirtz, Isak, MacAllister and Van Dijk Lead Liverpool Training Session | APT Sports",
+      "channelTitle": "APT Sports",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCoDZ1gwkbsZ9KGD2VdzG6DA:9aMu8HuYpRk": {
+      "videoId": "9aMu8HuYpRk",
+      "channelId": "UCoDZ1gwkbsZ9KGD2VdzG6DA",
+      "title": "FloHockey 24/7",
+      "channelTitle": "FloHockey",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCW4QTka08QOHRNxKcJLEuUA:3Tr_6CxQhwQ": {
+      "videoId": "3Tr_6CxQhwQ",
+      "channelId": "UCW4QTka08QOHRNxKcJLEuUA",
+      "title": "MTA TV Live - Urdu",
+      "channelTitle": "mtaOnline1",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCA_p2kqlnUto2K6yqlXyk3Q:tWtMJYVGn5U": {
+      "videoId": "tWtMJYVGn5U",
+      "channelId": "UCA_p2kqlnUto2K6yqlXyk3Q",
+      "title": "🔴Friday, 25 December 2026 Live Sports Shorts eFootball PES 2021 Live Simulation - PSG vs Inter Miami",
+      "channelTitle": "ProKick Speed",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCC-U6UN7bWede7KBwFyndNw:BtOzegSxcIs": {
+      "videoId": "BtOzegSxcIs",
+      "channelId": "UCC-U6UN7bWede7KBwFyndNw",
+      "title": "🔴 LIVE | BRAZIL VS MEXICO – SOUTH AMERICA MEETS NORTH AMERICA",
+      "channelTitle": "FULL MATCH SPORTS",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCfjGrUg4Y7T3Zf6fy38mAuw:dogac3iELV4": {
+      "videoId": "dogac3iELV4",
+      "channelId": "UCfjGrUg4Y7T3Zf6fy38mAuw",
+      "title": "FloSports Channel",
+      "channelTitle": "FloSports",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCEXGDNclvmg6RW0vipJYsTQ:W8nThq62Vb4": {
+      "videoId": "W8nThq62Vb4",
+      "channelId": "UCEXGDNclvmg6RW0vipJYsTQ",
+      "title": "CHANNELS TELEVISION | LIVE",
+      "channelTitle": "Channels Television",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCAJOz8DWlrCdU_RWt1fkrSA:LvTNMlgt-48": {
+      "videoId": "LvTNMlgt-48",
+      "channelId": "UCAJOz8DWlrCdU_RWt1fkrSA",
+      "title": "SEC 24/7 STREAM: Every SEC Team + Recruiting News, Transfer Portal, College Football Playoffs &amp; More",
+      "channelTitle": "Locked On SEC",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCm0yTweyAa0PwEIp0l3N_gA:DFYaNjzI1aI": {
+      "videoId": "DFYaNjzI1aI",
+      "channelId": "UCm0yTweyAa0PwEIp0l3N_gA",
+      "title": "LIVE: Talk 24/7",
+      "channelTitle": "TalkTV",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UC2WMV4vCYurHdHPd9pCqYSg:kUfuwa8mDrA": {
+      "videoId": "kUfuwa8mDrA",
+      "channelId": "UC2WMV4vCYurHdHPd9pCqYSg",
+      "title": "🔴 200 TOP LIVE CAMS from Spain with Music 🎧 and Map | SkylineWebcams",
+      "channelTitle": "SkylineWebcams",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UCVgO39Bk5sMo66-6o6Spn6Q:vOTiJkg1voo": {
+      "videoId": "vOTiJkg1voo",
+      "channelId": "UCVgO39Bk5sMo66-6o6Spn6Q",
+      "title": "Watch ABC NEWS Australia live | ABC NEWS",
+      "channelTitle": "ABC News (Australia)",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
+    },
+    "UC0vn8ISa4LKMunLbzaXLnOQ:EDbWwVR7i9Q": {
+      "videoId": "EDbWwVR7i9Q",
+      "channelId": "UC0vn8ISa4LKMunLbzaXLnOQ",
+      "title": "GB News: Watch GB News LIVE and FREE 24/7",
+      "channelTitle": "GBNews",
+      "topic": "sports",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-25T08:12:53.544213+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "used": 0
   }
 }
