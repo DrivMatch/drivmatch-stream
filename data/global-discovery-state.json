@@ -157780,6 +157780,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/whylin/iptv-verified": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-26",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/wolfsiptv1/wolfsiptv-pages": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-23",
