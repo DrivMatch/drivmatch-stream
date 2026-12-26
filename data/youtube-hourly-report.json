@@ -1,6 +1,8 @@
 {
   "schema": 1,
-  "ended_video_ids": [],
+  "ended_video_ids": [
+    "f6UHHs2z8XU"
+  ],
   "api_calls": {
     "channels": 4,
     "playlistItems": 32,
@@ -9,17 +11,19 @@
   },
   "read_quota": {
     "day": "2026-12-25",
-    "used": 297,
+    "used": 339,
     "available": 9450
   },
-  "run_utc": "2026-12-26T02:39:34.652848+00:00",
+  "run_utc": "2026-12-26T02:58:13.124276+00:00",
   "searches_attempted": 1,
   "queries": [
     {
       "genre": "sports",
-      "country": "UK",
-      "term": null,
-      "channelId": "UCQk7fWv15ChjMJLCRVmtApw"
+      "country": "OTHER",
+      "term": "suora football",
+      "language": "fi",
+      "dedicated_sports": true,
+      "modality": "football"
     }
   ],
   "candidates_total": 6000,
@@ -36,10 +40,10 @@
       "channel_key": "us-livenow-fox-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T02:39:34.652848+00:00",
+      "live_api_checked_at": "2026-12-26T02:58:13.124276+00:00",
       "started_utc": "2026-12-25T14:57:50Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-26T02:59:34.652848+00:00",
+      "expires_at": "2026-12-26T03:18:13.124276+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -58,10 +62,10 @@
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T02:39:34.652848+00:00",
+      "live_api_checked_at": "2026-12-26T02:58:13.124276+00:00",
       "started_utc": "2026-12-26T02:00:35Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-26T02:59:34.652848+00:00",
+      "expires_at": "2026-12-26T03:18:13.124276+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -69,21 +73,21 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:f6UHHs2z8XU",
+      "id": "ytlive:-ApW6v38Egs",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=f6UHHs2z8XU",
-      "videoId": "f6UHHs2z8XU",
+      "url": "https://www.youtube.com/watch?v=-ApW6v38Egs",
+      "videoId": "-ApW6v38Egs",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: Lapônia: entre a natureza estonteante e a vida selvagem | CNN VIAGEM & GASTRONOMIA",
+      "title": "AO VIVO: CNN MADRUGADA - 26/12/2026",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T02:39:34.652848+00:00",
-      "started_utc": "2026-12-26T02:08:55Z",
+      "live_api_checked_at": "2026-12-26T02:58:13.124276+00:00",
+      "started_utc": "2026-12-26T02:51:14Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-26T02:59:34.652848+00:00",
+      "expires_at": "2026-12-26T03:18:13.124276+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -97,22 +101,44 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-25",
-    "used": 7,
+    "used": 8,
     "available": 96
   },
   "watchlist_responded": 32,
   "detail_batches": 6,
-  "discovered_live_links": [],
-  "confirmed_channels_for_review": 0,
+  "discovered_live_links": [
+    {
+      "id": "ytlive:5pM2ddA8BOw",
+      "name": "The Supa Strikas - Kids Soccer Cartoon",
+      "title": "🔴 LIVE - PREMIER FOOTBALL SHOW! 🔴 Supa Strikas TOP OF THE LEAGUE ⚽ Soccer Marathon",
+      "code": "US",
+      "genre": "entertainment",
+      "videoId": "5pM2ddA8BOw",
+      "channelId": "UCdtojT_ZwTRlZThoBSMVhoQ",
+      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
+      "embed_status": "EXTERNAL_ONLY",
+      "live_api_checked_at": "2026-12-26T02:58:13.124276+00:00",
+      "started_utc": "2026-11-02T10:21:11Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-26T03:18:13.124276+00:00",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "provider": "youtube",
+      "playback_basis": "audience_restriction",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio"
+    }
+  ],
+  "confirmed_channels_for_review": 1,
   "publisher_qualification": {
     "sources_qualified": 43,
-    "live_sources_evaluated": 0,
-    "live_source_qualification_rate": null,
+    "live_sources_evaluated": 1,
+    "live_source_qualification_rate": 0.0,
     "sources_newly_qualified": 0,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 0,
+    "pending_sources": 1,
     "official_sites_available": 501,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
@@ -144,115 +170,117 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 4,
-    "proactive_profile_leads_checked": 5,
+    "profiles_refreshed": 3,
+    "proactive_profile_leads_checked": 2,
     "proactive_qualified_sources": 43,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.fiba.basketball/",
-        "country": "OTHER",
+        "url": "https://www.onesports.ph/",
+        "country": "PH",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://en.volleyballworld.com/",
-        "country": "OTHER",
+        "url": "https://spikersturf.ph/schedule/",
+        "country": "PH",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.nascar.com/",
+        "country": "US",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.olympics.com/",
-        "country": "OTHER",
+        "url": "https://extraplustv.com/",
+        "country": "NI",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://jbn39.com/",
+        "country": "NI",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.regio8.nl/",
+        "country": "NL",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.rijnmond.nl/",
+        "country": "NL",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.heimtv.no/",
+        "country": "NO",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.hopechannel.no/",
+        "country": "NO",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://play.google.com/",
-        "country": "CO",
+        "url": "https://www.raynewsdaily.com/",
+        "country": "NP",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.thanthitv.com/",
-        "country": "IN",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://wa.me/",
-        "country": "PE",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.sabcnews.com/sabcnews/",
-        "country": "ZA",
-        "status": "SSLCertVerificationError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://aninews.in/",
-        "country": null,
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.a24.com/",
-        "country": "AR",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.caledonia.nc/",
-        "country": "NC",
-        "status": "TimeoutError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.canalplus-caledonie.com/",
-        "country": "NC",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://taltv.rtn.ne/",
-        "country": "NE",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.labarinfo.com/",
-        "country": "NE",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://rahmatv.com/",
-        "country": "NG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://sapientiaonitsha.com/",
-        "country": "NG",
+        "url": "https://www.space4ktv.com/",
+        "country": "NP",
         "status": "REACHABLE",
         "identity_links": 1
+      },
+      {
+        "url": "https://tvniue.com/",
+        "country": "NU",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.rialtochannel.co.nz/",
+        "country": "NZ",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://fetv.org/",
+        "country": "PA",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://grupojapradiotv.com/",
+        "country": "PA",
+        "status": "REACHABLE",
+        "identity_links": 0
       }
     ]
   },
-  "discovery_decisions": {},
+  "discovery_decisions": {
+    "confirmed": 1
+  },
   "external_playback_policy": {
     "platform_or_territorial_restriction": 0,
-    "audience_restriction": 0,
+    "audience_restriction": 1,
     "permission_not_confirmed": 0
   },
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 3,
-    "approved": 3,
+    "confirmed_before_filter": 4,
+    "approved": 4,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -270,20 +298,21 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "en": 1,
+      "en": 2,
       "pt-BR": 2
     },
     "categories": {
-      "news": 3
+      "news": 3,
+      "entertainment": 1
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 0,
+    "searches_attempted": 1,
     "event_claims_held": 0,
-    "quota_used_today": 3,
-    "search_candidates": 0,
+    "quota_used_today": 4,
+    "search_candidates": 1,
     "published_sports_lives": 0,
     "formats": {},
     "modalities": {},
@@ -295,15 +324,15 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-26T02:39:34.652848+00:00",
-    "last_verified_at": "2026-12-26T02:39:34.652848+00:00",
-    "verified_video_details": 257
+    "attempted_at": "2026-12-26T02:58:13.124276+00:00",
+    "last_verified_at": "2026-12-26T02:58:13.124276+00:00",
+    "verified_video_details": 258
   },
   "coverage": {
-    "returned_candidates": 258,
-    "confirmed_lives": 3,
+    "returned_candidates": 260,
+    "confirmed_lives": 4,
     "eligible_embeds": 3,
-    "available_links": 0
+    "available_links": 1
   },
-  "player_share": 1.0
+  "player_share": 0.75
 }
