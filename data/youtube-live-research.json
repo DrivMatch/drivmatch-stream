@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T06:39:40.616882+00:00",
+  "updated_at": "2026-12-27T11:30:03.411264+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -925,7 +925,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UCzwTW6vgC7RcmxssUrGZnwA:zcwfIzEBi9E": {
       "videoId": "zcwfIzEBi9E",
@@ -1285,7 +1285,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
       "videoId": "Wl5vf4OdMq4",
@@ -1369,7 +1369,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UCIbM7_vOcqn4ApWtQlKrOSA:iArPvE1pJb8": {
       "videoId": "iArPvE1pJb8",
@@ -2707,7 +2707,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UCQAUar1NtFTr-y8HeLDUXnQ:616T_eFiwRU": {
       "videoId": "616T_eFiwRU",
@@ -3475,7 +3475,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UCj6PcyLvpnIRT_2W_mwa9Aw:cb12KmMMDJA": {
       "videoId": "cb12KmMMDJA",
@@ -3487,7 +3487,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UC64ZNqX0FQHabP8iIkmnR3A:Vh8xmLBJtR8": {
       "videoId": "Vh8xmLBJtR8",
@@ -3499,7 +3499,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UCjwXjnO3BGePtB7gSKEpoqA:0vkyduZ1BzY": {
       "videoId": "0vkyduZ1BzY",
@@ -3511,7 +3511,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     },
     "UCUS73_bjTYwBFAfXbvIjM8Q:lnGAjJK8Vqw": {
       "videoId": "lnGAjJK8Vqw",
@@ -3523,11 +3523,23 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
+    },
+    "UC5UKMEIoqvNDMSDz2_6Sn9g:K7gtCWpnFNY": {
+      "videoId": "K7gtCWpnFNY",
+      "channelId": "UC5UKMEIoqvNDMSDz2_6Sn9g",
+      "title": "Canal 8 San Juan EN VIVO",
+      "channelTitle": "Canal 8 San Juan",
+      "topic": "sports",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "used": 0
   }
 }
