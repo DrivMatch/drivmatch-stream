@@ -1,123 +1,47 @@
 {
   "schema": 1,
-  "ended_video_ids": [],
+  "ended_video_ids": [
+    "neiCixjJ-xA"
+  ],
   "api_calls": {
-    "channels": 1,
+    "channels": 3,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-26",
-    "used": 255,
+    "used": 296,
     "available": 9450
   },
-  "run_utc": "2026-12-26T20:52:12.606445+00:00",
+  "run_utc": "2026-12-27T00:07:56.486767+00:00",
   "searches_attempted": 1,
   "queries": [
     {
       "genre": "sports",
-      "country": "OTHER",
-      "term": "مباراة university sports",
-      "language": "ar",
-      "dedicated_sports": true,
-      "modality": "regional",
-      "video_category": "17"
+      "country": "BR",
+      "term": null,
+      "channelId": "UCgCKagVhzGnZcuP9bSMgMCg"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:C96oohpWBGw",
-      "name": "LiveNOW from FOX",
-      "code": "US",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-      "videoId": "C96oohpWBGw",
-      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
-      "channel_key": "us-livenow-fox-youtube",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T20:52:12.606445+00:00",
-      "started_utc": "2026-03-12T22:53:41Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-26T21:12:12.606445+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:wD1SgNMa0I4",
-      "name": "LiveNOW from FOX",
-      "code": "US",
-      "genre": "news",
-      "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4",
-      "videoId": "wD1SgNMa0I4",
-      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "LIVE: Holiday travel, Russia-Ukraine war, US-Cuba tensions, Iran war latest, more top stories",
-      "channel_key": "us-livenow-fox-youtube",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T20:52:12.606445+00:00",
-      "started_utc": "2026-12-26T14:41:05Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-26T21:12:12.606445+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "en",
-      "language_basis": "audio"
-    },
-    {
-      "id": "ytlive:neiCixjJ-xA",
-      "name": "CazéTV — canal oficial",
-      "code": "BR",
-      "genre": "sports",
-      "url": "https://www.youtube.com/watch?v=neiCixjJ-xA",
-      "videoId": "neiCixjJ-xA",
-      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
-      "title": "BIGODE X CAVANHAQUE! A PELADA DE FIM DE ANO DA CAZÉTV SAIU DO CONTROLE!",
-      "channel_key": "br-cazetv",
-      "provider": "youtube",
-      "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T20:52:12.606445+00:00",
-      "started_utc": "2026-12-26T18:10:08Z",
-      "region_restrictions": {
-        "allowed": [
-          "BR"
-        ]
-      },
-      "expires_at": "2026-12-26T21:12:12.606445+00:00",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
-      "editorial_status": "approved",
-      "language": "pt-BR",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
-    },
-    {
-      "id": "ytlive:WMK0XhslKaY",
+      "id": "ytlive:IMUpWwOxa1s",
       "name": "SBT News — ao vivo oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=WMK0XhslKaY",
-      "videoId": "WMK0XhslKaY",
+      "url": "https://www.youtube.com/watch?v=IMUpWwOxa1s",
+      "videoId": "IMUpWwOxa1s",
       "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "🔴 AO VIVO: NEWS SÁBADO (3ª EDIÇÃO) | 26/12/2026",
+      "title": "SBT NEWS AO VIVO",
       "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T20:52:12.606445+00:00",
-      "started_utc": "2026-12-26T19:26:09Z",
+      "live_api_checked_at": "2026-12-27T00:07:56.486767+00:00",
+      "started_utc": "2026-12-26T23:56:29Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-26T21:12:12.606445+00:00",
+      "expires_at": "2026-12-27T00:27:56.486767+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -125,52 +49,48 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:es5GWPWnydw",
+      "id": "ytlive:NOLejQKSc54",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=es5GWPWnydw",
-      "videoId": "es5GWPWnydw",
+      "url": "https://www.youtube.com/watch?v=NOLejQKSc54",
+      "videoId": "NOLejQKSc54",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: RESENHA DO DINHEIRO - 26/12/2026",
+      "title": "AO VIVO: O PODER QUE OFUSCA: MUSK, BEZOS E A NOVA CORRIDA ESPACIAL - 26/12/2026",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-26T20:52:12.606445+00:00",
-      "started_utc": "2026-12-26T20:21:06Z",
+      "live_api_checked_at": "2026-12-27T00:07:56.486767+00:00",
+      "started_utc": "2026-12-26T23:55:06Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-26T21:12:12.606445+00:00",
+      "expires_at": "2026-12-27T00:27:56.486767+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "pt-BR",
+      "language": "en",
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:9aMu8HuYpRk",
-      "name": "FloHockey",
-      "title": "FloHockey 24/7",
-      "code": "US",
-      "genre": "sports",
-      "videoId": "9aMu8HuYpRk",
-      "channelId": "UCoDZ1gwkbsZ9KGD2VdzG6DA",
-      "identity": "YOUTUBE_CHANNEL_UNREVIEWED",
-      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
-      "live_api_checked_at": "2026-12-26T20:52:12.606445+00:00",
-      "started_utc": "2025-10-16T14:36:27Z",
-      "region_restrictions": {},
-      "expires_at": "2026-12-26T21:12:12.606445+00:00",
-      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "id": "ytlive:mBVAfq20myM",
+      "name": "CNN Brasil — canal oficial",
+      "code": "BR",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=mBVAfq20myM",
+      "videoId": "mBVAfq20myM",
+      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
+      "title": "AO VIVO: LULA COBRA VISTORIA EM CASAS DE REPOUSO APÓS INCÊNDIO | CNN PRIME TIME",
+      "channel_key": "br-cnn",
       "provider": "youtube",
-      "playback_basis": "public_youtube_embed",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-27T00:07:56.486767+00:00",
+      "started_utc": "2026-12-26T22:51:03Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-27T00:27:56.486767+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "en",
-      "language_basis": "audio",
-      "sport": {
-        "kind": "unverified_format",
-        "modality": "other",
-        "claims_event": false
-      }
+      "language_basis": "audio"
     }
   ],
   "confirmed_external_lives": [],
@@ -179,154 +99,152 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-26",
-    "used": 6,
+    "used": 7,
     "available": 96
   },
   "watchlist_responded": 32,
   "detail_batches": 6,
   "discovered_live_links": [],
-  "confirmed_channels_for_review": 1,
+  "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 58,
-    "live_sources_evaluated": 1,
-    "live_source_qualification_rate": 0.0,
-    "sources_newly_qualified": 0,
+    "sources_qualified": 49,
+    "live_sources_evaluated": 0,
+    "live_source_qualification_rate": null,
+    "sources_newly_qualified": 1,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
-    "pending_sources": 1,
-    "official_sites_available": 501,
+    "pending_sources": 0,
+    "official_sites_available": 469,
     "independent_directory_sites": 240,
     "directory_status": "REACHABLE",
     "directory_markets": [
-      "NC",
-      "NE",
-      "NG",
-      "NI",
-      "NL",
-      "NO",
-      "NP",
-      "NU",
-      "NZ",
-      "PA",
-      "PE",
-      "PF",
-      "PG",
-      "PH",
-      "PK",
-      "PL",
-      "PM",
-      "PR",
-      "PS",
-      "PT"
+      "PW",
+      "PY",
+      "QA",
+      "RE",
+      "RO",
+      "RS",
+      "RU",
+      "RW",
+      "SA",
+      "SB",
+      "SC",
+      "SD",
+      "SE",
+      "SG",
+      "SH",
+      "SI",
+      "SK",
+      "SL",
+      "SM",
+      "SN"
     ],
-    "entity_directory_status": "REACHABLE",
-    "entity_directory_sites": 152,
+    "entity_directory_status": "TimeoutError",
+    "entity_directory_sites": 120,
     "baseline_reference": "2026-11-30T09:27:21.393368+00:00",
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 0,
-    "proactive_profile_leads_checked": 0,
-    "proactive_qualified_sources": 58,
+    "profiles_refreshed": 2,
+    "proactive_profile_leads_checked": 2,
+    "proactive_qualified_sources": 49,
     "qualified_sources_monitored": 4,
-    "temporary_embeds": 1,
+    "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://isasurf.org/",
+        "url": "https://www.gymnastics.sport/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://sydneyfc.com/",
-        "country": "AU",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.jleague.co/",
-        "country": "JP",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.playmagiclegends.com/",
-        "country": null,
-        "status": "ConnectionRefusedError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://instituteofpublichealth.org/",
-        "country": null,
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.budejovickybudvar.cz/",
-        "country": null,
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.rtp.pt/play/direto/rtpmadeira",
-        "country": "PT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.rtp.pt/play/direto/rtpmundo",
-        "country": "PT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tviplayer.iol.pt/direto/tvi",
-        "country": "PT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tviplayer.iol.pt/direto/cnn",
-        "country": "PT",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://sicnoticias.pt/agora",
-        "country": "PT",
-        "status": "ValueError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://trm.md/",
-        "country": "MD",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://webtv.un.org/",
+        "url": "https://www.world.rugby/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.arte.tv/fr/",
-        "country": "FR",
+        "url": "https://worldathletics.org/",
+        "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://tvcultura.com.br/",
-        "country": "BR",
+        "url": "https://play.google.com/",
+        "country": "CO",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.thanthitv.com/",
+        "country": "IN",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://wa.me/",
+        "country": "PE",
         "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.sabcnews.com/sabcnews/",
+        "country": "ZA",
+        "status": "SSLCertVerificationError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://aninews.in/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://palauwaveradio.com/",
+        "country": "PW",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tmcpalau.com/",
+        "country": "PW",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://somosdeleste.com.py/",
+        "country": "PY",
+        "status": "gaierror",
+        "identity_links": 0
+      },
+      {
+        "url": "https://telefuturo.com.py/",
+        "country": "PY",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.alrayyan.tv/",
+        "country": "QA",
+        "status": "TimeoutError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.bein.com/",
+        "country": "QA",
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://cnjoi.fr/",
+        "country": "RE",
+        "status": "REACHABLE",
         "identity_links": 0
       }
     ]
   },
-  "discovery_decisions": {
-    "confirmed": 1
-  },
+  "discovery_decisions": {},
   "external_playback_policy": {
     "platform_or_territorial_restriction": 0,
     "audience_restriction": 0,
@@ -335,8 +253,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 6,
-    "approved": 6,
+    "confirmed_before_filter": 3,
+    "approved": 3,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -354,47 +272,39 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "en": 3,
-      "pt-BR": 3
+      "pt-BR": 1,
+      "en": 2
     },
     "categories": {
-      "news": 4,
-      "sports": 2
+      "news": 3
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 3,
-    "search_candidates": 1,
-    "published_sports_lives": 2,
-    "formats": {
-      "unverified_format": 2
-    },
-    "modalities": {
-      "other": 2
-    },
-    "countries": {
-      "BR": 1,
-      "US": 1
-    },
+    "search_candidates": 0,
+    "published_sports_lives": 0,
+    "formats": {},
+    "modalities": {},
+    "countries": {},
     "sources_monitored": 10,
     "sports_sites_checked": 3,
     "active_calendar_signals": 0,
-    "eligible_embeds": 2
+    "eligible_embeds": 0
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-26T20:52:12.606445+00:00",
-    "last_verified_at": "2026-12-26T20:52:12.606445+00:00",
-    "verified_video_details": 259
+    "attempted_at": "2026-12-27T00:07:56.486767+00:00",
+    "last_verified_at": "2026-12-27T00:07:56.486767+00:00",
+    "verified_video_details": 257
   },
   "coverage": {
-    "returned_candidates": 260,
-    "confirmed_lives": 6,
-    "eligible_embeds": 6,
+    "returned_candidates": 258,
+    "confirmed_lives": 3,
+    "eligible_embeds": 3,
     "available_links": 0
   },
   "player_share": 1.0
