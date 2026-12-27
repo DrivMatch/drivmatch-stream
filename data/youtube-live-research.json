@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T11:21:37.212234+00:00",
+  "updated_at": "2026-12-27T06:39:40.616882+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -921,11 +921,11 @@
       "title": "🔴 AMÉRICA TV INTERNACIONAL EN VIVO 📺",
       "channelTitle": "América TV",
       "topic": "sports",
-      "countryHint": "BR",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T15:42:52.441045+00:00"
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
     },
     "UCzwTW6vgC7RcmxssUrGZnwA:zcwfIzEBi9E": {
       "videoId": "zcwfIzEBi9E",
@@ -1028,12 +1028,12 @@
       "channelId": "UChxGASjdNEYHhVKpl667Huw",
       "title": "EN VIVO 🔴 TELEFE NOTICIAS 24HS DE INFORMACIÓN",
       "channelTitle": "Telefe Noticias",
-      "topic": "news",
-      "countryHint": "BR",
+      "topic": "sports",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
     },
     "UC7pYTpHuYsmaSiNnr-HfTfw:kPAL45DqaAM": {
       "videoId": "kPAL45DqaAM",
@@ -1281,11 +1281,11 @@
       "title": "LIVE: Kylian Mbappe, Jude Bellingham, Konate and Yan Diomandé Lead Real Madrid Training | APT Sports",
       "channelTitle": "APT Sports",
       "topic": "sports",
-      "countryHint": "GB",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-26T11:21:37.212234+00:00"
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
     },
     "UC_qA79Gx_jXWV1cmQCvZkqQ:Wl5vf4OdMq4": {
       "videoId": "Wl5vf4OdMq4",
@@ -1362,14 +1362,14 @@
     "UCYvINPByAdCcpA0sWrF3I_w:4kHIIA_Dp3Y": {
       "videoId": "4kHIIA_Dp3Y",
       "channelId": "UCYvINPByAdCcpA0sWrF3I_w",
-      "title": "EL PASE con EDUARDO FEINMANN, MARCELO BONELLI y ARIEL TARICO | EN VIVO POR RADIO MITRE",
+      "title": "Escuchá RADIO MITRE las 24 horas en VIVO por YouTube",
       "channelTitle": "Radio Mitre",
       "topic": "sports",
-      "countryHint": "BR",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T13:56:03.654313+00:00"
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
     },
     "UCIbM7_vOcqn4ApWtQlKrOSA:iArPvE1pJb8": {
       "videoId": "iArPvE1pJb8",
@@ -2703,11 +2703,11 @@
       "title": "INH OFICIAL LA RINCONADA 2026  #live  Mejores Caballos DEL AÑO #pronosticos",
       "channelTitle": "DEPORTES MAX",
       "topic": "sports",
-      "countryHint": "BR",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-22T12:18:15.651784+00:00"
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
     },
     "UCQAUar1NtFTr-y8HeLDUXnQ:616T_eFiwRU": {
       "videoId": "616T_eFiwRU",
@@ -3464,6 +3464,66 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-26T11:21:37.212234+00:00"
+    },
+    "UCOCGPFW1UqPP9zdol7vEK1A:ErraEILevPE": {
+      "videoId": "ErraEILevPE",
+      "channelId": "UCOCGPFW1UqPP9zdol7vEK1A",
+      "title": "🔴 EN DIRECTO​ | 26/12/2026 | LA SÉPTIMA",
+      "channelTitle": "LA SÉPTIMA",
+      "topic": "sports",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+    },
+    "UCj6PcyLvpnIRT_2W_mwa9Aw:cb12KmMMDJA": {
+      "videoId": "cb12KmMMDJA",
+      "channelId": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+      "title": "TN EN VIVO |  SEGUÍ LA TRANSMISIÓN EN VIVO DE TODO NOTICIAS",
+      "channelTitle": "Todo Noticias",
+      "topic": "sports",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+    },
+    "UC64ZNqX0FQHabP8iIkmnR3A:Vh8xmLBJtR8": {
+      "videoId": "Vh8xmLBJtR8",
+      "channelId": "UC64ZNqX0FQHabP8iIkmnR3A",
+      "title": "EN VIVO 🔴 | CANAL SIETE MENDOZA",
+      "channelTitle": "El Siete TV",
+      "topic": "sports",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+    },
+    "UCjwXjnO3BGePtB7gSKEpoqA:0vkyduZ1BzY": {
+      "videoId": "0vkyduZ1BzY",
+      "channelId": "UCjwXjnO3BGePtB7gSKEpoqA",
+      "title": "Transmisión en vivo - Televisa Tijuana Oficial",
+      "channelTitle": "Televisa Tijuana Oficial",
+      "topic": "sports",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+    },
+    "UCUS73_bjTYwBFAfXbvIjM8Q:lnGAjJK8Vqw": {
+      "videoId": "lnGAjJK8Vqw",
+      "channelId": "UCUS73_bjTYwBFAfXbvIjM8Q",
+      "title": "🔴 EN DIRECTO | Libertad Digital Televisión",
+      "channelTitle": "LibertadDigital",
+      "topic": "sports",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
     }
   },
   "api_meter": {

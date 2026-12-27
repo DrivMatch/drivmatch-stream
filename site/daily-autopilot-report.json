@@ -1,15 +1,20 @@
 {
-  "community_candidates_research_only": 12701,
-  "curated_candidates": 9021,
-  "date_utc": "2026-12-26",
-  "expansion_exact_url_duplicates": 2801,
-  "expansion_passed": 78,
-  "expansion_tested": 128,
-  "expansion_unique_signals": 1470,
+  "community_candidates_research_only": 12721,
+  "curated_candidates": 9286,
+  "date_utc": "2026-12-27",
+  "expansion_exact_url_duplicates": 2829,
+  "expansion_passed": 73,
+  "expansion_tested": 115,
+  "expansion_unique_signals": 1458,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 7821,
+  "not_tested_this_run": 8086,
   "open_web_research": {
     "candidate_sources": [
+      {
+        "discovered_from": "github-new-free-tv",
+        "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+        "url": "https://github.com/Ninken1997/Enterla-IPTV"
+      },
       {
         "discovered_from": "github-new-free-tv",
         "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -24,11 +29,6 @@
         "discovered_from": "github-new-free-tv",
         "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
         "url": "https://github.com/paoloandrea/iptv-test-playlist"
-      },
-      {
-        "discovered_from": "github-new-free-tv",
-        "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
-        "url": "https://github.com/Ninken1997/Enterla-IPTV"
       },
       {
         "discovered_from": "github-new-free-tv",
@@ -81,14 +81,14 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 482,
+  "published_added": 466,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 4866,
-  "published_removed": 21,
-  "published_unchanged": 4384,
+  "published_healthy": 5208,
+  "published_removed": 124,
+  "published_unchanged": 4742,
   "schema": 1,
   "source_counts": {
-    "broadcastatlas-official": 913,
+    "broadcastatlas-official": 911,
     "coldopen-publisher": 94,
     "doubo-public": 3149,
     "freecasthub": 98,
@@ -99,25 +99,25 @@
     "freetv-pt": 14,
     "freetv-us": 26,
     "iptv-org-ar": 95,
-    "iptv-org-br": 246,
+    "iptv-org-br": 247,
     "iptv-org-ca": 226,
     "iptv-org-cl": 142,
     "iptv-org-co": 72,
-    "iptv-org-de": 234,
+    "iptv-org-de": 238,
     "iptv-org-es": 259,
     "iptv-org-fr": 193,
     "iptv-org-in": 755,
     "iptv-org-it": 268,
-    "iptv-org-mx": 119,
+    "iptv-org-mx": 120,
     "iptv-org-pt": 43,
-    "iptv-org-uk": 179,
+    "iptv-org-uk": 181,
     "iptv-org-us": 1329,
     "iptv-org-uy": 10,
-    "iptv-org-world": 7933,
-    "m3uplayerpro-public": 1034,
+    "iptv-org-world": 7945,
+    "m3uplayerpro-public": 1050,
     "nanobuo-italy-research": 290,
-    "nexonic-all": 5382,
-    "nexonic-open": 5312,
+    "nexonic-all": 5663,
+    "nexonic-open": 5598,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
@@ -131,9 +131,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 97,
+  "teleonline_spain_passed": 93,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 392,
-  "tested_ok": 808
+  "tested_failed": 365,
+  "tested_ok": 835
 }
