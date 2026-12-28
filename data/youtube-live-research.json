@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T11:30:03.411264+00:00",
+  "updated_at": "2026-12-28T06:26:09.056457+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -164,11 +164,11 @@
       "title": "DZRHTV Livestream | Watch Live, Breaking News, Public Affairs, Live Updates",
       "channelTitle": "DZRH News Television",
       "topic": "news",
-      "countryHint": "JP",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-10T20:25:55.992958+00:00"
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
     },
     "UCavPXO6_Z2cVjT9OVguwXmg:iCZCgxu_O0Y": {
       "videoId": "iCZCgxu_O0Y",
@@ -587,11 +587,11 @@
       "title": "FRANCE 24 English – LIVE – International Breaking News &amp; Top stories - 24/7 stream",
       "channelTitle": "FRANCE 24 English",
       "topic": "news",
-      "countryHint": "QA",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:gCNeDWCI0vo": {
       "videoId": "gCNeDWCI0vo",
@@ -672,11 +672,11 @@
       "title": "WION LIVE News | World Latest English News | International News | Top English News | Live",
       "channelTitle": "WION",
       "topic": "news",
-      "countryHint": "QA",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
     },
     "UC1_E8NeF5QHY2dtdLRBCCLA:NQjabLGdP5g": {
       "videoId": "NQjabLGdP5g",
@@ -732,11 +732,11 @@
       "title": "🔴 Watch CGTN LIVE 24/7 #CGTNLIVE",
       "channelTitle": "CGTN",
       "topic": "news",
-      "countryHint": "QA",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
     },
     "UCSPEjw8F2nQDtmUKPFNF7_A:IimtbuqYIE8": {
       "videoId": "IimtbuqYIE8",
@@ -3536,6 +3536,114 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
+    },
+    "UC3yM6JHZSBlU8crXIDHK-kQ:smcQvzsh5Qo": {
+      "videoId": "smcQvzsh5Qo",
+      "channelId": "UC3yM6JHZSBlU8crXIDHK-kQ",
+      "title": "STREAMING TOP CALCIO 24 HD",
+      "channelTitle": "QSVS - Qui Studio a Voi Stadio - TELELOMBARDIA",
+      "topic": "sports",
+      "countryHint": "IT",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UCm8eTdJzNxgZuv8mzVLTsbA:Slfqqvs6Jcw": {
+      "videoId": "Slfqqvs6Jcw",
+      "channelId": "UCm8eTdJzNxgZuv8mzVLTsbA",
+      "title": "🔴 Magiche giornate sulla neve con Simone e Gaspare ❄️😊 | Simone | LIVE",
+      "channelTitle": "Simone Super Coniglio [Italiano]",
+      "topic": "sports",
+      "countryHint": "IT",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UCD0aiC1anVW2NqsQJ3Fp3wg:Q4K4uhwdl7E": {
+      "videoId": "Q4K4uhwdl7E",
+      "channelId": "UCD0aiC1anVW2NqsQJ3Fp3wg",
+      "title": "🔴 LIVE | Marsala - Società Canottieri (Vista Isole Egadi)",
+      "channelTitle": "CMS Centro Meteorologico Siciliano",
+      "topic": "sports",
+      "countryHint": "IT",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UCEXGDNclvmg6RW0vipJYsTQ:d4zDorDl5UE": {
+      "videoId": "d4zDorDl5UE",
+      "channelId": "UCEXGDNclvmg6RW0vipJYsTQ",
+      "title": "Channels Television -- Live Stream",
+      "channelTitle": "Channels Television",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UCw8Fc5R0Q5yyS3KrDCPM3xg:ACkWff4oI7Q": {
+      "videoId": "ACkWff4oI7Q",
+      "channelId": "UCw8Fc5R0Q5yyS3KrDCPM3xg",
+      "title": "Putin LIVE: Putin&#39;s Emergency Briefing Sends Shockwaves Across Russia | World News Live | Ukraine",
+      "channelTitle": "Times Now World",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UCBjUPsHj7bXt24SUWNoZ0zA:tvXWIgsWuK0": {
+      "videoId": "tvXWIgsWuK0",
+      "channelId": "UCBjUPsHj7bXt24SUWNoZ0zA",
+      "title": "🔴 LIVESTREAM: Latest news, headlines and events | TVP World",
+      "channelTitle": "TVP WORLD",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UC_gUM8rL-Lrg6O3adPW9K1g:7ks62WzDLpc": {
+      "videoId": "7ks62WzDLpc",
+      "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
+      "title": "US-Iran War LIVE: US Sends 40,000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon?  | WION",
+      "channelTitle": "WION",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UC8dnBi4WUErqYQHZ4PfsLTg:jdJoOhqCipA": {
+      "videoId": "jdJoOhqCipA",
+      "channelId": "UC8dnBi4WUErqYQHZ4PfsLTg",
+      "title": "🔴LIVE | TV9 KANNADA NEWS | ಟಿವಿ9 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್ | TV9 KANNADA NEWS LIVE",
+      "channelTitle": "TV9 Kannada",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+    },
+    "UC-LRBEUet4xX2fRB3JitFxg:7PPN_D4E6QU": {
+      "videoId": "7PPN_D4E6QU",
+      "channelId": "UC-LRBEUet4xX2fRB3JitFxg",
+      "title": "🔴 A News Live ᴴᴰ - Watch Live TV",
+      "channelTitle": "A News",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
     }
   },
   "api_meter": {

@@ -1,24 +1,24 @@
 {
-  "community_candidates_research_only": 12721,
-  "curated_candidates": 9246,
-  "date_utc": "2026-12-27",
-  "expansion_exact_url_duplicates": 2846,
-  "expansion_passed": 111,
-  "expansion_tested": 137,
-  "expansion_unique_signals": 1419,
+  "community_candidates_research_only": 12786,
+  "curated_candidates": 9295,
+  "date_utc": "2026-12-28",
+  "expansion_exact_url_duplicates": 2853,
+  "expansion_passed": 137,
+  "expansion_tested": 172,
+  "expansion_unique_signals": 1409,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 8046,
+  "not_tested_this_run": 8095,
   "open_web_research": {
     "candidate_sources": [
       {
         "discovered_from": "github-new-free-tv",
         "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
-        "url": "https://github.com/Ninken1997/Enterla-IPTV"
+        "url": "https://github.com/TheWizardaaps/simplyplay-iptv"
       },
       {
         "discovered_from": "github-new-free-tv",
         "state": "REVIEW_REQUIRED_NOT_PLAYABLE",
-        "url": "https://github.com/TheWizardaaps/simplyplay-iptv"
+        "url": "https://github.com/Ninken1997/Enterla-IPTV"
       },
       {
         "discovered_from": "github-new-free-tv",
@@ -81,11 +81,11 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 264,
+  "published_added": 73,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5423,
-  "published_removed": 49,
-  "published_unchanged": 5159,
+  "published_healthy": 5352,
+  "published_removed": 144,
+  "published_unchanged": 5279,
   "schema": 1,
   "source_counts": {
     "broadcastatlas-official": 912,
@@ -100,24 +100,24 @@
     "freetv-us": 26,
     "iptv-org-ar": 95,
     "iptv-org-br": 247,
-    "iptv-org-ca": 226,
+    "iptv-org-ca": 228,
     "iptv-org-cl": 142,
     "iptv-org-co": 72,
-    "iptv-org-de": 238,
-    "iptv-org-es": 259,
-    "iptv-org-fr": 193,
-    "iptv-org-in": 755,
-    "iptv-org-it": 268,
+    "iptv-org-de": 235,
+    "iptv-org-es": 260,
+    "iptv-org-fr": 200,
+    "iptv-org-in": 756,
+    "iptv-org-it": 275,
     "iptv-org-mx": 120,
-    "iptv-org-pt": 43,
-    "iptv-org-uk": 181,
-    "iptv-org-us": 1329,
+    "iptv-org-pt": 42,
+    "iptv-org-uk": 180,
+    "iptv-org-us": 1335,
     "iptv-org-uy": 10,
-    "iptv-org-world": 7945,
-    "m3uplayerpro-public": 1050,
+    "iptv-org-world": 7991,
+    "m3uplayerpro-public": 1047,
     "nanobuo-italy-research": 290,
-    "nexonic-all": 5664,
-    "nexonic-open": 5599,
+    "nexonic-all": 5726,
+    "nexonic-open": 5660,
     "openiptvitaly-public": 88,
     "rw1986-fast-research": 258,
     "sfiorini-italy-research": 50,
@@ -134,6 +134,6 @@
   "teleonline_spain_passed": 95,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 353,
-  "tested_ok": 847
+  "tested_failed": 356,
+  "tested_ok": 844
 }
