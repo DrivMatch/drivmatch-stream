@@ -1,13 +1,13 @@
 {
-  "community_candidates_research_only": 12797,
-  "curated_candidates": 9337,
+  "community_candidates_research_only": 12773,
+  "curated_candidates": 9264,
   "date_utc": "2026-12-29",
-  "expansion_exact_url_duplicates": 2840,
-  "expansion_passed": 174,
-  "expansion_tested": 241,
-  "expansion_unique_signals": 1448,
+  "expansion_exact_url_duplicates": 2844,
+  "expansion_passed": 140,
+  "expansion_tested": 165,
+  "expansion_unique_signals": 1375,
   "last_validation_note": "HTTP manifest and first media segment; not Samsung playback, geographical rights or license certification",
-  "not_tested_this_run": 8137,
+  "not_tested_this_run": 8064,
   "open_web_research": {
     "candidate_sources": [
       {
@@ -81,16 +81,16 @@
       "twitch-broadcaster-live"
     ]
   },
-  "published_added": 90,
+  "published_added": 67,
   "published_delta_basis": "exact EXTINF metadata plus stream URL; URL change counts as exit and entry",
-  "published_healthy": 5333,
-  "published_removed": 166,
-  "published_unchanged": 5243,
+  "published_healthy": 5332,
+  "published_removed": 68,
+  "published_unchanged": 5265,
   "schema": 1,
   "source_counts": {
     "broadcastatlas-official": 916,
     "coldopen-publisher": 94,
-    "doubo-public": 3154,
+    "doubo-public": 3085,
     "freecasthub": 98,
     "freetv-br": 6,
     "freetv-main": 1472,
@@ -108,12 +108,12 @@
     "iptv-org-fr": 200,
     "iptv-org-in": 756,
     "iptv-org-it": 275,
-    "iptv-org-mx": 120,
+    "iptv-org-mx": 123,
     "iptv-org-pt": 42,
-    "iptv-org-uk": 179,
+    "iptv-org-uk": 175,
     "iptv-org-us": 1335,
     "iptv-org-uy": 10,
-    "iptv-org-world": 8004,
+    "iptv-org-world": 7981,
     "m3uplayerpro-public": 1046,
     "nanobuo-italy-research": 289,
     "nexonic-all": 5729,
@@ -131,9 +131,9 @@
   "sources_total": 36,
   "state": "COMPLETED",
   "teleonline_spain_candidates": 179,
-  "teleonline_spain_passed": 96,
+  "teleonline_spain_passed": 97,
   "teleonline_spain_tested": 179,
   "tested": 1200,
-  "tested_failed": 371,
-  "tested_ok": 829
+  "tested_failed": 350,
+  "tested_ok": 850
 }

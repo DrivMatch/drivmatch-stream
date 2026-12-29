@@ -138594,7 +138594,8 @@
     "e09f027b7d71e59001997ade": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
-        "Channel S (Bangladesh) (720p)"
+        "Channel S (Bangladesh) (720p)",
+        "Channel S (720p)"
       ],
       "channel_id": "e09f027b7d71e59001997ade",
       "country_code": "BD",
@@ -158683,6 +158684,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/lapenultima33uru/lista-iptv": {
+      "discovered_from": "gitlab",
+      "first_seen": "2026-12-29",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/luciferopensource/Lucifer-AstraX": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-24",
@@ -158833,7 +158840,7 @@
     },
     "https://iptv-org.github.io/iptv/countries/bd.m3u": {
       "country": "BD",
-      "entries": 29,
+      "entries": 28,
       "last_checked": "2026-12-29",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
