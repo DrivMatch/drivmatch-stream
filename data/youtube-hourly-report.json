@@ -1,50 +1,89 @@
 {
   "schema": 1,
-  "ended_video_ids": [
-    "x9wz6mYhVeE",
-    "F6HxA1sEQ2Q"
-  ],
+  "ended_video_ids": [],
   "api_calls": {
-    "channels": 1,
+    "channels": 3,
     "playlistItems": 32,
     "search": 1,
     "videos": 6
   },
   "read_quota": {
     "day": "2026-12-29",
-    "used": 39,
+    "used": 80,
     "available": 9450
   },
-  "run_utc": "2026-12-29T09:30:59.406831+00:00",
+  "run_utc": "2026-12-29T13:59:47.588078+00:00",
   "searches_attempted": 1,
   "queries": [
     {
-      "genre": "sports",
-      "country": "GB",
-      "term": "sport",
-      "language": "en",
-      "dedicated_sports": true,
-      "modality": "broad"
+      "genre": "news",
+      "country": "US",
+      "term": null,
+      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg"
     }
   ],
   "candidates_total": 6000,
   "api_eligible_curated_lives": [
     {
-      "id": "ytlive:12UjmoPygn0",
-      "name": "El Toro TV",
-      "code": "ES",
+      "id": "ytlive:a0m7rc--b20",
+      "name": "SBT News — ao vivo oficial",
+      "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=12UjmoPygn0",
-      "videoId": "12UjmoPygn0",
-      "channelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-      "title": "🔴 DIRECTO | Mañanas en Libertad | 29 12 2026",
-      "channel_key": "es-el-toro-tv",
+      "url": "https://www.youtube.com/watch?v=a0m7rc--b20",
+      "videoId": "a0m7rc--b20",
+      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
+      "title": "RADAR NEWS | 29/12/2026",
+      "channel_key": "br-sbtnews-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-29T09:30:59.406831+00:00",
-      "started_utc": "2026-12-29T05:55:45Z",
+      "live_api_checked_at": "2026-12-29T13:59:47.588078+00:00",
+      "started_utc": "2026-12-29T13:40:47Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-29T09:50:59.406831+00:00",
+      "expires_at": "2026-12-29T14:19:47.588078+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-BR",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:C96oohpWBGw",
+      "name": "LiveNOW from FOX",
+      "code": "US",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
+      "videoId": "C96oohpWBGw",
+      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
+      "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
+      "channel_key": "us-livenow-fox-youtube",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-29T13:59:47.588078+00:00",
+      "started_utc": "2026-03-12T22:53:41Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-29T14:19:47.588078+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:7ol9MdfSUrM",
+      "name": "RTVE Noticias",
+      "code": "ES",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=7ol9MdfSUrM",
+      "videoId": "7ol9MdfSUrM",
+      "channelId": "UC7QZIf0dta-XPXsp9Hv4dTw",
+      "title": "🔴DIRECTO | Paseo espacial de los astronautas de la Estación Espacial Internacional| RTVE Noticias",
+      "channel_key": "es-rtve-noticias",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2026-12-29T13:59:47.588078+00:00",
+      "started_utc": "2026-12-29T12:09:19Z",
+      "region_restrictions": {},
+      "expires_at": "2026-12-29T14:19:47.588078+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -52,21 +91,21 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:3A67H68lV_Q",
+      "id": "ytlive:QyCJ5bCoxw4",
       "name": "CNN Brasil — canal oficial",
       "code": "BR",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=3A67H68lV_Q",
-      "videoId": "3A67H68lV_Q",
+      "url": "https://www.youtube.com/watch?v=QyCJ5bCoxw4",
+      "videoId": "QyCJ5bCoxw4",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CONSELHO DA ONU FAZ REUNIÃO APÓS ATAQUES A CUBA | CNN NOVO DIA",
+      "title": "AO VIVO: BRASIL MOBILIZA AJUDA A CUBA MAS AVALIA RISCO DE SANÇÃO | LIVE CNN",
       "channel_key": "br-cnn",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-29T09:30:59.406831+00:00",
-      "started_utc": "2026-12-29T08:53:46Z",
+      "live_api_checked_at": "2026-12-29T13:59:47.588078+00:00",
+      "started_utc": "2026-12-29T11:52:07Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-29T09:50:59.406831+00:00",
+      "expires_at": "2026-12-29T14:19:47.588078+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
@@ -74,25 +113,25 @@
       "language_basis": "audio"
     },
     {
-      "id": "ytlive:IkHfc43dmVg",
-      "name": "SBT News — ao vivo oficial",
-      "code": "BR",
+      "id": "ytlive:YbWyC2BHti0",
+      "name": "LiveNOW from FOX",
+      "code": "US",
       "genre": "news",
-      "url": "https://www.youtube.com/watch?v=IkHfc43dmVg",
-      "videoId": "IkHfc43dmVg",
-      "channelId": "UC376n347Ob5Lwzq2WGzF1AA",
-      "title": "NEWS PRIMEIRA EDIÇÃO | 29/12/2026",
-      "channel_key": "br-sbtnews-youtube",
+      "url": "https://www.youtube.com/watch?v=YbWyC2BHti0",
+      "videoId": "YbWyC2BHti0",
+      "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
+      "title": "LIVE UPDATES: US strikes Cuba, UN emergency meeting on Cuba 10AM ET, Trump-Cuba officials to meet",
+      "channel_key": "us-livenow-fox-youtube",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2026-12-29T09:30:59.406831+00:00",
-      "started_utc": "2026-12-29T08:56:07Z",
+      "live_api_checked_at": "2026-12-29T13:59:47.588078+00:00",
+      "started_utc": "2026-12-29T11:52:22Z",
       "region_restrictions": {},
-      "expires_at": "2026-12-29T09:50:59.406831+00:00",
+      "expires_at": "2026-12-29T14:19:47.588078+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
-      "language": "pt-BR",
+      "language": "en",
       "language_basis": "audio"
     }
   ],
@@ -102,7 +141,7 @@
   "mode": "RESEARCH_ONLY_NO_YOUTUBE_AUTO_PUBLICATION",
   "search_quota": {
     "day": "2026-12-29",
-    "used": 1,
+    "used": 2,
     "available": 96
   },
   "watchlist_responded": 32,
@@ -110,10 +149,10 @@
   "discovered_live_links": [],
   "confirmed_channels_for_review": 0,
   "publisher_qualification": {
-    "sources_qualified": 40,
+    "sources_qualified": 44,
     "live_sources_evaluated": 0,
     "live_source_qualification_rate": null,
-    "sources_newly_qualified": 0,
+    "sources_newly_qualified": 4,
     "qualified_sources_live": 0,
     "embedded_lives": 0,
     "external_lives": 0,
@@ -149,99 +188,99 @@
     "baseline_sources": 52,
     "baseline_profiles_examined": 52,
     "baseline_sources_qualified": 0,
-    "profiles_refreshed": 0,
-    "proactive_profile_leads_checked": 0,
-    "proactive_qualified_sources": 40,
+    "profiles_refreshed": 4,
+    "proactive_profile_leads_checked": 5,
+    "proactive_qualified_sources": 44,
     "qualified_sources_monitored": 4,
     "temporary_embeds": 0,
     "sites_checked": [
       {
-        "url": "https://www.gymnastics.sport/",
+        "url": "https://www.fiba.basketball/",
         "country": "OTHER",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.world.rugby/",
+        "url": "https://en.volleyballworld.com/",
         "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://worldathletics.org/",
-        "country": "OTHER",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.cbnvirginislands.com/",
-        "country": "VG",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.vigov.viebit.com/",
-        "country": "VI",
-        "status": "SSLCertVerificationError",
-        "identity_links": 0
-      },
-      {
-        "url": "https://www.wgodradio.org/",
-        "country": "VI",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://tuyenquangtv.vn/",
-        "country": "VN",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://vietnamtoday.vtv.vn/",
-        "country": "VN",
-        "status": "REACHABLE",
-        "identity_links": 0
-      },
-      {
-        "url": "https://vam.vu/",
-        "country": "VU",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://vbtc.vu/",
-        "country": "VU",
-        "status": "TimeoutError",
+        "url": "https://www.olympics.com/",
+        "country": "OTHER",
+        "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.cccs.org.ws/",
-        "country": "WS",
+        "url": "https://www.roitv.fr/",
+        "country": "YT",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.rctvsamoa.com/",
-        "country": "WS",
+        "url": "https://itvnetworks.tv/",
+        "country": "ZA",
         "status": "gaierror",
         "identity_links": 0
       },
       {
-        "url": "https://www.aljoumhouriya.tv/",
-        "country": "YE",
+        "url": "https://justgospelrtv.co.za/",
+        "country": "ZA",
         "status": "REACHABLE",
         "identity_links": 0
       },
       {
-        "url": "https://www.belqees.tv/",
-        "country": "YE",
+        "url": "https://ptvzambia.com/",
+        "country": "ZM",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://tv2.ptvzambia.com/",
+        "country": "ZM",
+        "status": "REACHABLE",
+        "identity_links": 0
+      },
+      {
+        "url": "https://ztnonline.co.zw/",
+        "country": "ZW",
         "status": "ValueError",
         "identity_links": 0
       },
       {
-        "url": "https://www.chiconifm.fr/",
-        "country": "YT",
+        "url": "https://3ktv.co.zw/",
+        "country": "ZW",
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.altissimo.fr/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.ipd.uw.edu/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.biogas.org/",
+        "country": null,
+        "status": "REACHABLE",
+        "identity_links": 1
+      },
+      {
+        "url": "https://www.pt.emb-japan.go.jp/",
+        "country": null,
+        "status": "ValueError",
+        "identity_links": 0
+      },
+      {
+        "url": "https://www.basdanismusic.gr/",
+        "country": null,
         "status": "REACHABLE",
         "identity_links": 0
       }
@@ -256,8 +295,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 3,
-    "approved": 3,
+    "confirmed_before_filter": 5,
+    "approved": 5,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -275,17 +314,18 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "es": 1,
-      "pt-BR": 2
+      "pt-BR": 2,
+      "en": 2,
+      "es": 1
     },
     "categories": {
-      "news": 3
+      "news": 5
     }
   },
   "sports_discovery": {
     "policy_revision": 3,
     "quota_target_percent": 40,
-    "searches_attempted": 1,
+    "searches_attempted": 0,
     "event_claims_held": 0,
     "quota_used_today": 1,
     "search_candidates": 0,
@@ -300,14 +340,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2026-12-29T09:30:59.406831+00:00",
-    "last_verified_at": "2026-12-29T09:30:59.406831+00:00",
-    "verified_video_details": 257
+    "attempted_at": "2026-12-29T13:59:47.588078+00:00",
+    "last_verified_at": "2026-12-29T13:59:47.588078+00:00",
+    "verified_video_details": 258
   },
   "coverage": {
-    "returned_candidates": 258,
-    "confirmed_lives": 3,
-    "eligible_embeds": 3,
+    "returned_candidates": 259,
+    "confirmed_lives": 5,
+    "eligible_embeds": 5,
     "available_links": 0
   },
   "player_share": 1.0
