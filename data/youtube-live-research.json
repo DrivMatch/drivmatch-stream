@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:46:43.690956+00:00",
+  "updated_at": "2026-12-29T09:32:12.071523+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -163,12 +163,12 @@
       "channelId": "UCcTiBX8js_djhSSlmJRI99A",
       "title": "DZRHTV Livestream | Watch Live, Breaking News, Public Affairs, Live Updates",
       "channelTitle": "DZRH News Television",
-      "topic": "news",
+      "topic": "business",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-28T13:46:43.690956+00:00"
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
     },
     "UCavPXO6_Z2cVjT9OVguwXmg:iCZCgxu_O0Y": {
       "videoId": "iCZCgxu_O0Y",
@@ -603,9 +603,9 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-28T13:46:43.690956+00:00",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-28T13:46:43.690956+00:00",
+      "editorial_checked_at": "2026-12-29T09:32:12.071523+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -671,12 +671,12 @@
       "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
       "title": "WION LIVE News | World Latest English News | International News | Top English News | Live",
       "channelTitle": "WION",
-      "topic": "news",
+      "topic": "business",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-28T13:46:43.690956+00:00"
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
     },
     "UC1_E8NeF5QHY2dtdLRBCCLA:NQjabLGdP5g": {
       "videoId": "NQjabLGdP5g",
@@ -3218,12 +3218,12 @@
       "channelId": "UCEXGDNclvmg6RW0vipJYsTQ",
       "title": "CHANNELS TELEVISION | LIVE",
       "channelTitle": "Channels Television",
-      "topic": "sports",
-      "countryHint": "GB",
+      "topic": "business",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-26T07:00:38.473704+00:00"
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
     },
     "UCAJOz8DWlrCdU_RWt1fkrSA:LvTNMlgt-48": {
       "videoId": "LvTNMlgt-48",
@@ -3266,12 +3266,12 @@
       "channelId": "UCVgO39Bk5sMo66-6o6Spn6Q",
       "title": "Watch ABC NEWS Australia live | ABC NEWS",
       "channelTitle": "ABC News (Australia)",
-      "topic": "sports",
+      "topic": "business",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-26T11:21:37.212234+00:00"
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
     },
     "UC0vn8ISa4LKMunLbzaXLnOQ:EDbWwVR7i9Q": {
       "videoId": "EDbWwVR7i9Q",
@@ -3578,12 +3578,12 @@
       "channelId": "UCEXGDNclvmg6RW0vipJYsTQ",
       "title": "Channels Television -- Live Stream",
       "channelTitle": "Channels Television",
-      "topic": "news",
+      "topic": "business",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-28T13:46:43.690956+00:00"
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
     },
     "UCw8Fc5R0Q5yyS3KrDCPM3xg:ACkWff4oI7Q": {
       "videoId": "ACkWff4oI7Q",
@@ -3656,10 +3656,106 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-28T13:46:43.690956+00:00"
+    },
+    "UCOE42duvEjXG48b6BtOFBGA:66VNc7ApqIs": {
+      "videoId": "66VNc7ApqIs",
+      "channelId": "UCOE42duvEjXG48b6BtOFBGA",
+      "title": "KXXV ABC 25 Live News and Weather",
+      "channelTitle": "25 News KXXV",
+      "topic": "business",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
+    },
+    "UCsasPMe7Jaa8RM4B_j8Qhxg:TPaaes94bUY": {
+      "videoId": "TPaaes94bUY",
+      "channelId": "UCsasPMe7Jaa8RM4B_j8Qhxg",
+      "title": "LIVE 🔶 Bitcoin Market Monitor &amp; World Flow",
+      "channelTitle": "Forex Education Live",
+      "topic": "business",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
+    },
+    "UC_Lnb8ZHqqgLbp-7hltuT9w:9Y4kOQk_K3Y": {
+      "videoId": "9Y4kOQk_K3Y",
+      "channelId": "UC_Lnb8ZHqqgLbp-7hltuT9w",
+      "title": "CNA Originals LIVE: Understand Asia through award-winning documentaries &amp; current affairs programmes",
+      "channelTitle": "CNA Insider",
+      "topic": "business",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
+    },
+    "UCsasPMe7Jaa8RM4B_j8Qhxg:yO87jeibrUU": {
+      "videoId": "yO87jeibrUU",
+      "channelId": "UCsasPMe7Jaa8RM4B_j8Qhxg",
+      "title": "NATURAL GAS LIVE Trading Educational chart 24 /7",
+      "channelTitle": "Forex Education Live",
+      "topic": "business",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
+    },
+    "UCaG0IHN1RMOZ4-U3wDXAkwA:5c_OI_GSThU": {
+      "videoId": "5c_OI_GSThU",
+      "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
+      "title": "🔴 LIVE 4K VR180°: Stand 14 KM from Taal Volcano | Philippines 24/7",
+      "channelTitle": "afarTV",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
+    },
+    "UCuyLmOJb7PVCvx8zbRT9_GQ:mTEqaZj2aho": {
+      "videoId": "mTEqaZj2aho",
+      "channelId": "UCuyLmOJb7PVCvx8zbRT9_GQ",
+      "title": "LIVE: Ukraine LIVE HD Camera Feeds from Donetsk, Sumy, Kyiv, Kharkiv and more",
+      "channelTitle": "InquizeX",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
+    },
+    "UCJbgGTpBWuC87VFIKTTO4RQ:pNVWQQjMNqQ": {
+      "videoId": "pNVWQQjMNqQ",
+      "channelId": "UCJbgGTpBWuC87VFIKTTO4RQ",
+      "title": "Ideal World TV Live UK",
+      "channelTitle": "Ideal World",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
+    },
+    "UCTFPgfMQCgFqgKXf5f3pqfw:fH9dXfr9McM": {
+      "videoId": "fH9dXfr9McM",
+      "channelId": "UCTFPgfMQCgFqgKXf5f3pqfw",
+      "title": "TawakiCam - Erect-crested penguins on Antipodes Island",
+      "channelTitle": "TawakiCam",
+      "topic": "news",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-29T09:32:12.071523+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "used": 1
   }
 }
