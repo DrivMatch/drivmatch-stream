@@ -25068,6 +25068,31 @@
       ],
       "tvg_id": "ArkadagTV.tm@SD"
     },
+    "29bef0746acd65db2e5540bd": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "NERY TV (360p)"
+      ],
+      "channel_id": "29bef0746acd65db2e5540bd",
+      "country_code": "BR",
+      "display_name_pt": "NERY TV (360p)",
+      "first_seen": "2026-12-30",
+      "genre": "",
+      "international_name": "NERY TV (360p)",
+      "language_codes": [],
+      "last_seen": "2026-12-30",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "NERY TV (360p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/br.m3u"
+      ],
+      "stream_candidates": [
+        "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8"
+      ],
+      "tvg_id": "NERYTV.br@SD"
+    },
     "29c6e3982bc315832e20ea07": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -133899,6 +133924,31 @@
       ],
       "tvg_id": "BellaAbanquinaTV.pe@SD"
     },
+    "d71f0d2a969c109585f69191": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "CNN Headlines International"
+      ],
+      "channel_id": "d71f0d2a969c109585f69191",
+      "country_code": "US",
+      "display_name_pt": "CNN Headlines International",
+      "first_seen": "2026-12-30",
+      "genre": "",
+      "international_name": "CNN Headlines International",
+      "language_codes": [],
+      "last_seen": "2026-12-30",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "CNN Headlines International",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/us.m3u"
+      ],
+      "stream_candidates": [
+        "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8"
+      ],
+      "tvg_id": "CNNHeadlinesInternational.us@SD"
+    },
     "d721036ca5104f37d1a30344": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -143675,6 +143725,31 @@
         "https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8"
       ],
       "tvg_id": "VillaAltagraciaTV.do@SD"
+    },
+    "e7a3d04330e5c961f1b8b552": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "Circle Country (1080p)"
+      ],
+      "channel_id": "e7a3d04330e5c961f1b8b552",
+      "country_code": "US",
+      "display_name_pt": "Circle Country (1080p)",
+      "first_seen": "2026-12-30",
+      "genre": "",
+      "international_name": "Circle Country (1080p)",
+      "language_codes": [],
+      "last_seen": "2026-12-30",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "Circle Country (1080p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/us.m3u"
+      ],
+      "stream_candidates": [
+        "https://circle-roku.amagi.tv/playlist.m3u8"
+      ],
+      "tvg_id": "CircleCountry.us@SD"
     },
     "e7a7be9227c9b8944cb26d07": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
@@ -159483,7 +159558,7 @@
     },
     "https://iptv-org.github.io/iptv/countries/br.m3u": {
       "country": "BR",
-      "entries": 249,
+      "entries": 250,
       "last_checked": "2026-12-30",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"
