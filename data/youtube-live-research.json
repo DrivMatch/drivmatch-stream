@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:12:10.361256+00:00",
+  "updated_at": "2026-12-30T06:21:13.690169+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -493,24 +493,24 @@
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "title": "CNN Headlines: 24/7 Live News",
       "channelTitle": "CNN",
-      "topic": "sports",
-      "countryHint": "OTHER",
+      "topic": "news",
+      "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q:KQhNZQ_Uag8": {
       "videoId": "KQhNZQ_Uag8",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
       "channelTitle": "ABC News",
-      "topic": "sports",
-      "countryHint": "OTHER",
+      "topic": "news",
+      "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -732,11 +732,11 @@
       "title": "🔴 Watch CGTN LIVE 24/7 #CGTNLIVE",
       "channelTitle": "CGTN",
       "topic": "news",
-      "countryHint": "OTHER",
+      "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-28T13:46:43.690956+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCSPEjw8F2nQDtmUKPFNF7_A:IimtbuqYIE8": {
       "videoId": "IimtbuqYIE8",
@@ -825,14 +825,14 @@
     "UCR3TOnFWDeAlT-Ho6LueDmg:VwWqQhXR1hY": {
       "videoId": "VwWqQhXR1hY",
       "channelId": "UCR3TOnFWDeAlT-Ho6LueDmg",
-      "title": "SBT ao vivo",
+      "title": "SBT - Ao vivo",
       "channelTitle": "SBT",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-14T21:50:01.348458+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCP391YRAjSOdM_bwievgaZA:eTz4XgOQaAE": {
       "videoId": "eTz4XgOQaAE",
@@ -872,12 +872,12 @@
       "channelId": "UCubxEhRi56_V4_eTzzcFwkA",
       "title": "🔴 REDE BRASIL DE COMUNICAÇÃO | TV AO VIVO 24 HORAS | IEADPE OFICIAL",
       "channelTitle": "REDE BRASIL OFICIAL",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T15:42:52.441045+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCfYrK5JU5EznsnK3wQE7iIg:4CAmwaFJo6k": {
       "videoId": "4CAmwaFJo6k",
@@ -966,14 +966,14 @@
     "UCRC3upGcj_decdPi7JXT7Bg:hAEXNkLjH_s": {
       "videoId": "hAEXNkLjH_s",
       "channelId": "UCRC3upGcj_decdPi7JXT7Bg",
-      "title": "Últimas notícias do RS, previsão do tempo, trânsito e mais | Gaúcha Hoje 18/12/2026",
+      "title": "RÁDIO GAÚCHA AO VIVO 24 HORAS 🔴",
       "channelTitle": "Gaúcha",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-18T10:52:46.405164+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCaG0IHN1RMOZ4-U3wDXAkwA:tj4knR4r1UU": {
       "videoId": "tj4knR4r1UU",
@@ -992,12 +992,12 @@
       "channelId": "UCsW4QSB1USsu9ouuFUWe4Iw",
       "title": "TV Justiça - Ao vivo",
       "channelTitle": "STF",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-18T10:52:46.405164+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCDqQY7P_5eVPR1JctquwpPQ:6NocD2RQQOw": {
       "videoId": "6NocD2RQQOw",
@@ -1093,7 +1093,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCwQ6N3gJGWFG8bXgaxkedIw:Nr9muBR6v9Y": {
       "videoId": "Nr9muBR6v9Y",
@@ -1424,12 +1424,12 @@
       "channelId": "UCFgk2Q2mVO1BklRQhSv6p0w",
       "title": "C5N EN VIVO | Toda la información en un solo lugar | Seguí la transmisión las 24 horas",
       "channelTitle": "C5N",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-13T19:37:51.519887+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCTszm6wt7uLhkiPmvThkbAA:2shCTkopYJg": {
       "videoId": "2shCTkopYJg",
@@ -1982,12 +1982,12 @@
       "channelId": "UCsW4QSB1USsu9ouuFUWe4Iw",
       "title": "PONTOJUS - Ao vivo",
       "channelTitle": "STF",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-18T10:52:46.405164+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCTQrUTmzCWIfG6h4EVCdOCQ:DByMAYdYEmc": {
       "videoId": "DByMAYdYEmc",
@@ -3578,12 +3578,12 @@
       "channelId": "UCEXGDNclvmg6RW0vipJYsTQ",
       "title": "Channels Television -- Live Stream",
       "channelTitle": "Channels Television",
-      "topic": "business",
-      "countryHint": "OTHER",
+      "topic": "news",
+      "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-29T13:12:10.361256+00:00"
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     },
     "UCw8Fc5R0Q5yyS3KrDCPM3xg:ACkWff4oI7Q": {
       "videoId": "ACkWff4oI7Q",
@@ -3752,6 +3752,114 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-29T13:12:10.361256+00:00"
+    },
+    "UC_lEiu6917IJz03TnntWUaQ:Qr61waJ6AZg": {
+      "videoId": "Qr61waJ6AZg",
+      "channelId": "UC_lEiu6917IJz03TnntWUaQ",
+      "title": "CNN Noticias, en vivo: Sigue las últimas noticias del mundo",
+      "channelTitle": "CNN en Español",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UCVrKQMmA2ew9LFzeIDaOFgw:37tiRQro854": {
+      "videoId": "37tiRQro854",
+      "channelId": "UCVrKQMmA2ew9LFzeIDaOFgw",
+      "title": "TV Canção Nova - AO VIVO",
+      "channelTitle": "TV Canção Nova",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UCPumJ2ayrr-JDsA9JDCUDDQ:w78Zr0J-dIs": {
+      "videoId": "w78Zr0J-dIs",
+      "channelId": "UCPumJ2ayrr-JDsA9JDCUDDQ",
+      "title": "CANAL RURAL EN VIVO",
+      "channelTitle": "Canal Rural ",
+      "topic": "news",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UCKII0Ml9S5wneKbHswmUrIQ:jWfQVN-XKSg": {
+      "videoId": "jWfQVN-XKSg",
+      "channelId": "UCKII0Ml9S5wneKbHswmUrIQ",
+      "title": "LIVE STREAMING 24 JAM CNN INDONESIA",
+      "channelTitle": "CNN Indonesia",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UCef1-8eOpJgud7szVPlZQAQ:rfDx1HMvXbQ": {
+      "videoId": "rfDx1HMvXbQ",
+      "channelId": "UCef1-8eOpJgud7szVPlZQAQ",
+      "title": "CNN-News18 LIVE TV | Hasina Border Row | US-Cuba Crisis | J&amp;K Avalanche | SP-Congress Alliance",
+      "channelTitle": "CNN-News18",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UC5BMIWZe9isJXLZZWPWvBlg:DOOrIxw5xOw": {
+      "videoId": "DOOrIxw5xOw",
+      "channelId": "UC5BMIWZe9isJXLZZWPWvBlg",
+      "title": "LIVE STREAMING 24 JAM KOMPASTV",
+      "channelTitle": "KOMPASTV",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UCER4rvDnRBPr_ncYW4UCZjg:dzolfwJqS-E": {
+      "videoId": "dzolfwJqS-E",
+      "channelId": "UCER4rvDnRBPr_ncYW4UCZjg",
+      "title": "Live Streaming tvOne 24 Jam",
+      "channelTitle": "tvOneNews ",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UCef1-8eOpJgud7szVPlZQAQ:3UZovTalIdQ": {
+      "videoId": "3UZovTalIdQ",
+      "channelId": "UCef1-8eOpJgud7szVPlZQAQ",
+      "title": "LIVE: WE&#39;VE GOT THE EMAILS | Dems Corner Tech Billionaire | Trump Ties After Denial | REPS | N18G",
+      "channelTitle": "CNN-News18",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
+    },
+    "UCaO-M1dXacMwtyg0Pvovk4w:aZ3ycSbSYBA": {
+      "videoId": "aZ3ycSbSYBA",
+      "channelId": "UCaO-M1dXacMwtyg0Pvovk4w",
+      "title": "CNBC-e Canlı Yayını 📺 Canlı Borsa, Ekonomi, Hisse Analizleri, Altın Fiyatları 💵",
+      "channelTitle": "CNBC-e",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-30T06:21:13.690169+00:00"
     }
   },
   "api_meter": {
