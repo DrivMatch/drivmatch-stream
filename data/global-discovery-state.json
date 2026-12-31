@@ -62063,6 +62063,31 @@
       ],
       "tvg_id": "NiederbayernTV.de@SD"
     },
+    "62cf25ae451f1550ae1b767a": {
+      "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
+      "aliases": [
+        "TN (1080p)"
+      ],
+      "channel_id": "62cf25ae451f1550ae1b767a",
+      "country_code": "AR",
+      "display_name_pt": "TN (1080p)",
+      "first_seen": "2026-12-31",
+      "genre": "",
+      "international_name": "TN (1080p)",
+      "language_codes": [],
+      "last_seen": "2026-12-31",
+      "name_provenance": "original",
+      "official_name": "",
+      "original_name": "TN (1080p)",
+      "original_script": "Latin/Other",
+      "source_urls": [
+        "https://iptv-org.github.io/iptv/countries/ar.m3u"
+      ],
+      "stream_candidates": [
+        "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8"
+      ],
+      "tvg_id": "TN.ar@SD"
+    },
     "62da59a20d1a68bf31b15392": {
       "access_state": "REVIEW_REQUIRED_NOT_PLAYABLE",
       "aliases": [
@@ -154567,7 +154592,8 @@
         "https://iptv-org.github.io/iptv/countries/fr.m3u"
       ],
       "stream_candidates": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=10007"
+        "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+        "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
       ],
       "tvg_id": "France24.fr@French"
     },
@@ -160349,7 +160375,7 @@
     },
     "https://iptv-org.github.io/iptv/countries/ar.m3u": {
       "country": "AR",
-      "entries": 95,
+      "entries": 96,
       "last_checked": "2026-12-31",
       "state": "RESEARCH_ONLY",
       "type": "country_playlist"

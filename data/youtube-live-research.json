@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T07:27:50.730841+00:00",
+  "updated_at": "2026-12-31T12:47:53.332110+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -498,7 +498,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q:KQhNZQ_Uag8": {
       "videoId": "KQhNZQ_Uag8",
@@ -510,7 +510,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -925,7 +925,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCzwTW6vgC7RcmxssUrGZnwA:zcwfIzEBi9E": {
       "videoId": "zcwfIzEBi9E",
@@ -1033,7 +1033,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UC7pYTpHuYsmaSiNnr-HfTfw:kPAL45DqaAM": {
       "videoId": "kPAL45DqaAM",
@@ -1429,7 +1429,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCTszm6wt7uLhkiPmvThkbAA:2shCTkopYJg": {
       "videoId": "2shCTkopYJg",
@@ -1819,7 +1819,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCUdOoVWuWmgo1wByzcsyKDQ:zTv0hCakAhg": {
       "videoId": "zTv0hCakAhg",
@@ -1831,7 +1831,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UC5W1-TX-_dJlrCqVK4NWbaQ:ko42-kxEebU": {
       "videoId": "ko42-kxEebU",
@@ -3583,7 +3583,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCw8Fc5R0Q5yyS3KrDCPM3xg:ACkWff4oI7Q": {
       "videoId": "ACkWff4oI7Q",
@@ -3763,7 +3763,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCVrKQMmA2ew9LFzeIDaOFgw:37tiRQro854": {
       "videoId": "37tiRQro854",
@@ -3799,19 +3799,19 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCef1-8eOpJgud7szVPlZQAQ:rfDx1HMvXbQ": {
       "videoId": "rfDx1HMvXbQ",
       "channelId": "UCef1-8eOpJgud7szVPlZQAQ",
-      "title": "CNN-News18 LIVE TV | SP-CONG Alliance | Assam Chutia Community Row | US Vs Cuba | Srinagar Avalanche",
+      "title": "CNN-News18 LIVE TV | Gurez Buried Under Snow: 28 Bodies Recovered, Dozens Missing | The 5PM Brief",
       "channelTitle": "CNN-News18",
       "topic": "news",
       "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UC5BMIWZe9isJXLZZWPWvBlg:DOOrIxw5xOw": {
       "videoId": "DOOrIxw5xOw",
@@ -3871,7 +3871,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCLg4NCAJxhIvD4IRV__LOFg:p0j-JBS9KwQ": {
       "videoId": "p0j-JBS9KwQ",
@@ -3895,7 +3895,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCJCYKGZ4ZyjjshYa6fhRgRw:ZxgclMJ_p9k": {
       "videoId": "ZxgclMJ_p9k",
@@ -3919,7 +3919,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCGbofRROopWrumVob5w61OA:CG7UYN5OrQA": {
       "videoId": "CG7UYN5OrQA",
@@ -3931,7 +3931,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCo1nfa1JKNqtcUyLjLwTiIw:SM864ZgPpG8": {
       "videoId": "SM864ZgPpG8",
@@ -3943,7 +3943,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     },
     "UCRwA1NUcUnwsly35ikGhp0A:c660thEPeeY": {
       "videoId": "c660thEPeeY",
@@ -3955,11 +3955,56 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+    },
+    "UCef1-8eOpJgud7szVPlZQAQ:0Vf-I9I2VKA": {
+      "videoId": "0Vf-I9I2VKA",
+      "channelId": "UCef1-8eOpJgud7szVPlZQAQ",
+      "title": "Australia Rings in 2027 LIVE: Sydney Harbour Set for Massive New Year&#39;s Eve Fireworks | N18G",
+      "channelTitle": "CNN-News18",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+    },
+    "UCvdwhh_fDyWccR42-rReZLw:cevrlMe1h-E": {
+      "videoId": "cevrlMe1h-E",
+      "channelId": "UCvdwhh_fDyWccR42-rReZLw",
+      "title": "AO VIVO: EUA EMITEM NOVOS ALERTAS DE SEGURANÇA SOBRE CUBA | LIVE CNN",
+      "channelTitle": "CNN Brasil",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "CURATED_OFFICIAL",
+      "access_state": "LIVE_EMBED_API_ELIGIBLE",
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00",
+      "language": "pt-BR",
+      "language_basis": "audio",
+      "sport": {},
+      "editorial_status": "approved",
+      "editorial_checked_at": "2026-12-31T12:47:53.332110+00:00",
+      "playback_policy": "publisher_review_only",
+      "temporary_embed_policy": "public_youtube_embed",
+      "region_restrictions": {},
+      "started_utc": "2026-12-31T11:52:00Z"
+    },
+    "UCZSdNK_ZmMQcLTz-obKr-Dw:8WiJ-Xx8N4g": {
+      "videoId": "8WiJ-Xx8N4g",
+      "channelId": "UCZSdNK_ZmMQcLTz-obKr-Dw",
+      "title": "🔴 EN VIVO teleSUR 24/7 — Última Hora | Noticias Internacionales y Cobertura Mundial",
+      "channelTitle": "En Vivo teleSUR",
+      "topic": "news",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "used": 1
   }
 }
