@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:25:16.072193+00:00",
+  "updated_at": "2026-12-31T07:27:50.730841+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -498,7 +498,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q:KQhNZQ_Uag8": {
       "videoId": "KQhNZQ_Uag8",
@@ -510,7 +510,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -920,12 +920,12 @@
       "channelId": "UC6NVDkuzY2exMOVFw4i9oHw",
       "title": "🔴 AMÉRICA TV INTERNACIONAL EN VIVO 📺",
       "channelTitle": "América TV",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T11:30:03.411264+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCzwTW6vgC7RcmxssUrGZnwA:zcwfIzEBi9E": {
       "videoId": "zcwfIzEBi9E",
@@ -1028,12 +1028,12 @@
       "channelId": "UChxGASjdNEYHhVKpl667Huw",
       "title": "EN VIVO 🔴 TELEFE NOTICIAS 24HS DE INFORMACIÓN",
       "channelTitle": "Telefe Noticias",
-      "topic": "sports",
+      "topic": "news",
       "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-27T06:39:40.616882+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UC7pYTpHuYsmaSiNnr-HfTfw:kPAL45DqaAM": {
       "videoId": "kPAL45DqaAM",
@@ -1074,14 +1074,14 @@
     "UCJozD5RVug7EZdTjqkGISYQ:jOKmBKi9Flg": {
       "videoId": "jOKmBKi9Flg",
       "channelId": "UCJozD5RVug7EZdTjqkGISYQ",
-      "title": "NO SE DESESPEREN con Fernando Borroni | RADIO 10 EN VIVO",
+      "title": "RADIO 10 EN VIVO",
       "channelTitle": "Radio10",
       "topic": "news",
-      "countryHint": "BR",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-11T21:33:52.257196+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCKnMcgDLxDeq9HqUgLhtYbQ:Df3g76Y25gs": {
       "videoId": "Df3g76Y25gs",
@@ -1425,11 +1425,11 @@
       "title": "C5N EN VIVO | Toda la información en un solo lugar | Seguí la transmisión las 24 horas",
       "channelTitle": "C5N",
       "topic": "news",
-      "countryHint": "BR",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCTszm6wt7uLhkiPmvThkbAA:2shCTkopYJg": {
       "videoId": "2shCTkopYJg",
@@ -1814,24 +1814,24 @@
       "channelId": "UCT4Jg8h03dD0iN3Pb5L0PMA",
       "title": "🔴 DW Español | En vivo",
       "channelTitle": "DW Español",
-      "topic": "sports",
-      "countryHint": "BR",
+      "topic": "news",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T13:56:03.654313+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCUdOoVWuWmgo1wByzcsyKDQ:zTv0hCakAhg": {
       "videoId": "zTv0hCakAhg",
       "channelId": "UCUdOoVWuWmgo1wByzcsyKDQ",
       "title": "FRANCE 24 Español – EN VIVO – Información internacional y noticias del mundo 24 horas",
       "channelTitle": "FRANCE 24 Español",
-      "topic": "sports",
-      "countryHint": "BR",
+      "topic": "news",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-16T13:56:03.654313+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UC5W1-TX-_dJlrCqVK4NWbaQ:ko42-kxEebU": {
       "videoId": "ko42-kxEebU",
@@ -3583,7 +3583,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCw8Fc5R0Q5yyS3KrDCPM3xg:ACkWff4oI7Q": {
       "videoId": "ACkWff4oI7Q",
@@ -3759,11 +3759,11 @@
       "title": "CNN Noticias, en vivo: Sigue las últimas noticias del mundo",
       "channelTitle": "CNN en Español",
       "topic": "news",
-      "countryHint": "BR",
+      "countryHint": "ES",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCVrKQMmA2ew9LFzeIDaOFgw:37tiRQro854": {
       "videoId": "37tiRQro854",
@@ -3799,19 +3799,19 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UCef1-8eOpJgud7szVPlZQAQ:rfDx1HMvXbQ": {
       "videoId": "rfDx1HMvXbQ",
       "channelId": "UCef1-8eOpJgud7szVPlZQAQ",
-      "title": "CNN-News18 LIVE TV | US Couple Accused In Jaipur Case | Congress-SP Alliance | THE 5PM BRIEF",
+      "title": "CNN-News18 LIVE TV | SP-CONG Alliance | Assam Chutia Community Row | US Vs Cuba | Srinagar Avalanche",
       "channelTitle": "CNN-News18",
       "topic": "news",
       "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     },
     "UC5BMIWZe9isJXLZZWPWvBlg:DOOrIxw5xOw": {
       "videoId": "DOOrIxw5xOw",
@@ -3860,6 +3860,102 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-30T12:25:16.072193+00:00"
+    },
+    "UCV6zcRug6Hqp1UX_FdyUeBg:6N8_r2uwLEc": {
+      "videoId": "6N8_r2uwLEc",
+      "channelId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "title": "CNN TÜRK - 🔴 Canlı Yayın ᴴᴰ - Canlı TV izle | HABER",
+      "channelTitle": "CNN TÜRK",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+    },
+    "UCLg4NCAJxhIvD4IRV__LOFg:p0j-JBS9KwQ": {
+      "videoId": "p0j-JBS9KwQ",
+      "channelId": "UCLg4NCAJxhIvD4IRV__LOFg",
+      "title": "LAST DAY OF THE YEAR PRAYERS || NSPPD || 31ST DECEMBER 2026",
+      "channelTitle": "Pastor Jerry Eze",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+    },
+    "UCupvZG-5ko_eiXAupbDfxWw:yD2DZt0lq24": {
+      "videoId": "yD2DZt0lq24",
+      "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
+      "title": "Stream the best of CNN Originals 24/7",
+      "channelTitle": "CNN",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+    },
+    "UCJCYKGZ4ZyjjshYa6fhRgRw:ZxgclMJ_p9k": {
+      "videoId": "ZxgclMJ_p9k",
+      "channelId": "UCJCYKGZ4ZyjjshYa6fhRgRw",
+      "title": "Ünlü İsimlerin Unutulmaz Anları! CNN TÜRK Arşiv&#39;de En Çok İzlenenler | 🔴CANLI",
+      "channelTitle": "CNN TÜRK - ARŞİV",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+    },
+    "UCef1-8eOpJgud7szVPlZQAQ:gnzE-G7c7O0": {
+      "videoId": "gnzE-G7c7O0",
+      "channelId": "UCef1-8eOpJgud7szVPlZQAQ",
+      "title": "LIVE: ‘Reckless Military Adventurism’! Democrats Blast Trump Over Cuba Strikes, Demand Answers |N18G",
+      "channelTitle": "CNN-News18",
+      "topic": "news",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+    },
+    "UCGbofRROopWrumVob5w61OA:CG7UYN5OrQA": {
+      "videoId": "CG7UYN5OrQA",
+      "channelId": "UCGbofRROopWrumVob5w61OA",
+      "title": "EN VIVO: Caso Cerrado 24/7 | Las batallas legales más impactantes y conmovedoras",
+      "channelTitle": "Caso Cerrado",
+      "topic": "news",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+    },
+    "UCo1nfa1JKNqtcUyLjLwTiIw:SM864ZgPpG8": {
+      "videoId": "SM864ZgPpG8",
+      "channelId": "UCo1nfa1JKNqtcUyLjLwTiIw",
+      "title": "Transmisión en vivo de Multimedios",
+      "channelTitle": "MULTIMEDIOS",
+      "topic": "news",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
+    },
+    "UCRwA1NUcUnwsly35ikGhp0A:c660thEPeeY": {
+      "videoId": "c660thEPeeY",
+      "channelId": "UCRwA1NUcUnwsly35ikGhp0A",
+      "title": "Noticias Telemundo AHORA - Noticias en español 24/7",
+      "channelTitle": "Noticias Telemundo",
+      "topic": "news",
+      "countryHint": "ES",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2026-12-31T07:27:50.730841+00:00"
     }
   },
   "api_meter": {
