@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T12:47:53.332110+00:00",
+  "updated_at": "2027-01-01T08:16:25.239444+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -493,24 +493,24 @@
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "title": "CNN Headlines: 24/7 Live News",
       "channelTitle": "CNN",
-      "topic": "news",
+      "topic": "business",
       "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q:KQhNZQ_Uag8": {
       "videoId": "KQhNZQ_Uag8",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
       "channelTitle": "ABC News",
-      "topic": "news",
+      "topic": "business",
       "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -518,13 +518,13 @@
       "title": "Bloomberg Business News Live",
       "channelTitle": "Bloomberg Television",
       "topic": "news",
-      "countryHint": "DE",
+      "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-09T18:34:46.097032+00:00",
+      "editorial_checked_at": "2027-01-01T08:16:25.239444+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -574,12 +574,12 @@
       "channelId": "UChirEOpgFCupRAk5etXqPaA",
       "title": "Bloomberg Originals Live | News, Documentaries &amp; More",
       "channelTitle": "Bloomberg News",
-      "topic": "news",
-      "countryHint": "DE",
+      "topic": "business",
+      "countryHint": "US",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00"
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
     },
     "UCQfwfsi5VrQ8yKZ-UWmAEFg:HvZt-nh9sGg": {
       "videoId": "HvZt-nh9sGg",
@@ -3867,11 +3867,11 @@
       "title": "CNN TÜRK - 🔴 Canlı Yayın ᴴᴰ - Canlı TV izle | HABER",
       "channelTitle": "CNN TÜRK",
       "topic": "news",
-      "countryHint": "US",
+      "countryHint": "TR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
     },
     "UCLg4NCAJxhIvD4IRV__LOFg:p0j-JBS9KwQ": {
       "videoId": "p0j-JBS9KwQ",
@@ -4001,10 +4001,190 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+    },
+    "UCV6zcRug6Hqp1UX_FdyUeBg:DZcbeKhQSFA": {
+      "videoId": "DZcbeKhQSFA",
+      "channelId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "title": "Galata Köprüsü&#39;nde Büyük Buluşma Sabahı | CANLI HABER",
+      "channelTitle": "CNN TÜRK",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCV6zcRug6Hqp1UX_FdyUeBg:psms8Ig7b4w": {
+      "videoId": "psms8Ig7b4w",
+      "channelId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "title": "7&#39;den 70&#39;e Gazze İçin Tek Yürek! | CANLI HABER",
+      "channelTitle": "CNN TÜRK",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCBgTP2LOFVPmq15W-RH-WXA:wQyRme4Sans": {
+      "videoId": "wQyRme4Sans",
+      "channelId": "UCBgTP2LOFVPmq15W-RH-WXA",
+      "title": "TRT Haber Canlı Yayın",
+      "channelTitle": "TRT Haber",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCtc-a9ZUIg0_5HpsPxEO7Qg:EqoCJ8BPxtE": {
+      "videoId": "EqoCJ8BPxtE",
+      "channelId": "UCtc-a9ZUIg0_5HpsPxEO7Qg",
+      "title": "SON DAKİKA HABERLERİ - Haber Global TV ᴴᴰ Canlı TV İzle",
+      "channelTitle": "Haber Global",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCn6dNfiRE_Xunu7iMyvD7AA:RNVNlJSUFoE": {
+      "videoId": "RNVNlJSUFoE",
+      "channelId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "title": "Habertürk Canlı Yayın | Canlı Haber – Son Dakika Haberleri | Canlı TV İzle",
+      "channelTitle": "Habertürk TV",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCndsdUW_oPLqpQJY9J8oIRg:4WSvLRk83-c": {
+      "videoId": "4WSvLRk83-c",
+      "channelId": "UCndsdUW_oPLqpQJY9J8oIRg",
+      "title": "tv100 - #Canlı Yayın ᴴᴰ",
+      "channelTitle": "TV100",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UC9TDTjbOjFB9jADmPhSAPsw:pqq5c6k70kk": {
+      "videoId": "pqq5c6k70kk",
+      "channelId": "UC9TDTjbOjFB9jADmPhSAPsw",
+      "title": "NTV Canlı Yayın - Full HD İzle",
+      "channelTitle": "NTV",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UC4Ohyy56H4EZAy0Pagsv3iA:Upe7kEomEO0": {
+      "videoId": "Upe7kEomEO0",
+      "channelId": "UC4Ohyy56H4EZAy0Pagsv3iA",
+      "title": "Koza TV Canlı Yayını ᴴᴰ",
+      "channelTitle": "KOZA Televizyonu",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCzgrZ-CndOoylh2_e72nSBQ:WX29nlgdqho": {
+      "videoId": "WX29nlgdqho",
+      "channelId": "UCzgrZ-CndOoylh2_e72nSBQ",
+      "title": "TGRT Haber Canlı Yayın ᴴᴰ - Son Dakika Canlı Haber İzle",
+      "channelTitle": "TGRT Haber TV",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCUMZ7gohGI9HcU9VNsr2FJQ:OlUMDZchivQ": {
+      "videoId": "OlUMDZchivQ",
+      "channelId": "UCUMZ7gohGI9HcU9VNsr2FJQ",
+      "title": "Bloomberg Originals LIVE | News, Documentaries &amp; More",
+      "channelTitle": "Bloomberg Originals",
+      "topic": "business",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UChF5O40UBqAc82I7-i5ig6A:f39oHo6vFLg": {
+      "videoId": "f39oHo6vFLg",
+      "channelId": "UChF5O40UBqAc82I7-i5ig6A",
+      "title": "Bloomberg Live: Business, Finance, Earnings &amp; Investment News | Watch 7AM - 6PM ET Weekdays",
+      "channelTitle": "Bloomberg Podcasts",
+      "topic": "business",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCEAZeUIeJs0IjQiqTCdVSIg:KQp-e_XQnDE": {
+      "videoId": "KQp-e_XQnDE",
+      "channelId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "title": "Yahoo Finance 24/7 Stream: Daily Market Coverage &amp; more",
+      "channelTitle": "Yahoo Finance",
+      "topic": "business",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCqoSrYgusd8ZddtMoWhjHYA:Sj1NLE3MRI8": {
+      "videoId": "Sj1NLE3MRI8",
+      "channelId": "UCqoSrYgusd8ZddtMoWhjHYA",
+      "title": "🚨Watch Schwab Network LIVE 🚨",
+      "channelTitle": "Schwab Network",
+      "topic": "business",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UCApLxl6oYQafxvykuoC2uxQ:j7B_zsL11Pw": {
+      "videoId": "j7B_zsL11Pw",
+      "channelId": "UCApLxl6oYQafxvykuoC2uxQ",
+      "title": "Bloomberg HT Canlı Yayın",
+      "channelTitle": "BloombergHT",
+      "topic": "business",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+    },
+    "UC3uJIdRFTGgLWrUziaHbzrg:EN-N1xhtBqU": {
+      "videoId": "EN-N1xhtBqU",
+      "channelId": "UC3uJIdRFTGgLWrUziaHbzrg",
+      "title": "NDTV Profit LIVE TV | Business News LIVE | Share Market LIVE Updates | Stock Market Trading LIVE",
+      "channelTitle": "NDTV Profit",
+      "topic": "business",
+      "countryHint": "US",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
     }
   },
   "api_meter": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "used": 1
   }
 }
