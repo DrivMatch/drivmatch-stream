@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T08:16:25.239444+00:00",
+  "updated_at": "2027-01-01T13:17:24.010540+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -498,7 +498,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q:KQhNZQ_Uag8": {
       "videoId": "KQhNZQ_Uag8",
@@ -510,7 +510,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -522,9 +522,9 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00",
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2027-01-01T08:16:25.239444+00:00",
+      "editorial_checked_at": "2027-01-01T13:17:24.010540+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -579,7 +579,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCQfwfsi5VrQ8yKZ-UWmAEFg:HvZt-nh9sGg": {
       "videoId": "HvZt-nh9sGg",
@@ -3871,7 +3871,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCLg4NCAJxhIvD4IRV__LOFg:p0j-JBS9KwQ": {
       "videoId": "p0j-JBS9KwQ",
@@ -4036,7 +4036,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCtc-a9ZUIg0_5HpsPxEO7Qg:EqoCJ8BPxtE": {
       "videoId": "EqoCJ8BPxtE",
@@ -4048,7 +4048,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCn6dNfiRE_Xunu7iMyvD7AA:RNVNlJSUFoE": {
       "videoId": "RNVNlJSUFoE",
@@ -4072,7 +4072,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UC9TDTjbOjFB9jADmPhSAPsw:pqq5c6k70kk": {
       "videoId": "pqq5c6k70kk",
@@ -4084,7 +4084,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UC4Ohyy56H4EZAy0Pagsv3iA:Upe7kEomEO0": {
       "videoId": "Upe7kEomEO0",
@@ -4096,7 +4096,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCzgrZ-CndOoylh2_e72nSBQ:WX29nlgdqho": {
       "videoId": "WX29nlgdqho",
@@ -4108,7 +4108,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCUMZ7gohGI9HcU9VNsr2FJQ:OlUMDZchivQ": {
       "videoId": "OlUMDZchivQ",
@@ -4120,7 +4120,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UChF5O40UBqAc82I7-i5ig6A:f39oHo6vFLg": {
       "videoId": "f39oHo6vFLg",
@@ -4132,7 +4132,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCEAZeUIeJs0IjQiqTCdVSIg:KQp-e_XQnDE": {
       "videoId": "KQp-e_XQnDE",
@@ -4144,7 +4144,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCqoSrYgusd8ZddtMoWhjHYA:Sj1NLE3MRI8": {
       "videoId": "Sj1NLE3MRI8",
@@ -4156,7 +4156,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UCApLxl6oYQafxvykuoC2uxQ:j7B_zsL11Pw": {
       "videoId": "j7B_zsL11Pw",
@@ -4168,7 +4168,7 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     },
     "UC3uJIdRFTGgLWrUziaHbzrg:EN-N1xhtBqU": {
       "videoId": "EN-N1xhtBqU",
@@ -4180,11 +4180,23 @@
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T08:16:25.239444+00:00"
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
+    },
+    "UCV6zcRug6Hqp1UX_FdyUeBg:gCy4CySnO9E": {
+      "videoId": "gCy4CySnO9E",
+      "channelId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "title": "ABD Türk-Yunan Gerilimi Mi İstiyor? | CANLI HABER",
+      "channelTitle": "CNN TÜRK",
+      "topic": "news",
+      "countryHint": "TR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
     }
   },
   "api_meter": {
     "day": "2027-01-01",
-    "used": 1
+    "used": 2
   }
 }

@@ -160288,6 +160288,12 @@
       "state": "REVIEW_REQUIRED",
       "type": "repository_candidate"
     },
+    "https://gitlab.com/beboley158/iptv-reseller-panel-usa-2027": {
+      "discovered_from": "gitlab",
+      "first_seen": "2027-01-01",
+      "state": "REVIEW_REQUIRED",
+      "type": "repository_candidate"
+    },
     "https://gitlab.com/beboley158/iptv-streaming-quality-guide": {
       "discovered_from": "gitlab",
       "first_seen": "2026-12-22",
