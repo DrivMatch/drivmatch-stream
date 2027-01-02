@@ -371,6 +371,19 @@
       "url": "https://iptv-search.com/",
       "publisherName": "IPTV Search",
       "status": "RESEARCH_ONLY_UPSTREAM_OVERLAP"
+    },
+    {
+      "id": "publisher-esa-web-tv",
+      "code": "OTHER",
+      "url": "https://watch.esa.int/",
+      "publisherName": "ESA Web TV"
+    },
+    {
+      "id": "publisher-kexp-video",
+      "code": "US",
+      "url": "https://www.kexp.org/watch/",
+      "publisherName": "KEXP — concertos e sessões musicais",
+      "status": "RESEARCH_ONLY"
     }
   ],
   "free": [
@@ -1294,6 +1307,246 @@
       "access": "OPTO SIC — pode exigir assinatura, conta e disponibilidade territorial",
       "notes": "Acesso oficial externo; programação linear não confirmada no Brasil. Não é sinal gratuito garantido.",
       "publisherSite": "https://sicnoticias.pt/agora"
+    },
+    {
+      "id": "br-band-portal-live",
+      "name": "Band — programação ao vivo",
+      "code": "BR",
+      "genre": "other",
+      "lang": "pt",
+      "url": "https://www.band.com.br/ao-vivo",
+      "access": "Player oficial da emissora, conforme programação",
+      "notes": "Referência oficial consultada em 13/12/2026; acesso externo, reprodução e disponibilidade regional não testadas."
+    },
+    {
+      "id": "sg-cna-live",
+      "name": "CNA — notícias ao vivo 24/7",
+      "code": "SG",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.channelnewsasia.com/watch",
+      "access": "Transmissão anunciada 24/7 pelo portal oficial",
+      "notes": "Referência oficial consultada em 13/12/2026; acesso externo, sem confirmação independente de reprodução."
+    },
+    {
+      "id": "world-esa-web-tv",
+      "name": "ESA Web TV — ciência e eventos espaciais",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://watch.esa.int/",
+      "access": "Eventos ao vivo conforme agenda oficial",
+      "notes": "Referência oficial consultada em 13/12/2026; não garante evento ativo. Acesso externo."
+    },
+    {
+      "id": "jp-nhk-world-youtube",
+      "name": "NHK WORLD-JAPAN — notícias e cultura",
+      "code": "JP",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.youtube.com/channel/UCSPEjw8F2nQDtmUKPFNF7_A/live",
+      "access": "Canal oficial YouTube — live quando confirmada",
+      "notes": "Identidade e indicação pública de live consultadas em 13/12/2026; status ao vivo e incorporação dependem da API atual e do território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCSPEjw8F2nQDtmUKPFNF7_A"
+      },
+      "publisherSite": "https://www3.nhk.or.jp/nhkworld/"
+    },
+    {
+      "id": "world-fide-chess-youtube",
+      "name": "FIDE chess — torneios e comentários oficiais",
+      "code": "OTHER",
+      "genre": "sports",
+      "lang": "en",
+      "url": "https://www.youtube.com/@FIDE_chess/live",
+      "access": "Canal oficial YouTube — eventos conforme agenda",
+      "notes": "Identidade confirmada pelo site da FIDE; não há evento ativo confirmado nesta rodada. Incorporação condicionada à API e território.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UC9B47GnzCRFHTT1BIBWvStQ"
+      },
+      "publisherSite": "https://www.fide.com/world-%D1%81lass-commentary-meets-cutting-edge-technology-at-the-salesforce-fide-world-championship-match-2026/"
+    },
+    {
+      "id": "ke-ntv-direct",
+      "name": "NTV Kenya — programação ao vivo",
+      "code": "KE",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://ntvkenya.co.ke/live/",
+      "access": "Página oficial de transmissões, conforme programação",
+      "notes": "Página oficial consultada em 13/12/2026; acesso externo, sem confirmação de reprodução, live atual ou território."
+    },
+    {
+      "id": "cz-ceska-televize-direct",
+      "name": "Česká televize — canais ao vivo",
+      "code": "CZ",
+      "genre": "other",
+      "lang": "cs",
+      "url": "https://www.ceskatelevize.cz/zive/",
+      "access": "Grade oficial de canais públicos, esportes e cultura",
+      "notes": "Página oficial com programação de 13/12/2026; acesso externo, reprodução e restrições territoriais não verificadas."
+    },
+    {
+      "id": "at-vienna-opera-play",
+      "name": "Vienna State Opera — Staatsoper Play",
+      "code": "AT",
+      "genre": "other",
+      "lang": "de",
+      "url": "https://www.wiener-staatsoper.at/en/streaming/",
+      "access": "Ópera e concertos gratuitos conforme agenda; cadastro gratuito pode ser necessário",
+      "notes": "Portal oficial consultado em 13/12/2026. Acesso externo; evento ativo e reprodução não confirmados."
+    },
+    {
+      "id": "in-dd-news-youtube",
+      "name": "DD News — canal público oficial",
+      "code": "IN",
+      "genre": "news",
+      "lang": "hi",
+      "url": "https://www.youtube.com/DDNewsOfficial/live",
+      "access": "Canal oficial indicado pelo portal DD News; transmissão conforme disponibilidade",
+      "notes": "Referência externa consultada em 13/12/2026. Sem confirmação atual de live ou incorporação.",
+      "publisherSite": "https://ddnews.gov.in/en/about-us/"
+    },
+    {
+      "id": "ca-cbc-news-youtube",
+      "name": "CBC News — canal oficial",
+      "code": "CA",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.youtube.com/channel/UCuFFtHWoLl5fauMMD5Ww2jA/live",
+      "access": "YouTube oficial — transmissão conforme disponibilidade",
+      "notes": "Canal verificado consultado em 13/12/2026; status ao vivo e incorporação dependem de verificação atual.",
+      "publisherSite": "https://www.cbc.ca/news",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCuFFtHWoLl5fauMMD5Ww2jA"
+      }
+    },
+    {
+      "id": "au-abc-news-iview",
+      "name": "ABC News Australia — transmissão oficial",
+      "code": "AU",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://iview.abc.net.au/channel/news",
+      "access": "Player oficial gratuito, conforme disponibilidade",
+      "notes": "Portal oficial consultado em 13/12/2026; reprodução não testada. Acesso externo."
+    },
+    {
+      "id": "fr-franceinfo-youtube",
+      "name": "franceinfo — notícias públicas",
+      "code": "FR",
+      "genre": "news",
+      "lang": "fr",
+      "url": "https://www.youtube.com/channel/UCO6K_kkdP-lnSCiO3tPx7WA/live",
+      "access": "Canal oficial YouTube — transmissão conforme disponibilidade",
+      "notes": "Identidade oficial consultada em 13/12/2026. Status ao vivo e reprodução não certificados pela API nesta rodada.",
+      "embed": {
+        "provider": "youtube_verified_video",
+        "channelId": "UCO6K_kkdP-lnSCiO3tPx7WA"
+      }
+    },
+    {
+      "id": "us-earthcam-times-square",
+      "name": "EarthCam — Times Square",
+      "code": "US",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://www.earthcam.com/usa/newyork/timessquare/",
+      "access": "Câmera pública no portal oficial",
+      "notes": "Acesso externo. Referência consultada em 13/12/2026; reprodução e atualidade do sinal não testadas."
+    },
+    {
+      "id": "us-nasa-live",
+      "name": "NASA Live — ciência e missões espaciais",
+      "code": "US",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://www.nasa.gov/live/",
+      "access": "Agenda e acesso oficial externo",
+      "notes": "Consultado em 13/12/2026: sem eventos ao vivo agendados; não classificar como live ativa."
+    },
+    {
+      "id": "world-un-webtv",
+      "name": "UN Web TV — eventos internacionais",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://webtv.un.org/en",
+      "access": "Player oficial externo, programação ao vivo e gravada",
+      "notes": "Portal anuncia programação 24 horas em 13/12/2026; reprodução independente não testada. Não classificar conteúdo gravado como evento ao vivo."
+    },
+    {
+      "id": "kr-arirang-news-youtube",
+      "name": "Arirang News — notícias e cultura coreana",
+      "code": "KR",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.youtube.com/channel/UCzznO4xSV8BKnUBPyswtCUw",
+      "access": "Canal oficial YouTube — transmissões conforme programação",
+      "notes": "Canal verificado consultado em 13/12/2026; nenhuma live atual confirmada. Acesso externo."
+    },
+    {
+      "id": "world-explore-nature-cams",
+      "name": "Explore.org — câmeras de natureza",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "en",
+      "url": "https://explore.org/livecams/currently-live",
+      "access": "Portal oficial de câmeras públicas de natureza",
+      "notes": "Portal consultado em 13/12/2026; lista de lives anunciada pelo provedor, reprodução individual não testada. Acesso externo."
+    },
+    {
+      "id": "va-vatican-news-pt-external",
+      "name": "Vatican News — português",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "pt",
+      "url": "https://www.youtube.com/@VaticanNewsPT",
+      "access": "Link externo ao canal oficial",
+      "notes": "Canal indicava duas lives na consulta de 13/12/2026. Sem status persistente de live; sem embed ou retransmissão devido às restrições expressas do titular."
+    },
+    {
+      "id": "mc-tvmonaco-official",
+      "name": "TVMonaco — programação e eventos",
+      "code": "OTHER",
+      "genre": "other",
+      "lang": "fr",
+      "url": "https://videos.tvmonaco.com/",
+      "access": "Portal oficial, conforme programação e território",
+      "notes": "Referência oficial consultada em 13/12/2026; reprodução atual não confirmada. Acesso externo."
+    },
+    {
+      "id": "cn-cgtn-live-events",
+      "name": "CGTN — eventos e notícias",
+      "code": "CN",
+      "genre": "news",
+      "lang": "en",
+      "url": "https://www.cgtn.com/live",
+      "access": "Portal oficial de eventos; inclui gravações",
+      "notes": "Consultado em 13/12/2026; eventos exibidos como replay nesta consulta. Acesso externo, sem confirmação de live ou reprodução."
+    },
+    {
+      "id": "world-chesscom-watch",
+      "name": "Chess.com — eventos e ChessTV",
+      "code": "OTHER",
+      "genre": "sports",
+      "lang": "pt",
+      "url": "https://www.chess.com/pt-BR/watch",
+      "access": "Portal oficial de transmissões e agenda",
+      "notes": "Consultado em 13/12/2026; pode incluir streams de terceiros e exigir conta. Acesso externo; nenhuma live individual confirmada."
+    },
+    {
+      "id": "fr-tv5monde-europe-live",
+      "name": "TV5MONDE Europe — programação francófona",
+      "code": "FR",
+      "genre": "other",
+      "lang": "fr",
+      "url": "https://europe.tv5monde.com/en/live",
+      "access": "Player oficial externo — programação regional",
+      "notes": "Grade oficial consultada em 14/12/2026; reprodução e disponibilidade territorial não verificadas. Não confirma live ativa."
     }
   ],
   "paid": [
