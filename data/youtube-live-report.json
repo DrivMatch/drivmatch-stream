@@ -7,25 +7,47 @@
   },
   "read_quota": {
     "day": "2027-01-01",
-    "used": 2,
+    "used": 3,
     "available": 50
   },
-  "run_utc": "2027-01-01T13:17:24.010540+00:00",
+  "run_utc": "2027-01-02T06:46:32.211185+00:00",
   "searches_attempted": 2,
   "queries": [
     {
-      "genre": "news",
-      "country": "TR",
-      "term": "CNN Türk canlı yayın"
+      "genre": "business",
+      "country": "BR",
+      "term": "Bloomberg TV Brasil ao vivo oficial"
     },
     {
       "genre": "business",
-      "country": "US",
-      "term": "Bloomberg Television live official"
+      "country": "OTHER",
+      "term": "Bloomberg live Europe Asia official"
     }
   ],
-  "candidates_total": 343,
+  "candidates_total": 348,
   "api_eligible_curated_lives": [
+    {
+      "id": "ytlive:LuKwFajn37U",
+      "name": "DW News — internacional (YouTube oficial)",
+      "code": "DE",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=LuKwFajn37U",
+      "videoId": "LuKwFajn37U",
+      "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
+      "title": "DW News livestream | Headline news from around the world",
+      "channel_key": "world-dw-news-youtube",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2027-01-02T06:46:32.211185+00:00",
+      "started_utc": "2025-03-31T17:50:08Z",
+      "region_restrictions": {},
+      "expires_at": "2027-01-02T08:46:32.211185+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "en",
+      "language_basis": "audio"
+    },
     {
       "id": "ytlive:QB5BNdBFujE",
       "name": "Bloomberg Television — canal oficial",
@@ -38,15 +60,37 @@
       "channel_key": "us-bloomberg-tv",
       "provider": "youtube",
       "identity": "CURATED_OFFICIAL",
-      "live_api_checked_at": "2027-01-01T13:17:24.010540+00:00",
+      "live_api_checked_at": "2027-01-02T06:46:32.211185+00:00",
       "started_utc": "2026-06-14T10:32:22Z",
       "region_restrictions": {},
-      "expires_at": "2027-01-01T15:17:24.010540+00:00",
+      "expires_at": "2027-01-02T08:46:32.211185+00:00",
       "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
       "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
       "editorial_status": "approved",
       "language": "en",
       "language_basis": "audio"
+    },
+    {
+      "id": "ytlive:XuZAl-ZPEcA",
+      "name": "Euronews português",
+      "code": "PT",
+      "genre": "news",
+      "url": "https://www.youtube.com/watch?v=XuZAl-ZPEcA",
+      "videoId": "XuZAl-ZPEcA",
+      "channelId": "UCUmEPYxmnyQDeRUcFkslmQw",
+      "title": "Euronews em direto",
+      "channel_key": "pt-euronews",
+      "provider": "youtube",
+      "identity": "CURATED_OFFICIAL",
+      "live_api_checked_at": "2027-01-02T06:46:32.211185+00:00",
+      "started_utc": "2024-01-19T17:23:14Z",
+      "region_restrictions": {},
+      "expires_at": "2027-01-02T08:46:32.211185+00:00",
+      "embed_status": "API_ELIGIBLE_NOT_PHYSICAL_DEVICE_VERIFIED",
+      "rights_status": "UNVERIFIED_TERRITORY_AND_EVENT",
+      "editorial_status": "approved",
+      "language": "pt-PT",
+      "language_basis": "portuguese_and_title"
     }
   ],
   "confirmed_external_lives": [],
@@ -57,8 +101,8 @@
   "editorial": {
     "policy_version": 3,
     "parliamentary_rule_revision": 3,
-    "confirmed_before_filter": 1,
-    "approved": 1,
+    "confirmed_before_filter": 3,
+    "approved": 3,
     "excluded": 0,
     "pending": 0,
     "cached_exclusions": 0,
@@ -76,10 +120,11 @@
     "held_video_ids": {},
     "excluded_languages": {},
     "languages": {
-      "en": 1
+      "en": 2,
+      "pt-PT": 1
     },
     "categories": {
-      "news": 1
+      "news": 3
     }
   },
   "sports_discovery": {
@@ -100,14 +145,14 @@
   },
   "health": {
     "state": "verified",
-    "attempted_at": "2027-01-01T13:17:24.010540+00:00",
-    "last_verified_at": "2027-01-01T13:17:24.010540+00:00",
-    "verified_video_details": 1
+    "attempted_at": "2027-01-02T06:46:32.211185+00:00",
+    "last_verified_at": "2027-01-02T06:46:32.211185+00:00",
+    "verified_video_details": 3
   },
   "coverage": {
-    "returned_candidates": 1,
-    "confirmed_lives": 1,
-    "eligible_embeds": 1,
+    "returned_candidates": 3,
+    "confirmed_lives": 3,
+    "eligible_embeds": 3,
     "available_links": 0
   }
 }

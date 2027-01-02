@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T13:17:24.010540+00:00",
+  "updated_at": "2027-01-02T06:46:32.211185+00:00",
   "candidates": {
     "UCpeti2s-VGBKOrzHv6HE8LQ:Oi4tNAgFBXo": {
       "videoId": "Oi4tNAgFBXo",
@@ -461,13 +461,13 @@
       "title": "DW News livestream | Headline news from around the world",
       "channelTitle": "DW News",
       "topic": "news",
-      "countryHint": "QA",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-09T18:34:46.097032+00:00",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-09T18:34:46.097032+00:00",
+      "editorial_checked_at": "2027-01-02T06:46:32.211185+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -506,11 +506,11 @@
       "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
       "channelTitle": "ABC News",
       "topic": "business",
-      "countryHint": "US",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCIALMKvObZNtJ6AmdCLP7Lg:QB5BNdBFujE": {
       "videoId": "QB5BNdBFujE",
@@ -518,13 +518,13 @@
       "title": "Bloomberg Business News Live",
       "channelTitle": "Bloomberg Television",
       "topic": "news",
-      "countryHint": "US",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2027-01-01T13:17:24.010540+00:00",
+      "editorial_checked_at": "2027-01-02T06:46:32.211185+00:00",
       "language": "en",
       "language_basis": "audio",
       "sport": {},
@@ -575,23 +575,23 @@
       "title": "Bloomberg Originals Live | News, Documentaries &amp; More",
       "channelTitle": "Bloomberg News",
       "topic": "business",
-      "countryHint": "US",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCQfwfsi5VrQ8yKZ-UWmAEFg:HvZt-nh9sGg": {
       "videoId": "HvZt-nh9sGg",
       "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
       "title": "FRANCE 24 English – LIVE – International Breaking News &amp; Top stories - 24/7 stream",
       "channelTitle": "FRANCE 24 English",
-      "topic": "news",
+      "topic": "business",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-28T06:26:09.056457+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg:gCNeDWCI0vo": {
       "videoId": "gCNeDWCI0vo",
@@ -695,12 +695,12 @@
       "channelId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
       "title": "Euronews English Live",
       "channelTitle": "euronews",
-      "topic": "sports",
+      "topic": "business",
       "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-26T11:21:37.212234+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UC_gUM8rL-Lrg6O3adPW9K1g:X-7LAkvfA5s": {
       "videoId": "X-7LAkvfA5s",
@@ -856,9 +856,9 @@
       "source": "youtube-data-api",
       "identity": "CURATED_OFFICIAL",
       "access_state": "LIVE_EMBED_API_ELIGIBLE",
-      "last_seen_utc": "2026-12-12T20:17:04.846147+00:00",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00",
       "editorial_status": "approved",
-      "editorial_checked_at": "2026-12-12T20:17:04.846147+00:00",
+      "editorial_checked_at": "2027-01-02T06:46:32.211185+00:00",
       "language": "pt-PT",
       "language_basis": "portuguese_and_title",
       "sport": {},
@@ -1814,12 +1814,12 @@
       "channelId": "UCT4Jg8h03dD0iN3Pb5L0PMA",
       "title": "🔴 DW Español | En vivo",
       "channelTitle": "DW Español",
-      "topic": "news",
-      "countryHint": "ES",
+      "topic": "business",
+      "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCUdOoVWuWmgo1wByzcsyKDQ:zTv0hCakAhg": {
       "videoId": "zTv0hCakAhg",
@@ -2918,12 +2918,12 @@
       "channelId": "UCpLEtz3H0jSfEneSdf1YKnw",
       "title": "LIVE | SpaceX Launches Falcon 9 Carrying 24 Starlink Satellites From California Tonight | APT",
       "channelTitle": "APT",
-      "topic": "sports",
-      "countryHint": "OTHER",
+      "topic": "business",
+      "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-24T12:00:03.169517+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCU4Diuu_J3KRX2Rkj40ZZnA:fG1qW6z7hwU": {
       "videoId": "fG1qW6z7hwU",
@@ -3758,12 +3758,12 @@
       "channelId": "UC_lEiu6917IJz03TnntWUaQ",
       "title": "CNN Noticias, en vivo: Sigue las últimas noticias del mundo",
       "channelTitle": "CNN en Español",
-      "topic": "news",
-      "countryHint": "ES",
+      "topic": "business",
+      "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCVrKQMmA2ew9LFzeIDaOFgw:37tiRQro854": {
       "videoId": "37tiRQro854",
@@ -3995,12 +3995,12 @@
       "channelId": "UCZSdNK_ZmMQcLTz-obKr-Dw",
       "title": "🔴 EN VIVO teleSUR 24/7 — Última Hora | Noticias Internacionales y Cobertura Mundial",
       "channelTitle": "En Vivo teleSUR",
-      "topic": "news",
-      "countryHint": "ES",
+      "topic": "business",
+      "countryHint": "BR",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2026-12-31T12:47:53.332110+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCV6zcRug6Hqp1UX_FdyUeBg:DZcbeKhQSFA": {
       "videoId": "DZcbeKhQSFA",
@@ -4128,11 +4128,11 @@
       "title": "Bloomberg Live: Business, Finance, Earnings &amp; Investment News | Watch 7AM - 6PM ET Weekdays",
       "channelTitle": "Bloomberg Podcasts",
       "topic": "business",
-      "countryHint": "US",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCEAZeUIeJs0IjQiqTCdVSIg:KQp-e_XQnDE": {
       "videoId": "KQp-e_XQnDE",
@@ -4140,11 +4140,11 @@
       "title": "Yahoo Finance 24/7 Stream: Daily Market Coverage &amp; more",
       "channelTitle": "Yahoo Finance",
       "topic": "business",
-      "countryHint": "US",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UCqoSrYgusd8ZddtMoWhjHYA:Sj1NLE3MRI8": {
       "videoId": "Sj1NLE3MRI8",
@@ -4164,11 +4164,11 @@
       "title": "Bloomberg HT Canlı Yayın",
       "channelTitle": "BloombergHT",
       "topic": "business",
-      "countryHint": "US",
+      "countryHint": "OTHER",
       "source": "youtube-data-api",
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
-      "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     },
     "UC3uJIdRFTGgLWrUziaHbzrg:EN-N1xhtBqU": {
       "videoId": "EN-N1xhtBqU",
@@ -4193,10 +4193,70 @@
       "identity": "REVIEW_PENDING",
       "access_state": "LIVE_SEARCH_CANDIDATE",
       "last_seen_utc": "2027-01-01T13:17:24.010540+00:00"
+    },
+    "UCmRbHAgG2k2vDUvb3xsEunQ:1_Ih0JYmkjI": {
+      "videoId": "1_Ih0JYmkjI",
+      "channelId": "UCmRbHAgG2k2vDUvb3xsEunQ",
+      "title": "CNBC TV18 24x7 LIVE: Stock Market LIVE | Share Markets Updates | Nifty &amp; Sensex | Business News LIVE",
+      "channelTitle": "CNBC-TV18",
+      "topic": "business",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
+    },
+    "UC5O114-PQNYkurlTg6hekZw:vYRfQo6JMxc": {
+      "videoId": "vYRfQo6JMxc",
+      "channelId": "UC5O114-PQNYkurlTg6hekZw",
+      "title": "United Nations - LIVE",
+      "channelTitle": "United Nations",
+      "topic": "business",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
+    },
+    "UCYxRlFDqcWM4y7FfpiAN3KQ:A4gNgHfZ-v4": {
+      "videoId": "A4gNgHfZ-v4",
+      "channelId": "UCYxRlFDqcWM4y7FfpiAN3KQ",
+      "title": "TRUMP TV: The Essentials Station",
+      "channelTitle": "The White House",
+      "topic": "business",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
+    },
+    "UC53vvfdlTgtACVRbusR1u7Q:Cf9klXhb0G8": {
+      "videoId": "Cf9klXhb0G8",
+      "channelId": "UC53vvfdlTgtACVRbusR1u7Q",
+      "title": "LIVE Gold INDICATOR - XAUUSD TIME FRAME 5 Minute M5  | Forex Strategy Indicator",
+      "channelTitle": "ForexLia",
+      "topic": "business",
+      "countryHint": "BR",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
+    },
+    "UC83jt4dlz1Gjl58fzQrrKZg:-PWMxjBgr0k": {
+      "videoId": "-PWMxjBgr0k",
+      "channelId": "UC83jt4dlz1Gjl58fzQrrKZg",
+      "title": "CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows",
+      "channelTitle": "CNA",
+      "topic": "business",
+      "countryHint": "OTHER",
+      "source": "youtube-data-api",
+      "identity": "REVIEW_PENDING",
+      "access_state": "LIVE_SEARCH_CANDIDATE",
+      "last_seen_utc": "2027-01-02T06:46:32.211185+00:00"
     }
   },
   "api_meter": {
     "day": "2027-01-01",
-    "used": 2
+    "used": 3
   }
 }
